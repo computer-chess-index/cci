@@ -8,14 +8,14 @@ Home: https://github.com/timojokinen/zaraki-zig
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | 2026-07-02 | 1948 | 2207 | 2357 |  |
+| 0.0.1 | 2026-07-02 | 1947 | 2207 | 2357 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | 2026-07-02 | 1918 | 2174 | 2268 |  |
+| 0.0.1 | 2026-07-02 | 1917 | 2174 | 2268 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-28 05:44:53
+Generated: 2026-11-29 05:44:51
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-11-28 05:44:53
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2354 | 33 | 292 | 44% | 2426 | 41% |
-|  |  | P1 | 2268 | 36 | 248 | 49% | 2260 | 38% |
+| 0.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2268 | 36 | 248 | 49% | 2260 | 38% |
 |  |  | E1 | 2357 | 27 | 448 | 55% | 2310 | 36% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2272 | 36 | 256 | 45% | 2344 | 37% |
-|  |  | P1 | 2174 | 34 | 286 | 49% | 2202 | 33% |
+|  |  | T1 | 2354 | 33 | 292 | 44% | 2426 | 41% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2174 | 34 | 286 | 49% | 2202 | 33% |
 |  |  | E1 | 2207 | 28 | 422 | 52% | 2213 | 35% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2055 | 29 | 400 | 43% | 2128 | 35% |
-|  |  | P1 | 1918 | 33 | 296 | 49% | 1935 | 36% |
-|  |  | E1 | 1948 | 30 | 368 | 48% | 1958 | 37% |
+|  |  | T1 | 2272 | 36 | 256 | 45% | 2344 | 37% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1947 | 30 | 368 | 48% | 1958 | 37% |
+|  |  | T1 | 2055 | 29 | 400 | 43% | 2128 | 35% |
+|  |  | P1 | 1917 | 33 | 296 | 49% | 1933 | 36% |
