@@ -15,7 +15,7 @@ Home: https://github.com/silentshark-uk/rexigon
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-11-30 | 1955 | 2228 | 2333 |  |
+| 1.0 | 2025-11-30 | 1955 | 2226 | 2331 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-28 05:42:26
+Generated: 2026-11-29 05:42:19
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-28 05:42:26
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2444 | 26 | 562 | 50% | 2445 | 18% |
-|  |  | P1 | 2333 | 41 | 236 | 51% | 2329 | 17% |
+|  |  | P1 | 2331 | 41 | 236 | 51% | 2329 | 17% |
 |  |  | E1 | 2404 | 33 | 352 | 49% | 2429 | 16% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2321 | 25 | 572 | 50% | 2321 | 17% |
-|  |  | P1 | 2228 | 37 | 276 | 51% | 2226 | 15% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2226 | 37 | 276 | 51% | 2226 | 15% |
 |  |  | E1 | 2283 | 31 | 398 | 55% | 2232 | 20% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2059 | 23 | 752 | 51% | 2041 | 12% |
-|  |  | P1 | 1955 | 36 | 296 | 49% | 1970 | 16% |
+|  |  | T1 | 2321 | 25 | 572 | 50% | 2321 | 17% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1955 | 36 | 296 | 49% | 1970 | 16% |
 |  |  | E1 | 1959 | 32 | 360 | 48% | 1985 | 14% |
+|  |  | T1 | 2059 | 23 | 752 | 51% | 2041 | 12% |
