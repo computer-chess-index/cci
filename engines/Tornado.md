@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2020-12-15 |  | 2969 | 3077 |  |
+| 9.0 | 2020-12-15 |  | 2971 | 3077 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2020-12-15 |  | 2970 | 3102 |  |
+| 9.0 | 2020-12-15 |  | 2970 | 3101 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-28 05:44:07
+Generated: 2026-11-29 05:44:03
 
 
 
@@ -48,10 +48,10 @@ Generated: 2026-11-28 05:44:07
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3077 | 27 | 400 | 52% | 3043 | 51% |
-|  |  | P1 | 3102 | 31 | 294 | 55% | 3052 | 52% |
+| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3077 | 27 | 404 | 52% | 3044 | 51% |
+|  |  | P1 | 3101 | 31 | 294 | 55% | 3051 | 52% |
 |  |  | T1 | 3114 | 12 | 1946 | 49% | 3114 | 56% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2969 | 25 | 496 | 53% | 2930 | 45% |
-|  |  | P1 | 2970 | 27 | 400 | 47% | 2993 | 49% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2971 | 25 | 500 | 54% | 2931 | 45% |
+|  |  | P1 | 2970 | 26 | 416 | 47% | 2990 | 50% |
 |  |  | T1 | 2966 | 13 | 1812 | 50% | 2961 | 47% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2141 | 199 | 16 | 94% | 1662 | 13% |
