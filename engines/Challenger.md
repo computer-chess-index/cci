@@ -15,7 +15,7 @@ Home: https://github.com/SimjanovskiNikola/FRI_Challenger
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | 2025-10-02 | 1976 | 2294 | 2483 |  |
+| 0.6.0 | 2025-10-02 | 1975 | 2292 | 2481 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-28 05:37:11
+Generated: 2026-11-29 05:37:05
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-28 05:37:11
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.6.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2481 | 27 | 468 | 47% | 2511 | 29% |
-|  |  | P1 | 2483 | 38 | 248 | 48% | 2519 | 28% |
+|  |  | P1 | 2481 | 38 | 248 | 48% | 2518 | 28% |
 |  |  | E1 | 2433 | 32 | 368 | 49% | 2446 | 21% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2369 | 24 | 586 | 49% | 2377 | 27% |
-|  |  | P1 | 2294 | 36 | 262 | 51% | 2300 | 27% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2292 | 36 | 262 | 51% | 2299 | 27% |
 |  |  | E1 | 2296 | 32 | 366 | 54% | 2246 | 23% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2060 | 22 | 774 | 49% | 2063 | 22% |
-|  |  | P1 | 1976 | 38 | 248 | 49% | 2001 | 21% |
+|  |  | T1 | 2369 | 24 | 586 | 49% | 2377 | 27% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1975 | 38 | 248 | 49% | 1999 | 21% |
 |  |  | E1 | 1955 | 30 | 390 | 47% | 1970 | 27% |
+|  |  | T1 | 2060 | 22 | 774 | 49% | 2063 | 22% |
