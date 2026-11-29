@@ -8,14 +8,14 @@ Home: https://github.com/AndyGrant/Ethereal
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 13.07 | 2021-07-11 | 2916 | 3209 | 3289 |  |
+| 13.07 | 2021-07-11 | 2917 | 3210 | 3287 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 13.07 | 2021-07-11 | 2940 | 3191 | 3290 |  |
+| 13.07 | 2021-07-11 | 2936 | 3190 | 3289 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-28 05:38:24
+Generated: 2026-11-29 05:38:19
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-11-28 05:38:24
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 13.07 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3290 | 32 | 274 | 52% | 3276 | 55% |
-|  |  | E1 | 3289 | 28 | 352 | 51% | 3272 | 56% |
+| 13.07 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3289 | 31 | 278 | 52% | 3275 | 55% |
+|  |  | E1 | 3287 | 28 | 360 | 51% | 3274 | 56% |
 |  |  | T1 | 3289 | 12 | 2008 | 51% | 3283 | 61% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3191 | 26 | 412 | 53% | 3160 | 52% |
-|  |  | E1 | 3209 | 25 | 456 | 52% | 3190 | 53% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3210 | 25 | 456 | 52% | 3191 | 53% |
 |  |  | T1 | 3217 | 12 | 1940 | 50% | 3218 | 54% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2940 | 32 | 294 | 50% | 2946 | 46% |
-|  |  | E1 | 2916 | 25 | 512 | 48% | 2944 | 41% |
+|  |  | P1 | 3190 | 26 | 412 | 53% | 3159 | 52% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2917 | 25 | 512 | 48% | 2944 | 41% |
 |  |  | T1 | 2957 | 12 | 2080 | 51% | 2947 | 43% |
+|  |  | P1 | 2936 | 31 | 310 | 49% | 2944 | 45% |
