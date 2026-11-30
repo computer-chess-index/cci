@@ -15,7 +15,7 @@ Home: https://github.com/connormcmonigle/seer-nnue
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.8 | 2023-12-31 | 3267 | 3441 | 3505 |  |
+| 2.8 | 2023-12-31 | 3268 | 3444 | 3507 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-29 05:42:59
+Generated: 2026-11-30 05:43:14
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-29 05:42:59
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.8 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3482 | 11 | 2071 | 51% | 3472 | 80% |
-|  |  | E1 | 3522 | 27 | 336 | 52% | 3503 | 75% |
-|  |  | P1 | 3505 | 36 | 188 | 48% | 3514 | 79% |
+|  |  | E1 | 3522 | 27 | 336 | 52% | 3505 | 75% |
+|  |  | P1 | 3507 | 36 | 188 | 48% | 3515 | 79% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3451 | 11 | 1960 | 50% | 3449 | 76% |
-|  |  | P1 | 3441 | 34 | 214 | 49% | 3448 | 75% |
-|  |  | E1 | 3451 | 27 | 344 | 51% | 3443 | 69% |
+|  |  | P1 | 3444 | 33 | 222 | 49% | 3451 | 75% |
+|  |  | E1 | 3451 | 27 | 352 | 51% | 3444 | 69% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3278 | 11 | 2216 | 51% | 3255 | 65% |
-|  |  | P1 | 3267 | 30 | 294 | 50% | 3268 | 66% |
+|  |  | P1 | 3268 | 29 | 302 | 49% | 3272 | 66% |
 |  |  | E1 | 3221 | 25 | 452 | 46% | 3252 | 57% |
