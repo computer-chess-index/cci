@@ -8,14 +8,14 @@ Home: https://github.com/tryingsomestuff/Minic
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.41 | 2024-01-18 | 2973 | 3290 | 3364 |  |
+| 3.41 | 2024-01-18 | 2974 | 3290 | 3366 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.41 | 2024-01-18 | 2975 | 3278 | 3329 |  |
+| 3.41 | 2024-01-18 | 2977 | 3281 | 3333 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-29 05:40:30
+Generated: 2026-11-30 05:40:39
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-29 05:40:30
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.41 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3341 | 11 | 1956 | 51% | 3333 | 71% |
-|  |  | P1 | 3329 | 30 | 292 | 54% | 3299 | 62% |
-|  |  | E1 | 3364 | 25 | 410 | 48% | 3372 | 67% |
+|  |  | P1 | 3333 | 30 | 296 | 54% | 3302 | 62% |
+|  |  | E1 | 3366 | 25 | 410 | 48% | 3374 | 67% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3272 | 12 | 1890 | 50% | 3268 | 63% |
-|  |  | P1 | 3278 | 30 | 288 | 50% | 3271 | 69% |
-|  |  | E1 | 3290 | 25 | 412 | 53% | 3262 | 69% |
+|  |  | P1 | 3281 | 30 | 292 | 50% | 3275 | 69% |
+|  |  | E1 | 3290 | 25 | 416 | 53% | 3263 | 68% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2973 | 12 | 2074 | 51% | 2959 | 50% |
-|  |  | P1 | 2975 | 31 | 300 | 51% | 2963 | 53% |
-|  |  | E1 | 2973 | 24 | 494 | 50% | 2971 | 50% |
+|  |  | P1 | 2977 | 30 | 304 | 51% | 2967 | 53% |
+|  |  | E1 | 2974 | 24 | 498 | 50% | 2973 | 50% |
