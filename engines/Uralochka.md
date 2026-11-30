@@ -15,7 +15,7 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.41a | 2024-05-04 |  | 3449 | 3514 |  |
+| 3.41a | 2024-05-04 |  | 3452 | 3517 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-29 05:44:13
+Generated: 2026-11-30 05:44:29
 
 
 
@@ -48,10 +48,10 @@ Generated: 2026-11-29 05:44:13
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.41a | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3546 | 29 | 282 | 49% | 3553 | 78% |
+| 3.41a | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3517 | 35 | 194 | 50% | 3518 | 83% |
+|  |  | E1 | 3546 | 29 | 282 | 49% | 3555 | 78% |
 |  |  | T1 | 3497 | 11 | 2076 | 49% | 3501 | 83% |
-|  |  | P1 | 3514 | 35 | 194 | 50% | 3515 | 83% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3470 | 27 | 328 | 51% | 3463 | 74% |
-|  |  | P1 | 3449 | 31 | 240 | 50% | 3447 | 83% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3470 | 27 | 332 | 51% | 3464 | 74% |
+|  |  | P1 | 3452 | 31 | 240 | 50% | 3449 | 83% |
 |  |  | T1 | 3453 | 11 | 2008 | 50% | 3453 | 81% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3224 | 32 | 312 | 57% | 3083 | 50% |
