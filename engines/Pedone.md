@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2021-04-01 | 2903 | 3221 | 3329 |  |
+| 3.1 | 2021-04-01 | 2904 | 3221 | 3329 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2021-04-01 | 2954 | 3214 | 3270 |  |
+| 3.1 | 2021-04-01 | 2958 | 3216 | 3272 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-29 05:41:12
+Generated: 2026-11-30 05:41:23
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-29 05:41:12
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3299 | 11 | 2024 | 51% | 3295 | 64% |
-|  |  | P1 | 3270 | 33 | 242 | 52% | 3240 | 64% |
+|  |  | P1 | 3272 | 33 | 242 | 52% | 3243 | 64% |
 |  |  | E1 | 3329 | 26 | 400 | 51% | 3310 | 56% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3214 | 31 | 294 | 49% | 3218 | 55% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3233 | 12 | 1844 | 51% | 3231 | 60% |
+|  |  | P1 | 3216 | 31 | 298 | 49% | 3221 | 55% |
 |  |  | E1 | 3221 | 27 | 388 | 52% | 3193 | 53% |
-|  |  | T1 | 3233 | 12 | 1844 | 51% | 3231 | 60% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2954 | 32 | 306 | 50% | 2958 | 42% |
-|  |  | E1 | 2903 | 24 | 544 | 48% | 2923 | 41% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2958 | 31 | 310 | 50% | 2961 | 42% |
+|  |  | E1 | 2904 | 24 | 544 | 48% | 2924 | 41% |
 |  |  | T1 | 2961 | 12 | 2058 | 50% | 2948 | 46% |
