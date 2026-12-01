@@ -8,14 +8,14 @@ Home: https://github.com/0xflick/pounce
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2025-10-13 | 2673 | 2948 | 3038 |  |
+| 3.0.0 | 2025-10-13 | 2673 | 2950 | 3036 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2025-10-13 | 2705 | 2961 | 2970 |  |
+| 3.0.0 | 2025-10-13 | 2703 | 2959 | 2966 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:41:37
+Generated: 2026-12-01 05:41:43
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:41:37
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3017 | 22 | 580 | 48% | 3038 | 48% |
-|  |  | P1 | 2970 | 36 | 240 | 53% | 2928 | 44% |
-|  |  | E1 | 3038 | 26 | 426 | 48% | 3052 | 47% |
+|  |  | P1 | 2966 | 35 | 242 | 53% | 2927 | 44% |
+|  |  | E1 | 3036 | 26 | 434 | 48% | 3052 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2990 | 23 | 568 | 52% | 2974 | 43% |
-|  |  | P1 | 2961 | 36 | 218 | 48% | 2979 | 50% |
-|  |  | E1 | 2948 | 28 | 402 | 53% | 2921 | 45% |
+|  |  | P1 | 2959 | 36 | 218 | 48% | 2978 | 50% |
+|  |  | E1 | 2950 | 28 | 402 | 53% | 2921 | 45% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2730 | 21 | 736 | 50% | 2723 | 35% |
-|  |  | P1 | 2705 | 38 | 204 | 50% | 2703 | 50% |
-|  |  | E1 | 2673 | 29 | 398 | 48% | 2695 | 29% |
+|  |  | P1 | 2703 | 38 | 204 | 50% | 2701 | 50% |
+|  |  | E1 | 2673 | 29 | 400 | 48% | 2693 | 29% |
