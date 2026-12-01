@@ -8,14 +8,14 @@ Home: https://github.com/dede1751/carp
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.1 | 2023-09-25 | 3002 | 3283 | 3356 |  |
+| 3.0.1 | 2023-09-25 | 3002 | 3285 | 3356 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.1 | 2023-09-25 | 3023 | 3276 | 3364 |  |
+| 3.0.1 | 2023-09-25 | 3021 | 3274 | 3362 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:36:51
+Generated: 2026-12-01 05:36:53
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-11-30 05:36:51
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3356 | 24 | 468 | 53% | 3332 | 66% |
-|  |  | P1 | 3364 | 29 | 302 | 54% | 3328 | 66% |
+| 3.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3356 | 23 | 476 | 53% | 3333 | 66% |
+|  |  | P1 | 3362 | 29 | 306 | 54% | 3326 | 65% |
 |  |  | T1 | 3349 | 11 | 2114 | 49% | 3352 | 70% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3283 | 12 | 1966 | 50% | 3285 | 63% |
-|  |  | E1 | 3283 | 26 | 415 | 48% | 3295 | 58% |
-|  |  | P1 | 3276 | 29 | 320 | 50% | 3272 | 58% |
+|  |  | E1 | 3285 | 26 | 423 | 48% | 3297 | 57% |
+|  |  | P1 | 3274 | 29 | 324 | 50% | 3270 | 59% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3024 | 12 | 2040 | 51% | 3011 | 47% |
-|  |  | E1 | 3002 | 24 | 530 | 48% | 3017 | 45% |
-|  |  | P1 | 3023 | 30 | 312 | 50% | 3023 | 51% |
+|  |  | E1 | 3002 | 24 | 530 | 48% | 3019 | 45% |
+|  |  | P1 | 3021 | 30 | 312 | 50% | 3021 | 51% |
