@@ -8,14 +8,14 @@ Home: https://github.com/silentshark-uk/rexigon
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-11-30 | 1956 | 2288 | 2404 |  |
+| 1.0 | 2025-11-30 | 1959 | 2287 | 2406 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-11-30 | 1956 | 2228 | 2334 |  |
+| 1.0 | 2025-11-30 | 1953 | 2219 | 2333 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:42:32
+Generated: 2026-12-01 05:42:41
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:42:32
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2444 | 26 | 562 | 50% | 2445 | 18% |
-|  |  | P1 | 2334 | 41 | 236 | 51% | 2331 | 17% |
-|  |  | E1 | 2404 | 33 | 352 | 49% | 2429 | 16% |
+|  |  | P1 | 2333 | 41 | 236 | 51% | 2330 | 17% |
+|  |  | E1 | 2406 | 33 | 352 | 49% | 2430 | 16% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2321 | 25 | 572 | 50% | 2321 | 17% |
-|  |  | P1 | 2228 | 36 | 284 | 51% | 2228 | 15% |
-|  |  | E1 | 2288 | 31 | 406 | 55% | 2229 | 19% |
+|  |  | P1 | 2219 | 36 | 296 | 50% | 2226 | 15% |
+|  |  | E1 | 2287 | 30 | 410 | 55% | 2230 | 20% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2059 | 23 | 752 | 51% | 2041 | 12% |
-|  |  | P1 | 1956 | 36 | 296 | 49% | 1971 | 16% |
-|  |  | E1 | 1956 | 32 | 362 | 47% | 1985 | 14% |
+|  |  | P1 | 1953 | 36 | 296 | 49% | 1968 | 16% |
+|  |  | E1 | 1959 | 32 | 366 | 48% | 1985 | 14% |
