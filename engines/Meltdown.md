@@ -8,14 +8,14 @@ Home: https://github.com/hansbinderup/meltdown-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2668 | 2912 | 2946 |  |
+| 1.11 | 2025-11-15 | 2668 | 2913 | 2944 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2616 | 2849 | 2916 |  |
+| 1.11 | 2025-11-15 | 2618 | 2847 | 2912 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:40:33
+Generated: 2026-12-01 05:40:40
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:40:33
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.11 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2925 | 23 | 562 | 49% | 2931 | 40% |
-|  |  | P1 | 2916 | 34 | 292 | 48% | 2943 | 33% |
-|  |  | E1 | 2946 | 28 | 412 | 51% | 2938 | 37% |
+|  |  | P1 | 2912 | 33 | 300 | 48% | 2940 | 33% |
+|  |  | E1 | 2944 | 28 | 416 | 50% | 2939 | 37% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2884 | 23 | 610 | 52% | 2865 | 38% |
-|  |  | P1 | 2849 | 29 | 370 | 47% | 2873 | 36% |
-|  |  | E1 | 2912 | 27 | 464 | 55% | 2812 | 33% |
+|  |  | P1 | 2847 | 29 | 370 | 47% | 2871 | 36% |
+|  |  | E1 | 2913 | 27 | 472 | 55% | 2815 | 34% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2680 | 20 | 840 | 50% | 2668 | 35% |
-|  |  | P1 | 2616 | 31 | 324 | 47% | 2642 | 37% |
+|  |  | P1 | 2618 | 31 | 332 | 47% | 2639 | 38% |
 |  |  | E1 | 2668 | 26 | 474 | 48% | 2688 | 36% |
