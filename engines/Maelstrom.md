@@ -8,14 +8,14 @@ Home: https://github.com/saisree27/Maelstrom
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.0 | 2025-08-27 | 2728 | 3096 | 3179 |  |
+| 3.3.0 | 2025-08-27 | 2726 | 3097 | 3181 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.0 | 2025-08-27 | 2743 | 3067 | 3179 |  |
+| 3.3.0 | 2025-08-27 | 2741 | 3065 | 3177 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:40:23
+Generated: 2026-12-01 05:40:29
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:40:23
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.3.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3177 | 23 | 496 | 49% | 3185 | 63% |
-|  |  | P1 | 3179 | 29 | 316 | 48% | 3189 | 62% |
-|  |  | E1 | 3179 | 25 | 476 | 55% | 3090 | 51% |
+|  |  | P1 | 3177 | 29 | 320 | 48% | 3186 | 61% |
+|  |  | E1 | 3181 | 25 | 476 | 55% | 3092 | 51% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3073 | 23 | 538 | 51% | 3058 | 54% |
-|  |  | P1 | 3067 | 32 | 288 | 54% | 3005 | 50% |
-|  |  | E1 | 3096 | 24 | 494 | 50% | 3081 | 51% |
+|  |  | P1 | 3065 | 32 | 288 | 54% | 3004 | 50% |
+|  |  | E1 | 3097 | 24 | 510 | 50% | 3082 | 52% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2742 | 22 | 658 | 50% | 2732 | 36% |
-|  |  | P1 | 2743 | 32 | 308 | 49% | 2751 | 36% |
-|  |  | E1 | 2728 | 28 | 432 | 48% | 2749 | 34% |
+|  |  | P1 | 2741 | 32 | 312 | 49% | 2749 | 37% |
+|  |  | E1 | 2726 | 27 | 436 | 48% | 2749 | 34% |
