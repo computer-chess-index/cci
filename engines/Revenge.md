@@ -8,14 +8,14 @@ Home: https://www.revengechess.com/
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.0.7 | 2025-01-01 | 3272 | 3482 | 3557 |  |
+| 4.0.7 | 2025-01-01 | 3272 | 3484 | 3559 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.0.7 | 2025-01-01 | 3308 | 3484 | 3499 |  |
+| 4.0.7 | 2025-01-01 | 3306 | 3484 | 3497 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:42:27
+Generated: 2026-12-01 05:42:35
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-11-30 05:42:27
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 4.0.7 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3499 | 36 | 184 | 51% | 3495 | 79% |
-|  |  | E1 | 3557 | 30 | 260 | 51% | 3551 | 78% |
+| 4.0.7 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3497 | 36 | 184 | 51% | 3494 | 79% |
+|  |  | E1 | 3559 | 30 | 260 | 51% | 3552 | 78% |
 |  |  | T1 | 3495 | 15 | 1002 | 50% | 3494 | 81% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3484 | 36 | 180 | 49% | 3491 | 83% |
-|  |  | E1 | 3482 | 28 | 314 | 49% | 3488 | 74% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3484 | 28 | 322 | 50% | 3488 | 74% |
 |  |  | T1 | 3467 | 16 | 974 | 50% | 3465 | 78% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3272 | 24 | 456 | 47% | 3294 | 64% |
+|  |  | P1 | 3484 | 36 | 182 | 49% | 3490 | 82% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3272 | 24 | 460 | 47% | 3294 | 64% |
 |  |  | T1 | 3289 | 15 | 1084 | 50% | 3291 | 67% |
-|  |  | P1 | 3308 | 28 | 322 | 50% | 3309 | 67% |
+|  |  | P1 | 3306 | 28 | 330 | 50% | 3306 | 68% |
