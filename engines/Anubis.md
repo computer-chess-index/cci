@@ -8,14 +8,14 @@ Home: https://github.com/Lacovipo/Anubis-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-10-02 | 2373 | 2878 | 3002 |  |
+| 3.0.6 | 2025-10-02 | 2375 | 2878 | 3004 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-10-02 | 2341 | 2855 | 3002 |  |
+| 3.0.6 | 2025-10-02 | 2341 | 2854 | 2998 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:35:47
+Generated: 2026-12-01 05:35:49
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:35:47
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3043 | 23 | 544 | 48% | 3056 | 46% |
-|  |  | P1 | 3002 | 34 | 262 | 53% | 2950 | 42% |
-|  |  | E1 | 3002 | 28 | 388 | 50% | 2990 | 42% |
+|  |  | P1 | 2998 | 33 | 272 | 53% | 2948 | 43% |
+|  |  | E1 | 3004 | 28 | 396 | 50% | 2990 | 42% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2917 | 23 | 596 | 47% | 2938 | 41% |
-|  |  | P1 | 2855 | 35 | 254 | 51% | 2844 | 43% |
+|  |  | P1 | 2854 | 35 | 254 | 51% | 2843 | 43% |
 |  |  | E1 | 2878 | 27 | 460 | 46% | 2917 | 35% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2498 | 22 | 722 | 54% | 2461 | 26% |
-|  |  | P1 | 2341 | 37 | 256 | 48% | 2356 | 22% |
-|  |  | E1 | 2373 | 30 | 404 | 46% | 2427 | 20% |
+|  |  | P1 | 2341 | 37 | 256 | 48% | 2354 | 22% |
+|  |  | E1 | 2375 | 30 | 408 | 46% | 2427 | 20% |
