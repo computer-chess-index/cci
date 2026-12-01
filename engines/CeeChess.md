@@ -8,14 +8,14 @@ Home: https://github.com/bctboi23/CeeChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.2 | 2025-11-05 | 2111 | 2400 | 2510 |  |
+| 2.2 | 2025-11-05 | 2111 | 2402 | 2508 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.2 | 2025-11-05 | 2078 | 2372 | 2487 |  |
+| 2.2 | 2025-11-05 | 2075 | 2372 | 2485 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:36:56
+Generated: 2026-12-01 05:36:58
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:36:56
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2488 | 26 | 478 | 48% | 2506 | 31% |
-|  |  | P1 | 2487 | 31 | 356 | 52% | 2442 | 33% |
-|  |  | E1 | 2510 | 30 | 396 | 51% | 2496 | 24% |
+|  |  | P1 | 2485 | 31 | 356 | 52% | 2441 | 33% |
+|  |  | E1 | 2508 | 30 | 400 | 51% | 2496 | 25% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2407 | 24 | 552 | 49% | 2417 | 30% |
-|  |  | P1 | 2372 | 35 | 300 | 47% | 2394 | 23% |
-|  |  | E1 | 2400 | 32 | 356 | 53% | 2368 | 24% |
+|  |  | P1 | 2372 | 35 | 304 | 47% | 2392 | 23% |
+|  |  | E1 | 2402 | 32 | 356 | 53% | 2368 | 24% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2156 | 23 | 674 | 50% | 2151 | 22% |
-|  |  | P1 | 2078 | 33 | 324 | 49% | 2106 | 26% |
+|  |  | P1 | 2075 | 33 | 324 | 49% | 2103 | 26% |
 |  |  | E1 | 2111 | 30 | 384 | 48% | 2132 | 27% |
