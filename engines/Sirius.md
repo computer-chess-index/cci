@@ -8,14 +8,14 @@ Home: https://github.com/mcthouacbb/Sirius
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2025-07-04 | 3059 | 3333 | 3395 |  |
+| 9.0 | 2025-07-04 | 3060 | 3333 | 3397 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2025-07-04 | 3079 | 3329 | 3370 |  |
+| 9.0 | 2025-07-04 | 3077 | 3329 | 3368 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:43:22
+Generated: 2026-12-01 05:43:32
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:43:22
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3383 | 25 | 412 | 52% | 3371 | 69% |
-|  |  | P1 | 3370 | 31 | 274 | 49% | 3375 | 66% |
-|  |  | E1 | 3395 | 24 | 466 | 50% | 3394 | 65% |
+|  |  | P1 | 3368 | 31 | 274 | 49% | 3374 | 66% |
+|  |  | E1 | 3397 | 24 | 470 | 51% | 3395 | 65% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3333 | 31 | 272 | 50% | 3335 | 63% |
-|  |  | P1 | 3329 | 30 | 306 | 50% | 3335 | 60% |
+|  |  | P1 | 3329 | 29 | 310 | 50% | 3333 | 60% |
 |  |  | E1 | 3333 | 24 | 484 | 50% | 3335 | 56% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3097 | 25 | 436 | 48% | 3113 | 53% |
-|  |  | P1 | 3079 | 32 | 274 | 48% | 3098 | 49% |
-|  |  | E1 | 3059 | 24 | 488 | 49% | 3070 | 48% |
+|  |  | P1 | 3077 | 32 | 278 | 48% | 3097 | 49% |
+|  |  | E1 | 3060 | 24 | 492 | 49% | 3070 | 48% |
