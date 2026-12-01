@@ -8,14 +8,14 @@ Home: https://github.com/jdart1/arasan-chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 26.0 | 2026-07-24 | 3220 | 3483 | 3519 |  |
+| 26.0 | 2026-07-24 | 3221 | 3486 | 3521 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 26.0 | 2026-07-24 | 3263 | 3459 | 3501 |  |
+| 26.0 | 2026-07-24 | 3262 | 3456 | 3499 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -42,7 +42,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:35:52
+Generated: 2026-12-01 05:35:54
 
 ## Ratings Verlauf T1
 
@@ -64,15 +64,15 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 26.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3501 | 32 | 224 | 49% | 3509 | 82% |
-|  |  | E1 | 3519 | 26 | 352 | 49% | 3530 | 77% |
+| 26.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3499 | 32 | 224 | 49% | 3507 | 82% |
+|  |  | E1 | 3521 | 26 | 352 | 49% | 3532 | 77% |
 |  |  | T1 | 3483 | 27 | 308 | 50% | 3484 | 85% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3459 | 31 | 258 | 49% | 3467 | 78% |
-|  |  | E1 | 3483 | 25 | 388 | 49% | 3494 | 77% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3456 | 31 | 258 | 49% | 3465 | 78% |
+|  |  | E1 | 3486 | 25 | 392 | 49% | 3495 | 77% |
 |  |  | T1 | 3449 | 26 | 348 | 50% | 3447 | 80% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3263 | 28 | 334 | 48% | 3279 | 68% |
-|  |  | E1 | 3220 | 23 | 494 | 48% | 3232 | 59% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3221 | 23 | 494 | 48% | 3232 | 59% |
 |  |  | T1 | 3259 | 26 | 384 | 49% | 3264 | 65% |
+|  |  | P1 | 3262 | 28 | 334 | 48% | 3276 | 68% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 25.4 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3501 | 24 | 408 | 49% | 3505 | 86% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3448 | 24 | 404 | 50% | 3449 | 78% |
