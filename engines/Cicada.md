@@ -8,14 +8,14 @@ Home: https://github.com/mkyl/cicada
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1289 | 1427 | 1544 |  |
+| 0.1 | 2017-03-22 | 1288 | 1428 | 1540 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1324 | 1476 | 1538 |  |
+| 0.1 | 2017-03-22 | 1316 | 1472 | 1535 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:37:30
+Generated: 2026-12-01 05:37:33
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:37:30
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
-|  |  | P1 | 1538 | 38 | 244 | 51% | 1530 | 21% |
-|  |  | E1 | 1544 | 30 | 378 | 49% | 1563 | 23% |
+|  |  | P1 | 1535 | 38 | 244 | 51% | 1527 | 21% |
+|  |  | E1 | 1540 | 30 | 382 | 49% | 1563 | 23% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
-|  |  | P1 | 1476 | 39 | 222 | 52% | 1458 | 23% |
-|  |  | E1 | 1427 | 31 | 368 | 48% | 1446 | 24% |
+|  |  | P1 | 1472 | 39 | 222 | 52% | 1454 | 23% |
+|  |  | E1 | 1428 | 31 | 368 | 48% | 1446 | 24% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
-|  |  | P1 | 1324 | 40 | 230 | 51% | 1368 | 21% |
-|  |  | E1 | 1289 | 30 | 408 | 49% | 1324 | 23% |
+|  |  | P1 | 1316 | 39 | 234 | 50% | 1365 | 21% |
+|  |  | E1 | 1288 | 29 | 412 | 49% | 1324 | 23% |
