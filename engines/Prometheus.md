@@ -8,14 +8,14 @@ Home: https://github.com/AlexGisi/prometheus-chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1405 | 1490 | 1534 |  |
+| 0.2.1 | 2025-08-18 | 1405 | 1492 | 1534 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1359 | 1481 | 1589 |  |
+| 0.2.1 | 2025-08-18 | 1359 | 1478 | 1582 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-30 05:41:44
+Generated: 2026-12-01 05:41:50
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-11-30 05:41:44
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1551 | 25 | 608 | 43% | 1655 | 19% |
-|  |  | P1 | 1589 | 44 | 204 | 45% | 1689 | 17% |
-|  |  | E1 | 1534 | 31 | 386 | 45% | 1635 | 21% |
+|  |  | P1 | 1582 | 43 | 216 | 45% | 1679 | 18% |
+|  |  | E1 | 1534 | 31 | 386 | 45% | 1636 | 21% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1532 | 26 | 566 | 48% | 1575 | 18% |
-|  |  | P1 | 1481 | 39 | 234 | 47% | 1515 | 22% |
-|  |  | E1 | 1490 | 31 | 394 | 45% | 1571 | 14% |
+|  |  | P1 | 1478 | 39 | 234 | 47% | 1512 | 22% |
+|  |  | E1 | 1492 | 31 | 398 | 45% | 1571 | 14% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1393 | 27 | 572 | 51% | 1382 | 18% |
-|  |  | P1 | 1359 | 39 | 262 | 52% | 1330 | 16% |
+|  |  | P1 | 1359 | 38 | 266 | 52% | 1327 | 15% |
 |  |  | E1 | 1405 | 32 | 338 | 50% | 1407 | 22% |
