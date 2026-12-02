@@ -8,14 +8,14 @@ Home: https://github.com/lynx-chess/Lynx
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11.0 | 2025-10-01 | 2734 | 3125 | 3213 |  |
+| 1.11.0 | 2025-10-01 | 2730 | 3124 | 3214 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11.0 | 2025-10-01 | 2789 | 3144 | 3205 |  |
+| 1.11.0 | 2025-10-01 | 2785 | 3143 | 3202 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:40:27
+Generated: 2026-12-02 05:40:34
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:40:27
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.11.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3214 | 22 | 564 | 50% | 3204 | 53% |
-|  |  | P1 | 3205 | 29 | 352 | 47% | 3222 | 52% |
-|  |  | E1 | 3213 | 26 | 426 | 55% | 3127 | 52% |
+|  |  | P1 | 3202 | 29 | 352 | 47% | 3221 | 52% |
+|  |  | E1 | 3214 | 26 | 430 | 55% | 3127 | 52% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3150 | 22 | 574 | 52% | 3114 | 55% |
-|  |  | P1 | 3144 | 31 | 316 | 49% | 3139 | 43% |
-|  |  | E1 | 3125 | 26 | 448 | 50% | 3083 | 49% |
+|  |  | P1 | 3143 | 31 | 320 | 49% | 3137 | 43% |
+|  |  | E1 | 3124 | 26 | 452 | 50% | 3083 | 49% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2836 | 19 | 828 | 50% | 2832 | 40% |
-|  |  | P1 | 2789 | 33 | 282 | 47% | 2820 | 40% |
-|  |  | E1 | 2734 | 27 | 456 | 47% | 2761 | 35% |
+|  |  | P1 | 2785 | 33 | 282 | 47% | 2817 | 40% |
+|  |  | E1 | 2730 | 26 | 464 | 47% | 2759 | 35% |
