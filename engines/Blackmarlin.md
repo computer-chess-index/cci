@@ -8,14 +8,14 @@ Home: https://github.com/jnlt3/blackmarlin
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2024-02-28 | 3162 | 3405 | 3448 |  |
+| 9.0 | 2024-02-28 | 3160 | 3403 | 3447 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2024-02-28 | 3171 | 3372 | 3440 |  |
+| 9.0 | 2024-02-28 | 3173 | 3370 | 3438 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:36:34
+Generated: 2026-12-02 05:36:34
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:36:34
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3428 | 11 | 2021 | 50% | 3428 | 74% |
-|  |  | P1 | 3440 | 37 | 180 | 49% | 3447 | 74% |
-|  |  | E1 | 3448 | 28 | 334 | 51% | 3438 | 67% |
+|  |  | P1 | 3438 | 36 | 184 | 49% | 3444 | 74% |
+|  |  | E1 | 3447 | 28 | 334 | 51% | 3437 | 67% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3391 | 11 | 2056 | 50% | 3395 | 71% |
-|  |  | P1 | 3372 | 31 | 264 | 51% | 3362 | 71% |
-|  |  | E1 | 3405 | 24 | 448 | 50% | 3405 | 65% |
+|  |  | P1 | 3370 | 31 | 264 | 51% | 3359 | 71% |
+|  |  | E1 | 3403 | 24 | 452 | 50% | 3403 | 65% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3194 | 11 | 2216 | 51% | 3167 | 56% |
-|  |  | P1 | 3171 | 29 | 328 | 50% | 3170 | 53% |
-|  |  | E1 | 3162 | 23 | 564 | 47% | 3189 | 50% |
+|  |  | P1 | 3173 | 29 | 336 | 50% | 3168 | 52% |
+|  |  | E1 | 3160 | 23 | 564 | 47% | 3189 | 50% |
