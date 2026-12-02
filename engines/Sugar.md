@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.50 | 2021-11-15 | 3383 | 3607 | 3644 |  |
+| 2.50 | 2021-11-15 | 3383 | 3606 | 3642 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.50 | 2021-11-15 | 3382 | 3565 | 3588 |  |
+| 2.50 | 2021-11-15 | 3379 | 3560 | 3584 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:44:03
+Generated: 2026-12-02 05:44:06
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:44:03
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.50 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3573 | 13 | 1438 | 52% | 3561 | 90% |
-|  |  | E1 | 3644 | 31 | 232 | 50% | 3640 | 90% |
-|  |  | P1 | 3588 | 34 | 200 | 51% | 3582 | 87% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3565 | 34 | 196 | 51% | 3556 | 83% |
+|  |  | E1 | 3642 | 31 | 232 | 50% | 3638 | 90% |
+|  |  | P1 | 3584 | 33 | 204 | 51% | 3578 | 87% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3560 | 34 | 200 | 51% | 3553 | 82% |
 |  |  | T1 | 3548 | 11 | 1794 | 51% | 3544 | 87% |
-|  |  | E1 | 3607 | 29 | 274 | 50% | 3609 | 84% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3382 | 30 | 282 | 48% | 3394 | 70% |
+|  |  | E1 | 3606 | 29 | 274 | 50% | 3607 | 84% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3379 | 30 | 282 | 48% | 3391 | 70% |
 |  |  | T1 | 3411 | 10 | 2320 | 51% | 3406 | 77% |
-|  |  | E1 | 3383 | 22 | 530 | 47% | 3402 | 70% |
+|  |  | E1 | 3383 | 22 | 530 | 47% | 3401 | 70% |
