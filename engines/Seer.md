@@ -8,14 +8,14 @@ Home: https://github.com/connormcmonigle/seer-nnue
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.8 | 2023-12-31 | 3222 | 3452 | 3524 |  |
+| 2.8 | 2023-12-31 | 3221 | 3451 | 3522 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.8 | 2023-12-31 | 3264 | 3443 | 3505 |  |
+| 2.8 | 2023-12-31 | 3263 | 3440 | 3502 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:43:24
+Generated: 2026-12-02 05:43:27
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:43:24
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.8 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3482 | 11 | 2071 | 51% | 3472 | 80% |
-|  |  | E1 | 3524 | 27 | 336 | 52% | 3506 | 75% |
-|  |  | P1 | 3505 | 35 | 192 | 48% | 3513 | 79% |
+|  |  | E1 | 3522 | 27 | 336 | 52% | 3505 | 75% |
+|  |  | P1 | 3502 | 35 | 192 | 48% | 3510 | 79% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3451 | 11 | 1960 | 50% | 3449 | 76% |
-|  |  | P1 | 3443 | 33 | 222 | 49% | 3449 | 75% |
-|  |  | E1 | 3452 | 26 | 360 | 51% | 3445 | 70% |
+|  |  | P1 | 3440 | 33 | 226 | 49% | 3447 | 76% |
+|  |  | E1 | 3451 | 26 | 360 | 51% | 3444 | 70% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3278 | 11 | 2216 | 51% | 3255 | 65% |
-|  |  | P1 | 3264 | 29 | 310 | 49% | 3270 | 67% |
-|  |  | E1 | 3222 | 25 | 452 | 46% | 3252 | 57% |
+|  |  | P1 | 3263 | 29 | 314 | 49% | 3267 | 67% |
+|  |  | E1 | 3221 | 25 | 452 | 46% | 3251 | 57% |
