@@ -8,14 +8,14 @@ Home: https://github.com/AM-ML/Echo
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.1 | 2026-07-04 | 1920 | 2167 | 2236 |  |
+| 1.0.1 | 2026-07-04 | 1920 | 2165 | 2237 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.1 | 2026-07-04 | 1929 | 2160 | 2213 |  |
+| 1.0.1 | 2026-07-04 | 1925 | 2157 | 2210 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:38:10
+Generated: 2026-12-02 05:38:12
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:38:10
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2288 | 33 | 320 | 50% | 2283 | 28% |
-|  |  | P1 | 2213 | 37 | 236 | 50% | 2222 | 32% |
-|  |  | E1 | 2236 | 31 | 362 | 51% | 2218 | 27% |
+|  |  | P1 | 2210 | 37 | 236 | 50% | 2219 | 32% |
+|  |  | E1 | 2237 | 31 | 370 | 51% | 2217 | 27% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2241 | 33 | 324 | 49% | 2226 | 27% |
-|  |  | P1 | 2160 | 36 | 270 | 46% | 2205 | 22% |
-|  |  | E1 | 2167 | 30 | 382 | 50% | 2168 | 24% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1995 | 33 | 330 | 52% | 1970 | 20% |
-|  |  | P1 | 1929 | 35 | 302 | 50% | 1929 | 21% |
-|  |  | E1 | 1920 | 31 | 356 | 50% | 1924 | 22% |
+|  |  | P1 | 2157 | 36 | 270 | 46% | 2202 | 22% |
+|  |  | E1 | 2165 | 30 | 382 | 50% | 2167 | 24% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1925 | 35 | 302 | 50% | 1925 | 21% |
+|  |  | E1 | 1920 | 31 | 356 | 50% | 1922 | 22% |
+|  |  | T1 | 1995 | 33 | 330 | 52% | 1970 | 20% |
