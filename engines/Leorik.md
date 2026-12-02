@@ -15,7 +15,7 @@ Home: https://github.com/lithander/Leorik
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.2 | 2026-01-06 | 336 | 333 | 325 |  |
+| 3.2 | 2026-01-06 | 336 | 333 | 327 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:40:04
+Generated: 2026-12-02 05:40:06
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:40:04
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 431 | 34 | 422 | 21% | 911 | 34% |
-|  |  | P1 | 325 | 62 | 68 | 44% | 551 | 74% |
+|  |  | P1 | 327 | 62 | 68 | 44% | 551 | 74% |
 |  |  | E1 | 429 | 42 | 242 | 31% | 886 | 40% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 396 | 36 | 388 | 21% | 878 | 35% |
-|  |  | P1 | 333 | 62 | 64 | 48% | 356 | 73% |
+|  |  | P1 | 333 | 62 | 64 | 48% | 358 | 73% |
 |  |  | E1 | 409 | 42 | 220 | 32% | 828 | 46% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 398 | 32 | 460 | 22% | 838 | 36% |
-|  |  | P1 | 336 | 49 | 132 | 39% | 689 | 58% |
-|  |  | E1 | 378 | 44 | 184 | 37% | 645 | 47% |
+|  |  | P1 | 336 | 49 | 132 | 39% | 687 | 58% |
+|  |  | E1 | 378 | 44 | 184 | 37% | 644 | 47% |
