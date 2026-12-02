@@ -8,14 +8,14 @@ Home: https://github.com/nocturn9x/heimdall
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | 2025-09-25 | 3104 | 3418 | 3476 |  |
+| 1.4.2 | 2025-09-25 | 3102 | 3418 | 3475 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | 2025-09-25 | 3150 | 3389 | 3430 |  |
+| 1.4.2 | 2025-09-25 | 3147 | 3386 | 3428 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:39:07
+Generated: 2026-12-02 05:39:08
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:39:07
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.4.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3434 | 22 | 506 | 51% | 3426 | 70% |
-|  |  | P1 | 3430 | 29 | 302 | 56% | 3345 | 72% |
-|  |  | E1 | 3476 | 27 | 354 | 55% | 3398 | 69% |
+|  |  | P1 | 3428 | 29 | 302 | 56% | 3343 | 72% |
+|  |  | E1 | 3475 | 27 | 358 | 55% | 3398 | 69% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3378 | 24 | 448 | 51% | 3366 | 70% |
-|  |  | P1 | 3389 | 32 | 262 | 54% | 3339 | 66% |
+|  |  | P1 | 3386 | 32 | 262 | 54% | 3336 | 66% |
 |  |  | E1 | 3418 | 25 | 432 | 54% | 3333 | 64% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3129 | 21 | 654 | 51% | 3120 | 56% |
-|  |  | P1 | 3150 | 28 | 366 | 47% | 3181 | 50% |
-|  |  | E1 | 3104 | 24 | 494 | 47% | 3127 | 49% |
+|  |  | P1 | 3147 | 28 | 366 | 47% | 3178 | 50% |
+|  |  | E1 | 3102 | 24 | 494 | 47% | 3125 | 49% |
