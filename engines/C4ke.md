@@ -8,14 +8,14 @@ Home: https://github.com/citrus610/c4ke
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-01-05 | 2701 | 3077 | 3151 |  |
+| 3.0 | 2026-01-05 | 2700 | 3075 | 3150 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-01-05 | 2705 | 3063 | 3131 |  |
+| 3.0 | 2026-01-05 | 2697 | 3060 | 3128 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:36:44
+Generated: 2026-12-02 05:36:45
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:36:44
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3150 | 24 | 520 | 49% | 3156 | 48% |
-|  |  | P1 | 3131 | 31 | 316 | 55% | 3054 | 44% |
-|  |  | E1 | 3151 | 26 | 436 | 50% | 3123 | 47% |
+|  |  | P1 | 3128 | 31 | 316 | 55% | 3051 | 44% |
+|  |  | E1 | 3150 | 26 | 436 | 50% | 3123 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3101 | 24 | 548 | 51% | 3089 | 42% |
-|  |  | P1 | 3063 | 33 | 276 | 51% | 3040 | 47% |
-|  |  | E1 | 3077 | 25 | 478 | 50% | 3059 | 45% |
+|  |  | P1 | 3060 | 33 | 284 | 51% | 3038 | 46% |
+|  |  | E1 | 3075 | 25 | 486 | 50% | 3058 | 45% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2750 | 22 | 660 | 49% | 2762 | 36% |
-|  |  | P1 | 2705 | 33 | 298 | 50% | 2705 | 33% |
-|  |  | E1 | 2701 | 27 | 464 | 47% | 2727 | 32% |
+|  |  | P1 | 2697 | 32 | 306 | 49% | 2701 | 33% |
+|  |  | E1 | 2700 | 27 | 464 | 47% | 2726 | 32% |
