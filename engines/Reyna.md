@@ -8,14 +8,14 @@ Home: https://github.com/renztarga/Reyna
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-10-20 | 2199 | 2514 | 2593 |  |
+| 1.0 | 2025-10-20 | 2196 | 2511 | 2592 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-10-20 | 2210 | 2477 | 2561 |  |
+| 1.0 | 2025-10-20 | 2207 | 2475 | 2557 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-01 05:42:43
+Generated: 2026-12-02 05:42:47
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-01 05:42:43
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2600 | 23 | 644 | 49% | 2611 | 31% |
-|  |  | P1 | 2561 | 33 | 344 | 58% | 2368 | 27% |
-|  |  | E1 | 2593 | 28 | 441 | 49% | 2596 | 32% |
+|  |  | P1 | 2557 | 33 | 344 | 58% | 2365 | 27% |
+|  |  | E1 | 2592 | 28 | 445 | 49% | 2595 | 32% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2498 | 25 | 528 | 50% | 2489 | 28% |
-|  |  | P1 | 2477 | 38 | 264 | 50% | 2468 | 21% |
-|  |  | E1 | 2514 | 28 | 444 | 51% | 2484 | 31% |
+|  |  | P1 | 2475 | 37 | 268 | 50% | 2464 | 21% |
+|  |  | E1 | 2511 | 28 | 456 | 51% | 2484 | 30% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2282 | 22 | 740 | 48% | 2307 | 24% |
-|  |  | P1 | 2210 | 35 | 296 | 50% | 2214 | 20% |
-|  |  | E1 | 2199 | 29 | 416 | 47% | 2240 | 29% |
+|  |  | P1 | 2207 | 35 | 296 | 50% | 2211 | 20% |
+|  |  | E1 | 2196 | 29 | 420 | 47% | 2237 | 29% |
