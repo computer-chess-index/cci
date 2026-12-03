@@ -8,14 +8,14 @@ Home: https://github.com/neluj/Akerbeltz
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1.0 | 2026-04-14 | 1894 | 2140 | 2286 |  |
+| 1.1.0 | 2026-04-14 | 1889 | 2140 | 2286 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1.0 | 2026-04-14 | 1867 | 2153 | 2255 |  |
+| 1.1.0 | 2026-04-14 | 1871 | 2160 | 2257 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -41,7 +41,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:35:23
+Generated: 2026-12-03 05:35:25
 
 ## Ratings Verlauf T1
 
@@ -63,14 +63,14 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2255 | 37 | 264 | 51% | 2246 | 23% |
+| 1.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2310 | 26 | 520 | 51% | 2309 | 21% |
+|  |  | P1 | 2257 | 37 | 264 | 51% | 2249 | 23% |
 |  |  | E1 | 2286 | 32 | 352 | 48% | 2315 | 21% |
-|  |  | T1 | 2310 | 26 | 520 | 51% | 2309 | 21% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2153 | 37 | 276 | 49% | 2167 | 17% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2202 | 27 | 496 | 48% | 2218 | 23% |
+|  |  | P1 | 2160 | 37 | 280 | 49% | 2169 | 17% |
 |  |  | E1 | 2140 | 29 | 442 | 48% | 2161 | 19% |
-|  |  | T1 | 2202 | 27 | 496 | 48% | 2218 | 23% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1867 | 38 | 262 | 50% | 1878 | 17% |
-|  |  | E1 | 1894 | 32 | 358 | 47% | 1951 | 22% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1871 | 38 | 262 | 50% | 1882 | 17% |
+|  |  | E1 | 1889 | 32 | 362 | 47% | 1951 | 22% |
 |  |  | T1 | 1941 | 25 | 588 | 48% | 1967 | 21% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1774 | 41 | 230 | 41% | 1906 | 22% |
