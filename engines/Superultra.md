@@ -8,14 +8,14 @@ Home: https://github.com/A1exL1ang/Superultra
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.0 | 2024-02-02 |  | 3308 | 3376 |  |
+| 2.0 | 2024-02-02 |  | 3303 | 3374 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.0 | 2024-02-02 |  | 3291 | 3359 |  |
+| 2.0 | 2024-02-02 |  | 3294 | 3360 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:44:11
+Generated: 2026-12-03 05:44:56
 
 
 
@@ -49,9 +49,9 @@ Generated: 2026-12-02 05:44:11
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3379 | 11 | 2084 | 50% | 3375 | 70% |
-|  |  | P1 | 3359 | 27 | 340 | 52% | 3344 | 69% |
-|  |  | E1 | 3376 | 23 | 472 | 49% | 3383 | 67% |
+|  |  | P1 | 3360 | 27 | 340 | 52% | 3345 | 69% |
+|  |  | E1 | 3374 | 23 | 472 | 49% | 3380 | 67% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3314 | 11 | 1962 | 50% | 3313 | 67% |
-|  |  | P1 | 3291 | 29 | 314 | 51% | 3279 | 69% |
-|  |  | E1 | 3308 | 25 | 408 | 50% | 3303 | 62% |
+|  |  | P1 | 3294 | 28 | 330 | 51% | 3279 | 69% |
+|  |  | E1 | 3303 | 25 | 428 | 50% | 3301 | 62% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3055 | 38 | 208 | 44% | 3105 | 50% |
