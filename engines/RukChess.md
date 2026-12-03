@@ -8,14 +8,14 @@ Home: https://github.com/Ilya-Ruk/RukChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.2.0 | 2026-01-11 | 2773 | 3110 | 3214 |  |
+| 4.2.0 | 2026-01-11 | 2770 | 3108 | 3212 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.2.0 | 2026-01-11 | 2822 | 3143 | 3218 |  |
+| 4.2.0 | 2026-01-11 | 2823 | 3144 | 3221 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:43:06
+Generated: 2026-12-03 05:43:46
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-02 05:43:06
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 4.2.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3206 | 23 | 540 | 50% | 3197 | 51% |
-|  |  | P1 | 3218 | 30 | 308 | 51% | 3190 | 56% |
-|  |  | E1 | 3214 | 27 | 426 | 54% | 3143 | 47% |
+|  |  | P1 | 3221 | 30 | 312 | 52% | 3191 | 56% |
+|  |  | E1 | 3212 | 27 | 426 | 54% | 3139 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3139 | 23 | 536 | 51% | 3131 | 51% |
-|  |  | P1 | 3143 | 30 | 340 | 50% | 3117 | 46% |
-|  |  | E1 | 3110 | 25 | 494 | 55% | 3048 | 43% |
+|  |  | P1 | 3144 | 30 | 340 | 50% | 3119 | 46% |
+|  |  | E1 | 3108 | 25 | 500 | 55% | 3047 | 42% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2826 | 21 | 714 | 51% | 2815 | 34% |
-|  |  | P1 | 2822 | 27 | 418 | 47% | 2855 | 41% |
-|  |  | E1 | 2773 | 25 | 492 | 47% | 2801 | 37% |
+|  |  | P1 | 2823 | 27 | 422 | 47% | 2857 | 41% |
+|  |  | E1 | 2770 | 25 | 492 | 47% | 2797 | 37% |
