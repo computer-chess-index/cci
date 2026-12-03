@@ -8,14 +8,14 @@ Home: https://github.com/AndyGrant/Ethereal
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 13.07 | 2021-07-11 | 2919 | 3210 | 3291 |  |
+| 13.07 | 2021-07-11 | 2915 | 3206 | 3293 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 13.07 | 2021-07-11 | 2928 | 3190 | 3286 |  |
+| 13.07 | 2021-07-11 | 2932 | 3191 | 3286 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:38:28
+Generated: 2026-12-03 05:38:53
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-02 05:38:28
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 13.07 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3286 | 31 | 282 | 52% | 3274 | 55% |
-|  |  | E1 | 3291 | 28 | 368 | 52% | 3274 | 56% |
+| 13.07 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3286 | 31 | 286 | 52% | 3274 | 56% |
+|  |  | E1 | 3293 | 27 | 388 | 52% | 3271 | 55% |
 |  |  | T1 | 3289 | 12 | 2008 | 51% | 3283 | 61% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3210 | 25 | 472 | 52% | 3191 | 53% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3191 | 26 | 424 | 53% | 3160 | 53% |
+|  |  | E1 | 3206 | 24 | 476 | 52% | 3189 | 53% |
 |  |  | T1 | 3217 | 12 | 1940 | 50% | 3218 | 54% |
-|  |  | P1 | 3190 | 26 | 424 | 53% | 3159 | 53% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2919 | 25 | 512 | 48% | 2946 | 41% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2932 | 30 | 326 | 49% | 2943 | 45% |
+|  |  | E1 | 2915 | 25 | 512 | 48% | 2942 | 41% |
 |  |  | T1 | 2957 | 12 | 2080 | 51% | 2947 | 43% |
-|  |  | P1 | 2928 | 30 | 322 | 49% | 2940 | 46% |
