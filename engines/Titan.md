@@ -8,14 +8,14 @@ Home: https://github.com/jeff-pow/Titan
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2024-06-09 | 3201 | 3478 | 3544 |  |
+| 1.1 | 2024-06-09 | 3195 | 3475 | 3541 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2024-06-09 | 3272 | 3449 | 3505 |  |
+| 1.1 | 2024-06-09 | 3272 | 3449 | 3506 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:44:25
+Generated: 2026-12-03 05:45:11
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-02 05:44:25
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3505 | 38 | 164 | 50% | 3502 | 81% |
-|  |  | E1 | 3544 | 29 | 288 | 51% | 3537 | 73% |
-|  |  | T1 | 3480 | 11 | 2040 | 50% | 3479 | 81% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3449 | 32 | 242 | 49% | 3456 | 75% |
-|  |  | E1 | 3478 | 27 | 332 | 50% | 3475 | 78% |
+| 1.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3480 | 11 | 2040 | 50% | 3479 | 81% |
+|  |  | P1 | 3506 | 38 | 164 | 50% | 3503 | 81% |
+|  |  | E1 | 3541 | 29 | 288 | 51% | 3534 | 73% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3449 | 32 | 242 | 49% | 3457 | 75% |
+|  |  | E1 | 3475 | 27 | 332 | 50% | 3472 | 78% |
 |  |  | T1 | 3447 | 11 | 2046 | 50% | 3443 | 81% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3201 | 21 | 594 | 48% | 3218 | 61% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3272 | 31 | 272 | 51% | 3263 | 66% |
+|  |  | E1 | 3195 | 21 | 602 | 47% | 3214 | 62% |
 |  |  | T1 | 3255 | 11 | 2156 | 51% | 3244 | 66% |
-|  |  | P1 | 3272 | 31 | 268 | 51% | 3262 | 65% |
