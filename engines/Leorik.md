@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:40:06
+Generated: 2026-12-03 05:40:38
 
 
 
@@ -55,5 +55,5 @@ Generated: 2026-12-02 05:40:06
 |  |  | P1 | 333 | 62 | 64 | 48% | 358 | 73% |
 |  |  | E1 | 409 | 42 | 220 | 32% | 828 | 46% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 398 | 32 | 460 | 22% | 838 | 36% |
-|  |  | P1 | 336 | 49 | 132 | 39% | 687 | 58% |
+|  |  | P1 | 336 | 49 | 132 | 39% | 689 | 58% |
 |  |  | E1 | 378 | 44 | 184 | 37% | 644 | 47% |
