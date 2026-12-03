@@ -8,14 +8,14 @@ Home: https://github.com/Quinniboi10/Prelude
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2025-12-10 | 2967 | 3264 | 3355 |  |
+| 2.1 | 2025-12-10 | 2963 | 3262 | 3351 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2025-12-10 | 3016 | 3256 | 3322 |  |
+| 2.1 | 2025-12-10 | 3017 | 3259 | 3322 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:41:51
+Generated: 2026-12-03 05:42:26
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-02 05:41:51
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3314 | 23 | 496 | 51% | 3302 | 63% |
-|  |  | P1 | 3322 | 31 | 290 | 55% | 3248 | 63% |
-|  |  | E1 | 3355 | 26 | 426 | 51% | 3312 | 59% |
+|  |  | P1 | 3322 | 31 | 290 | 55% | 3249 | 63% |
+|  |  | E1 | 3351 | 25 | 434 | 51% | 3310 | 59% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3275 | 23 | 514 | 53% | 3243 | 63% |
-|  |  | P1 | 3256 | 28 | 336 | 51% | 3236 | 61% |
-|  |  | E1 | 3264 | 24 | 474 | 54% | 3208 | 62% |
+|  |  | P1 | 3259 | 28 | 340 | 51% | 3237 | 61% |
+|  |  | E1 | 3262 | 24 | 478 | 54% | 3204 | 62% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3048 | 20 | 700 | 50% | 3036 | 48% |
-|  |  | P1 | 3016 | 30 | 314 | 47% | 3038 | 53% |
-|  |  | E1 | 2967 | 23 | 548 | 47% | 2993 | 48% |
+|  |  | P1 | 3017 | 30 | 318 | 47% | 3039 | 53% |
+|  |  | E1 | 2963 | 23 | 552 | 47% | 2990 | 49% |
