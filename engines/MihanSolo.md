@@ -8,14 +8,14 @@ Home: https://github.com/montypylons/mihansolo_bot
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0.0 | 2025-10-01 | 1261 | 1408 | 1451 |  |
+| 9.0.0 | 2025-10-01 | 1261 | 1404 | 1455 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0.0 | 2025-10-01 | 1184 | 1342 | 1386 |  |
+| 9.0.0 | 2025-10-01 | 1188 | 1346 | 1391 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:40:50
+Generated: 2026-12-03 05:41:18
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-02 05:40:50
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 9.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1484 | 26 | 536 | 51% | 1499 | 29% |
-|  |  | P1 | 1386 | 40 | 218 | 46% | 1419 | 29% |
-|  |  | E1 | 1451 | 30 | 362 | 50% | 1492 | 42% |
+|  |  | P1 | 1391 | 40 | 218 | 46% | 1423 | 29% |
+|  |  | E1 | 1455 | 29 | 370 | 50% | 1492 | 43% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1395 | 26 | 542 | 55% | 1349 | 29% |
-|  |  | P1 | 1342 | 37 | 240 | 52% | 1319 | 37% |
-|  |  | E1 | 1408 | 33 | 310 | 49% | 1461 | 37% |
+|  |  | P1 | 1346 | 36 | 244 | 52% | 1323 | 38% |
+|  |  | E1 | 1404 | 32 | 314 | 49% | 1461 | 37% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1224 | 24 | 682 | 54% | 1169 | 29% |
-|  |  | P1 | 1184 | 38 | 226 | 51% | 1200 | 34% |
-|  |  | E1 | 1261 | 28 | 430 | 51% | 1261 | 33% |
+|  |  | P1 | 1188 | 37 | 234 | 52% | 1200 | 34% |
+|  |  | E1 | 1261 | 28 | 434 | 51% | 1261 | 33% |
