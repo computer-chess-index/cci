@@ -8,14 +8,14 @@ Home: https://github.com/mkyl/cicada
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1288 | 1427 | 1539 |  |
+| 0.1 | 2017-03-22 | 1288 | 1431 | 1539 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1316 | 1467 | 1532 |  |
+| 0.1 | 2017-03-22 | 1319 | 1472 | 1534 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-02 05:37:34
+Generated: 2026-12-03 05:37:54
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-02 05:37:34
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
-|  |  | P1 | 1532 | 38 | 244 | 51% | 1523 | 21% |
-|  |  | E1 | 1539 | 30 | 382 | 49% | 1562 | 23% |
+|  |  | P1 | 1534 | 38 | 244 | 51% | 1526 | 21% |
+|  |  | E1 | 1539 | 30 | 382 | 49% | 1563 | 23% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
-|  |  | P1 | 1467 | 39 | 222 | 52% | 1451 | 23% |
-|  |  | E1 | 1427 | 31 | 368 | 48% | 1445 | 24% |
+|  |  | P1 | 1472 | 39 | 226 | 52% | 1455 | 24% |
+|  |  | E1 | 1431 | 31 | 372 | 49% | 1446 | 24% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
-|  |  | P1 | 1316 | 39 | 238 | 50% | 1361 | 22% |
+|  |  | P1 | 1319 | 39 | 238 | 50% | 1364 | 22% |
 |  |  | E1 | 1288 | 29 | 412 | 49% | 1323 | 23% |
