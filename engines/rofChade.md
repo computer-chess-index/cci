@@ -8,14 +8,14 @@ Home: https://rofchade.nl/
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2023-10-01 | 3200 | 3434 | 3530 |  |
+| 3.1 | 2023-10-01 | 3201 | 3436 | 3530 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2023-10-01 | 3189 | 3406 | 3459 |  |
+| 3.1 | 2023-10-01 | 3189 | 3406 | 3460 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:43:32
+Generated: 2026-12-04 05:42:58
 
 
 
@@ -50,10 +50,10 @@ Generated: 2026-12-03 05:43:32
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3474 | 11 | 1997 | 51% | 3467 | 80% |
 |  |  | E1 | 3530 | 29 | 284 | 49% | 3534 | 76% |
-|  |  | P1 | 3459 | 36 | 188 | 49% | 3459 | 74% |
+|  |  | P1 | 3460 | 36 | 188 | 49% | 3459 | 74% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3432 | 11 | 1960 | 50% | 3429 | 77% |
 |  |  | P1 | 3406 | 30 | 280 | 51% | 3399 | 74% |
-|  |  | E1 | 3434 | 25 | 404 | 51% | 3424 | 70% |
+|  |  | E1 | 3436 | 25 | 408 | 51% | 3424 | 70% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3229 | 11 | 2124 | 50% | 3225 | 64% |
-|  |  | P1 | 3189 | 27 | 368 | 49% | 3195 | 55% |
-|  |  | E1 | 3200 | 23 | 500 | 48% | 3213 | 61% |
+|  |  | P1 | 3189 | 27 | 384 | 49% | 3195 | 55% |
+|  |  | E1 | 3201 | 23 | 504 | 48% | 3213 | 61% |
