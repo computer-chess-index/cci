@@ -8,14 +8,14 @@ Home: https://github.com/rglenister/natto
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1.9 | 2025-09-06 | 1600 | 1763 | 1867 |  |
+| 0.1.9 | 2025-09-06 | 1600 | 1771 | 1868 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1.9 | 2025-09-06 | 1601 | 1783 | 1827 |  |
+| 0.1.9 | 2025-09-06 | 1601 | 1793 | 1827 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:41:35
+Generated: 2026-12-04 05:41:04
 
 
 
@@ -50,10 +50,10 @@ Generated: 2026-12-03 05:41:35
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.1.9 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1937 | 23 | 644 | 48% | 1971 | 27% |
 |  |  | P1 | 1827 | 37 | 248 | 48% | 1878 | 27% |
-|  |  | E1 | 1867 | 27 | 494 | 45% | 1955 | 29% |
+|  |  | E1 | 1868 | 27 | 494 | 45% | 1955 | 29% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1847 | 24 | 618 | 50% | 1863 | 28% |
-|  |  | P1 | 1783 | 35 | 304 | 54% | 1751 | 27% |
-|  |  | E1 | 1763 | 32 | 358 | 50% | 1785 | 24% |
+|  |  | P1 | 1793 | 35 | 312 | 55% | 1751 | 27% |
+|  |  | E1 | 1771 | 31 | 366 | 51% | 1786 | 23% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1601 | 23 | 652 | 46% | 1648 | 27% |
 |  |  | P1 | 1601 | 35 | 302 | 52% | 1585 | 24% |
-|  |  | E1 | 1600 | 30 | 402 | 48% | 1634 | 25% |
+|  |  | E1 | 1600 | 30 | 402 | 48% | 1635 | 25% |
