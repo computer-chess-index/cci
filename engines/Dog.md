@@ -8,14 +8,14 @@ Home: https://github.com/folkertvanheusden/Dog
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.10.2 | 2025-12-05 | 2734 | 3029 | 3123 |  |
+| 4.10.2 | 2025-12-05 | 2735 | 3029 | 3121 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.10.2 | 2025-12-05 | 2761 | 3000 | 3067 |  |
+| 4.10.2 | 2025-12-05 | 2762 | 3002 | 3067 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:38:26
+Generated: 2026-12-04 05:38:03
 
 
 
@@ -50,10 +50,10 @@ Generated: 2026-12-03 05:38:26
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 4.10.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3104 | 22 | 606 | 53% | 3074 | 55% |
 |  |  | P1 | 3067 | 34 | 256 | 55% | 2994 | 52% |
-|  |  | E1 | 3123 | 27 | 426 | 53% | 3086 | 47% |
+|  |  | E1 | 3121 | 26 | 430 | 53% | 3086 | 48% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3044 | 24 | 498 | 52% | 3029 | 54% |
-|  |  | P1 | 3000 | 29 | 344 | 51% | 2967 | 51% |
+|  |  | P1 | 3002 | 28 | 360 | 51% | 2970 | 52% |
 |  |  | E1 | 3029 | 25 | 488 | 50% | 3012 | 45% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2761 | 31 | 332 | 45% | 2813 | 37% |
-|  |  | E1 | 2734 | 27 | 456 | 46% | 2769 | 35% |
-|  |  | T1 | 2812 | 20 | 780 | 49% | 2820 | 40% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2812 | 20 | 780 | 49% | 2820 | 40% |
+|  |  | P1 | 2762 | 31 | 336 | 45% | 2813 | 38% |
+|  |  | E1 | 2735 | 27 | 456 | 46% | 2769 | 35% |
