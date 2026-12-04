@@ -8,14 +8,14 @@ Home: https://github.com/Dragjon/weak-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 2025-08-11 | 2462 | 2836 | 2962 |  |
+| 1.0.0 | 2025-08-11 | 2462 | 2838 | 2962 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 2025-08-11 | 2511 | 2840 | 2944 |  |
+| 1.0.0 | 2025-08-11 | 2511 | 2834 | 2943 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:45:55
+Generated: 2026-12-04 05:45:11
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-03 05:45:55
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2931 | 25 | 478 | 51% | 2920 | 44% |
-|  |  | P1 | 2944 | 28 | 396 | 46% | 2979 | 43% |
-|  |  | E1 | 2962 | 25 | 506 | 46% | 3002 | 40% |
+| 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2962 | 25 | 514 | 46% | 3001 | 40% |
+|  |  | T1 | 2931 | 25 | 478 | 51% | 2920 | 44% |
+|  |  | P1 | 2943 | 27 | 416 | 45% | 2979 | 42% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2884 | 23 | 614 | 51% | 2858 | 37% |
-|  |  | P1 | 2840 | 32 | 316 | 55% | 2765 | 39% |
-|  |  | E1 | 2836 | 25 | 520 | 50% | 2815 | 36% |
+|  |  | P1 | 2834 | 31 | 336 | 54% | 2770 | 38% |
+|  |  | E1 | 2838 | 25 | 524 | 50% | 2815 | 36% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2542 | 21 | 728 | 50% | 2518 | 33% |
-|  |  | P1 | 2511 | 36 | 278 | 52% | 2473 | 24% |
-|  |  | E1 | 2462 | 27 | 438 | 46% | 2506 | 32% |
+|  |  | P1 | 2511 | 36 | 278 | 52% | 2475 | 24% |
+|  |  | E1 | 2462 | 27 | 442 | 45% | 2506 | 32% |
