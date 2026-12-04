@@ -15,7 +15,7 @@ Home: https://github.com/matthiaslang/jackychess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 25.12 | 2025-12-03 |  | 2653 | 2709 |  |
+| 25.12 | 2025-12-03 |  | 2653 | 2711 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:40:03
+Generated: 2026-12-04 05:39:36
 
 
 
@@ -49,9 +49,9 @@ Generated: 2026-12-03 05:40:03
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 25.12 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2772 | 25 | 518 | 50% | 2776 | 33% |
-|  |  | P1 | 2709 | 31 | 346 | 56% | 2638 | 35% |
-|  |  | E1 | 2782 | 27 | 480 | 53% | 2743 | 30% |
+|  |  | P1 | 2711 | 31 | 346 | 56% | 2639 | 35% |
+|  |  | E1 | 2782 | 26 | 492 | 53% | 2745 | 30% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2655 | 23 | 602 | 52% | 2641 | 35% |
-|  |  | P1 | 2653 | 30 | 402 | 55% | 2570 | 29% |
+|  |  | P1 | 2653 | 30 | 402 | 55% | 2572 | 29% |
 |  |  | E1 | 2642 | 30 | 382 | 49% | 2651 | 29% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2252 | 44 | 180 | 54% | 2218 | 25% |
