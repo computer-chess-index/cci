@@ -8,14 +8,14 @@ Home: https://github.com/0xflick/pounce
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2025-10-13 | 2669 | 2946 | 3031 |  |
+| 3.0.0 | 2025-10-13 | 2670 | 2946 | 3031 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2025-10-13 | 2701 | 2958 | 2965 |  |
+| 3.0.0 | 2025-10-13 | 2701 | 2959 | 2967 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:42:23
+Generated: 2026-12-04 05:41:49
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:42:23
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3017 | 22 | 580 | 48% | 3038 | 48% |
-|  |  | P1 | 2965 | 35 | 242 | 53% | 2925 | 44% |
+|  |  | P1 | 2967 | 35 | 248 | 53% | 2928 | 46% |
 |  |  | E1 | 3031 | 26 | 438 | 47% | 3048 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2990 | 23 | 568 | 52% | 2974 | 43% |
-|  |  | P1 | 2958 | 36 | 218 | 48% | 2977 | 50% |
+|  |  | P1 | 2959 | 36 | 224 | 48% | 2979 | 52% |
 |  |  | E1 | 2946 | 27 | 406 | 53% | 2919 | 45% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2730 | 21 | 736 | 50% | 2723 | 35% |
 |  |  | P1 | 2701 | 38 | 204 | 50% | 2700 | 50% |
-|  |  | E1 | 2669 | 29 | 406 | 48% | 2689 | 28% |
+|  |  | E1 | 2670 | 29 | 408 | 48% | 2689 | 29% |
