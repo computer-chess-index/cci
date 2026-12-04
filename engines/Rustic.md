@@ -8,14 +8,14 @@ Home: https://github.com/mvanthoor/rustic
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-09-24 | 1590 | 1793 | 1882 |  |
+| 3.0.6 | 2025-09-24 | 1592 | 1794 | 1883 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-09-24 | 1593 | 1794 | 1823 |  |
+| 3.0.6 | 2025-09-24 | 1592 | 1794 | 1823 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:43:52
+Generated: 2026-12-04 05:43:17
 
 
 
@@ -50,10 +50,10 @@ Generated: 2026-12-03 05:43:52
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1906 | 23 | 676 | 46% | 1955 | 20% |
 |  |  | P1 | 1823 | 39 | 240 | 51% | 1824 | 21% |
-|  |  | E1 | 1882 | 32 | 360 | 52% | 1870 | 22% |
+|  |  | E1 | 1883 | 32 | 360 | 52% | 1871 | 22% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1845 | 24 | 644 | 54% | 1805 | 19% |
 |  |  | P1 | 1794 | 34 | 324 | 53% | 1785 | 20% |
-|  |  | E1 | 1793 | 30 | 448 | 46% | 1855 | 18% |
+|  |  | E1 | 1794 | 30 | 448 | 46% | 1856 | 18% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1627 | 23 | 674 | 46% | 1681 | 22% |
-|  |  | P1 | 1593 | 36 | 272 | 51% | 1588 | 19% |
-|  |  | E1 | 1590 | 29 | 420 | 49% | 1594 | 22% |
+|  |  | P1 | 1592 | 36 | 272 | 51% | 1586 | 19% |
+|  |  | E1 | 1592 | 29 | 420 | 49% | 1596 | 22% |
