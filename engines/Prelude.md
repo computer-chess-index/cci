@@ -15,7 +15,7 @@ Home: https://github.com/Quinniboi10/Prelude
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2025-12-10 | 3017 | 3259 | 3322 |  |
+| 2.1 | 2025-12-10 | 3019 | 3260 | 3321 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:42:26
+Generated: 2026-12-04 05:41:52
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:42:26
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3314 | 23 | 496 | 51% | 3302 | 63% |
-|  |  | P1 | 3322 | 31 | 290 | 55% | 3249 | 63% |
-|  |  | E1 | 3351 | 25 | 434 | 51% | 3310 | 59% |
+|  |  | P1 | 3321 | 30 | 298 | 55% | 3252 | 63% |
+|  |  | E1 | 3351 | 25 | 438 | 51% | 3310 | 59% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3275 | 23 | 514 | 53% | 3243 | 63% |
-|  |  | P1 | 3259 | 28 | 340 | 51% | 3237 | 61% |
-|  |  | E1 | 3262 | 24 | 478 | 54% | 3204 | 62% |
+|  |  | P1 | 3260 | 28 | 340 | 51% | 3239 | 61% |
+|  |  | E1 | 3262 | 24 | 482 | 54% | 3204 | 62% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3048 | 20 | 700 | 50% | 3036 | 48% |
-|  |  | P1 | 3017 | 30 | 318 | 47% | 3039 | 53% |
+|  |  | P1 | 3019 | 30 | 318 | 47% | 3040 | 53% |
 |  |  | E1 | 2963 | 23 | 552 | 47% | 2990 | 49% |
