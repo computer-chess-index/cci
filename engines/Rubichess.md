@@ -8,14 +8,14 @@ Home: https://github.com/Matthies/RubiChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 20240817 | 2024-08-17 | 3317 | 3548 | 3595 |  |
+| 20240817 | 2024-08-17 | 3317 | 3549 | 3595 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 20240817 | 2024-08-17 | 3353 | 3532 | 3568 |  |
+| 20240817 | 2024-08-17 | 3355 | 3533 | 3568 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:43:40
+Generated: 2026-12-04 05:43:06
 
 
 
@@ -48,13 +48,13 @@ Generated: 2026-12-03 05:43:40
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 20240817 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3568 | 36 | 172 | 49% | 3572 | 87% |
-|  |  | E1 | 3595 | 32 | 228 | 50% | 3596 | 86% |
+| 20240817 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3568 | 36 | 176 | 49% | 3573 | 87% |
+|  |  | E1 | 3595 | 32 | 232 | 50% | 3596 | 86% |
 |  |  | T1 | 3534 | 11 | 1994 | 50% | 3530 | 86% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3548 | 30 | 276 | 49% | 3551 | 79% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3533 | 38 | 156 | 51% | 3526 | 86% |
+|  |  | E1 | 3549 | 29 | 284 | 50% | 3551 | 78% |
 |  |  | T1 | 3502 | 11 | 2008 | 51% | 3495 | 82% |
-|  |  | P1 | 3532 | 38 | 156 | 51% | 3526 | 86% |
 |  | STC <sub>(8.0+0.08s)</sub> | E1 | 3317 | 23 | 482 | 46% | 3344 | 63% |
 |  |  | T1 | 3356 | 11 | 2300 | 51% | 3335 | 71% |
-|  |  | P1 | 3353 | 30 | 292 | 49% | 3357 | 65% |
+|  |  | P1 | 3355 | 30 | 296 | 49% | 3359 | 65% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
