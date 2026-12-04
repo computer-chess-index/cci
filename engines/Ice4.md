@@ -8,14 +8,14 @@ Home: https://github.com/MinusKelvin/ice4
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 6.1 | 2025-10-27 | 2466 | 2897 | 2986 |  |
+| 6.1 | 2025-10-27 | 2466 | 2897 | 2992 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 6.1 | 2025-10-27 | 2533 | 2903 | 2944 |  |
+| 6.1 | 2025-10-27 | 2538 | 2903 | 2950 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:39:48
+Generated: 2026-12-04 05:39:21
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:39:48
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 6.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3023 | 23 | 588 | 49% | 3029 | 44% |
-|  |  | P1 | 2944 | 32 | 304 | 56% | 2862 | 44% |
-|  |  | E1 | 2986 | 25 | 480 | 52% | 2958 | 45% |
+|  |  | P1 | 2950 | 31 | 320 | 56% | 2867 | 45% |
+|  |  | E1 | 2992 | 25 | 492 | 52% | 2959 | 45% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2928 | 23 | 584 | 51% | 2921 | 42% |
 |  |  | P1 | 2903 | 34 | 274 | 49% | 2893 | 39% |
-|  |  | E1 | 2897 | 26 | 478 | 54% | 2828 | 40% |
+|  |  | E1 | 2897 | 26 | 478 | 54% | 2830 | 40% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2558 | 20 | 828 | 50% | 2547 | 33% |
-|  |  | P1 | 2533 | 34 | 276 | 50% | 2545 | 34% |
-|  |  | E1 | 2466 | 27 | 472 | 48% | 2489 | 30% |
+|  |  | P1 | 2538 | 34 | 280 | 50% | 2546 | 34% |
+|  |  | E1 | 2466 | 27 | 472 | 48% | 2491 | 30% |
