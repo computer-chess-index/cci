@@ -8,14 +8,14 @@ Home: https://github.com/mcthouacbb/Sirius
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2025-07-04 | 3056 | 3332 | 3395 |  |
+| 9.0 | 2025-07-04 | 3058 | 3333 | 3395 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2025-07-04 | 3077 | 3325 | 3367 |  |
+| 9.0 | 2025-07-04 | 3078 | 3324 | 3367 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:44:17
+Generated: 2026-12-04 05:43:41
 
 
 
@@ -50,10 +50,10 @@ Generated: 2026-12-03 05:44:17
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3383 | 25 | 412 | 52% | 3371 | 69% |
 |  |  | P1 | 3367 | 31 | 274 | 49% | 3372 | 66% |
-|  |  | E1 | 3395 | 23 | 478 | 51% | 3391 | 65% |
+|  |  | E1 | 3395 | 23 | 482 | 51% | 3391 | 65% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3333 | 31 | 272 | 50% | 3335 | 63% |
-|  |  | P1 | 3325 | 29 | 322 | 50% | 3330 | 61% |
-|  |  | E1 | 3332 | 24 | 496 | 50% | 3330 | 56% |
+|  |  | P1 | 3324 | 28 | 338 | 49% | 3332 | 60% |
+|  |  | E1 | 3333 | 23 | 508 | 50% | 3330 | 56% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3097 | 25 | 436 | 48% | 3113 | 53% |
-|  |  | P1 | 3077 | 32 | 286 | 48% | 3094 | 49% |
-|  |  | E1 | 3056 | 24 | 500 | 49% | 3066 | 48% |
+|  |  | P1 | 3078 | 32 | 290 | 48% | 3096 | 49% |
+|  |  | E1 | 3058 | 24 | 508 | 49% | 3066 | 48% |
