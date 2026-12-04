@@ -15,7 +15,7 @@ Home: https://github.com/dede1751/carp
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.1 | 2023-09-25 | 3017 | 3271 | 3360 |  |
+| 3.0.1 | 2023-09-25 | 3019 | 3270 | 3360 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:37:09
+Generated: 2026-12-04 05:36:52
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:37:09
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3355 | 23 | 496 | 54% | 3329 | 65% |
-|  |  | P1 | 3360 | 29 | 306 | 54% | 3324 | 65% |
+|  |  | P1 | 3360 | 29 | 306 | 54% | 3325 | 65% |
 |  |  | T1 | 3349 | 11 | 2114 | 49% | 3352 | 70% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3283 | 12 | 1966 | 50% | 3285 | 63% |
-|  |  | E1 | 3279 | 25 | 431 | 48% | 3291 | 58% |
-|  |  | P1 | 3271 | 28 | 332 | 50% | 3268 | 60% |
+|  |  | E1 | 3279 | 25 | 443 | 48% | 3293 | 58% |
+|  |  | P1 | 3270 | 28 | 336 | 50% | 3270 | 60% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3024 | 12 | 2040 | 51% | 3011 | 47% |
-|  |  | E1 | 3000 | 24 | 542 | 49% | 3013 | 44% |
-|  |  | P1 | 3017 | 30 | 316 | 50% | 3019 | 51% |
+|  |  | E1 | 3000 | 23 | 550 | 48% | 3016 | 44% |
+|  |  | P1 | 3019 | 30 | 316 | 50% | 3020 | 51% |
