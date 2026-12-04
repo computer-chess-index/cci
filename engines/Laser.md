@@ -8,14 +8,14 @@ Home: https://github.com/jeffreyan11/laser-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.7 | 2019-02-07 | 2753 | 3079 | 3114 |  |
+| 1.7 | 2019-02-07 | 2753 | 3079 | 3116 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.7 | 2019-02-07 | 2750 | 3032 | 3096 |  |
+| 1.7 | 2019-02-07 | 2749 | 3038 | 3094 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:40:29
+Generated: 2026-12-04 05:39:59
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:40:29
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.7 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3132 | 12 | 1930 | 50% | 3131 | 48% |
-|  |  | P1 | 3096 | 36 | 234 | 49% | 3090 | 45% |
-|  |  | E1 | 3114 | 26 | 456 | 52% | 3085 | 41% |
+|  |  | P1 | 3094 | 35 | 238 | 49% | 3090 | 45% |
+|  |  | E1 | 3116 | 26 | 468 | 52% | 3086 | 41% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3070 | 12 | 1966 | 51% | 3059 | 44% |
-|  |  | P1 | 3032 | 33 | 292 | 53% | 2993 | 40% |
-|  |  | E1 | 3079 | 26 | 460 | 52% | 3063 | 42% |
+|  |  | P1 | 3038 | 32 | 304 | 53% | 2996 | 41% |
+|  |  | E1 | 3079 | 26 | 464 | 52% | 3063 | 42% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2795 | 12 | 2070 | 50% | 2800 | 35% |
-|  |  | P1 | 2750 | 35 | 252 | 47% | 2785 | 38% |
+|  |  | P1 | 2749 | 35 | 256 | 47% | 2786 | 39% |
 |  |  | E1 | 2753 | 25 | 510 | 47% | 2780 | 31% |
