@@ -8,14 +8,14 @@ Home: https://github.com/tsoj/Annie
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2 | 2026-01-17 | 1311 | 1439 | 1509 |  |
+| 1.2 | 2026-01-17 | 1312 | 1440 | 1511 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2 | 2026-01-17 | 1308 | 1400 | 1424 |  |
+| 1.2 | 2026-01-17 | 1307 | 1400 | 1423 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-03 05:35:47
+Generated: 2026-12-04 05:35:42
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-03 05:35:47
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1542 | 26 | 570 | 49% | 1578 | 16% |
-|  |  | P1 | 1424 | 37 | 272 | 54% | 1378 | 17% |
-|  |  | E1 | 1509 | 31 | 390 | 45% | 1605 | 17% |
+|  |  | P1 | 1423 | 37 | 272 | 54% | 1377 | 17% |
+|  |  | E1 | 1511 | 31 | 390 | 45% | 1607 | 17% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1524 | 25 | 652 | 44% | 1596 | 17% |
 |  |  | P1 | 1400 | 45 | 196 | 49% | 1451 | 15% |
-|  |  | E1 | 1439 | 32 | 382 | 49% | 1489 | 15% |
+|  |  | E1 | 1440 | 32 | 382 | 49% | 1490 | 15% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1330 | 27 | 600 | 55% | 1251 | 16% |
-|  |  | P1 | 1308 | 37 | 256 | 52% | 1291 | 24% |
-|  |  | E1 | 1311 | 29 | 412 | 49% | 1331 | 27% |
+|  |  | P1 | 1307 | 37 | 256 | 52% | 1289 | 24% |
+|  |  | E1 | 1312 | 29 | 412 | 49% | 1331 | 27% |
