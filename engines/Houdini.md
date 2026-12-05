@@ -1,21 +1,21 @@
 # Engine: Houdini
 
-Author: Robert Houdart
+Author: 
 
-Home: https://github.com/crossopterygian/Houdini_6
+Home: 
 
 ## Elo Ratings E1 <sub>(Ultra 7 265T (1.50 GHz) - E-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-02 05:39:12
+Generated: 2026-12-05 12:43:55
 
 
 
@@ -50,6 +50,6 @@ Generated: 2026-11-02 05:39:12
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.5a | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2610 | 33 | 364 | 45% | 2688 | 18% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2562 | 36 | 292 | 56% | 2496 | 18% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1877 | 47 | 222 | 37% | 2068 | 13% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1688 | 32 | 450 | 38% | 1895 | 17% |
+|  |  | P1 | 1812 | 39 | 294 | 40% | 1962 | 14% |
 |  |  | T1 | 2483 | 13 | 2150 | 54% | 2448 | 16% |
-|  |  | E1 | 1770 | 38 | 338 | 32% | 2068 | 17% |
