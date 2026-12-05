@@ -8,7 +8,7 @@ Home: https://github.com/jeffreyan11/laser-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.7 | 2019-02-07 | 2708 | 3031 | 3070 |  |
+| 1.7 | 2019-02-07 | 2708 | 3031 | 3069 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:39:59
+Generated: 2026-12-05 08:18:02
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:39:59
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.7 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3070 | 26 | 468 | 52% | 3040 | 41% |
+| 1.7 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3097 | 35 | 242 | 49% | 3094 | 45% |
+|  |  | E1 | 3069 | 26 | 468 | 52% | 3039 | 41% |
 |  |  | T1 | 3132 | 12 | 1930 | 50% | 3131 | 48% |
-|  |  | P1 | 3097 | 35 | 242 | 49% | 3094 | 45% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3031 | 25 | 476 | 51% | 3017 | 42% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3036 | 31 | 328 | 52% | 3001 | 41% |
+|  |  | E1 | 3031 | 25 | 476 | 51% | 3017 | 42% |
 |  |  | T1 | 3070 | 12 | 1966 | 51% | 3059 | 44% |
-|  |  | P1 | 3036 | 31 | 328 | 52% | 3001 | 41% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2795 | 12 | 2070 | 50% | 2800 | 35% |
-|  |  | P1 | 2750 | 35 | 260 | 47% | 2789 | 38% |
-|  |  | E1 | 2708 | 25 | 510 | 47% | 2735 | 31% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2750 | 35 | 260 | 47% | 2789 | 38% |
+|  |  | E1 | 2708 | 25 | 510 | 47% | 2734 | 31% |
+|  |  | T1 | 2795 | 12 | 2070 | 50% | 2800 | 35% |
