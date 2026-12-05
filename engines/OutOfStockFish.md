@@ -40,19 +40,19 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 08:20:32
+Generated: 2026-12-05 13:00:02
 
 
 
 ## Detailed Evaluation Results
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
-|  | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 1756 | 61 | 104 | 48% | 1781 | 17% |
+|  | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1814 | 64 | 96 | 47% | 1883 | 17% |
+|  |  | P1 | 1756 | 61 | 104 | 48% | 1781 | 17% |
 |  |  | E1 | 1700 | 44 | 196 | 54% | 1651 | 22% |
-|  |  | T1 | 1814 | 64 | 96 | 47% | 1883 | 17% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 1674 | 59 | 112 | 46% | 1769 | 17% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1750 | 60 | 112 | 46% | 1802 | 16% |
+|  |  | P1 | 1674 | 59 | 112 | 46% | 1769 | 17% |
 |  |  | E1 | 1639 | 42 | 232 | 51% | 1624 | 16% |
-|  |  | T1 | 1750 | 60 | 112 | 46% | 1802 | 16% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1399 | 64 | 106 | 41% | 1555 | 13% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1349 | 60 | 106 | 47% | 1399 | 22% |
+|  |  | P1 | 1399 | 64 | 106 | 41% | 1555 | 13% |
 |  |  | E1 | 1380 | 46 | 178 | 45% | 1492 | 22% |
-|  |  | T1 | 1349 | 60 | 106 | 47% | 1399 | 22% |
