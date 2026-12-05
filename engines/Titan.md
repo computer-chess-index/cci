@@ -8,7 +8,7 @@ Home: https://github.com/jeff-pow/Titan
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2024-06-09 | 3150 | 3430 | 3494 |  |
+| 1.1 | 2024-06-09 | 3150 | 3429 | 3494 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:44:24
+Generated: 2026-12-05 08:25:17
 
 
 
@@ -51,9 +51,9 @@ Generated: 2026-12-05 05:44:24
 | 1.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3494 | 29 | 288 | 51% | 3487 | 73% |
 |  |  | T1 | 3480 | 11 | 2040 | 50% | 3479 | 81% |
 |  |  | P1 | 3510 | 38 | 164 | 50% | 3507 | 81% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3447 | 11 | 2046 | 50% | 3443 | 81% |
-|  |  | P1 | 3453 | 32 | 242 | 49% | 3461 | 75% |
-|  |  | E1 | 3430 | 26 | 348 | 51% | 3426 | 78% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3453 | 32 | 242 | 49% | 3461 | 75% |
+|  |  | E1 | 3429 | 26 | 348 | 51% | 3425 | 78% |
+|  |  | T1 | 3447 | 11 | 2046 | 50% | 3443 | 81% |
 |  | STC <sub>(8.0+0.08s)</sub> | P1 | 3275 | 30 | 280 | 51% | 3267 | 65% |
 |  |  | E1 | 3150 | 21 | 618 | 48% | 3167 | 61% |
 |  |  | T1 | 3255 | 11 | 2156 | 51% | 3244 | 66% |
