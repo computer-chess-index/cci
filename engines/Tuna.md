@@ -8,7 +8,7 @@ Home: https://github.com/billchow98/chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 2025-09-28 | 2018 | 2379 | 2471 |  |
+| 1.0.0 | 2025-09-28 | 2018 | 2377 | 2471 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:44:36
+Generated: 2026-12-05 08:25:40
 
 
 
@@ -51,9 +51,9 @@ Generated: 2026-12-05 05:44:36
 | 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2471 | 30 | 404 | 46% | 2526 | 26% |
 |  |  | T1 | 2512 | 27 | 462 | 46% | 2552 | 27% |
 |  |  | P1 | 2484 | 38 | 246 | 53% | 2460 | 29% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2379 | 30 | 388 | 49% | 2375 | 27% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2377 | 30 | 388 | 49% | 2373 | 27% |
 |  |  | T1 | 2437 | 26 | 500 | 51% | 2433 | 30% |
 |  |  | P1 | 2380 | 34 | 296 | 52% | 2368 | 28% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2018 | 30 | 398 | 48% | 2048 | 26% |
-|  |  | T1 | 2141 | 23 | 652 | 52% | 2118 | 27% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2141 | 23 | 652 | 52% | 2118 | 27% |
 |  |  | P1 | 2030 | 34 | 300 | 50% | 2026 | 29% |
+|  |  | E1 | 2018 | 30 | 398 | 48% | 2048 | 26% |
