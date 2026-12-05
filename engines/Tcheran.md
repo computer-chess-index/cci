@@ -8,8 +8,8 @@ Home: https://github.com/tcheran-chess/tcheran
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 14.0 | 2026-10-14 | 3289<sub>(+23) | 3502<sub>(+26) | 3569<sub>(+43) |  |
-| 13.0 | 2026-07-17 | 3266 | 3476 | 3526 |  |
+| 14.0 | 2026-10-14 | 3287<sub>(+21) | 3502<sub>(+27) | 3568<sub>(+42) |  |
+| 13.0 | 2026-07-17 | 3266 | 3475 | 3526 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -48,7 +48,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:44:19
+Generated: 2026-12-05 08:25:03
 
 ## Ratings Verlauf E1 / P1
 
@@ -57,9 +57,9 @@ Generated: 2026-12-05 05:44:19
 xychart-beta
   x-axis ["13.0", "14.0"]
   y-axis "Elo Rating" 3200 --> 3600
-  line "E1: STC (8.0+0.08s)" [3266, 3289]
-  line "E1: LTC (60.0+0.60s)" [3476, 3502]
-  line "E1: VLTC (2m24s+1.12s)" [3526, 3569]
+  line "E1: STC (8.0+0.08s)" [3266, 3287]
+  line "E1: LTC (60.0+0.60s)" [3475, 3502]
+  line "E1: VLTC (2m24s+1.12s)" [3526, 3568]
   line "P1: STC (8.0+0.08s)" [3326, 3370]
   line "P1: LTC (60.0+0.60s)" [3505, 3536]
   line "P1: VLTC (2m24s+1.12s)" [3565, 3559]
@@ -87,11 +87,11 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 14.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3559 | 39 | 156 | 49% | 3561 | 83% |
-|  |  | E1 | 3569 | 32 | 226 | 50% | 3567 | 83% |
+| 14.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3568 | 32 | 226 | 50% | 3567 | 83% |
+|  |  | P1 | 3559 | 39 | 156 | 49% | 3561 | 83% |
 |  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3502 | 30 | 260 | 51% | 3498 | 82% |
 |  |  | P1 | 3536 | 40 | 140 | 50% | 3533 | 89% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3289 | 26 | 384 | 49% | 3294 | 71% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3287 | 26 | 384 | 49% | 3293 | 71% |
 |  |  | P1 | 3370 | 32 | 232 | 48% | 3380 | 75% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 13.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3534 | 23 | 418 | 49% | 3538 | 86% |
@@ -99,7 +99,7 @@ xychart-beta
 |  |  | E1 | 3526 | 30 | 266 | 48% | 3542 | 85% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3505 | 24 | 402 | 52% | 3492 | 83% |
 |  |  | P1 | 3505 | 35 | 196 | 49% | 3513 | 81% |
-|  |  | E1 | 3476 | 31 | 244 | 47% | 3495 | 78% |
+|  |  | E1 | 3475 | 31 | 244 | 47% | 3495 | 78% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3340 | 28 | 320 | 51% | 3332 | 70% |
 |  |  | P1 | 3326 | 31 | 260 | 49% | 3335 | 68% |
 |  |  | E1 | 3266 | 27 | 364 | 47% | 3290 | 65% |
