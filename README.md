@@ -35,7 +35,7 @@ built around data collection, normalization routines, and transparent reporting.
 ## Contributors
 
 - **Roelof Berkepeis** ([@tissatussa](https://github.com/tissatussa))
-  – The Netherlands – Frontend development, including cci-fast.js.
+  – Holland – Frontend development, including cci-fast.js.
   
 ---
 
