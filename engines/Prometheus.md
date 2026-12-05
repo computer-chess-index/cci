@@ -8,14 +8,14 @@ Home: https://github.com/AlexGisi/prometheus-chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1403 | 1497 | 1538 |  |
+| 0.2.1 | 2025-08-18 | 1364 | 1451 | 1492 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1358 | 1477 | 1580 |  |
+| 0.2.1 | 2025-08-18 | 1358 | 1482 | 1582 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-04 05:41:57
+Generated: 2026-12-05 05:41:56
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-04 05:41:57
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1551 | 25 | 608 | 43% | 1655 | 19% |
-|  |  | P1 | 1580 | 43 | 216 | 45% | 1678 | 18% |
-|  |  | E1 | 1538 | 31 | 390 | 45% | 1634 | 21% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1532 | 26 | 566 | 48% | 1575 | 18% |
-|  |  | P1 | 1477 | 39 | 238 | 47% | 1511 | 21% |
-|  |  | E1 | 1497 | 31 | 406 | 46% | 1569 | 14% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1393 | 27 | 572 | 51% | 1382 | 18% |
-|  |  | P1 | 1358 | 38 | 266 | 52% | 1324 | 15% |
-|  |  | E1 | 1403 | 32 | 342 | 50% | 1407 | 23% |
+| 0.2.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1492 | 31 | 390 | 45% | 1588 | 21% |
+|  |  | T1 | 1551 | 25 | 608 | 43% | 1655 | 19% |
+|  |  | P1 | 1582 | 43 | 216 | 45% | 1681 | 18% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1451 | 31 | 406 | 46% | 1523 | 14% |
+|  |  | T1 | 1532 | 26 | 566 | 48% | 1575 | 18% |
+|  |  | P1 | 1482 | 38 | 242 | 47% | 1512 | 21% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1364 | 32 | 346 | 50% | 1362 | 23% |
+|  |  | T1 | 1393 | 27 | 572 | 51% | 1382 | 18% |
+|  |  | P1 | 1358 | 38 | 266 | 52% | 1326 | 15% |
