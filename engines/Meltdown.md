@@ -8,14 +8,14 @@ Home: https://github.com/hansbinderup/meltdown-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2660 | 2912 | 2948 |  |
+| 1.11 | 2025-11-15 | 2612 | 2867 | 2904 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2619 | 2847 | 2912 |  |
+| 1.11 | 2025-11-15 | 2622 | 2850 | 2915 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-04 05:40:45
+Generated: 2026-12-05 05:40:48
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-04 05:40:45
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.11 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2925 | 23 | 562 | 49% | 2931 | 40% |
-|  |  | P1 | 2912 | 33 | 300 | 48% | 2940 | 33% |
-|  |  | E1 | 2948 | 27 | 444 | 51% | 2936 | 37% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2884 | 23 | 610 | 52% | 2865 | 38% |
-|  |  | P1 | 2847 | 29 | 378 | 47% | 2871 | 37% |
-|  |  | E1 | 2912 | 27 | 484 | 55% | 2813 | 34% |
+| 1.11 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2904 | 27 | 444 | 51% | 2892 | 37% |
+|  |  | T1 | 2925 | 23 | 562 | 49% | 2931 | 40% |
+|  |  | P1 | 2915 | 33 | 304 | 48% | 2943 | 33% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2867 | 27 | 484 | 55% | 2769 | 34% |
+|  |  | T1 | 2884 | 23 | 610 | 52% | 2865 | 38% |
+|  |  | P1 | 2850 | 29 | 378 | 47% | 2874 | 37% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2680 | 20 | 840 | 50% | 2668 | 35% |
-|  |  | P1 | 2619 | 31 | 332 | 47% | 2639 | 38% |
-|  |  | E1 | 2660 | 26 | 482 | 48% | 2684 | 36% |
+|  |  | P1 | 2622 | 30 | 336 | 47% | 2643 | 38% |
+|  |  | E1 | 2612 | 26 | 490 | 48% | 2638 | 36% |
