@@ -8,14 +8,14 @@ Home: https://github.com/Luecx/Koivisto
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2023-01-15 | 3259 | 3456 | 3514 |  |
+| 9.0 | 2023-01-15 | 3214 | 3410 | 3467 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2023-01-15 | 3297 | 3474 | 3479 |  |
+| 9.0 | 2023-01-15 | 3302 | 3478 | 3483 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-04 05:39:49
+Generated: 2026-12-05 05:39:48
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-04 05:39:49
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3479 | 34 | 204 | 51% | 3467 | 77% |
-|  |  | E1 | 3514 | 29 | 292 | 49% | 3522 | 75% |
+| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3467 | 29 | 292 | 49% | 3475 | 75% |
 |  |  | T1 | 3472 | 11 | 2092 | 51% | 3470 | 78% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3474 | 30 | 268 | 54% | 3445 | 74% |
-|  |  | E1 | 3456 | 25 | 424 | 50% | 3457 | 67% |
+|  |  | P1 | 3483 | 34 | 204 | 51% | 3471 | 77% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3478 | 30 | 268 | 54% | 3449 | 74% |
+|  |  | E1 | 3410 | 25 | 424 | 50% | 3411 | 67% |
 |  |  | T1 | 3433 | 11 | 1960 | 50% | 3433 | 76% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3259 | 22 | 548 | 49% | 3268 | 61% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3302 | 26 | 372 | 49% | 3310 | 68% |
+|  |  | E1 | 3214 | 22 | 556 | 49% | 3222 | 60% |
 |  |  | T1 | 3285 | 11 | 2232 | 50% | 3283 | 63% |
-|  |  | P1 | 3297 | 26 | 368 | 48% | 3308 | 68% |
