@@ -8,7 +8,7 @@ Home: https://github.com/renztarga/Reyna
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2025-10-20 | 2149 | 2465 | 2542 |  |
+| 1.0 | 2025-10-20 | 2149 | 2465 | 2541 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,20 +40,19 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:42:46
+Generated: 2026-12-05 08:22:41
 
 
 
 ## Detailed Evaluation Results
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
-| --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2542 | 28 | 453 | 49% | 2547 | 32% |
+|  | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2564 | 33 | 344 | 58% | 2371 | 27% |
+|  |  | E1 | 2541 | 28 | 453 | 49% | 2546 | 32% |
 |  |  | T1 | 2600 | 23 | 644 | 49% | 2611 | 31% |
-|  |  | P1 | 2564 | 33 | 344 | 58% | 2371 | 27% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2465 | 28 | 460 | 51% | 2438 | 30% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2479 | 37 | 272 | 50% | 2471 | 21% |
+|  |  | E1 | 2465 | 28 | 460 | 51% | 2437 | 30% |
 |  |  | T1 | 2498 | 25 | 528 | 50% | 2489 | 28% |
-|  |  | P1 | 2479 | 37 | 272 | 50% | 2471 | 21% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2149 | 29 | 424 | 47% | 2190 | 28% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2213 | 35 | 300 | 50% | 2218 | 20% |
+|  |  | E1 | 2149 | 29 | 424 | 47% | 2190 | 28% |
 |  |  | T1 | 2282 | 22 | 740 | 48% | 2307 | 24% |
-|  |  | P1 | 2213 | 35 | 300 | 50% | 2218 | 20% |
