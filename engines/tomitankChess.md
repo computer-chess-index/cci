@@ -8,7 +8,7 @@ Home: https://github.com/tomitank/tomitankChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 7.0 | 2026-07-06 | 2457<sub>(+63) | 2809<sub>(+46) | 2884<sub>(+37) |  |
+| 7.0 | 2026-07-06 | 2456<sub>(+62) | 2808<sub>(+45) | 2882<sub>(+35) |  |
 | 6.0 | 2026-03-31 | 2394 | 2763 | 2847 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
@@ -44,7 +44,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:44:29
+Generated: 2026-12-05 08:25:23
 
 ## Ratings Verlauf E1 / P1
 
@@ -53,9 +53,9 @@ Generated: 2026-12-05 05:44:29
 xychart-beta
   x-axis ["6.0", "7.0"]
   y-axis "Elo Rating" 2300 --> 2900
-  line "E1: STC (8.0+0.08s)" [2394, 2457]
-  line "E1: LTC (60.0+0.60s)" [2763, 2809]
-  line "E1: VLTC (2m24s+1.12s)" [2847, 2884]
+  line "E1: STC (8.0+0.08s)" [2394, 2456]
+  line "E1: LTC (60.0+0.60s)" [2763, 2808]
+  line "E1: VLTC (2m24s+1.12s)" [2847, 2882]
   line "P1: STC (8.0+0.08s)" [2465, 2498]
   line "P1: LTC (60.0+0.60s)" [2727, 2842]
   line "P1: VLTC (2m24s+1.12s)" [2847, 2896]
@@ -83,14 +83,14 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 7.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2916 | 27 | 412 | 51% | 2904 | 45% |
-|  |  | P1 | 2896 | 30 | 340 | 49% | 2907 | 45% |
-|  |  | E1 | 2884 | 25 | 484 | 50% | 2882 | 45% |
+| 7.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2896 | 30 | 340 | 49% | 2907 | 45% |
+|  |  | E1 | 2882 | 25 | 484 | 50% | 2882 | 45% |
+|  |  | T1 | 2916 | 27 | 412 | 51% | 2904 | 45% |
 |  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2842 | 31 | 312 | 49% | 2846 | 40% |
-|  |  | E1 | 2809 | 25 | 496 | 50% | 2807 | 39% |
+|  |  | E1 | 2808 | 25 | 496 | 50% | 2805 | 39% |
 |  |  | T1 | 2853 | 27 | 406 | 51% | 2847 | 44% |
 |  | STC <sub>(8.0+0.08s)</sub> | P1 | 2498 | 34 | 296 | 48% | 2527 | 30% |
-|  |  | E1 | 2457 | 27 | 464 | 47% | 2493 | 31% |
+|  |  | E1 | 2456 | 27 | 464 | 47% | 2492 | 31% |
 |  |  | T1 | 2537 | 29 | 388 | 48% | 2554 | 27% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 6.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2889 | 27 | 406 | 50% | 2890 | 43% |
