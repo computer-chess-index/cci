@@ -8,8 +8,8 @@ Home: https://github.com/official-stockfish/Stockfish
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 19.0 | 2026-09-05 | 3541<sub>(+58) | 3648<sub>(+15) | 3661<sub>(+2) |  |
-| 18.0 | 2026-01-31 | 3483 | 3633 | 3659 |  |
+| 19.0 | 2026-09-05 | 3541<sub>(+59) | 3648<sub>(+16) | 3660<sub>(+1) |  |
+| 18.0 | 2026-01-31 | 3482 | 3632 | 3659 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -57,7 +57,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:43:56
+Generated: 2026-12-05 08:24:29
 
 ## Ratings Verlauf E1 / P1
 
@@ -66,9 +66,9 @@ Generated: 2026-12-05 05:43:56
 xychart-beta
   x-axis ["18.0", "19.0"]
   y-axis "Elo Rating" 3400 --> 3700
-  line "E1: STC (8.0+0.08s)" [3483, 3541]
-  line "E1: LTC (60.0+0.60s)" [3633, 3648]
-  line "E1: VLTC (2m24s+1.12s)" [3659, 3661]
+  line "E1: STC (8.0+0.08s)" [3482, 3541]
+  line "E1: LTC (60.0+0.60s)" [3632, 3648]
+  line "E1: VLTC (2m24s+1.12s)" [3659, 3660]
   line "P1: STC (8.0+0.08s)" [3475, 3557]
   line "P1: LTC (60.0+0.60s)" [3648, 3672]
   line "P1: VLTC (2m24s+1.12s)" [3669, 3683]
@@ -96,7 +96,7 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 19.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3661 | 20 | 552 | 55% | 3630 | 89% |
+| 19.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3660 | 20 | 552 | 55% | 3630 | 89% |
 |  |  | T1 | 3626 | 52 | 84 | 56% | 3587 | 88% |
 |  |  | P1 | 3683 | 35 | 180 | 53% | 3664 | 91% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3617 | 50 | 92 | 54% | 3588 | 87% |
@@ -109,12 +109,12 @@ xychart-beta
 | 18.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3659 | 86 | 40 | 68% | 3444 | 60% |
 |  |  | T1 | 3625 | 35 | 184 | 55% | 3588 | 88% |
 |  |  | P1 | 3669 | 73 | 48 | 63% | 3526 | 75% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3633 | 43 | 140 | 60% | 3515 | 75% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3632 | 43 | 140 | 60% | 3515 | 75% |
 |  |  | T1 | 3605 | 30 | 254 | 53% | 3583 | 90% |
 |  |  | P1 | 3648 | 80 | 44 | 67% | 3379 | 66% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3483 | 48 | 108 | 55% | 3374 | 75% |
-|  |  | T1 | 3521 | 20 | 614 | 49% | 3524 | 83% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 3521 | 20 | 614 | 49% | 3524 | 83% |
 |  |  | P1 | 3475 | 79 | 44 | 63% | 3332 | 66% |
+|  |  | E1 | 3482 | 48 | 108 | 55% | 3372 | 75% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 17.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3618 | 28 | 292 | 57% | 3572 | 85% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3599 | 26 | 336 | 54% | 3572 | 88% |
