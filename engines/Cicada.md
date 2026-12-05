@@ -8,7 +8,7 @@ Home: https://github.com/mkyl/cicada
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1245 | 1391 | 1494 |  |
+| 0.1 | 2017-03-22 | 1245 | 1389 | 1493 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:37:33
+Generated: 2026-12-05 08:13:56
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:37:33
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1494 | 30 | 382 | 49% | 1517 | 23% |
-|  |  | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
+| 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
 |  |  | P1 | 1538 | 37 | 252 | 51% | 1527 | 21% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1391 | 30 | 380 | 49% | 1401 | 24% |
-|  |  | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
+|  |  | E1 | 1493 | 30 | 382 | 49% | 1517 | 23% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
 |  |  | P1 | 1465 | 39 | 230 | 51% | 1457 | 24% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1245 | 29 | 412 | 49% | 1281 | 23% |
-|  |  | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
+|  |  | E1 | 1389 | 30 | 380 | 49% | 1400 | 24% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
 |  |  | P1 | 1320 | 39 | 238 | 50% | 1365 | 22% |
+|  |  | E1 | 1245 | 29 | 412 | 49% | 1280 | 23% |
