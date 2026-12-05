@@ -8,7 +8,7 @@ Home: https://github.com/saisree27/Maelstrom
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.0 | 2025-08-27 | 2680 | 3043 | 3133 |  |
+| 3.3.0 | 2025-08-27 | 2680 | 3043 | 3132 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:40:37
+Generated: 2026-12-05 08:18:46
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:40:37
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.3.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3133 | 25 | 486 | 55% | 3043 | 51% |
+| 3.3.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3175 | 28 | 336 | 48% | 3187 | 62% |
+|  |  | E1 | 3132 | 25 | 490 | 55% | 3043 | 51% |
 |  |  | T1 | 3177 | 23 | 496 | 49% | 3185 | 63% |
-|  |  | P1 | 3175 | 28 | 336 | 48% | 3187 | 62% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3043 | 23 | 534 | 49% | 3032 | 52% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3070 | 31 | 308 | 54% | 3008 | 48% |
+|  |  | E1 | 3043 | 23 | 534 | 49% | 3031 | 52% |
 |  |  | T1 | 3073 | 23 | 538 | 51% | 3058 | 54% |
-|  |  | P1 | 3070 | 31 | 308 | 54% | 3008 | 48% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2680 | 27 | 444 | 48% | 2700 | 34% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2746 | 31 | 336 | 50% | 2750 | 36% |
+|  |  | E1 | 2680 | 27 | 444 | 48% | 2700 | 34% |
 |  |  | T1 | 2742 | 22 | 658 | 50% | 2732 | 36% |
-|  |  | P1 | 2746 | 31 | 336 | 50% | 2750 | 36% |
