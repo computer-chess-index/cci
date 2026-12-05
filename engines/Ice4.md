@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 08:17:05
+Generated: 2026-12-05 12:44:23
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-05 08:17:05
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 6.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2952 | 31 | 320 | 56% | 2870 | 45% |
+| 6.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3023 | 23 | 588 | 49% | 3029 | 44% |
+|  |  | P1 | 2952 | 31 | 320 | 56% | 2870 | 45% |
 |  |  | E1 | 2946 | 25 | 492 | 52% | 2913 | 45% |
-|  |  | T1 | 3023 | 23 | 588 | 49% | 3029 | 44% |
 |  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2907 | 34 | 278 | 49% | 2894 | 40% |
 |  |  | E1 | 2853 | 26 | 478 | 54% | 2784 | 40% |
 |  |  | T1 | 2928 | 23 | 584 | 51% | 2921 | 42% |
