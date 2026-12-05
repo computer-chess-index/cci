@@ -8,7 +8,7 @@ Home: https://github.com/nocturn9x/heimdall
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | 2025-09-25 | 3048 | 3367 | 3425 |  |
+| 1.4.2 | 2025-09-25 | 3047 | 3366 | 3424 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:39:10
+Generated: 2026-12-05 08:16:51
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:39:10
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3425 | 27 | 374 | 55% | 3352 | 69% |
+| 1.4.2 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3433 | 29 | 302 | 56% | 3347 | 72% |
+|  |  | E1 | 3424 | 27 | 374 | 55% | 3351 | 69% |
 |  |  | T1 | 3434 | 22 | 506 | 51% | 3426 | 70% |
-|  |  | P1 | 3433 | 29 | 302 | 56% | 3347 | 72% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3367 | 25 | 436 | 53% | 3285 | 64% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3386 | 32 | 266 | 53% | 3341 | 66% |
+|  |  | E1 | 3366 | 25 | 436 | 53% | 3285 | 64% |
 |  |  | T1 | 3378 | 24 | 448 | 51% | 3366 | 70% |
-|  |  | P1 | 3386 | 32 | 266 | 53% | 3341 | 66% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 3048 | 24 | 514 | 47% | 3077 | 48% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3152 | 27 | 382 | 47% | 3182 | 51% |
+|  |  | E1 | 3047 | 24 | 514 | 47% | 3075 | 48% |
 |  |  | T1 | 3129 | 21 | 654 | 51% | 3120 | 56% |
-|  |  | P1 | 3152 | 27 | 382 | 47% | 3182 | 51% |
