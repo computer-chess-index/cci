@@ -8,14 +8,14 @@ Home: https://github.com/A1exL1ang/Superultra
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.0 | 2024-02-02 |  | 3305 | 3374 |  |
+| 2.0 | 2024-02-02 |  | 3258 | 3325 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.0 | 2024-02-02 |  | 3297 | 3362 |  |
+| 2.0 | 2024-02-02 |  | 3305 | 3364 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-04 05:44:17
+Generated: 2026-12-05 05:44:10
 
 
 
@@ -48,10 +48,10 @@ Generated: 2026-12-04 05:44:17
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 2.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3379 | 11 | 2084 | 50% | 3375 | 70% |
-|  |  | P1 | 3362 | 27 | 340 | 52% | 3345 | 69% |
-|  |  | E1 | 3374 | 23 | 472 | 49% | 3380 | 67% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3314 | 11 | 1962 | 50% | 3313 | 67% |
-|  |  | P1 | 3297 | 27 | 350 | 52% | 3282 | 69% |
-|  |  | E1 | 3305 | 25 | 432 | 50% | 3302 | 62% |
+| 2.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3325 | 23 | 476 | 48% | 3335 | 67% |
+|  |  | T1 | 3379 | 11 | 2084 | 50% | 3375 | 70% |
+|  |  | P1 | 3364 | 27 | 340 | 52% | 3348 | 69% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3258 | 25 | 440 | 50% | 3256 | 62% |
+|  |  | T1 | 3314 | 11 | 1962 | 50% | 3313 | 67% |
+|  |  | P1 | 3305 | 26 | 366 | 52% | 3285 | 69% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3055 | 38 | 208 | 44% | 3105 | 50% |
