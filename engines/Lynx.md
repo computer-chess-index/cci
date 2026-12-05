@@ -8,7 +8,7 @@ Home: https://github.com/lynx-chess/Lynx
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11.0 | 2025-10-01 | 2685 | 3077 | 3167 |  |
+| 1.11.0 | 2025-10-01 | 2685 | 3075 | 3167 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:40:35
+Generated: 2026-12-05 08:18:43
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:40:35
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.11.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3167 | 26 | 438 | 55% | 3079 | 52% |
+| 1.11.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3208 | 29 | 352 | 47% | 3225 | 52% |
+|  |  | E1 | 3167 | 26 | 438 | 55% | 3079 | 52% |
 |  |  | T1 | 3214 | 22 | 564 | 50% | 3204 | 53% |
-|  |  | P1 | 3208 | 29 | 352 | 47% | 3225 | 52% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3077 | 25 | 464 | 50% | 3035 | 50% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3151 | 31 | 332 | 50% | 3143 | 43% |
+|  |  | E1 | 3075 | 25 | 464 | 50% | 3033 | 50% |
 |  |  | T1 | 3150 | 22 | 574 | 52% | 3114 | 55% |
-|  |  | P1 | 3151 | 31 | 332 | 50% | 3143 | 43% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2685 | 26 | 478 | 47% | 2711 | 36% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2792 | 33 | 282 | 47% | 2823 | 40% |
+|  |  | E1 | 2685 | 26 | 478 | 47% | 2709 | 36% |
 |  |  | T1 | 2836 | 19 | 828 | 50% | 2832 | 40% |
-|  |  | P1 | 2792 | 33 | 282 | 47% | 2823 | 40% |
