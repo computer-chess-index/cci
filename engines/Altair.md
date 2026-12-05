@@ -8,14 +8,14 @@ Home: https://github.com/Alex2262/AltairChessEngine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 7.0.0 | 2024-02-17 | 3113 | 3372 | 3411 |  |
+| 7.0.0 | 2024-02-17 | 3067 | 3328 | 3366 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 7.0.0 | 2024-02-17 | 3154 | 3356 | 3401 |  |
+| 7.0.0 | 2024-02-17 | 3158 | 3359 | 3403 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-04 05:35:34
+Generated: 2026-12-05 05:35:38
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-04 05:35:34
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 7.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3384 | 10 | 2316 | 50% | 3380 | 71% |
-|  |  | P1 | 3401 | 33 | 230 | 50% | 3390 | 70% |
-|  |  | E1 | 3411 | 25 | 408 | 52% | 3384 | 70% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3356 | 33 | 232 | 52% | 3333 | 69% |
-|  |  | E1 | 3372 | 23 | 504 | 51% | 3352 | 67% |
-|  |  | T1 | 3366 | 11 | 2132 | 50% | 3363 | 70% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3154 | 27 | 374 | 47% | 3174 | 56% |
-|  |  | E1 | 3113 | 23 | 552 | 50% | 3100 | 48% |
-|  |  | T1 | 3163 | 11 | 2196 | 52% | 3125 | 56% |
+|  |  | P1 | 3403 | 33 | 238 | 50% | 3394 | 70% |
+|  |  | E1 | 3366 | 25 | 408 | 52% | 3337 | 70% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3366 | 11 | 2132 | 50% | 3363 | 70% |
+|  |  | P1 | 3359 | 33 | 232 | 52% | 3336 | 69% |
+|  |  | E1 | 3328 | 22 | 524 | 51% | 3308 | 67% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 3163 | 11 | 2196 | 52% | 3125 | 56% |
+|  |  | P1 | 3158 | 27 | 382 | 47% | 3177 | 55% |
+|  |  | E1 | 3067 | 23 | 552 | 50% | 3054 | 48% |
