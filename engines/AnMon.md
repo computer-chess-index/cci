@@ -1,6 +1,6 @@
 # Engine: AnMon
 
-Author: Christian Barreteau
+Author: 
 
 Home: 
 
@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-02 05:35:36
+Generated: 2026-12-05 12:15:54
 
 
 
@@ -50,6 +50,6 @@ Generated: 2026-11-02 05:35:36
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 5.75 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2419 | 33 | 344 | 46% | 2466 | 20% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2358 | 35 | 292 | 50% | 2336 | 22% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2068 | 36 | 280 | 48% | 2095 | 21% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1978 | 36 | 284 | 49% | 1998 | 21% |
+|  |  | E1 | 1987 | 30 | 408 | 49% | 2006 | 20% |
 |  |  | T1 | 2109 | 13 | 2126 | 51% | 2097 | 18% |
-|  |  | P1 | 2037 | 42 | 202 | 46% | 2087 | 20% |
