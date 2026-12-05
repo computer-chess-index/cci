@@ -52,7 +52,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 08:17:53
+Generated: 2026-12-05 12:49:17
 
 ## Ratings Verlauf E1 / P1
 
@@ -91,9 +91,9 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 2.3.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2319 | 29 | 404 | 51% | 2300 | 28% |
+| 2.3.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2244 | 33 | 330 | 49% | 2267 | 20% |
+|  |  | T1 | 2319 | 29 | 404 | 51% | 2300 | 28% |
 |  |  | P1 | 2273 | 39 | 236 | 48% | 2298 | 25% |
-|  |  | E1 | 2244 | 33 | 330 | 49% | 2267 | 20% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2237 | 29 | 416 | 49% | 2249 | 26% |
 |  |  | P1 | 2163 | 40 | 220 | 49% | 2152 | 29% |
 |  |  | E1 | 2121 | 29 | 438 | 51% | 2111 | 24% |
