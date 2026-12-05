@@ -1,21 +1,21 @@
 # Engine: Algae
 
-Author: Paul Jerome Filio
+Author: 
 
-Home: https://github.com/PaulJeFi/algae
+Home: 
 
 ## Elo Ratings E1 <sub>(Ultra 7 265T (1.50 GHz) - E-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,16 +40,15 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-02 05:35:28
+Generated: 2026-12-05 12:14:40
 
 
 
 ## Detailed Evaluation Results
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
-| --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 829 | 116 | 56 | 17% | 1683 | 9% |
+|  | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 829 | 116 | 56 | 17% | 1683 | 9% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 972 | 92 | 60 | 33% | 1301 | 12% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1355 | 24 | 752 | 58% | 1241 | 12% |
-|  |  | P1 | 1330 | 49 | 156 | 47% | 1384 | 20% |
-|  |  | E1 | 1486 | 36 | 296 | 53% | 1451 | 15% |
+|  |  | P1 | 1330 | 40 | 240 | 48% | 1358 | 17% |
+|  |  | E1 | 1372 | 32 | 372 | 51% | 1350 | 16% |
