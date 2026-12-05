@@ -1,21 +1,21 @@
 # Engine: Hakkapeliitta
 
-Author: Mikko Aarnos
+Author: 
 
-Home: https://github.com/mAarnos/Hakkapeliitta
+Home: 
 
 ## Elo Ratings E1 <sub>(Ultra 7 265T (1.50 GHz) - E-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-02 05:38:56
+Generated: 2026-12-05 12:42:08
 
 
 
@@ -50,8 +50,8 @@ Generated: 2026-11-02 05:38:56
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2908 | 39 | 208 | 53% | 2880 | 37% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2800 | 13 | 1892 | 48% | 2820 | 33% |
-|  |  | E1 | 2823 | 34 | 300 | 50% | 2813 | 31% |
-|  |  | P1 | 2866 | 39 | 232 | 56% | 2799 | 28% |
+|  |  | P1 | 2799 | 30 | 388 | 56% | 2735 | 28% |
+|  |  | E1 | 2714 | 28 | 426 | 49% | 2718 | 30% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2531 | 13 | 2008 | 52% | 2512 | 25% |
-|  |  | E1 | 2515 | 33 | 308 | 48% | 2526 | 32% |
-|  |  | P1 | 2593 | 41 | 210 | 50% | 2597 | 29% |
+|  |  | P1 | 2489 | 35 | 294 | 48% | 2531 | 27% |
+|  |  | E1 | 2441 | 28 | 427 | 50% | 2437 | 30% |
