@@ -1,6 +1,6 @@
 # Engine: GreKo
 
-Author: Vladimir Medvedev
+Author: 
 
 Home: 
 
@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
+| 0.4 | 2026-11-17 | 3457 | 3596 | 3633 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-11-02 05:38:51
+Generated: 2026-12-05 12:41:20
 
 
 
@@ -49,9 +49,9 @@ Generated: 2026-11-02 05:38:51
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2021.12 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2747 | 38 | 248 | 50% | 2763 | 27% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2672 | 34 | 300 | 52% | 2633 | 26% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2580 | 29 | 410 | 52% | 2534 | 26% |
+|  |  | P1 | 2591 | 31 | 374 | 51% | 2566 | 24% |
 |  |  | T1 | 2592 | 13 | 1876 | 50% | 2591 | 31% |
-|  |  | P1 | 2699 | 40 | 232 | 53% | 2631 | 24% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2329 | 35 | 272 | 49% | 2337 | 28% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2249 | 31 | 360 | 49% | 2255 | 25% |
+|  |  | P1 | 2245 | 34 | 300 | 49% | 2275 | 23% |
 |  |  | T1 | 2338 | 13 | 2152 | 49% | 2354 | 25% |
-|  |  | P1 | 2310 | 43 | 192 | 46% | 2381 | 25% |
