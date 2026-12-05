@@ -8,8 +8,8 @@ Home: https://github.com/jhonnold/berserk
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 2026-05-24 | 3357<sub>(+1973) | 3575<sub>(+4) | 3609<sub>(+38) |  |
-| 13 | 2024-03-31 | 1384 | 3571 | 3571 |  |
+| 14 | 2026-05-24 | 3357<sub>(+1975) | 3575<sub>(+6) | 3609<sub>(+38) |  |
+| 13 | 2024-03-31 | 1382 | 3569 | 3571 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -43,7 +43,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:36:30
+Generated: 2026-12-05 08:12:12
 
 ## Ratings Verlauf E1 / P1
 
@@ -52,8 +52,8 @@ Generated: 2026-12-05 05:36:30
 xychart-beta
   x-axis ["13", "14"]
   y-axis "Elo Rating" 1300 --> 3700
-  line "E1: STC (8.0+0.08s)" [1384, 3357]
-  line "E1: LTC (60.0+0.60s)" [3571, 3575]
+  line "E1: STC (8.0+0.08s)" [1382, 3357]
+  line "E1: LTC (60.0+0.60s)" [3569, 3575]
   line "E1: VLTC (2m24s+1.12s)" [3571, 3609]
   line "P1: STC (8.0+0.08s)" [1517, 3429]
   line "P1: LTC (60.0+0.60s)" [3475, 3573]
@@ -95,9 +95,9 @@ xychart-beta
 | 13 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3571 | 57 | 84 | 62% | 3441 | 67% |
 |  |  | T1 | 3563 | 13 | 1458 | 53% | 3488 | 84% |
 |  |  | P1 | 3575 | 107 | 28 | 73% | 3294 | 54% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3538 | 12 | 1740 | 51% | 3534 | 87% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3569 | 66 | 64 | 62% | 3426 | 64% |
+|  |  | T1 | 3538 | 12 | 1740 | 51% | 3534 | 87% |
 |  |  | P1 | 3475 | 83 | 46 | 71% | 3259 | 54% |
-|  |  | E1 | 3571 | 66 | 64 | 62% | 3428 | 64% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1600 | 15 | 1932 | 53% | 1558 | 10% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1382 | 49 | 164 | 51% | 1362 | 13% |
+|  |  | T1 | 1600 | 15 | 1932 | 53% | 1558 | 10% |
 |  |  | P1 | 1517 | 52 | 152 | 40% | 1698 | 16% |
-|  |  | E1 | 1384 | 49 | 164 | 51% | 1362 | 13% |
