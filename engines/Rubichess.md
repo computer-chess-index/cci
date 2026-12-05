@@ -8,7 +8,7 @@ Home: https://github.com/Matthies/RubiChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 20240817 | 2024-08-17 | 3270 | 3503 | 3548 |  |
+| 20240817 | 2024-08-17 | 3270 | 3502 | 3548 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:43:01
+Generated: 2026-12-05 08:23:03
 
 
 
@@ -53,8 +53,8 @@ Generated: 2026-12-05 05:43:01
 |  |  | E1 | 3548 | 32 | 232 | 50% | 3549 | 86% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3502 | 11 | 2008 | 51% | 3495 | 82% |
 |  |  | P1 | 3536 | 38 | 156 | 51% | 3530 | 86% |
-|  |  | E1 | 3503 | 29 | 284 | 50% | 3503 | 78% |
+|  |  | E1 | 3502 | 29 | 284 | 50% | 3503 | 78% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3356 | 11 | 2300 | 51% | 3335 | 71% |
 |  |  | P1 | 3359 | 29 | 300 | 50% | 3362 | 65% |
-|  |  | E1 | 3270 | 23 | 490 | 46% | 3298 | 63% |
+|  |  | E1 | 3270 | 23 | 490 | 46% | 3297 | 63% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
