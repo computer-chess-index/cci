@@ -8,7 +8,7 @@ Home: https://github.com/jasper-sinclair/kobra
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-03-03 | 2627 | 2959 | 3040 |  |
+| 2.1 | 2026-03-03 | 2626 | 2958 | 3039 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:39:45
+Generated: 2026-12-05 08:17:42
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:39:45
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3040 | 25 | 436 | 52% | 3020 | 61% |
+| 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3102 | 33 | 256 | 52% | 3082 | 59% |
+|  |  | E1 | 3039 | 25 | 436 | 52% | 3020 | 61% |
 |  |  | T1 | 3112 | 22 | 560 | 51% | 3105 | 59% |
-|  |  | P1 | 3102 | 33 | 256 | 52% | 3082 | 59% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2959 | 25 | 480 | 51% | 2939 | 49% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3006 | 30 | 324 | 48% | 3021 | 52% |
+|  |  | E1 | 2958 | 25 | 480 | 51% | 2938 | 49% |
 |  |  | T1 | 3029 | 23 | 526 | 54% | 2997 | 50% |
-|  |  | P1 | 3006 | 30 | 324 | 48% | 3021 | 52% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2627 | 26 | 466 | 48% | 2641 | 38% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2669 | 29 | 382 | 51% | 2664 | 35% |
+|  |  | E1 | 2626 | 26 | 466 | 48% | 2639 | 38% |
 |  |  | T1 | 2718 | 22 | 626 | 54% | 2681 | 38% |
-|  |  | P1 | 2669 | 29 | 382 | 51% | 2664 | 35% |
