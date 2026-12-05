@@ -8,7 +8,7 @@ Home: https://github.com/KristianEkman/ZeroG
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.2 | 2026-07-14 | 2084 | 2423 | 2562 |  |
+| 1.0.2 | 2026-07-14 | 2084 | 2422 | 2561 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:45:27
+Generated: 2026-12-05 08:26:45
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 05:45:27
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0.2 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2562 | 37 | 248 | 55% | 2479 | 29% |
-|  |  | T1 | 2592 | 39 | 222 | 52% | 2566 | 32% |
+| 1.0.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2592 | 39 | 222 | 52% | 2566 | 32% |
 |  |  | P1 | 2557 | 46 | 164 | 54% | 2496 | 28% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2423 | 34 | 302 | 47% | 2445 | 28% |
-|  |  | T1 | 2496 | 39 | 230 | 54% | 2421 | 31% |
+|  |  | E1 | 2561 | 37 | 248 | 55% | 2477 | 29% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2496 | 39 | 230 | 54% | 2421 | 31% |
 |  |  | P1 | 2446 | 45 | 164 | 52% | 2410 | 32% |
+|  |  | E1 | 2422 | 34 | 302 | 47% | 2445 | 28% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2195 | 44 | 184 | 56% | 2110 | 26% |
 |  |  | P1 | 2152 | 43 | 216 | 57% | 1975 | 20% |
-|  |  | E1 | 2084 | 38 | 272 | 47% | 2118 | 20% |
+|  |  | E1 | 2084 | 38 | 272 | 47% | 2117 | 20% |
