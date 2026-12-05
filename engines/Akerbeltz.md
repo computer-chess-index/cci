@@ -8,7 +8,7 @@ Home: https://github.com/neluj/Akerbeltz
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1.0 | 2026-04-14 | 1844 | 2097 | 2240 |  |
+| 1.1.0 | 2026-04-14 | 1844 | 2095 | 2238 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -41,7 +41,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:35:26
+Generated: 2026-12-05 08:10:35
 
 ## Ratings Verlauf T1
 
@@ -65,10 +65,10 @@ xychart-beta
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2310 | 26 | 520 | 51% | 2309 | 21% |
 |  |  | P1 | 2260 | 37 | 264 | 51% | 2253 | 23% |
-|  |  | E1 | 2240 | 32 | 352 | 48% | 2269 | 21% |
+|  |  | E1 | 2238 | 32 | 352 | 48% | 2268 | 21% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2202 | 27 | 496 | 48% | 2218 | 23% |
 |  |  | P1 | 2160 | 37 | 284 | 49% | 2172 | 17% |
-|  |  | E1 | 2097 | 29 | 450 | 49% | 2115 | 18% |
+|  |  | E1 | 2095 | 29 | 450 | 49% | 2114 | 18% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1941 | 25 | 588 | 48% | 1967 | 21% |
 |  |  | P1 | 1875 | 38 | 262 | 50% | 1885 | 17% |
 |  |  | E1 | 1844 | 32 | 362 | 47% | 1905 | 22% |
