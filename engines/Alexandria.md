@@ -8,7 +8,7 @@ Home: https://github.com/PGG106/Alexandria
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.1.0 | 2026-10-04 | 3410<sub>(+44) | 3584<sub>(-6) | 3626<sub>(+11) |  |
+| 9.1.0 | 2026-10-04 | 3410<sub>(+44) | 3584<sub>(-6) | 3625<sub>(+10) |  |
 | 9.0 | 2026-02-27 | 3366 | 3590 | 3615 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
@@ -47,7 +47,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:35:35
+Generated: 2026-12-05 08:10:44
 
 ## Ratings Verlauf E1 / P1
 
@@ -58,7 +58,7 @@ xychart-beta
   y-axis "Elo Rating" 3300 --> 3700
   line "E1: STC (8.0+0.08s)" [3366, 3410]
   line "E1: LTC (60.0+0.60s)" [3590, 3584]
-  line "E1: VLTC (2m24s+1.12s)" [3615, 3626]
+  line "E1: VLTC (2m24s+1.12s)" [3615, 3625]
   line "P1: STC (8.0+0.08s)" [3420, 3472]
   line "P1: LTC (60.0+0.60s)" [3587, 3641]
   line "P1: VLTC (2m24s+1.12s)" [3590, 3640]
@@ -86,16 +86,16 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 9.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3640 | 40 | 140 | 52% | 3626 | 89% |
-|  |  | E1 | 3626 | 25 | 366 | 50% | 3627 | 88% |
+| 9.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3625 | 25 | 366 | 50% | 3626 | 88% |
+|  |  | P1 | 3640 | 40 | 140 | 52% | 3626 | 89% |
 |  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3641 | 39 | 148 | 50% | 3638 | 87% |
 |  |  | E1 | 3584 | 31 | 232 | 50% | 3583 | 89% |
 |  | STC <sub>(8.0+0.08s)</sub> | P1 | 3472 | 38 | 166 | 52% | 3460 | 75% |
 |  |  | E1 | 3410 | 27 | 328 | 50% | 3411 | 74% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3615 | 39 | 148 | 50% | 3615 | 88% |
-|  |  | T1 | 3588 | 26 | 342 | 51% | 3576 | 88% |
+| 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3588 | 26 | 342 | 51% | 3576 | 88% |
 |  |  | P1 | 3590 | 51 | 84 | 50% | 3590 | 93% |
+|  |  | E1 | 3615 | 39 | 148 | 50% | 3614 | 88% |
 |  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3587 | 48 | 96 | 51% | 3580 | 90% |
 |  |  | T1 | 3560 | 23 | 444 | 51% | 3555 | 90% |
 |  |  | E1 | 3590 | 42 | 132 | 50% | 3587 | 86% |
