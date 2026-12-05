@@ -8,8 +8,8 @@ Home: https://github.com/maelic13/whitespine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.0 | 2026-04-29 | 845<sub>(+21) | 1033<sub>(+77) | 1077<sub>(+32) |  |
-| 1.3.3 | 2026-03-26 | 824 | 956 | 1045 |  |
+| 1.4.0 | 2026-04-29 | 845<sub>(+21) | 1033<sub>(+77) | 1077<sub>(+33) |  |
+| 1.3.3 | 2026-03-26 | 824 | 956 | 1044 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -44,7 +44,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 05:45:06
+Generated: 2026-12-05 08:26:16
 
 ## Ratings Verlauf E1 / P1
 
@@ -55,7 +55,7 @@ xychart-beta
   y-axis "Elo Rating" 700 --> 1100
   line "E1: STC (8.0+0.08s)" [824, 845]
   line "E1: LTC (60.0+0.60s)" [956, 1033]
-  line "E1: VLTC (2m24s+1.12s)" [1045, 1077]
+  line "E1: VLTC (2m24s+1.12s)" [1044, 1077]
   line "P1: STC (8.0+0.08s)" [895, 737]
   line "P1: LTC (60.0+0.60s)" [817, 929]
   line "P1: VLTC (2m24s+1.12s)" [988, 1049]
@@ -83,9 +83,9 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.4.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 1049 | 57 | 124 | 41% | 1187 | 22% |
-|  |  | E1 | 1077 | 48 | 184 | 42% | 1207 | 14% |
+| 1.4.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1077 | 48 | 184 | 42% | 1206 | 14% |
 |  |  | T1 | 1050 | 50 | 206 | 54% | 949 | 14% |
+|  |  | P1 | 1049 | 57 | 124 | 41% | 1187 | 22% |
 |  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1033 | 54 | 130 | 48% | 1056 | 25% |
 |  |  | T1 | 948 | 51 | 202 | 54% | 880 | 12% |
 |  |  | P1 | 929 | 66 | 102 | 36% | 1251 | 17% |
@@ -95,10 +95,10 @@ xychart-beta
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.3.3 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1031 | 62 | 140 | 49% | 992 | 13% |
 |  |  | P1 | 988 | 130 | 40 | 15% | 1773 | 15% |
-|  |  | E1 | 1045 | 133 | 32 | 25% | 1418 | 6% |
+|  |  | E1 | 1044 | 133 | 32 | 25% | 1416 | 6% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1026 | 64 | 136 | 46% | 1014 | 12% |
 |  |  | P1 | 817 | 181 | 28 | 11% | 1851 | 7% |
-|  |  | E1 | 956 | 256 | 32 | 2% | 2387 | 3% |
+|  |  | E1 | 956 | 256 | 32 | 2% | 2385 | 3% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 864 | 73 | 116 | 42% | 941 | 10% |
 |  |  | P1 | 895 | 311 | 26 | 0% | 2403 | 0% |
 |  |  | E1 | 824 | 209 | 28 | 11% | 1715 | 0% |
