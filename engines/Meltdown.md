@@ -8,14 +8,14 @@ Home: https://github.com/hansbinderup/meltdown-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2612 | 2867 | 2904 |  |
+| 1.11 | 2025-11-15 | 2611 | 2867 | 2901 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.11 | 2025-11-15 | 2622 | 2850 | 2915 |  |
+| 1.11 | 2025-11-15 | 2615 | 2844 | 2909 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:53:50
+Generated: 2026-12-06 09:21:33
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 12:53:50
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.11 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2925 | 23 | 562 | 49% | 2931 | 40% |
-|  |  | P1 | 2915 | 33 | 304 | 48% | 2943 | 33% |
-|  |  | E1 | 2904 | 27 | 444 | 51% | 2890 | 37% |
+|  |  | P1 | 2909 | 33 | 304 | 48% | 2938 | 33% |
+|  |  | E1 | 2901 | 27 | 448 | 51% | 2890 | 37% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2884 | 23 | 610 | 52% | 2865 | 38% |
-|  |  | P1 | 2850 | 29 | 378 | 47% | 2874 | 37% |
-|  |  | E1 | 2867 | 27 | 484 | 55% | 2768 | 34% |
+|  |  | P1 | 2844 | 29 | 378 | 47% | 2869 | 37% |
+|  |  | E1 | 2867 | 26 | 488 | 55% | 2768 | 34% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2680 | 20 | 840 | 50% | 2668 | 35% |
-|  |  | P1 | 2622 | 30 | 336 | 47% | 2643 | 38% |
-|  |  | E1 | 2612 | 26 | 490 | 48% | 2638 | 36% |
+|  |  | P1 | 2615 | 30 | 336 | 47% | 2637 | 38% |
+|  |  | E1 | 2611 | 26 | 490 | 48% | 2637 | 36% |
