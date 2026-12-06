@@ -8,14 +8,14 @@ Home: https://github.com/Mangar2/Qapla
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | 2026-08-28 | 2480 | 2762 | 2819 |  |
+| 0.4.0 | 2026-08-28 | 2479 | 2761 | 2819 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | 2026-08-28 | 2547 | 2772 | 2881 |  |
+| 0.4.0 | 2026-08-28 | 2539 | 2768 | 2876 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:05:31
+Generated: 2026-12-06 09:42:41
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 13:05:31
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.4.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2853 | 32 | 300 | 51% | 2847 | 37% |
-|  |  | P1 | 2881 | 28 | 410 | 52% | 2866 | 31% |
-|  |  | E1 | 2819 | 27 | 470 | 50% | 2826 | 30% |
+|  |  | P1 | 2876 | 28 | 414 | 52% | 2862 | 32% |
+|  |  | E1 | 2819 | 27 | 470 | 50% | 2824 | 30% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2804 | 33 | 294 | 46% | 2834 | 36% |
-|  |  | P1 | 2772 | 33 | 308 | 48% | 2801 | 33% |
-|  |  | E1 | 2762 | 25 | 500 | 49% | 2777 | 35% |
+|  |  | P1 | 2768 | 33 | 308 | 48% | 2796 | 33% |
+|  |  | E1 | 2761 | 25 | 500 | 49% | 2776 | 35% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2595 | 32 | 332 | 47% | 2628 | 28% |
-|  |  | P1 | 2547 | 32 | 336 | 49% | 2556 | 27% |
-|  |  | E1 | 2480 | 26 | 524 | 45% | 2537 | 27% |
+|  |  | P1 | 2539 | 32 | 340 | 49% | 2550 | 27% |
+|  |  | E1 | 2479 | 26 | 524 | 45% | 2535 | 27% |
