@@ -8,14 +8,14 @@ Home: https://github.com/folkertvanheusden/Dog
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.10.2 | 2025-12-05 | 2689 | 2985 | 3075 |  |
+| 4.10.2 | 2025-12-05 | 2688 | 2985 | 3074 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.10.2 | 2025-12-05 | 2763 | 3005 | 3070 |  |
+| 4.10.2 | 2025-12-05 | 2759 | 3002 | 3063 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:32:25
+Generated: 2026-12-06 05:38:50
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 12:32:25
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 4.10.2 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3070 | 34 | 256 | 55% | 2997 | 52% |
-|  |  | E1 | 3075 | 26 | 430 | 53% | 3039 | 48% |
+| 4.10.2 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3074 | 26 | 430 | 53% | 3038 | 48% |
 |  |  | T1 | 3104 | 22 | 606 | 53% | 3074 | 55% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2985 | 25 | 492 | 50% | 2966 | 45% |
-|  |  | T1 | 3044 | 24 | 498 | 52% | 3029 | 54% |
-|  |  | P1 | 3005 | 28 | 372 | 51% | 2974 | 52% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2689 | 26 | 460 | 46% | 2724 | 35% |
-|  |  | T1 | 2812 | 20 | 780 | 49% | 2820 | 40% |
-|  |  | P1 | 2763 | 30 | 344 | 45% | 2815 | 38% |
+|  |  | P1 | 3063 | 34 | 260 | 55% | 2993 | 52% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3044 | 24 | 498 | 52% | 3029 | 54% |
+|  |  | P1 | 3002 | 27 | 384 | 51% | 2971 | 51% |
+|  |  | E1 | 2985 | 25 | 496 | 50% | 2965 | 45% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2812 | 20 | 780 | 49% | 2820 | 40% |
+|  |  | P1 | 2759 | 30 | 348 | 45% | 2809 | 38% |
+|  |  | E1 | 2688 | 26 | 464 | 46% | 2722 | 35% |
