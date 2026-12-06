@@ -8,14 +8,14 @@ Home: https://github.com/Thibor/Gnome
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2026.02.08 | 2026-02-08 | 1318 | 1461 | 1511 |  |
+| 2026.02.08 | 2026-02-08 | 1315 | 1459 | 1508 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2026.02.08 | 2026-02-08 | 1380 | 1520 | 1494 |  |
+| 2026.02.08 | 2026-02-08 | 1372 | 1513 | 1488 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:40:17
+Generated: 2026-12-06 08:56:21
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 12:40:17
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2026.02.08 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1582 | 24 | 588 | 43% | 1666 | 35% |
-|  |  | P1 | 1494 | 37 | 240 | 45% | 1601 | 38% |
-|  |  | E1 | 1511 | 29 | 402 | 50% | 1536 | 35% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 1520 | 34 | 306 | 42% | 1642 | 32% |
-|  |  | E1 | 1461 | 30 | 370 | 48% | 1524 | 35% |
-|  |  | T1 | 1563 | 22 | 652 | 49% | 1578 | 37% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1380 | 34 | 256 | 53% | 1357 | 41% |
-|  |  | E1 | 1318 | 31 | 336 | 50% | 1315 | 37% |
-|  |  | T1 | 1372 | 26 | 552 | 56% | 1283 | 33% |
+|  |  | P1 | 1488 | 37 | 240 | 45% | 1594 | 38% |
+|  |  | E1 | 1508 | 29 | 402 | 50% | 1535 | 35% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1563 | 22 | 652 | 49% | 1578 | 37% |
+|  |  | P1 | 1513 | 34 | 306 | 42% | 1635 | 32% |
+|  |  | E1 | 1459 | 30 | 370 | 48% | 1523 | 35% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1372 | 26 | 552 | 56% | 1283 | 33% |
+|  |  | P1 | 1372 | 34 | 260 | 53% | 1349 | 41% |
+|  |  | E1 | 1315 | 31 | 336 | 50% | 1312 | 37% |
