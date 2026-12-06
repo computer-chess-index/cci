@@ -8,14 +8,14 @@ Home: https://github.com/AlexGisi/prometheus-chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1362 | 1451 | 1490 |  |
+| 0.2.1 | 2025-08-18 | 1359 | 1449 | 1489 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.2.1 | 2025-08-18 | 1358 | 1482 | 1582 |  |
+| 0.2.1 | 2025-08-18 | 1354 | 1476 | 1577 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:04:19
+Generated: 2026-12-06 09:40:39
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 13:04:19
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1551 | 25 | 608 | 43% | 1655 | 19% |
-|  |  | P1 | 1582 | 43 | 216 | 45% | 1681 | 18% |
-|  |  | E1 | 1490 | 31 | 390 | 45% | 1588 | 21% |
+|  |  | P1 | 1577 | 43 | 216 | 45% | 1674 | 18% |
+|  |  | E1 | 1489 | 31 | 390 | 45% | 1585 | 21% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1532 | 26 | 566 | 48% | 1575 | 18% |
-|  |  | P1 | 1482 | 38 | 242 | 47% | 1512 | 21% |
-|  |  | E1 | 1451 | 31 | 406 | 46% | 1521 | 14% |
+|  |  | P1 | 1476 | 38 | 242 | 47% | 1504 | 21% |
+|  |  | E1 | 1449 | 31 | 406 | 46% | 1520 | 14% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1393 | 27 | 572 | 51% | 1382 | 18% |
-|  |  | P1 | 1358 | 38 | 266 | 52% | 1326 | 15% |
-|  |  | E1 | 1362 | 32 | 346 | 50% | 1361 | 23% |
+|  |  | P1 | 1354 | 38 | 270 | 53% | 1319 | 15% |
+|  |  | E1 | 1359 | 32 | 346 | 50% | 1358 | 23% |
