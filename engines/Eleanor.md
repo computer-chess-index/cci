@@ -8,7 +8,7 @@ Home: https://github.com/rektdie/Eleanor
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.1 | 2026-04-21 | 3044<sub>(+24) | 3378<sub>(+26) | 3409<sub>(-4) |  |
+| 4.1 | 2026-04-21 | 3044<sub>(+24) | 3378<sub>(+26) | 3407<sub>(-6) |  |
 | 4.0 | 2026-04-18 | 3020 | 3352 | 3413 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
@@ -44,7 +44,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 05:39:07
+Generated: 2026-12-06 08:46:20
 
 ## Ratings Verlauf E1 / P1
 
@@ -55,7 +55,7 @@ xychart-beta
   y-axis "Elo Rating" 3000 --> 3500
   line "E1: STC (8.0+0.08s)" [3020, 3044]
   line "E1: LTC (60.0+0.60s)" [3352, 3378]
-  line "E1: VLTC (2m24s+1.12s)" [3413, 3409]
+  line "E1: VLTC (2m24s+1.12s)" [3413, 3407]
   line "P1: STC (8.0+0.08s)" [3152, 3144]
   line "P1: LTC (60.0+0.60s)" [3380, 3397]
   line "P1: VLTC (2m24s+1.12s)" [3364, 3428]
@@ -83,15 +83,15 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 4.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3428 | 29 | 326 | 57% | 3318 | 70% |
-|  |  | E1 | 3409 | 27 | 378 | 56% | 3318 | 64% |
+| 4.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3407 | 27 | 386 | 55% | 3321 | 64% |
 |  |  | T1 | 3434 | 22 | 468 | 49% | 3438 | 82% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3397 | 30 | 284 | 51% | 3374 | 70% |
+|  |  | P1 | 3428 | 29 | 326 | 57% | 3318 | 70% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3403 | 24 | 414 | 50% | 3406 | 77% |
+|  |  | P1 | 3397 | 30 | 284 | 51% | 3374 | 70% |
 |  |  | E1 | 3378 | 26 | 416 | 55% | 3295 | 64% |
-|  |  | T1 | 3403 | 24 | 414 | 50% | 3406 | 77% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3144 | 28 | 354 | 48% | 3164 | 59% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 3177 | 25 | 440 | 51% | 3166 | 60% |
+|  |  | P1 | 3144 | 28 | 354 | 48% | 3164 | 59% |
 |  |  | E1 | 3044 | 22 | 564 | 46% | 3075 | 55% |
-|  |  | T1 | 3177 | 25 | 440 | 51% | 3166 | 60% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 4.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3409 | 29 | 284 | 50% | 3409 | 81% |
 |  |  | P1 | 3364 | 76 | 48 | 55% | 3301 | 60% |
