@@ -8,14 +8,14 @@ Home: https://github.com/Ilya-Ruk/RukChess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.2.0 | 2026-01-11 | 2727 | 3059 | 3164 |  |
+| 4.2.0 | 2026-01-11 | 2726 | 3058 | 3160 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 4.2.0 | 2026-01-11 | 2822 | 3150 | 3224 |  |
+| 4.2.0 | 2026-01-11 | 2815 | 3144 | 3218 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:09:21
+Generated: 2026-12-06 09:49:25
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 13:09:21
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 4.2.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3206 | 23 | 540 | 50% | 3197 | 51% |
-|  |  | P1 | 3224 | 30 | 312 | 52% | 3195 | 56% |
-|  |  | E1 | 3164 | 27 | 426 | 54% | 3093 | 47% |
+|  |  | P1 | 3218 | 30 | 312 | 52% | 3190 | 56% |
+|  |  | E1 | 3160 | 27 | 430 | 53% | 3092 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3139 | 23 | 536 | 51% | 3131 | 51% |
-|  |  | P1 | 3150 | 30 | 344 | 51% | 3123 | 47% |
-|  |  | E1 | 3059 | 25 | 520 | 54% | 3002 | 42% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2822 | 27 | 434 | 47% | 2859 | 41% |
-|  |  | E1 | 2727 | 25 | 496 | 47% | 2753 | 37% |
-|  |  | T1 | 2826 | 21 | 714 | 51% | 2815 | 34% |
+|  |  | P1 | 3144 | 29 | 348 | 51% | 3117 | 47% |
+|  |  | E1 | 3058 | 25 | 520 | 54% | 3001 | 42% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2826 | 21 | 714 | 51% | 2815 | 34% |
+|  |  | P1 | 2815 | 27 | 440 | 46% | 2854 | 41% |
+|  |  | E1 | 2726 | 25 | 496 | 47% | 2751 | 37% |
