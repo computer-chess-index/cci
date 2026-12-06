@@ -8,14 +8,14 @@ Home: https://rofchade.nl/
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2023-10-01 | 3155 | 3387 | 3482 |  |
+| 3.1 | 2023-10-01 | 3154 | 3386 | 3480 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1 | 2023-10-01 | 3193 | 3410 | 3463 |  |
+| 3.1 | 2023-10-01 | 3187 | 3406 | 3457 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:08:47
+Generated: 2026-12-06 09:48:23
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 13:08:47
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3474 | 11 | 1997 | 51% | 3467 | 80% |
-|  |  | E1 | 3482 | 29 | 286 | 49% | 3487 | 76% |
-|  |  | P1 | 3463 | 36 | 188 | 49% | 3463 | 74% |
+|  |  | E1 | 3480 | 29 | 286 | 49% | 3486 | 76% |
+|  |  | P1 | 3457 | 36 | 188 | 49% | 3457 | 74% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3432 | 11 | 1960 | 50% | 3429 | 77% |
-|  |  | P1 | 3410 | 29 | 296 | 51% | 3403 | 74% |
-|  |  | E1 | 3387 | 25 | 412 | 51% | 3376 | 69% |
+|  |  | P1 | 3406 | 29 | 300 | 51% | 3397 | 74% |
+|  |  | E1 | 3386 | 25 | 416 | 51% | 3375 | 69% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3229 | 11 | 2124 | 50% | 3225 | 64% |
-|  |  | P1 | 3193 | 27 | 388 | 49% | 3198 | 55% |
-|  |  | E1 | 3155 | 23 | 514 | 49% | 3166 | 60% |
+|  |  | P1 | 3187 | 26 | 392 | 49% | 3193 | 56% |
+|  |  | E1 | 3154 | 23 | 520 | 49% | 3164 | 60% |
