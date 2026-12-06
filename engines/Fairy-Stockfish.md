@@ -8,14 +8,14 @@ Home: https://github.com/fairy-stockfish/Fairy-Stockfish
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 2021-09-10 | 2758 | 3173 | 3312 |  |
+| 14 | 2021-09-10 | 2757 | 3168 | 3310 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 14 | 2021-09-10 | 2892 | 3248 | 3308 |  |
+| 14 | 2021-09-10 | 2886 | 3243 | 3302 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:36:20
+Generated: 2026-12-06 08:49:46
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 12:36:20
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 14 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3312 | 25 | 436 | 49% | 3314 | 60% |
-|  |  | P1 | 3308 | 31 | 288 | 51% | 3297 | 58% |
+| 14 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3302 | 30 | 292 | 51% | 3293 | 58% |
 |  |  | T1 | 3325 | 11 | 2040 | 51% | 3320 | 60% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3173 | 25 | 474 | 52% | 3148 | 45% |
+|  |  | E1 | 3310 | 25 | 436 | 49% | 3313 | 60% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3168 | 25 | 490 | 52% | 3148 | 45% |
 |  |  | T1 | 3244 | 12 | 1896 | 52% | 3231 | 55% |
-|  |  | P1 | 3248 | 31 | 292 | 50% | 3248 | 49% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2758 | 24 | 564 | 48% | 2780 | 35% |
+|  |  | P1 | 3243 | 31 | 292 | 50% | 3243 | 49% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2757 | 24 | 564 | 48% | 2778 | 35% |
 |  |  | T1 | 2928 | 12 | 2050 | 49% | 2932 | 37% |
-|  |  | P1 | 2892 | 30 | 350 | 49% | 2897 | 39% |
+|  |  | P1 | 2886 | 30 | 350 | 49% | 2892 | 39% |
