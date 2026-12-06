@@ -8,21 +8,21 @@ Home: https://github.com/JasonFoster0809/ChessAI4F
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.9.4 | 2026-11-30 | 2948 | 3233 | 3308 |  |
+| 0.9.4 | 2026-11-30 | 2946 | 3236 | 3305 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.9.4 | 2026-11-30 | 3021 | 3298 | 3336 |  |
+| 0.9.4 | 2026-11-30 | 2994 | 3279 | 3335 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.9.4 | 2026-11-30 | 3021 | 3298 | 3336 |  |
+| 0.9.4 | 2026-11-30 | 2994 | 3279 | 3335 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitchess+<version>&body=###%20Engine%20name%0ABitchess%0A%0A###%20Version%0A0.9.4" target="_blank">Submit new version</a>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:20:15
+Generated: 2026-12-06 08:21:17
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-05 12:20:15
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.9.4 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3336 | 37 | 216 | 61% | 3221 | 52% |
-|  |  | E1 | 3308 | 31 | 326 | 59% | 3179 | 49% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3233 | 33 | 300 | 59% | 3102 | 46% |
-|  |  | P1 | 3298 | 37 | 216 | 56% | 3224 | 50% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2948 | 36 | 236 | 55% | 2886 | 41% |
-|  |  | P1 | 3021 | 41 | 188 | 52% | 2992 | 44% |
+| 0.9.4 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3335 | 37 | 224 | 61% | 3221 | 53% |
+|  |  | E1 | 3305 | 31 | 330 | 58% | 3181 | 49% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3279 | 35 | 240 | 54% | 3227 | 49% |
+|  |  | E1 | 3236 | 33 | 304 | 59% | 3104 | 46% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2994 | 32 | 296 | 49% | 2993 | 44% |
+|  |  | E1 | 2946 | 36 | 240 | 55% | 2886 | 41% |
