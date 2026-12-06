@@ -8,14 +8,14 @@ Home: https://github.com/AM-ML/Echo
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.1 | 2026-07-04 | 1871 | 2121 | 2190 |  |
+| 1.0.1 | 2026-07-04 | 1870 | 2120 | 2190 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.1 | 2026-07-04 | 1936 | 2165 | 2211 |  |
+| 1.0.1 | 2026-07-04 | 1929 | 2159 | 2205 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:33:54
+Generated: 2026-12-06 05:39:04
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 12:33:54
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2211 | 37 | 240 | 49% | 2223 | 32% |
-|  |  | E1 | 2190 | 30 | 374 | 51% | 2171 | 26% |
+| 1.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2190 | 30 | 374 | 51% | 2169 | 26% |
 |  |  | T1 | 2288 | 33 | 320 | 50% | 2283 | 28% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2165 | 35 | 286 | 47% | 2206 | 23% |
-|  |  | E1 | 2121 | 30 | 384 | 50% | 2120 | 23% |
+|  |  | P1 | 2205 | 37 | 240 | 49% | 2218 | 32% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2120 | 30 | 384 | 50% | 2118 | 23% |
 |  |  | T1 | 2241 | 33 | 324 | 49% | 2226 | 27% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1936 | 34 | 306 | 51% | 1931 | 22% |
-|  |  | E1 | 1871 | 31 | 364 | 49% | 1877 | 23% |
+|  |  | P1 | 2159 | 35 | 286 | 47% | 2201 | 23% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1870 | 31 | 364 | 49% | 1875 | 23% |
 |  |  | T1 | 1995 | 33 | 330 | 52% | 1970 | 20% |
+|  |  | P1 | 1929 | 34 | 306 | 51% | 1925 | 22% |
