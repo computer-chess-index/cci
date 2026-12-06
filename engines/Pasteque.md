@@ -8,14 +8,14 @@ Home: https://github.com/vshcherbyna/pasteque
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.0 | 2026-09-21 | 278 | 313 | 308 |  |
+| 0.0.0 | 2026-09-21 | 279 | 315 | 308 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.0 | 2026-09-21 | 259 | 271 | 238 |  |
+| 0.0.0 | 2026-09-21 | 259 | 273 | 238 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:00:45
+Generated: 2026-12-06 09:34:23
 
 
 
@@ -52,8 +52,8 @@ Generated: 2026-12-05 13:00:45
 |  |  | P1 | 238 | 72 | 50 | 50% | 284 | 68% |
 |  |  | E1 | 308 | 33 | 260 | 46% | 482 | 62% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 311 | 55 | 152 | 29% | 953 | 36% |
-|  |  | P1 | 271 | 65 | 64 | 46% | 302 | 55% |
-|  |  | E1 | 313 | 34 | 258 | 48% | 432 | 60% |
+|  |  | P1 | 273 | 65 | 64 | 46% | 304 | 55% |
+|  |  | E1 | 315 | 34 | 258 | 48% | 432 | 60% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 290 | 55 | 144 | 29% | 798 | 40% |
 |  |  | P1 | 259 | 66 | 56 | 54% | 231 | 75% |
-|  |  | E1 | 278 | 38 | 208 | 45% | 452 | 62% |
+|  |  | E1 | 279 | 38 | 208 | 45% | 452 | 62% |
