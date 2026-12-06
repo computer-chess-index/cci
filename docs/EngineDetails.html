@@ -273,14 +273,14 @@
         details.append(conditionSection);
     }
 
-    async function loadEngine(file, indexUrl) {
-        if (!file) return;
+    async function loadEngine(entry) {
+        if (!entry) return;
         showStatus("Lade Engine-Daten …");
         details.hidden = true;
         try {
-            const url = new URL(file, indexUrl);
-            const response = await fetch(url);
-            if (!response.ok) throw new Error(`HTTP ${response.status} beim Laden von ${file}`);
+            const path = entry.Path.split("/").map(encodeURIComponent).join("/");
+            const response = await fetch(`https://raw.githubusercontent.com/computer-chess-index/cci/main/${path}`);
+            if (!response.ok) throw new Error(`HTTP ${response.status} beim Laden von ${entry.File}`);
             renderEngine(await response.json());
             details.hidden = false;
             showStatus("");
@@ -290,51 +290,42 @@
     }
 
     async function initialize() {
-        let indexResponse;
-        let indexUrl;
-        const candidates = ["./index.json", "../engines/index.json"];
-        for (const candidate of candidates) {
-            const url = new URL(candidate, window.location.href);
-            try {
-                const response = await fetch(url);
-                if (response.ok) {
-                    indexResponse = response;
-                    indexUrl = url;
-                    break;
-                }
-            } catch {
-                // Try the alternate location used by the published docs page.
-            }
-        }
-        if (!indexResponse) {
-            showStatus("Engine-Liste nicht gefunden. Bitte die Seite über einen Webserver öffnen und den Engine-Index bereitstellen.", true);
-            return;
-        }
-
         try {
-            const entries = await indexResponse.json();
-            if (!Array.isArray(entries)) throw new Error("Der Engine-Index hat kein gültiges Listenformat.");
-            const validEntries = entries.filter(entry =>
-                entry && typeof entry.File === "string" &&
-                entry.File.endsWith(".json") && !/[\\/]/.test(entry.File)
+            const response = await fetch(
+                "https://api.github.com/repos/computer-chess-index/cci/git/trees/main?recursive=1",
+                { headers: { Accept: "application/vnd.github+json" } }
             );
+            if (!response.ok) throw new Error(`GitHub-API antwortet mit HTTP ${response.status}.`);
+            const result = await response.json();
+            if (result.truncated) throw new Error("Die GitHub-Dateiliste wurde abgeschnitten.");
+            if (!Array.isArray(result.tree)) throw new Error("Die GitHub-Antwort enthält keine Dateiliste.");
+
+            const entries = result.tree
+                .filter(item => item.type === "blob" && /^engines\/[^/]+\.json$/i.test(item.path))
+                .map(item => ({
+                    File: item.path.slice("engines/".length),
+                    Path: item.path
+                }))
+                .sort((left, right) => left.File.localeCompare(right.File));
+            if (!entries.length) throw new Error("Im GitHub-Ordner engines wurden keine JSON-Dateien gefunden.");
+
             select.replaceChildren();
-            validEntries.forEach(entry => {
-                const option = element("option", entry.Name || entry.File);
-                option.value = entry.File;
+            entries.forEach(entry => {
+                const option = element("option", entry.File);
+                option.value = entry.Path;
                 select.append(option);
             });
-            if (!validEntries.length) throw new Error("Der Engine-Index enthält keine Engine-Dateien.");
             select.disabled = false;
             const requested = new URLSearchParams(window.location.search).get("engine");
             if (requested) {
-                const match = validEntries.find(entry => entry.File === requested || entry.Name === requested);
-                if (match) select.value = match.File;
+                const match = entries.find(entry => entry.File === requested || entry.File.replace(/\.json$/i, "") === requested);
+                if (match) select.value = match.Path;
             }
-            select.addEventListener("change", () => loadEngine(select.value, indexUrl));
-            await loadEngine(select.value, indexUrl);
+            const loadSelectedEngine = () => loadEngine(entries.find(entry => entry.Path === select.value));
+            select.addEventListener("change", loadSelectedEngine);
+            await loadSelectedEngine();
         } catch (error) {
-            showStatus(`Engine-Liste konnte nicht verarbeitet werden: ${error.message}`, true);
+            showStatus(`GitHub-Engine-Liste konnte nicht geladen werden: ${error.message}`, true);
         }
     }
 
