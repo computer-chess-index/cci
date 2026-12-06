@@ -8,14 +8,14 @@ Home: https://github.com/arturoiochoam/Miguedrez-UCI
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.95.11.5 | 2026-08-16 | 794 | 1014 | 1095 |  |
+| 0.95.11.5 | 2026-08-16 | 797 | 1011 | 1092 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.95.11.5 | 2026-08-16 | 824 | 1049 | 1103 |  |
+| 0.95.11.5 | 2026-08-16 | 817 | 1042 | 1096 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:54:23
+Generated: 2026-12-06 09:22:33
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 12:54:23
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 0.95.11.5 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1123 | 32 | 350 | 48% | 1154 | 30% |
-|  |  | P1 | 1103 | 40 | 214 | 49% | 1148 | 29% |
-|  |  | E1 | 1095 | 30 | 362 | 48% | 1114 | 30% |
+|  |  | P1 | 1096 | 40 | 214 | 49% | 1139 | 29% |
+|  |  | E1 | 1092 | 30 | 362 | 48% | 1112 | 30% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 986 | 34 | 312 | 48% | 1014 | 29% |
-|  |  | P1 | 1049 | 36 | 260 | 51% | 1092 | 30% |
-|  |  | E1 | 1014 | 34 | 304 | 50% | 1089 | 33% |
+|  |  | P1 | 1042 | 36 | 260 | 51% | 1085 | 30% |
+|  |  | E1 | 1011 | 34 | 304 | 50% | 1087 | 33% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 814 | 38 | 264 | 50% | 818 | 30% |
-|  |  | P1 | 824 | 48 | 152 | 49% | 941 | 29% |
-|  |  | E1 | 794 | 39 | 264 | 50% | 828 | 20% |
+|  |  | P1 | 817 | 48 | 152 | 49% | 934 | 29% |
+|  |  | E1 | 797 | 39 | 268 | 51% | 821 | 20% |
