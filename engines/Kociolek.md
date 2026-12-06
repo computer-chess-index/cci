@@ -15,7 +15,7 @@ Home: https://github.com/Koci0l/NNUE-Chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-03-16 | 247 | 242 | 286 |  |
+| 2.1 | 2026-03-16 | 248 | 242 | 286 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:48:55
+Generated: 2026-12-06 09:12:35
 
 
 
@@ -51,9 +51,9 @@ Generated: 2026-12-05 12:48:55
 | 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 344 | 37 | 384 | 20% | 860 | 33% |
 |  |  | P1 | 286 | 60 | 62 | 46% | 311 | 89% |
 |  |  | E1 | 290 | 33 | 304 | 36% | 679 | 57% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 242 | 55 | 80 | 46% | 379 | 81% |
-|  |  | E1 | 315 | 34 | 312 | 36% | 772 | 55% |
-|  |  | T1 | 351 | 36 | 396 | 20% | 841 | 35% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 247 | 51 | 104 | 44% | 351 | 72% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 351 | 36 | 396 | 20% | 841 | 35% |
+|  |  | P1 | 242 | 55 | 80 | 46% | 379 | 81% |
+|  |  | E1 | 315 | 33 | 312 | 36% | 772 | 55% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 313 | 36 | 382 | 19% | 794 | 36% |
+|  |  | P1 | 248 | 51 | 104 | 44% | 351 | 72% |
 |  |  | E1 | 282 | 31 | 290 | 43% | 351 | 68% |
-|  |  | T1 | 313 | 36 | 382 | 19% | 794 | 36% |
