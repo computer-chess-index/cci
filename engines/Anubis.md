@@ -8,7 +8,7 @@ Home: https://github.com/Lacovipo/Anubis-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-10-02 | 2326 | 2824 | 2952 |  |
+| 3.0.6 | 2025-10-02 | 2326 | 2824 | 2954 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 05:35:59
+Generated: 2026-12-06 08:13:50
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 05:35:59
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3000 | 32 | 290 | 53% | 2950 | 43% |
-|  |  | E1 | 2952 | 27 | 428 | 50% | 2942 | 43% |
-|  |  | T1 | 3043 | 23 | 544 | 48% | 3056 | 46% |
-|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2824 | 26 | 486 | 45% | 2866 | 35% |
-|  |  | T1 | 2917 | 23 | 596 | 47% | 2938 | 41% |
+| 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3043 | 23 | 544 | 48% | 3056 | 46% |
+|  |  | P1 | 3000 | 32 | 290 | 53% | 2950 | 43% |
+|  |  | E1 | 2954 | 27 | 428 | 50% | 2942 | 43% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2917 | 23 | 596 | 47% | 2938 | 41% |
 |  |  | P1 | 2849 | 34 | 270 | 51% | 2840 | 41% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2326 | 30 | 416 | 46% | 2376 | 20% |
-|  |  | T1 | 2498 | 22 | 722 | 54% | 2461 | 26% |
+|  |  | E1 | 2824 | 26 | 490 | 45% | 2865 | 34% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2498 | 22 | 722 | 54% | 2461 | 26% |
 |  |  | P1 | 2340 | 37 | 264 | 48% | 2352 | 22% |
+|  |  | E1 | 2326 | 30 | 416 | 46% | 2376 | 20% |
