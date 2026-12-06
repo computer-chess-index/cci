@@ -8,14 +8,14 @@ Home: https://github.com/SimjanovskiNikola/FRI_Challenger
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | 2025-10-02 | 1905 | 2250 | 2390 |  |
+| 0.6.0 | 2025-10-02 | 1902 | 2249 | 2391 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | 2025-10-02 | 1978 | 2295 | 2487 |  |
+| 0.6.0 | 2025-10-02 | 1971 | 2286 | 2481 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:24:30
+Generated: 2026-12-06 05:37:43
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 12:24:30
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2481 | 27 | 468 | 47% | 2511 | 29% |
-|  |  | P1 | 2487 | 38 | 248 | 48% | 2523 | 28% |
-|  |  | E1 | 2390 | 32 | 376 | 49% | 2400 | 20% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2295 | 35 | 274 | 51% | 2302 | 28% |
-|  |  | E1 | 2250 | 31 | 374 | 54% | 2201 | 23% |
+| 0.6.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2481 | 38 | 248 | 48% | 2518 | 28% |
+|  |  | E1 | 2391 | 32 | 384 | 49% | 2398 | 21% |
+|  |  | T1 | 2481 | 27 | 468 | 47% | 2511 | 29% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2249 | 31 | 374 | 54% | 2199 | 23% |
 |  |  | T1 | 2369 | 24 | 586 | 49% | 2377 | 27% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1978 | 38 | 248 | 49% | 2002 | 21% |
-|  |  | E1 | 1905 | 29 | 414 | 47% | 1921 | 27% |
+|  |  | P1 | 2286 | 35 | 282 | 51% | 2295 | 28% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1902 | 29 | 414 | 47% | 1918 | 27% |
 |  |  | T1 | 2060 | 22 | 774 | 49% | 2063 | 22% |
+|  |  | P1 | 1971 | 38 | 248 | 49% | 1995 | 21% |
