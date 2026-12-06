@@ -8,7 +8,7 @@ Home: https://github.com/Alex2262/AltairChessEngine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 7.0.0 | 2024-02-17 | 3063 | 3325 | 3364 |  |
+| 7.0.0 | 2024-02-17 | 3063 | 3326 | 3364 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 05:35:44
+Generated: 2026-12-06 08:11:48
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 05:35:44
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 7.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3364 | 25 | 408 | 52% | 3336 | 70% |
-|  |  | T1 | 3384 | 10 | 2316 | 50% | 3380 | 71% |
+| 7.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3384 | 10 | 2316 | 50% | 3380 | 71% |
 |  |  | P1 | 3398 | 33 | 238 | 50% | 3387 | 70% |
+|  |  | E1 | 3364 | 25 | 408 | 52% | 3336 | 70% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3366 | 11 | 2132 | 50% | 3363 | 70% |
 |  |  | P1 | 3360 | 32 | 248 | 53% | 3332 | 69% |
-|  |  | E1 | 3325 | 22 | 524 | 51% | 3306 | 67% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 3163 | 11 | 2196 | 52% | 3125 | 56% |
-|  |  | P1 | 3152 | 27 | 386 | 47% | 3171 | 55% |
+|  |  | E1 | 3326 | 22 | 524 | 51% | 3306 | 67% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3152 | 27 | 386 | 47% | 3171 | 55% |
 |  |  | E1 | 3063 | 23 | 556 | 50% | 3052 | 47% |
+|  |  | T1 | 3163 | 11 | 2196 | 52% | 3125 | 56% |
