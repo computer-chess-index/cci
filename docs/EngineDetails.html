@@ -311,7 +311,7 @@
 
             select.replaceChildren();
             entries.forEach(entry => {
-                const option = element("option", entry.File);
+                const option = element("option", entry.File.replace(/\.json$/i, ""));
                 option.value = entry.Path;
                 select.append(option);
             });
