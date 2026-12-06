@@ -63,6 +63,15 @@
         .status { margin: 16px 0; padding: 12px 14px; border-radius: 6px; }
         .error { background: #fdeeee; color: #9c2424; }
         .empty { color: #626b7e; font-style: italic; }
+        .chart-svg { display: block; width: 100%; height: auto; margin-top: 12px; }
+        .chart-grid { stroke: #dfe3ef; stroke-width: 1; }
+        .chart-axis { stroke: #626b7e; stroke-width: 1.2; }
+        .chart-label { fill: #626b7e; font: 12px Arial, sans-serif; }
+        .chart-line { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+        .chart-point { stroke: #fff; stroke-width: 1.5; }
+        .chart-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 10px 0 0; padding: 0; list-style: none; }
+        .chart-legend li { display: flex; align-items: center; gap: 7px; }
+        .chart-key { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 auto; }
         @media (prefers-color-scheme: dark) {
             :root { background: #171a22; color: #e8eaf0; }
             h1, h2, h3 { color: #b7c2ff; }
@@ -75,6 +84,10 @@
             tbody tr:nth-child(even) { background: #292e3a; }
             tbody tr:hover { background: #48412b; }
             .muted, .meta, .empty { color: #b5bac7; }
+            .chart-grid { stroke: #3a4050; }
+            .chart-axis { stroke: #b5bac7; }
+            .chart-label { fill: #b5bac7; }
+            .chart-point { stroke: #222631; }
         }
         @media (max-width: 600px) {
             main { width: calc(100% - 20px); margin: 18px auto; }
@@ -167,6 +180,182 @@
         return wrap;
     }
 
+    function svgElement(tag, attributes = {}) {
+        const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.entries(attributes).forEach(([name, value]) => node.setAttribute(name, String(value)));
+        return node;
+    }
+
+    function finiteNumber(value) {
+        if (value === null || value === undefined || value === "") return null;
+        const number = Number(value);
+        return Number.isFinite(number) ? number : null;
+    }
+
+    function chartColor(palette, index) {
+        const fallback = ["#a3a3a3", "#222221", "#faa371"];
+        const candidate = Array.isArray(palette) ? palette[index % palette.length] : null;
+        const color = typeof candidate === "string" && /^#[0-9a-f]{6}$/i.test(candidate)
+            ? candidate
+            : fallback[index % fallback.length];
+        if (!window.matchMedia("(prefers-color-scheme: dark)").matches) return color;
+        const channels = color.slice(1).match(/.{2}/g).map(channel => parseInt(channel, 16));
+        const brightness = (channels[0] * 299 + channels[1] * 587 + channels[2] * 114) / 1000;
+        return brightness < 75 ? "#d5d9e3" : color;
+    }
+
+    function renderLineChart(title, chart, series) {
+        const values = series.flatMap(item => item.values)
+            .map(finiteNumber)
+            .filter(value => value !== null);
+        if (!chart.Versions.length || !values.length) return null;
+
+        const dataMin = Math.min(...values);
+        const dataMax = Math.max(...values);
+        const axisMin = finiteNumber(chart.YAxisMin);
+        const axisMax = finiteNumber(chart.YAxisMax);
+        const min = axisMin !== null ? axisMin : Math.floor(dataMin / 100) * 100;
+        const maxCandidate = axisMax !== null ? axisMax : Math.ceil(dataMax / 100) * 100;
+        const max = maxCandidate > min ? maxCandidate : min + 1;
+        const width = 1000;
+        const height = 470;
+        const left = 76;
+        const right = 28;
+        const top = 24;
+        const bottom = 360;
+        const plotWidth = width - left - right;
+        const plotHeight = bottom - top;
+        const xPosition = index => chart.Versions.length === 1
+            ? left + plotWidth / 2
+            : left + index * plotWidth / (chart.Versions.length - 1);
+        const yPosition = value => bottom - ((value - min) / (max - min)) * plotHeight;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", title));
+        const svg = svgElement("svg", {
+            class: "chart-svg",
+            viewBox: `0 0 ${width} ${height}`,
+            role: "img",
+            "aria-label": title
+        });
+        svg.append(svgElement("title"), svgElement("desc"));
+        svg.querySelector("title").textContent = title;
+        svg.querySelector("desc").textContent = "Elo rating by engine version.";
+
+        for (let tick = 0; tick <= 4; tick++) {
+            const value = min + (max - min) * tick / 4;
+            const y = yPosition(value);
+            svg.append(svgElement("line", {
+                x1: left, y1: y, x2: width - right, y2: y, class: "chart-grid"
+            }));
+            const label = svgElement("text", {
+                x: left - 12, y: y + 4, "text-anchor": "end", class: "chart-label"
+            });
+            label.textContent = String(Math.round(value));
+            svg.append(label);
+        }
+
+        svg.append(
+            svgElement("line", { x1: left, y1: top, x2: left, y2: bottom, class: "chart-axis" }),
+            svgElement("line", { x1: left, y1: bottom, x2: width - right, y2: bottom, class: "chart-axis" })
+        );
+        const yAxisLabel = svgElement("text", {
+            x: 18, y: top + plotHeight / 2, transform: `rotate(-90 18 ${top + plotHeight / 2})`,
+            "text-anchor": "middle", class: "chart-label"
+        });
+        yAxisLabel.textContent = "Elo Rating";
+        svg.append(yAxisLabel);
+
+        chart.Versions.forEach((version, index) => {
+            const x = xPosition(index);
+            svg.append(svgElement("line", {
+                x1: x, y1: bottom, x2: x, y2: bottom + 5, class: "chart-axis"
+            }));
+            const label = svgElement("text", {
+                x, y: bottom + 21, "text-anchor": "middle", class: "chart-label"
+            });
+            label.textContent = String(version);
+            svg.append(label);
+        });
+
+        const legend = element("ul", null, "chart-legend");
+        series.forEach(item => {
+            const color = item.color;
+            let pathData = "";
+            let startsSegment = true;
+            item.values.slice(0, chart.Versions.length).forEach((rawValue, index) => {
+                const value = finiteNumber(rawValue);
+                if (value === null) {
+                    startsSegment = true;
+                    return;
+                }
+                const x = xPosition(index);
+                const y = yPosition(value);
+                pathData += `${startsSegment ? "M" : "L"} ${x} ${y} `;
+                startsSegment = false;
+            });
+            if (pathData) {
+                svg.append(svgElement("path", {
+                    d: pathData.trim(), stroke: color, class: "chart-line"
+                }));
+            }
+            item.values.slice(0, chart.Versions.length).forEach((rawValue, index) => {
+                const value = finiteNumber(rawValue);
+                if (value === null) return;
+                const point = svgElement("circle", {
+                    cx: xPosition(index), cy: yPosition(value), r: 4,
+                    fill: color, class: "chart-point"
+                });
+                const pointTitle = svgElement("title");
+                pointTitle.textContent = `${item.label}: ${chart.Versions[index]} — ${value}`;
+                point.append(pointTitle);
+                svg.append(point);
+            });
+            const legendItem = element("li");
+            const key = element("span", null, "chart-key");
+            key.style.backgroundColor = color;
+            key.setAttribute("aria-hidden", "true");
+            legendItem.append(key, document.createTextNode(item.label));
+            legend.append(legendItem);
+        });
+
+        section.append(svg, legend);
+        return section;
+    }
+
+    function renderRatingCharts(charts) {
+        const timeControls = [
+            { key: "STC", label: "STC (8.0+0.08s)" },
+            { key: "LTC", label: "LTC (60.0+0.60s)" },
+            { key: "VLTC", label: "VLTC (2m24s+1.12s)" }
+        ];
+        const combined = charts?.E1P1;
+        if (combined && Array.isArray(combined.Versions)) {
+            const series = ["E1", "P1"].flatMap(variant =>
+                timeControls.map((timeControl, index) => ({
+                    label: `${variant}: ${timeControl.label}`,
+                    values: combined[variant]?.[timeControl.key],
+                    color: chartColor(combined.SeriesColors, index)
+                }))
+            ).filter(item => Array.isArray(item.values));
+            const chart = renderLineChart("Ratings Verlauf E1 / P1", combined, series);
+            if (chart) details.append(chart);
+        }
+
+        const t1 = charts?.T1;
+        if (t1 && Array.isArray(t1.Versions)) {
+            const series = timeControls
+                .filter(timeControl => Array.isArray(t1[timeControl.key]))
+                .map((timeControl, index) => ({
+                    label: `T1: ${timeControl.label}`,
+                    values: t1[timeControl.key],
+                    color: chartColor(t1.SeriesColors, index)
+                }));
+            const chart = renderLineChart("Ratings Verlauf T1", t1, series);
+            if (chart) details.append(chart);
+        }
+    }
+
     function renderEngine(data) {
         const engine = data.Engine || {};
         document.title = `CCI Engine: ${engine.Name || "Details"}`;
@@ -205,6 +394,8 @@
             ));
             details.append(section);
         });
+
+        renderRatingCharts(data.Charts);
 
         const resultSection = element("section", null, "card");
         resultSection.append(element("h2", "Detailed Evaluation Results"));
@@ -317,10 +508,10 @@
             });
             select.disabled = false;
             const requested = new URLSearchParams(window.location.search).get("engine");
-            if (requested) {
-                const match = entries.find(entry => entry.File === requested || entry.File.replace(/\.json$/i, "") === requested);
-                if (match) select.value = match.Path;
-            }
+            const selected = requested
+                ? entries.find(entry => entry.File === requested || entry.File.replace(/\.json$/i, "") === requested)
+                : entries.find(entry => entry.File === "Stockfish.json");
+            if (selected) select.value = selected.Path;
             const loadSelectedEngine = () => loadEngine(entries.find(entry => entry.Path === select.value));
             select.addEventListener("change", loadSelectedEngine);
             await loadSelectedEngine();
