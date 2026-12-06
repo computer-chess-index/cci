@@ -8,14 +8,14 @@ Home: https://github.com/Miguevrgo/Oxide
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2026-08-31 | 3005 | 3271 | 3367 |  |
+| 3.0.0 | 2026-08-31 | 3005 | 3270 | 3367 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | 2026-08-31 | 3097 | 3344 | 3397 |  |
+| 3.0.0 | 2026-08-31 | 3090 | 3337 | 3391 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:00:14
+Generated: 2026-12-06 09:33:28
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 13:00:14
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3397 | 31 | 246 | 51% | 3391 | 77% |
+| 3.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3391 | 31 | 246 | 51% | 3384 | 77% |
 |  |  | E1 | 3367 | 25 | 404 | 50% | 3364 | 77% |
 |  |  | T1 | 3384 | 27 | 340 | 53% | 3363 | 74% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3344 | 26 | 358 | 50% | 3347 | 73% |
-|  |  | E1 | 3271 | 23 | 472 | 48% | 3282 | 67% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3337 | 26 | 362 | 49% | 3341 | 73% |
+|  |  | E1 | 3270 | 23 | 472 | 48% | 3281 | 67% |
 |  |  | T1 | 3329 | 30 | 312 | 56% | 3263 | 64% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3097 | 27 | 370 | 46% | 3127 | 54% |
-|  |  | E1 | 3005 | 23 | 526 | 46% | 3040 | 53% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3090 | 27 | 374 | 46% | 3121 | 54% |
+|  |  | E1 | 3005 | 23 | 530 | 46% | 3039 | 54% |
 |  |  | T1 | 3141 | 31 | 284 | 55% | 3073 | 59% |
