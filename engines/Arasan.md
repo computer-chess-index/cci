@@ -8,7 +8,7 @@ Home: https://github.com/jdart1/arasan-chess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 26.0 | 2026-07-24 | 3168 | 3433 | 3467 |  |
+| 26.0 | 2026-07-24 | 3168 | 3433 | 3468 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
@@ -42,7 +42,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 05:36:06
+Generated: 2026-12-06 08:14:38
 
 ## Ratings Verlauf T1
 
@@ -66,13 +66,13 @@ xychart-beta
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 26.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3483 | 27 | 308 | 50% | 3484 | 85% |
 |  |  | P1 | 3495 | 32 | 224 | 49% | 3503 | 82% |
-|  |  | E1 | 3467 | 26 | 364 | 49% | 3478 | 77% |
+|  |  | E1 | 3468 | 26 | 364 | 49% | 3478 | 77% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3449 | 26 | 348 | 50% | 3447 | 80% |
 |  |  | P1 | 3453 | 31 | 258 | 49% | 3461 | 78% |
 |  |  | E1 | 3433 | 24 | 420 | 49% | 3441 | 78% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3259 | 26 | 384 | 49% | 3264 | 65% |
 |  |  | P1 | 3258 | 27 | 346 | 48% | 3272 | 69% |
-|  |  | E1 | 3168 | 23 | 506 | 48% | 3179 | 59% |
+|  |  | E1 | 3168 | 23 | 506 | 48% | 3181 | 59% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 25.4 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3501 | 24 | 408 | 49% | 3505 | 86% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3448 | 24 | 404 | 50% | 3449 | 78% |
