@@ -8,14 +8,14 @@ Home: https://github.com/KristianEkman/ZeroG
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.2 | 2026-07-14 | 2084 | 2422 | 2561 |  |
+| 1.0.2 | 2026-07-14 | 2082 | 2421 | 2557 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.2 | 2026-07-14 | 2152 | 2446 | 2557 |  |
+| 1.0.2 | 2026-07-14 | 2147 | 2439 | 2550 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:24:49
+Generated: 2026-12-06 10:17:59
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 13:24:49
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2592 | 39 | 222 | 52% | 2566 | 32% |
-|  |  | P1 | 2557 | 46 | 164 | 54% | 2496 | 28% |
-|  |  | E1 | 2561 | 37 | 248 | 55% | 2477 | 29% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2496 | 39 | 230 | 54% | 2421 | 31% |
-|  |  | P1 | 2446 | 45 | 164 | 52% | 2410 | 32% |
-|  |  | E1 | 2422 | 34 | 302 | 47% | 2445 | 28% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2195 | 44 | 184 | 56% | 2110 | 26% |
-|  |  | P1 | 2152 | 43 | 216 | 57% | 1975 | 20% |
-|  |  | E1 | 2084 | 38 | 272 | 47% | 2117 | 20% |
+| 1.0.2 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2550 | 46 | 164 | 54% | 2491 | 28% |
+|  |  | E1 | 2557 | 36 | 256 | 55% | 2479 | 30% |
+|  |  | T1 | 2592 | 39 | 222 | 52% | 2566 | 32% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2439 | 45 | 164 | 52% | 2403 | 32% |
+|  |  | E1 | 2421 | 34 | 302 | 47% | 2444 | 28% |
+|  |  | T1 | 2496 | 39 | 230 | 54% | 2421 | 31% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2082 | 38 | 272 | 47% | 2115 | 20% |
+|  |  | T1 | 2195 | 44 | 184 | 56% | 2110 | 26% |
+|  |  | P1 | 2147 | 43 | 216 | 57% | 1970 | 20% |
