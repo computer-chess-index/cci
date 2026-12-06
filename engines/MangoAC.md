@@ -8,14 +8,14 @@ Home: https://github.com/mango-computer/mango-paola-xboard
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2.0 | 2026-09-06 | 1725 | 2021 | 2106 |  |
+| 1.2.0 | 2026-09-06 | 1723 | 2020 | 2105 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2.0 | 2026-09-06 | 1777 | 2079 | 2172 |  |
+| 1.2.0 | 2026-09-06 | 1770 | 2072 | 2167 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:52:49
+Generated: 2026-12-06 09:19:37
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 12:52:49
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.2.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2241 | 40 | 208 | 49% | 2252 | 28% |
-|  |  | P1 | 2172 | 37 | 252 | 50% | 2184 | 28% |
-|  |  | E1 | 2106 | 29 | 416 | 48% | 2130 | 23% |
+|  |  | P1 | 2167 | 37 | 252 | 50% | 2178 | 28% |
+|  |  | E1 | 2105 | 29 | 420 | 48% | 2129 | 23% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2095 | 41 | 208 | 50% | 2099 | 25% |
-|  |  | P1 | 2079 | 34 | 312 | 54% | 2043 | 23% |
-|  |  | E1 | 2021 | 31 | 384 | 50% | 2024 | 23% |
+|  |  | P1 | 2072 | 34 | 312 | 54% | 2036 | 23% |
+|  |  | E1 | 2020 | 31 | 384 | 50% | 2022 | 23% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1868 | 38 | 244 | 52% | 1829 | 21% |
-|  |  | P1 | 1777 | 41 | 216 | 49% | 1793 | 19% |
-|  |  | E1 | 1725 | 29 | 440 | 48% | 1750 | 23% |
+|  |  | P1 | 1770 | 41 | 216 | 49% | 1787 | 19% |
+|  |  | E1 | 1723 | 29 | 440 | 48% | 1748 | 23% |
