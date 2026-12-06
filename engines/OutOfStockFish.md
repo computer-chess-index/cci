@@ -8,14 +8,14 @@ Home: https://github.com/AngadBasandrai/out-of-stock-fish
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2026-09-08 | 1380 | 1639 | 1700 |  |
+| 1.0 | 2026-09-08 | 1377 | 1638 | 1698 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2026-09-08 | 1399 | 1674 | 1756 |  |
+| 1.0 | 2026-09-08 | 1392 | 1669 | 1751 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,19 +40,20 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:00:02
+Generated: 2026-12-06 09:33:05
 
 
 
 ## Detailed Evaluation Results
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
-|  | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1814 | 64 | 96 | 47% | 1883 | 17% |
-|  |  | P1 | 1756 | 61 | 104 | 48% | 1781 | 17% |
-|  |  | E1 | 1700 | 44 | 196 | 54% | 1651 | 22% |
+| --- | --- |--- | --- | --- | --- | --- | --- | --- |
+| 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1814 | 64 | 96 | 47% | 1883 | 17% |
+|  |  | P1 | 1751 | 61 | 104 | 48% | 1775 | 17% |
+|  |  | E1 | 1698 | 44 | 196 | 54% | 1650 | 22% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1750 | 60 | 112 | 46% | 1802 | 16% |
-|  |  | P1 | 1674 | 59 | 112 | 46% | 1769 | 17% |
-|  |  | E1 | 1639 | 42 | 232 | 51% | 1624 | 16% |
+|  |  | P1 | 1669 | 59 | 112 | 46% | 1762 | 17% |
+|  |  | E1 | 1638 | 42 | 232 | 51% | 1621 | 16% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 1349 | 60 | 106 | 47% | 1399 | 22% |
-|  |  | P1 | 1399 | 64 | 106 | 41% | 1555 | 13% |
-|  |  | E1 | 1380 | 46 | 178 | 45% | 1492 | 22% |
+|  |  | P1 | 1392 | 64 | 106 | 41% | 1547 | 13% |
+|  |  | E1 | 1377 | 46 | 178 | 45% | 1489 | 22% |
