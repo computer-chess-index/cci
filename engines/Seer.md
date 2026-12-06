@@ -8,14 +8,14 @@ Home: https://github.com/connormcmonigle/seer-nnue
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.8 | 2023-12-31 | 3171 | 3401 | 3472 |  |
+| 2.8 | 2023-12-31 | 3170 | 3401 | 3471 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.8 | 2023-12-31 | 3267 | 3445 | 3507 |  |
+| 2.8 | 2023-12-31 | 3262 | 3440 | 3501 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:11:16
+Generated: 2026-12-06 09:52:51
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 13:11:16
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 2.8 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3482 | 11 | 2071 | 51% | 3472 | 80% |
-|  |  | E1 | 3472 | 27 | 340 | 52% | 3455 | 76% |
-|  |  | P1 | 3507 | 35 | 192 | 48% | 3515 | 79% |
+| 2.8 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3501 | 35 | 192 | 48% | 3510 | 79% |
+|  |  | T1 | 3482 | 11 | 2071 | 51% | 3472 | 80% |
+|  |  | E1 | 3471 | 27 | 344 | 52% | 3453 | 76% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3451 | 11 | 1960 | 50% | 3449 | 76% |
-|  |  | P1 | 3445 | 32 | 234 | 49% | 3451 | 76% |
-|  |  | E1 | 3401 | 26 | 372 | 51% | 3394 | 69% |
+|  |  | E1 | 3401 | 26 | 372 | 51% | 3393 | 69% |
+|  |  | P1 | 3440 | 32 | 234 | 49% | 3445 | 76% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3278 | 11 | 2216 | 51% | 3255 | 65% |
-|  |  | P1 | 3267 | 28 | 326 | 49% | 3271 | 67% |
-|  |  | E1 | 3171 | 24 | 460 | 46% | 3201 | 57% |
+|  |  | E1 | 3170 | 24 | 464 | 46% | 3198 | 57% |
+|  |  | P1 | 3262 | 28 | 326 | 49% | 3266 | 67% |
