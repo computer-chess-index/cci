@@ -8,14 +8,14 @@ Home: https://github.com/timojokinen/zaraki-zig
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | 2026-07-02 | 1905 | 2160 | 2311 |  |
+| 0.0.1 | 2026-07-02 | 1902 | 2159 | 2310 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | 2026-07-02 | 1920 | 2179 | 2272 |  |
+| 0.0.1 | 2026-07-02 | 1913 | 2172 | 2265 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:24:27
+Generated: 2026-12-06 10:17:21
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 13:24:27
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2354 | 33 | 292 | 44% | 2426 | 41% |
-|  |  | P1 | 2272 | 36 | 252 | 49% | 2264 | 38% |
-|  |  | E1 | 2311 | 27 | 448 | 55% | 2263 | 36% |
+| 0.0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2310 | 27 | 452 | 55% | 2263 | 37% |
+|  |  | T1 | 2354 | 33 | 292 | 44% | 2426 | 41% |
+|  |  | P1 | 2265 | 36 | 256 | 49% | 2257 | 38% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2272 | 36 | 256 | 45% | 2344 | 37% |
-|  |  | P1 | 2179 | 33 | 306 | 49% | 2203 | 32% |
-|  |  | E1 | 2160 | 28 | 426 | 52% | 2165 | 35% |
+|  |  | P1 | 2172 | 33 | 306 | 49% | 2196 | 32% |
+|  |  | E1 | 2159 | 28 | 426 | 52% | 2164 | 35% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2055 | 29 | 400 | 43% | 2128 | 35% |
-|  |  | P1 | 1920 | 33 | 304 | 49% | 1937 | 37% |
-|  |  | E1 | 1905 | 29 | 392 | 49% | 1909 | 36% |
+|  |  | P1 | 1913 | 33 | 304 | 49% | 1931 | 37% |
+|  |  | E1 | 1902 | 29 | 392 | 49% | 1908 | 36% |
