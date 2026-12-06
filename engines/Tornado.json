@@ -1,0 +1,151 @@
+{
+  "Engine": {
+    "Name": "Tornado",
+    "Author": "Engin Ustun",
+    "Home": null,
+    "Generated": "2026-12-06 10:08:09",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0"
+  },
+  "Ratings": {
+    "E1": {
+      "Title": "Elo Ratings E1",
+      "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
+      "Entries": [
+        {
+          "Version": "9.0",
+          "Published": "2020-12-15",
+          "STC": null,
+          "LTC": 2923,
+          "VLTC": 3031,
+          "Comment": null
+        }
+      ]
+    },
+    "P1": {
+      "Title": "Elo Ratings P1",
+      "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
+      "Entries": [
+        {
+          "Version": "9.0",
+          "Published": "2020-12-15",
+          "STC": null,
+          "LTC": 2969,
+          "VLTC": 3100,
+          "Comment": null
+        }
+      ]
+    },
+    "T1": {
+      "Title": "Elo Ratings T1",
+      "CPU": "i5-7500T 2.70GHz",
+      "Entries": [
+        {
+          "Version": "9.0",
+          "Published": "2020-12-15",
+          "STC": 2141,
+          "LTC": 2966,
+          "VLTC": 3114,
+          "Comment": null
+        }
+      ]
+    }
+  },
+  "DetailedEvaluationResults": [
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3031,
+      "Range": 26,
+      "Matches": 440,
+      "Score": "52%",
+      "AverageOpponentElo": 2997.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3100,
+      "Range": 31,
+      "Matches": 306,
+      "Score": "55%",
+      "AverageOpponentElo": 3051.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3114,
+      "Range": 12,
+      "Matches": 1946,
+      "Score": "49%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2923,
+      "Range": 24,
+      "Matches": 524,
+      "Score": "53%",
+      "AverageOpponentElo": 2884.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2966,
+      "Range": 13,
+      "Matches": 1812,
+      "Score": "50%",
+      "AverageOpponentElo": 2961.0,
+      "Draws": "47%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2969,
+      "Range": 26,
+      "Matches": 428,
+      "Score": "47%",
+      "AverageOpponentElo": 2989.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2141,
+      "Range": 199,
+      "Matches": 16,
+      "Score": "94%",
+      "AverageOpponentElo": 1662.0,
+      "Draws": "13%"
+    }
+  ],
+  "TestConditions": {
+    "GUI": {
+      "Name": "Cute-Chess",
+      "Url": "https://github.com/cutechess/cutechess"
+    },
+    "EloCalculation": {
+      "Name": "Bayesian-Elo",
+      "Url": "https://www.remi-coulom.fr/Bayesian-Elo/"
+    },
+    "CPUForP1": "Intel(R) Core(TM) Ultra 7 265T (1.50 GHz) - P-Core",
+    "CPUForE1": "Intel(R) Core(TM) Ultra 7 265T (1.50 GHz) - E-Core",
+    "CPUForT1": "Intel(R) Core(TM) i5-7500T 2.70GHz",
+    "OpeningBook": "8_moves_v3",
+    "STC": "8.0+0.08s",
+    "LTC": "60.0+0.60s",
+    "VLTC": "2m24s+1.12s",
+    "RatingsListUrl": "https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv"
+  },
+  "Charts": {}
+}
