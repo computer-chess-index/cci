@@ -8,14 +8,14 @@ Home: https://github.com/Dragjon/weak-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 2025-08-11 | 2415 | 2788 | 2917 |  |
+| 1.0.0 | 2025-08-11 | 2414 | 2786 | 2913 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | 2025-08-11 | 2514 | 2836 | 2946 |  |
+| 1.0.0 | 2025-08-11 | 2508 | 2831 | 2942 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 13:22:32
+Generated: 2026-12-06 10:13:53
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-05 13:22:32
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2946 | 27 | 416 | 45% | 2982 | 42% |
-|  |  | E1 | 2917 | 25 | 522 | 46% | 2955 | 40% |
-|  |  | T1 | 2931 | 25 | 478 | 51% | 2920 | 44% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2836 | 31 | 336 | 54% | 2773 | 38% |
-|  |  | E1 | 2788 | 25 | 532 | 50% | 2770 | 36% |
-|  |  | T1 | 2884 | 23 | 614 | 51% | 2858 | 37% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2514 | 36 | 278 | 52% | 2477 | 24% |
-|  |  | E1 | 2415 | 27 | 450 | 45% | 2460 | 33% |
-|  |  | T1 | 2542 | 21 | 728 | 50% | 2518 | 33% |
+| 1.0.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2931 | 25 | 478 | 51% | 2920 | 44% |
+|  |  | P1 | 2942 | 27 | 420 | 46% | 2977 | 42% |
+|  |  | E1 | 2913 | 24 | 538 | 46% | 2952 | 40% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2884 | 23 | 614 | 51% | 2858 | 37% |
+|  |  | P1 | 2831 | 31 | 340 | 53% | 2769 | 39% |
+|  |  | E1 | 2786 | 25 | 532 | 50% | 2769 | 36% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2542 | 21 | 728 | 50% | 2518 | 33% |
+|  |  | P1 | 2508 | 36 | 278 | 52% | 2472 | 24% |
+|  |  | E1 | 2414 | 27 | 450 | 45% | 2457 | 33% |
