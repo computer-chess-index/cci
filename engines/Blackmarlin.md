@@ -8,14 +8,14 @@ Home: https://github.com/jnlt3/blackmarlin
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2024-02-28 | 3109 | 3355 | 3397 |  |
+| 9.0 | 2024-02-28 | 3109 | 3355 | 3395 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 9.0 | 2024-02-28 | 3177 | 3375 | 3444 |  |
+| 9.0 | 2024-02-28 | 3171 | 3364 | 3438 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-05 12:20:30
+Generated: 2026-12-06 05:36:58
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-05 12:20:30
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 9.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3428 | 11 | 2021 | 50% | 3428 | 74% |
-|  |  | P1 | 3444 | 36 | 184 | 49% | 3449 | 74% |
-|  |  | E1 | 3397 | 27 | 346 | 51% | 3387 | 67% |
+|  |  | P1 | 3438 | 36 | 184 | 49% | 3444 | 74% |
+|  |  | E1 | 3395 | 27 | 346 | 51% | 3386 | 67% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3391 | 11 | 2056 | 50% | 3395 | 71% |
-|  |  | P1 | 3375 | 30 | 272 | 51% | 3363 | 71% |
-|  |  | E1 | 3355 | 24 | 456 | 50% | 3353 | 64% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 3194 | 11 | 2216 | 51% | 3167 | 56% |
-|  |  | P1 | 3177 | 29 | 344 | 50% | 3174 | 53% |
-|  |  | E1 | 3109 | 23 | 568 | 47% | 3137 | 50% |
+|  |  | P1 | 3364 | 30 | 284 | 51% | 3357 | 71% |
+|  |  | E1 | 3355 | 24 | 464 | 50% | 3352 | 64% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3171 | 29 | 344 | 50% | 3168 | 53% |
+|  |  | E1 | 3109 | 22 | 576 | 47% | 3136 | 50% |
+|  |  | T1 | 3194 | 11 | 2216 | 51% | 3167 | 56% |
