@@ -8,14 +8,14 @@ Home: https://github.com/cimarronOST/Monolith
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-04-04 | 2653 | 2977 | 3081 |  |
+| 3.0 | 2026-04-04 | 2654 | 2978 | 3082 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0 | 2026-04-04 | 2736 | 3017 | 3113 |  |
+| 3.0 | 2026-04-04 | 2745 | 3027 | 3121 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:24:53
+Generated: 2026-12-07 06:50:34
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-06 09:24:53
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 3.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3127 | 24 | 486 | 49% | 3133 | 50% |
-|  |  | P1 | 3113 | 32 | 288 | 46% | 3148 | 51% |
-|  |  | E1 | 3081 | 26 | 424 | 47% | 3106 | 47% |
+|  |  | P1 | 3121 | 32 | 288 | 46% | 3156 | 51% |
+|  |  | E1 | 3082 | 26 | 424 | 47% | 3108 | 47% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3046 | 25 | 488 | 50% | 3046 | 42% |
-|  |  | P1 | 3017 | 30 | 354 | 50% | 3017 | 38% |
-|  |  | E1 | 2977 | 25 | 468 | 48% | 2992 | 45% |
+|  |  | P1 | 3027 | 30 | 354 | 50% | 3027 | 38% |
+|  |  | E1 | 2978 | 25 | 468 | 48% | 2994 | 45% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2776 | 25 | 520 | 49% | 2785 | 34% |
-|  |  | P1 | 2736 | 32 | 304 | 52% | 2720 | 37% |
-|  |  | E1 | 2653 | 26 | 486 | 48% | 2672 | 34% |
+|  |  | P1 | 2745 | 32 | 304 | 52% | 2728 | 37% |
+|  |  | E1 | 2654 | 26 | 486 | 48% | 2674 | 34% |
