@@ -8,21 +8,21 @@ Home: https://github.com/cigizeta/fattorini
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2026.11.0 | 2026-11-11 | 2658 | 2973 | 3036 |  |
+| 2026.11.0 | 2026-11-11 | 2660 | 2975 | 3039 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2026.11.0 | 2026-11-11 | 2730 | 2994 | 3062 |  |
+| 2026.11.0 | 2026-11-11 | 2735 | 3002 | 3071 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2026.11.0 | 2026-11-11 | 2730 | 2994 | 3062 |  |
+| 2026.11.0 | 2026-11-11 | 2735 | 3002 | 3071 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0" target="_blank">Submit new version</a>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:50:03
+Generated: 2026-12-07 06:17:42
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-06 08:50:03
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 2026.11.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3062 | 41 | 168 | 50% | 3060 | 52% |
-|  |  | E1 | 3036 | 26 | 446 | 54% | 3001 | 44% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2994 | 36 | 234 | 55% | 2943 | 45% |
-|  |  | E1 | 2973 | 31 | 304 | 51% | 2950 | 47% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2730 | 39 | 224 | 55% | 2633 | 33% |
-|  |  | E1 | 2658 | 33 | 294 | 48% | 2680 | 37% |
+| 2026.11.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3071 | 40 | 172 | 50% | 3070 | 53% |
+|  |  | E1 | 3039 | 26 | 446 | 54% | 3004 | 44% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3002 | 35 | 238 | 55% | 2952 | 46% |
+|  |  | E1 | 2975 | 31 | 304 | 51% | 2952 | 47% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2735 | 39 | 228 | 54% | 2642 | 32% |
+|  |  | E1 | 2660 | 32 | 298 | 47% | 2682 | 37% |
