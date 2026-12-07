@@ -3,7 +3,7 @@
     "Name": "Miguedrez",
     "Author": "Manuel Felipe Gamallo Rivero",
     "Home": "https://github.com/arturoiochoam/Miguedrez-UCI",
-    "Generated": "2026-12-06 09:22:33",
+    "Generated": "2026-12-07 06:48:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.95.11.5",
           "Published": "2026-08-16",
-          "STC": 797,
-          "LTC": 1011,
-          "VLTC": 1092,
+          "STC": 799,
+          "LTC": 1014,
+          "VLTC": 1095,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.95.11.5",
           "Published": "2026-08-16",
-          "STC": 817,
-          "LTC": 1042,
-          "VLTC": 1096,
+          "STC": 819,
+          "LTC": 1046,
+          "VLTC": 1099,
           "Comment": null
         }
       ]
@@ -66,22 +66,22 @@
       "Version": "0.95.11.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1096,
+      "Elo": 1099,
       "Range": 40,
       "Matches": 214,
       "Score": "49%",
-      "AverageOpponentElo": 1139.0,
+      "AverageOpponentElo": 1143.0,
       "Draws": "29%"
     },
     {
       "Version": "0.95.11.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1092,
+      "Elo": 1095,
       "Range": 30,
       "Matches": 362,
       "Score": "48%",
-      "AverageOpponentElo": 1112.0,
+      "AverageOpponentElo": 1114.0,
       "Draws": "30%"
     },
     {
@@ -99,22 +99,22 @@
       "Version": "0.95.11.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1042,
+      "Elo": 1046,
       "Range": 36,
       "Matches": 260,
       "Score": "51%",
-      "AverageOpponentElo": 1085.0,
+      "AverageOpponentElo": 1089.0,
       "Draws": "30%"
     },
     {
       "Version": "0.95.11.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1011,
+      "Elo": 1014,
       "Range": 34,
       "Matches": 304,
       "Score": "50%",
-      "AverageOpponentElo": 1087.0,
+      "AverageOpponentElo": 1089.0,
       "Draws": "33%"
     },
     {
@@ -132,22 +132,22 @@
       "Version": "0.95.11.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 817,
+      "Elo": 819,
       "Range": 48,
       "Matches": 152,
       "Score": "49%",
-      "AverageOpponentElo": 934.0,
+      "AverageOpponentElo": 938.0,
       "Draws": "29%"
     },
     {
       "Version": "0.95.11.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 797,
-      "Range": 39,
-      "Matches": 268,
-      "Score": "51%",
-      "AverageOpponentElo": 821.0,
+      "Elo": 799,
+      "Range": 38,
+      "Matches": 280,
+      "Score": "52%",
+      "AverageOpponentElo": 818.0,
       "Draws": "20%"
     }
   ],
