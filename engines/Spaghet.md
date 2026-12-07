@@ -8,14 +8,14 @@ Home: https://github.com/yl25946/spaghet
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1.0 | 2024-08-12 | 3131 | 3405 | 3445 |  |
+| 3.1.0 | 2024-08-12 | 3133 | 3407 | 3447 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.1.0 | 2024-08-12 | 3245 | 3445 | 3482 |  |
+| 3.1.0 | 2024-08-12 | 3252 | 3455 | 3491 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:59:29
+Generated: 2026-12-07 07:24:17
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 09:59:29
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3445 | 25 | 388 | 51% | 3436 | 73% |
+| 3.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3447 | 25 | 388 | 51% | 3437 | 73% |
 |  |  | T1 | 3476 | 16 | 954 | 50% | 3474 | 81% |
-|  |  | P1 | 3482 | 35 | 192 | 49% | 3490 | 81% |
+|  |  | P1 | 3491 | 35 | 192 | 49% | 3499 | 81% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3433 | 16 | 954 | 49% | 3437 | 78% |
-|  |  | P1 | 3445 | 32 | 242 | 52% | 3430 | 78% |
-|  |  | E1 | 3405 | 26 | 360 | 52% | 3387 | 78% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3245 | 28 | 330 | 50% | 3249 | 60% |
-|  |  | E1 | 3131 | 21 | 578 | 47% | 3148 | 62% |
+|  |  | P1 | 3455 | 32 | 242 | 52% | 3438 | 78% |
+|  |  | E1 | 3407 | 26 | 364 | 52% | 3390 | 77% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3252 | 28 | 334 | 49% | 3258 | 60% |
+|  |  | E1 | 3133 | 21 | 590 | 48% | 3151 | 62% |
 |  |  | T1 | 3222 | 15 | 1148 | 50% | 3217 | 63% |
