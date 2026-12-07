@@ -8,14 +8,14 @@ Home: https://github.com/Lacovipo/Anubis-chess-engine
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-10-02 | 2326 | 2824 | 2954 |  |
+| 3.0.6 | 2025-10-02 | 2327 | 2827 | 2954 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | 2025-10-02 | 2340 | 2849 | 3000 |  |
+| 3.0.6 | 2025-10-02 | 2346 | 2858 | 3009 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:13:50
+Generated: 2026-12-07 05:41:36
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:13:50
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3043 | 23 | 544 | 48% | 3056 | 46% |
-|  |  | P1 | 3000 | 32 | 290 | 53% | 2950 | 43% |
-|  |  | E1 | 2954 | 27 | 428 | 50% | 2942 | 43% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2917 | 23 | 596 | 47% | 2938 | 41% |
-|  |  | P1 | 2849 | 34 | 270 | 51% | 2840 | 41% |
-|  |  | E1 | 2824 | 26 | 490 | 45% | 2865 | 34% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 2498 | 22 | 722 | 54% | 2461 | 26% |
-|  |  | P1 | 2340 | 37 | 264 | 48% | 2352 | 22% |
-|  |  | E1 | 2326 | 30 | 416 | 46% | 2376 | 20% |
+| 3.0.6 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2954 | 26 | 440 | 50% | 2944 | 43% |
+|  |  | T1 | 3043 | 23 | 544 | 48% | 3056 | 46% |
+|  |  | P1 | 3009 | 32 | 290 | 53% | 2958 | 43% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2827 | 26 | 490 | 45% | 2867 | 34% |
+|  |  | T1 | 2917 | 23 | 596 | 47% | 2938 | 41% |
+|  |  | P1 | 2858 | 34 | 270 | 51% | 2850 | 41% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2327 | 30 | 418 | 46% | 2377 | 20% |
+|  |  | T1 | 2498 | 22 | 722 | 54% | 2461 | 26% |
+|  |  | P1 | 2346 | 37 | 268 | 48% | 2358 | 22% |
