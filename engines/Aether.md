@@ -8,14 +8,14 @@ Home: https://github.com/ma787/aether
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2026-07-05 | 1604 | 1874 | 1925 |  |
+| 1.0 | 2026-07-05 | 1605 | 1874 | 1931 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.0 | 2026-07-05 | 1678 | 1904 | 1960 |  |
+| 1.0 | 2026-07-05 | 1683 | 1906 | 1967 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:09:09
+Generated: 2026-12-07 05:37:02
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:09:09
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 1960 | 39 | 236 | 49% | 1979 | 23% |
-|  |  | E1 | 1925 | 32 | 348 | 48% | 1968 | 23% |
+| 1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1931 | 32 | 352 | 48% | 1970 | 23% |
 |  |  | T1 | 2053 | 32 | 368 | 47% | 2094 | 20% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 1904 | 36 | 278 | 51% | 1899 | 23% |
-|  |  | E1 | 1874 | 31 | 374 | 50% | 1875 | 25% |
+|  |  | P1 | 1967 | 39 | 236 | 49% | 1986 | 23% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1874 | 31 | 374 | 50% | 1875 | 25% |
 |  |  | T1 | 1986 | 34 | 326 | 48% | 2007 | 17% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1604 | 29 | 432 | 49% | 1621 | 19% |
+|  |  | P1 | 1906 | 35 | 290 | 50% | 1906 | 23% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1605 | 29 | 440 | 49% | 1624 | 19% |
 |  |  | T1 | 1742 | 32 | 372 | 49% | 1756 | 18% |
-|  |  | P1 | 1678 | 41 | 224 | 49% | 1710 | 17% |
+|  |  | P1 | 1683 | 41 | 224 | 49% | 1716 | 17% |
