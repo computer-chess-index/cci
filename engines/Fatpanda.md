@@ -8,14 +8,14 @@ Home: https://github.com/Rahulbiradar9/FatPanda
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1.0 | 2026-09-26 | 1233 | 1485 | 1511 |  |
+| 0.1.0 | 2026-09-26 | 1235 | 1489 | 1515 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1.0 | 2026-09-26 | 1237 | 1473 | 1530 |  |
+| 0.1.0 | 2026-09-26 | 1242 | 1478 | 1535 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:49:57
+Generated: 2026-12-07 06:17:37
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:49:57
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1594 | 44 | 180 | 43% | 1685 | 29% |
-|  |  | P1 | 1530 | 39 | 226 | 50% | 1536 | 29% |
-|  |  | E1 | 1511 | 32 | 318 | 50% | 1507 | 30% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1528 | 44 | 192 | 43% | 1617 | 25% |
-|  |  | P1 | 1473 | 37 | 240 | 54% | 1432 | 30% |
-|  |  | E1 | 1485 | 31 | 360 | 54% | 1443 | 31% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1256 | 42 | 198 | 46% | 1296 | 26% |
-|  |  | P1 | 1237 | 37 | 270 | 53% | 1208 | 27% |
-|  |  | E1 | 1233 | 30 | 384 | 54% | 1184 | 30% |
+| 0.1.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1515 | 32 | 318 | 50% | 1511 | 30% |
+|  |  | T1 | 1594 | 44 | 180 | 43% | 1685 | 29% |
+|  |  | P1 | 1535 | 39 | 226 | 50% | 1542 | 29% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1489 | 31 | 360 | 54% | 1447 | 31% |
+|  |  | T1 | 1528 | 44 | 192 | 43% | 1617 | 25% |
+|  |  | P1 | 1478 | 37 | 240 | 54% | 1438 | 30% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1235 | 30 | 388 | 54% | 1187 | 30% |
+|  |  | T1 | 1256 | 42 | 198 | 46% | 1296 | 26% |
+|  |  | P1 | 1242 | 37 | 270 | 53% | 1214 | 27% |
