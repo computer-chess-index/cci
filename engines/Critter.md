@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 5.1.0 | 2026-05-20 | 1478 | 1805 | 1891 |  |
+|  |  |  |  |  |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 5.1.0 | 2026-05-20 | 1478 | 1805 | 1891 |  |
+|  |  |  |  |  |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:38:13
+Generated: 2026-12-07 06:05:45
 
 
 
@@ -50,6 +50,6 @@ Generated: 2026-12-06 08:38:13
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.6a | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2672 | 34 | 300 | 44% | 2732 | 27% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2608 | 36 | 268 | 49% | 2607 | 26% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1779 | 37 | 344 | 39% | 1958 | 11% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1783 | 37 | 348 | 39% | 1962 | 11% |
 |  |  | T1 | 2495 | 13 | 2251 | 55% | 2446 | 20% |
-|  |  | E1 | 1724 | 31 | 480 | 38% | 1908 | 14% |
+|  |  | E1 | 1731 | 31 | 484 | 39% | 1908 | 14% |
