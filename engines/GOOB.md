@@ -8,14 +8,14 @@ Home: https://github.com/Gabrielkaos/ChessEngineGoobC
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-08-17 | 2450 | 2870 | 2986 |  |
+| 2.1 | 2026-08-17 | 2452 | 2874 | 2988 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-08-17 | 2531 | 2900 | 3042 |  |
+| 2.1 | 2026-08-17 | 2539 | 2909 | 3054 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:57:09
+Generated: 2026-12-07 06:24:51
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-06 08:57:09
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3043 | 30 | 334 | 48% | 3059 | 43% |
-|  |  | P1 | 3042 | 33 | 278 | 50% | 3040 | 40% |
-|  |  | E1 | 2986 | 26 | 452 | 49% | 2994 | 40% |
+|  |  | P1 | 3054 | 33 | 282 | 51% | 3050 | 39% |
+|  |  | E1 | 2988 | 26 | 452 | 49% | 2997 | 40% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2940 | 30 | 340 | 49% | 2946 | 38% |
-|  |  | P1 | 2900 | 31 | 324 | 50% | 2900 | 39% |
-|  |  | E1 | 2870 | 25 | 512 | 51% | 2865 | 35% |
+|  |  | P1 | 2909 | 31 | 324 | 50% | 2908 | 39% |
+|  |  | E1 | 2874 | 25 | 520 | 51% | 2867 | 36% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2581 | 31 | 354 | 53% | 2541 | 28% |
-|  |  | P1 | 2531 | 33 | 322 | 48% | 2556 | 26% |
-|  |  | E1 | 2450 | 27 | 470 | 47% | 2473 | 27% |
+|  |  | P1 | 2539 | 33 | 322 | 48% | 2564 | 26% |
+|  |  | E1 | 2452 | 27 | 470 | 47% | 2476 | 27% |
