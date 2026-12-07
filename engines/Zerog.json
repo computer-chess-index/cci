@@ -3,7 +3,7 @@
     "Name": "Zerog",
     "Author": "Kristian Ekman",
     "Home": "https://github.com/KristianEkman/ZeroG",
-    "Generated": "2026-12-06 10:17:59",
+    "Generated": "2026-12-07 07:41:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zerog+<version>&body=###%20Engine%20name%0AZerog%0A%0A###%20Version%0A1.0.2"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0.2",
           "Published": "2026-07-14",
-          "STC": 2082,
-          "LTC": 2421,
-          "VLTC": 2557,
+          "STC": 2084,
+          "LTC": 2419,
+          "VLTC": 2560,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.2",
           "Published": "2026-07-14",
-          "STC": 2147,
-          "LTC": 2439,
-          "VLTC": 2550,
+          "STC": 2153,
+          "LTC": 2449,
+          "VLTC": 2560,
           "Comment": null
         }
       ]
@@ -54,23 +54,12 @@
     {
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2550,
-      "Range": 46,
-      "Matches": 164,
-      "Score": "54%",
-      "AverageOpponentElo": 2491.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2557,
+      "Elo": 2560,
       "Range": 36,
       "Matches": 256,
       "Score": "55%",
-      "AverageOpponentElo": 2479.0,
+      "AverageOpponentElo": 2480.0,
       "Draws": "30%"
     },
     {
@@ -86,25 +75,25 @@
     },
     {
       "Version": "1.0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2439,
-      "Range": 45,
+      "Elo": 2560,
+      "Range": 46,
       "Matches": 164,
-      "Score": "52%",
-      "AverageOpponentElo": 2403.0,
-      "Draws": "32%"
+      "Score": "54%",
+      "AverageOpponentElo": 2499.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2421,
+      "Elo": 2419,
       "Range": 34,
-      "Matches": 302,
-      "Score": "47%",
+      "Matches": 306,
+      "Score": "46%",
       "AverageOpponentElo": 2444.0,
-      "Draws": "28%"
+      "Draws": "27%"
     },
     {
       "Version": "1.0.2",
@@ -119,14 +108,14 @@
     },
     {
       "Version": "1.0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2082,
-      "Range": 38,
-      "Matches": 272,
-      "Score": "47%",
-      "AverageOpponentElo": 2115.0,
-      "Draws": "20%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2449,
+      "Range": 45,
+      "Matches": 164,
+      "Score": "52%",
+      "AverageOpponentElo": 2412.0,
+      "Draws": "32%"
     },
     {
       "Version": "1.0.2",
@@ -143,11 +132,22 @@
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2147,
+      "Elo": 2153,
       "Range": 43,
       "Matches": 216,
       "Score": "57%",
-      "AverageOpponentElo": 1970.0,
+      "AverageOpponentElo": 1975.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2084,
+      "Range": 38,
+      "Matches": 272,
+      "Score": "47%",
+      "AverageOpponentElo": 2117.0,
       "Draws": "20%"
     }
   ],
