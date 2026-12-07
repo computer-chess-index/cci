@@ -44,6 +44,8 @@
         .muted, .meta { color: #626b7e; }
         .meta { margin: 6px 0; }
         .card { margin-top: 16px; padding: 18px; }
+        .comparison-controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+        .comparison-controls label { display: grid; gap: 6px; font-weight: 700; }
         .table-wrap { overflow-x: auto; }
         table {
             width: 100%;
@@ -356,6 +358,87 @@
         }
     }
 
+    function ratingWithDelta(entries, index, key) {
+        const value = entries[index]?.[key];
+        const currentRating = finiteNumber(value);
+        const previousRating = finiteNumber(entries[index + 1]?.[key]);
+        if (currentRating === null || previousRating === null) return value;
+        const difference = currentRating - previousRating;
+        return `${value} (${difference >= 0 ? "+" : ""}${difference})`;
+    }
+
+    function renderVersionComparison(ratings) {
+        const variants = ["E1", "P1", "T1"];
+        const metrics = [
+            { key: "STC", label: "STC" },
+            { key: "LTC", label: "LTC" },
+            { key: "VLTC", label: "VLTC" }
+        ];
+        const versions = [];
+        variants.forEach(variant => {
+            const entries = Array.isArray(ratings[variant]?.Entries) ? ratings[variant].Entries : [];
+            entries.forEach(entry => {
+                if (entry.Version && !versions.includes(String(entry.Version))) {
+                    versions.push(String(entry.Version));
+                }
+            });
+        });
+        if (versions.length < 2) return;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", "Versionsvergleich"));
+        section.append(element("p", "Differenz = neuere Version minus ältere Version.", "meta"));
+        const controls = element("div", null, "comparison-controls");
+        const olderLabel = element("label", "Ältere Version");
+        const olderSelect = element("select");
+        const newerLabel = element("label", "Neuere Version");
+        const newerSelect = element("select");
+        versions.forEach(version => {
+            olderSelect.append(element("option", version));
+            newerSelect.append(element("option", version));
+        });
+        olderSelect.value = versions[1];
+        newerSelect.value = versions[0];
+        olderLabel.append(olderSelect);
+        newerLabel.append(newerSelect);
+        controls.append(olderLabel, newerLabel);
+        section.append(controls);
+
+        const tableContainer = element("div");
+        const renderComparisonTable = () => {
+            const rows = variants.flatMap(variant => {
+                const entries = Array.isArray(ratings[variant]?.Entries) ? ratings[variant].Entries : [];
+                const byVersion = new Map(entries.map(entry => [String(entry.Version), entry]));
+                const older = byVersion.get(olderSelect.value);
+                const newer = byVersion.get(newerSelect.value);
+                return metrics.map(metric => {
+                    const olderValue = finiteNumber(older?.[metric.key]);
+                    const newerValue = finiteNumber(newer?.[metric.key]);
+                    const difference = olderValue !== null && newerValue !== null
+                        ? newerValue - olderValue
+                        : null;
+                    return [
+                        variant,
+                        metric.label,
+                        olderValue ?? "—",
+                        newerValue ?? "—",
+                        difference === null ? "—" : `${difference > 0 ? "+" : ""}${difference}`
+                    ];
+                });
+            });
+            tableContainer.replaceChildren(renderTable(
+                ["Variante", "Zeitkontrolle", olderSelect.value, newerSelect.value, "Differenz"],
+                rows,
+                "Keine gemeinsamen Rating-Daten für diese Versionen vorhanden."
+            ));
+        };
+        olderSelect.addEventListener("change", renderComparisonTable);
+        newerSelect.addEventListener("change", renderComparisonTable);
+        renderComparisonTable();
+        section.append(tableContainer);
+        details.append(section);
+    }
+
     function renderEngine(data) {
         const engine = data.Engine || {};
         document.title = `CCI Engine: ${engine.Name || "Details"}`;
@@ -388,13 +471,21 @@
             if (sectionData.CPU) section.append(element("p", `CPU: ${sectionData.CPU}`, "meta"));
             const entries = Array.isArray(sectionData.Entries) ? sectionData.Entries : [];
             section.append(renderTable(
-                ["Version", "Published", "STC", "LTC", "VLTC", "Comment"],
-                entries.map(row => [row.Version, row.Published, row.STC, row.LTC, row.VLTC, row.Comment]),
+                ["Version", "Published", "STC 8.0+0.08s", "LTC 60.0+0.60s", "VLTC 2m24s+1.12s", "Comment"],
+                entries.map((row, index) => [
+                    row.Version,
+                    row.Published,
+                    ratingWithDelta(entries, index, "STC"),
+                    ratingWithDelta(entries, index, "LTC"),
+                    ratingWithDelta(entries, index, "VLTC"),
+                    row.Comment
+                ]),
                 "Keine Rating-Daten vorhanden."
             ));
             details.append(section);
         });
 
+        renderVersionComparison(ratings);
         renderRatingCharts(data.Charts);
 
         const resultSection = element("section", null, "card");
