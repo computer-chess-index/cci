@@ -8,14 +8,14 @@ Home:
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 6.00 | 2020-09-28 | 2896 | 3175 | 3256 |  |
+| 6.00 | 2020-09-28 | 2900 | 3177 | 3259 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 6.00 | 2020-09-28 | 2967 | 3237 | 3301 |  |
+| 6.00 | 2020-09-28 | 2978 | 3247 | 3309 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:28:59
+Generated: 2026-12-07 06:54:38
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-06 09:28:59
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 6.00 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3313 | 12 | 1904 | 49% | 3317 | 64% |
-|  |  | E1 | 3256 | 26 | 406 | 52% | 3241 | 59% |
-|  |  | P1 | 3301 | 28 | 348 | 49% | 3308 | 60% |
+|  |  | E1 | 3259 | 26 | 406 | 52% | 3244 | 59% |
+|  |  | P1 | 3309 | 27 | 356 | 49% | 3317 | 60% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3244 | 12 | 1888 | 50% | 3243 | 60% |
-|  |  | P1 | 3237 | 29 | 336 | 55% | 3193 | 57% |
-|  |  | E1 | 3175 | 24 | 488 | 49% | 3181 | 55% |
+|  |  | P1 | 3247 | 29 | 340 | 55% | 3202 | 57% |
+|  |  | E1 | 3177 | 24 | 492 | 49% | 3183 | 55% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2994 | 12 | 2016 | 50% | 2989 | 46% |
-|  |  | P1 | 2967 | 28 | 374 | 49% | 2977 | 43% |
-|  |  | E1 | 2896 | 24 | 550 | 47% | 2923 | 43% |
+|  |  | P1 | 2978 | 28 | 378 | 49% | 2986 | 43% |
+|  |  | E1 | 2900 | 23 | 558 | 47% | 2925 | 43% |
