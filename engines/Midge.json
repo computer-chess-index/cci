@@ -3,7 +3,7 @@
     "Name": "Midge",
     "Author": "Ryan Chen",
     "Home": "https://github.com/rc397/mayfly-chess",
-    "Generated": "2026-12-06 09:22:22",
+    "Generated": "2026-12-07 06:48:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Midge+<version>&body=###%20Engine%20name%0AMidge%0A%0A###%20Version%0A0.2"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.2",
           "Published": "2026-11-17",
-          "STC": 1902,
-          "LTC": 2183,
-          "VLTC": 2277,
+          "STC": 1904,
+          "LTC": 2184,
+          "VLTC": 2287,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.2",
           "Published": "2026-11-17",
-          "STC": 1917,
-          "LTC": 2172,
-          "VLTC": 2240,
+          "STC": 1929,
+          "LTC": 2179,
+          "VLTC": 2246,
           "Comment": null
         }
       ]
@@ -46,66 +46,66 @@
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2240,
+      "Elo": 2246,
       "Range": 46,
       "Matches": 172,
       "Score": "47%",
-      "AverageOpponentElo": 2265.0,
+      "AverageOpponentElo": 2272.0,
       "Draws": "17%"
     },
     {
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2277,
+      "Elo": 2287,
       "Range": 43,
-      "Matches": 188,
-      "Score": "51%",
-      "AverageOpponentElo": 2269.0,
+      "Matches": 192,
+      "Score": "52%",
+      "AverageOpponentElo": 2271.0,
       "Draws": "22%"
     },
     {
       "Version": "0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2172,
+      "Elo": 2179,
       "Range": 42,
       "Matches": 204,
       "Score": "51%",
-      "AverageOpponentElo": 2165.0,
+      "AverageOpponentElo": 2172.0,
       "Draws": "18%"
     },
     {
       "Version": "0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2183,
+      "Elo": 2184,
       "Range": 33,
       "Matches": 336,
       "Score": "54%",
-      "AverageOpponentElo": 2145.0,
+      "AverageOpponentElo": 2147.0,
       "Draws": "19%"
     },
     {
       "Version": "0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1917,
+      "Elo": 1929,
       "Range": 40,
-      "Matches": 226,
-      "Score": "45%",
-      "AverageOpponentElo": 1966.0,
+      "Matches": 230,
+      "Score": "46%",
+      "AverageOpponentElo": 1971.0,
       "Draws": "19%"
     },
     {
       "Version": "0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1902,
+      "Elo": 1904,
       "Range": 41,
       "Matches": 212,
       "Score": "48%",
-      "AverageOpponentElo": 1926.0,
+      "AverageOpponentElo": 1928.0,
       "Draws": "21%"
     }
   ],
