@@ -3,7 +3,7 @@
     "Name": "Driftwood",
     "Author": "Joshua Meyer",
     "Home": "https://github.com/jmeyer2030/Driftwood-Chess-Engine",
-    "Generated": "2026-12-06 08:44:18",
+    "Generated": "2026-12-07 06:12:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Driftwood+<version>&body=###%20Engine%20name%0ADriftwood%0A%0A###%20Version%0A6.0.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "6.0.0",
           "Published": "2026-06-29",
-          "STC": 1989,
-          "LTC": 2499,
-          "VLTC": 2600,
+          "STC": 1990,
+          "LTC": 2503,
+          "VLTC": 2603,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "6.0.0",
           "Published": "2026-06-29",
-          "STC": 2033,
-          "LTC": 2515,
-          "VLTC": 2642,
+          "STC": 2039,
+          "LTC": 2523,
+          "VLTC": 2653,
           "Comment": null
         }
       ]
@@ -66,22 +66,22 @@
       "Version": "6.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2642,
-      "Range": 33,
-      "Matches": 314,
+      "Elo": 2653,
+      "Range": 32,
+      "Matches": 322,
       "Score": "50%",
-      "AverageOpponentElo": 2646.0,
+      "AverageOpponentElo": 2654.0,
       "Draws": "30%"
     },
     {
       "Version": "6.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2600,
+      "Elo": 2603,
       "Range": 27,
       "Matches": 450,
       "Score": "51%",
-      "AverageOpponentElo": 2597.0,
+      "AverageOpponentElo": 2600.0,
       "Draws": "30%"
     },
     {
@@ -99,23 +99,23 @@
       "Version": "6.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2515,
+      "Elo": 2523,
       "Range": 33,
       "Matches": 338,
       "Score": "51%",
-      "AverageOpponentElo": 2518.0,
+      "AverageOpponentElo": 2526.0,
       "Draws": "23%"
     },
     {
       "Version": "6.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2499,
+      "Elo": 2503,
       "Range": 27,
-      "Matches": 468,
-      "Score": "51%",
-      "AverageOpponentElo": 2484.0,
-      "Draws": "28%"
+      "Matches": 476,
+      "Score": "52%",
+      "AverageOpponentElo": 2485.0,
+      "Draws": "27%"
     },
     {
       "Version": "6.0.0",
@@ -132,22 +132,22 @@
       "Version": "6.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2033,
+      "Elo": 2039,
       "Range": 40,
       "Matches": 242,
       "Score": "54%",
-      "AverageOpponentElo": 1924.0,
+      "AverageOpponentElo": 1929.0,
       "Draws": "22%"
     },
     {
       "Version": "6.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1989,
+      "Elo": 1990,
       "Range": 33,
       "Matches": 354,
       "Score": "55%",
-      "AverageOpponentElo": 1890.0,
+      "AverageOpponentElo": 1891.0,
       "Draws": "22%"
     }
   ],
