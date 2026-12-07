@@ -8,14 +8,14 @@ Home: https://github.com/matthiaslang/jackychess
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 25.12 | 2025-12-03 |  | 2595 | 2736 |  |
+| 25.12 | 2025-12-03 |  | 2597 | 2738 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 25.12 | 2025-12-03 |  | 2646 | 2707 |  |
+| 25.12 | 2025-12-03 |  | 2653 | 2715 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:06:47
+Generated: 2026-12-07 06:33:07
 
 
 
@@ -48,10 +48,10 @@ Generated: 2026-12-06 09:06:47
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 25.12 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 2772 | 25 | 518 | 50% | 2776 | 33% |
-|  |  | P1 | 2707 | 31 | 346 | 56% | 2635 | 35% |
-|  |  | E1 | 2736 | 26 | 492 | 53% | 2699 | 30% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 2655 | 23 | 602 | 52% | 2641 | 35% |
-|  |  | P1 | 2646 | 29 | 420 | 54% | 2572 | 29% |
-|  |  | E1 | 2595 | 30 | 382 | 49% | 2604 | 29% |
+| 25.12 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2715 | 31 | 346 | 56% | 2643 | 35% |
+|  |  | E1 | 2738 | 26 | 492 | 53% | 2700 | 30% |
+|  |  | T1 | 2772 | 25 | 518 | 50% | 2776 | 33% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2597 | 30 | 382 | 49% | 2607 | 29% |
+|  |  | T1 | 2655 | 23 | 602 | 52% | 2641 | 35% |
+|  |  | P1 | 2653 | 29 | 420 | 54% | 2580 | 29% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2252 | 44 | 180 | 54% | 2218 | 25% |
