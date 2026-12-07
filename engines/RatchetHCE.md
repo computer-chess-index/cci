@@ -8,21 +8,21 @@ Home: https://github.com/ratchet-chess/ratchet-hce
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | 2026-11-27 | 2894 | 3225 | 3306 |  |
+| 0.4.0 | 2026-11-27 | 2897 | 3232 | 3313 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | 2026-11-27 | 3012 | 3229 | 3330 |  |
+| 0.4.0 | 2026-11-27 | 3021 | 3256 | 3366 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | 2026-11-27 | 3012 | 3229 | 3330 |  |
+| 0.4.0 | 2026-11-27 | 3021 | 3256 | 3366 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.4.0" target="_blank">Submit new version</a>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:44:35
+Generated: 2026-12-07 07:10:00
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-06 09:44:35
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.4.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3330 | 52 | 112 | 60% | 3210 | 52% |
-|  |  | E1 | 3306 | 31 | 298 | 57% | 3216 | 52% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3229 | 49 | 136 | 61% | 3081 | 40% |
-|  |  | E1 | 3225 | 32 | 302 | 56% | 3139 | 47% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 3012 | 39 | 210 | 55% | 2950 | 42% |
-|  |  | E1 | 2894 | 36 | 248 | 53% | 2859 | 38% |
+| 0.4.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 3313 | 31 | 310 | 57% | 3222 | 53% |
+|  |  | P1 | 3366 | 34 | 234 | 57% | 3291 | 61% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 3232 | 31 | 314 | 56% | 3144 | 48% |
+|  |  | P1 | 3256 | 35 | 252 | 57% | 3164 | 48% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2897 | 36 | 248 | 53% | 2862 | 38% |
+|  |  | P1 | 3021 | 38 | 224 | 55% | 2963 | 42% |
