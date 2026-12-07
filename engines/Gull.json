@@ -3,7 +3,7 @@
     "Name": "Gull",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-06 08:58:42",
+    "Generated": "2026-12-07 06:26:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3"
   },
   "Ratings": {
@@ -47,6 +47,28 @@
     {
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2951,
+      "Range": 28,
+      "Matches": 398,
+      "Score": "49%",
+      "AverageOpponentElo": 2944.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2931,
+      "Range": 26,
+      "Matches": 480,
+      "Score": "51%",
+      "AverageOpponentElo": 2911.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3004,
       "Range": 13,
@@ -57,46 +79,13 @@
     },
     {
       "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2942,
-      "Range": 28,
-      "Matches": 398,
-      "Score": "49%",
-      "AverageOpponentElo": 2935.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2927,
-      "Range": 26,
-      "Matches": 476,
-      "Score": "51%",
-      "AverageOpponentElo": 2908.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2669,
-      "Range": 31,
-      "Matches": 336,
-      "Score": "49%",
-      "AverageOpponentElo": 2681.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2673,
+      "Elo": 2676,
       "Range": 28,
       "Matches": 410,
       "Score": "47%",
-      "AverageOpponentElo": 2703.0,
+      "AverageOpponentElo": 2704.0,
       "Draws": "31%"
     },
     {
@@ -108,6 +97,17 @@
       "Matches": 1948,
       "Score": "52%",
       "AverageOpponentElo": 2727.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2677,
+      "Range": 31,
+      "Matches": 336,
+      "Score": "49%",
+      "AverageOpponentElo": 2689.0,
       "Draws": "31%"
     }
   ],
