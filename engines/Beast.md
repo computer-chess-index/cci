@@ -8,14 +8,14 @@ Home: https://github.com/maelic13/beast
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.3 | 2026-04-29 | 676 | 879 | 933 |  |
+| 3.3.3 | 2026-04-29 | 678 | 880 | 936 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.3.3 | 2026-04-29 | 657 | 909 | 963 |  |
+| 3.3.3 | 2026-04-29 | 659 | 913 | 967 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:19:20
+Generated: 2026-12-07 05:46:57
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:19:20
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.3.3 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 963 | 42 | 192 | 51% | 1004 | 27% |
-|  |  | E1 | 933 | 36 | 308 | 45% | 1108 | 22% |
-|  |  | T1 | 963 | 32 | 430 | 49% | 1014 | 19% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 909 | 47 | 162 | 47% | 1015 | 28% |
-|  |  | E1 | 879 | 36 | 336 | 42% | 1107 | 16% |
-|  |  | T1 | 845 | 33 | 432 | 45% | 956 | 16% |
-|  | STC <sub>(8.0+0.08s)</sub> | E1 | 676 | 41 | 252 | 45% | 848 | 16% |
-|  |  | T1 | 660 | 35 | 388 | 41% | 856 | 16% |
-|  |  | P1 | 657 | 56 | 124 | 50% | 659 | 15% |
+| 3.3.3 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 963 | 32 | 430 | 49% | 1014 | 19% |
+|  |  | P1 | 967 | 42 | 192 | 51% | 1008 | 27% |
+|  |  | E1 | 936 | 36 | 308 | 45% | 1110 | 22% |
+|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 845 | 33 | 432 | 45% | 956 | 16% |
+|  |  | P1 | 913 | 47 | 162 | 47% | 1019 | 28% |
+|  |  | E1 | 880 | 36 | 336 | 42% | 1108 | 16% |
+|  | STC <sub>(8.0+0.08s)</sub> | T1 | 660 | 35 | 388 | 41% | 856 | 16% |
+|  |  | P1 | 659 | 56 | 124 | 50% | 660 | 15% |
+|  |  | E1 | 678 | 41 | 252 | 45% | 849 | 16% |
