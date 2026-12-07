@@ -8,14 +8,14 @@ Home: https://github.com/jasper-sinclair/kobra
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-03-03 | 2624 | 2958 | 3038 |  |
+| 2.1 | 2026-03-03 | 2627 | 2961 | 3039 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | 2026-03-03 | 2662 | 3001 | 3094 |  |
+| 2.1 | 2026-03-03 | 2670 | 3011 | 3104 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:12:29
+Generated: 2026-12-07 06:38:36
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-06 09:12:29
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 2.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3112 | 22 | 560 | 51% | 3105 | 59% |
-|  |  | P1 | 3094 | 32 | 264 | 52% | 3078 | 59% |
-|  |  | E1 | 3038 | 25 | 444 | 52% | 3019 | 61% |
+|  |  | P1 | 3104 | 32 | 264 | 52% | 3087 | 59% |
+|  |  | E1 | 3039 | 25 | 444 | 52% | 3021 | 61% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3029 | 23 | 526 | 54% | 2997 | 50% |
-|  |  | P1 | 3001 | 29 | 332 | 48% | 3017 | 52% |
-|  |  | E1 | 2958 | 25 | 484 | 51% | 2938 | 49% |
+|  |  | P1 | 3011 | 29 | 332 | 48% | 3027 | 52% |
+|  |  | E1 | 2961 | 25 | 484 | 51% | 2939 | 49% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 2718 | 22 | 626 | 54% | 2681 | 38% |
-|  |  | P1 | 2662 | 29 | 382 | 51% | 2658 | 35% |
-|  |  | E1 | 2624 | 26 | 466 | 48% | 2638 | 38% |
+|  |  | P1 | 2670 | 29 | 382 | 51% | 2666 | 35% |
+|  |  | E1 | 2627 | 26 | 466 | 48% | 2641 | 38% |
