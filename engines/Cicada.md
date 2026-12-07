@@ -8,14 +8,14 @@ Home: https://github.com/mkyl/cicada
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1242 | 1388 | 1492 |  |
+| 0.1 | 2017-03-22 | 1245 | 1386 | 1493 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.1 | 2017-03-22 | 1312 | 1458 | 1534 |  |
+| 0.1 | 2017-03-22 | 1318 | 1463 | 1539 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:34:42
+Generated: 2026-12-07 06:02:02
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:34:42
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
-|  |  | P1 | 1534 | 37 | 256 | 52% | 1520 | 21% |
-|  |  | E1 | 1492 | 30 | 382 | 49% | 1515 | 23% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
-|  |  | P1 | 1458 | 39 | 230 | 51% | 1450 | 24% |
-|  |  | E1 | 1388 | 30 | 380 | 49% | 1399 | 24% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
-|  |  | P1 | 1312 | 39 | 238 | 50% | 1357 | 22% |
-|  |  | E1 | 1242 | 29 | 412 | 49% | 1277 | 23% |
+| 0.1 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1493 | 30 | 386 | 48% | 1519 | 23% |
+|  |  | T1 | 1543 | 31 | 380 | 46% | 1590 | 19% |
+|  |  | P1 | 1539 | 37 | 256 | 52% | 1526 | 21% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1386 | 30 | 384 | 49% | 1401 | 24% |
+|  |  | T1 | 1516 | 32 | 344 | 49% | 1521 | 24% |
+|  |  | P1 | 1463 | 39 | 230 | 51% | 1455 | 24% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1245 | 29 | 412 | 49% | 1281 | 23% |
+|  |  | T1 | 1303 | 32 | 358 | 49% | 1310 | 20% |
+|  |  | P1 | 1318 | 39 | 238 | 50% | 1362 | 22% |
