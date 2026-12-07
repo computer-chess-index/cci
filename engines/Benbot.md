@@ -8,14 +8,14 @@ Home: https://github.com/benthevining/BenBot
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.7.5 | 2026-03-06 | 1156 | 1310 | 1374 |  |
+| 1.7.5 | 2026-03-06 | 1160 | 1314 | 1377 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.7.5 | 2026-03-06 | 1166 | 1310 | 1382 |  |
+| 1.7.5 | 2026-03-06 | 1170 | 1315 | 1388 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:19:51
+Generated: 2026-12-07 05:47:28
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:19:51
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.7.5 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1443 | 27 | 514 | 50% | 1442 | 31% |
-|  |  | P1 | 1382 | 43 | 186 | 53% | 1346 | 27% |
-|  |  | E1 | 1374 | 31 | 352 | 51% | 1389 | 35% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1319 | 27 | 534 | 54% | 1251 | 27% |
-|  |  | P1 | 1310 | 38 | 244 | 53% | 1303 | 27% |
-|  |  | E1 | 1310 | 31 | 364 | 49% | 1341 | 28% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1165 | 26 | 632 | 51% | 1157 | 21% |
-|  |  | P1 | 1166 | 36 | 274 | 52% | 1142 | 27% |
-|  |  | E1 | 1156 | 29 | 434 | 50% | 1165 | 25% |
+| 1.7.5 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1377 | 31 | 352 | 51% | 1392 | 35% |
+|  |  | T1 | 1443 | 27 | 514 | 50% | 1442 | 31% |
+|  |  | P1 | 1388 | 43 | 186 | 53% | 1351 | 27% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1314 | 31 | 366 | 50% | 1342 | 28% |
+|  |  | T1 | 1319 | 27 | 534 | 54% | 1251 | 27% |
+|  |  | P1 | 1315 | 38 | 244 | 53% | 1308 | 27% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1160 | 29 | 434 | 50% | 1169 | 25% |
+|  |  | T1 | 1165 | 26 | 632 | 51% | 1157 | 21% |
+|  |  | P1 | 1170 | 36 | 274 | 52% | 1146 | 27% |
