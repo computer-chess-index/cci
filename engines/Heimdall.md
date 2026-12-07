@@ -8,14 +8,14 @@ Home: https://github.com/nocturn9x/heimdall
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | 2025-09-25 | 3047 | 3364 | 3422 |  |
+| 1.4.2 | 2025-09-25 | 3047 | 3367 | 3424 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.4.2 | 2025-09-25 | 3148 | 3379 | 3426 |  |
+| 1.4.2 | 2025-09-25 | 3158 | 3387 | 3434 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:01:01
+Generated: 2026-12-07 06:28:12
 
 
 
@@ -49,11 +49,11 @@ Generated: 2026-12-06 09:01:01
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
 | 1.4.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 3434 | 22 | 506 | 51% | 3426 | 70% |
-|  |  | P1 | 3426 | 29 | 302 | 56% | 3341 | 72% |
-|  |  | E1 | 3422 | 26 | 386 | 54% | 3352 | 69% |
+|  |  | P1 | 3434 | 29 | 302 | 56% | 3349 | 72% |
+|  |  | E1 | 3424 | 26 | 390 | 54% | 3355 | 69% |
 |  | LTC <sub>(60.0+0.60s)</sub> | T1 | 3378 | 24 | 448 | 51% | 3366 | 70% |
-|  |  | P1 | 3379 | 31 | 270 | 53% | 3336 | 66% |
-|  |  | E1 | 3364 | 25 | 440 | 53% | 3283 | 64% |
+|  |  | P1 | 3387 | 31 | 270 | 53% | 3345 | 66% |
+|  |  | E1 | 3367 | 25 | 440 | 53% | 3286 | 64% |
 |  | STC <sub>(8.0+0.08s)</sub> | T1 | 3129 | 21 | 654 | 51% | 3120 | 56% |
-|  |  | P1 | 3148 | 27 | 386 | 47% | 3177 | 51% |
-|  |  | E1 | 3047 | 24 | 522 | 47% | 3074 | 48% |
+|  |  | P1 | 3158 | 27 | 386 | 47% | 3186 | 51% |
+|  |  | E1 | 3047 | 23 | 530 | 47% | 3075 | 48% |
