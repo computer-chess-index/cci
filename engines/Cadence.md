@@ -8,23 +8,23 @@ Home: https://github.com/grounzero/cadence
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.7.0 | 2026-11-25 | 2919<sub>(+727) | 3148<sub>(+553) | 3286<sub>(+622) |  |
-| 0.6.0 | 2026-11-14 | 2192 | 2595 | 2664 |  |
+| 0.7.0 | 2026-11-25 | 2908<sub>(+714) | 3158<sub>(+561) | 3286<sub>(+620) |  |
+| 0.6.0 | 2026-11-14 | 2194 | 2597 | 2666 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.7.0 | 2026-11-25 | 2951<sub>(+722) | 3194<sub>(+548) | 3287<sub>(+619) |  |
-| 0.6.0 | 2026-11-14 | 2229 | 2646 | 2668 |  |
+| 0.7.0 | 2026-11-25 | 2959<sub>(+723) | 3202<sub>(+545) | 3295<sub>(+619) |  |
+| 0.6.0 | 2026-11-14 | 2236 | 2657 | 2676 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | 2026-11-14 | 2229 | 2646 | 2668 |  |
+| 0.6.0 | 2026-11-14 | 2236 | 2657 | 2676 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadence+<version>&body=###%20Engine%20name%0ACadence%0A%0A###%20Version%0A0.7.0" target="_blank">Submit new version</a>
@@ -42,7 +42,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:25:15
+Generated: 2026-12-07 05:52:49
 
 ## Ratings Verlauf E1 / P1
 
@@ -51,12 +51,12 @@ Generated: 2026-12-06 08:25:15
 xychart-beta
   x-axis ["0.6.0", "0.7.0"]
   y-axis "Elo Rating" 2100 --> 3300
-  line "E1: STC (8.0+0.08s)" [2192, 2919]
-  line "E1: LTC (60.0+0.60s)" [2595, 3148]
-  line "E1: VLTC (2m24s+1.12s)" [2664, 3286]
-  line "P1: STC (8.0+0.08s)" [2229, 2951]
-  line "P1: LTC (60.0+0.60s)" [2646, 3194]
-  line "P1: VLTC (2m24s+1.12s)" [2668, 3287]
+  line "E1: STC (8.0+0.08s)" [2194, 2908]
+  line "E1: LTC (60.0+0.60s)" [2597, 3158]
+  line "E1: VLTC (2m24s+1.12s)" [2666, 3286]
+  line "P1: STC (8.0+0.08s)" [2236, 2959]
+  line "P1: LTC (60.0+0.60s)" [2657, 3202]
+  line "P1: VLTC (2m24s+1.12s)" [2676, 3295]
 ```
 
 
@@ -67,16 +67,16 @@ xychart-beta
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.7.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3287 | 37 | 200 | 50% | 3276 | 61% |
-|  |  | E1 | 3286 | 28 | 342 | 50% | 3274 | 66% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3194 | 34 | 248 | 56% | 3135 | 57% |
-|  |  | E1 | 3148 | 31 | 304 | 56% | 3093 | 56% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2951 | 38 | 208 | 56% | 2874 | 50% |
-|  |  | E1 | 2919 | 32 | 308 | 56% | 2849 | 46% |
+| 0.7.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3295 | 36 | 208 | 50% | 3286 | 61% |
+|  |  | E1 | 3286 | 27 | 346 | 50% | 3276 | 66% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3202 | 34 | 248 | 56% | 3144 | 57% |
+|  |  | E1 | 3158 | 29 | 332 | 56% | 3101 | 56% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2959 | 37 | 220 | 56% | 2888 | 48% |
+|  |  | E1 | 2908 | 29 | 364 | 54% | 2861 | 47% |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.6.0 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 2668 | 43 | 188 | 57% | 2595 | 26% |
-|  |  | E1 | 2664 | 37 | 240 | 55% | 2619 | 28% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 2646 | 41 | 208 | 53% | 2612 | 27% |
-|  |  | E1 | 2595 | 39 | 224 | 50% | 2593 | 25% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2229 | 43 | 192 | 47% | 2268 | 21% |
-|  |  | E1 | 2192 | 40 | 210 | 50% | 2198 | 26% |
+| 0.6.0 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 2666 | 37 | 240 | 55% | 2622 | 28% |
+|  |  | P1 | 2676 | 43 | 188 | 57% | 2603 | 26% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 2597 | 39 | 224 | 50% | 2596 | 25% |
+|  |  | P1 | 2657 | 40 | 212 | 53% | 2620 | 27% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 2194 | 40 | 210 | 50% | 2199 | 26% |
+|  |  | P1 | 2236 | 43 | 192 | 47% | 2276 | 21% |
