@@ -3,7 +3,7 @@
     "Name": "Equinox",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-06 08:47:50",
+    "Generated": "2026-12-07 06:15:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Equinox+<version>&body=###%20Engine%20name%0AEquinox%0A%0A###%20Version%0A3.30"
   },
   "Ratings": {
@@ -47,12 +47,23 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2977,
+      "Range": 13,
+      "Matches": 1858,
+      "Score": "50%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "3.30",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2930,
+      "Elo": 2938,
       "Range": 31,
       "Matches": 344,
       "Score": "52%",
-      "AverageOpponentElo": 2876.0,
+      "AverageOpponentElo": 2884.0,
       "Draws": "34%"
     },
     {
@@ -61,21 +72,10 @@
       "Variant": "E1",
       "Elo": 2942,
       "Range": 25,
-      "Matches": 518,
-      "Score": "52%",
-      "AverageOpponentElo": 2917.0,
+      "Matches": 530,
+      "Score": "51%",
+      "AverageOpponentElo": 2920.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "3.30",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2977,
-      "Range": 13,
-      "Matches": 1858,
-      "Score": "50%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "40%"
     },
     {
       "Version": "3.30",
@@ -92,22 +92,22 @@
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2678,
+      "Elo": 2687,
       "Range": 30,
       "Matches": 358,
       "Score": "50%",
-      "AverageOpponentElo": 2687.0,
+      "AverageOpponentElo": 2696.0,
       "Draws": "33%"
     },
     {
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2654,
+      "Elo": 2657,
       "Range": 28,
       "Matches": 436,
       "Score": "48%",
-      "AverageOpponentElo": 2668.0,
+      "AverageOpponentElo": 2670.0,
       "Draws": "32%"
     }
   ],
