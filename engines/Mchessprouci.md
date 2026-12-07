@@ -8,21 +8,21 @@ Home: https://github.com/tedsummers/MChessProUCI
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.5 | 2026-11-17 | 1191 | 1546 | 1661 |  |
+| 3.5 | 2026-11-17 | 1199 | 1548 | 1677 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.5 | 2026-11-17 | 1341 | 1540 | 1656 |  |
+| 3.5 | 2026-11-17 | 1307 | 1546 | 1669 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 3.5 | 2026-11-17 | 1341 | 1540 | 1656 |  |
+| 3.5 | 2026-11-17 | 1307 | 1546 | 1669 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mchessprouci+<version>&body=###%20Engine%20name%0AMchessprouci%0A%0A###%20Version%0A3.5" target="_blank">Submit new version</a>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:21:12
+Generated: 2026-12-07 06:47:01
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-06 09:21:12
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 3.5 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 1656 | 56 | 112 | 47% | 1742 | 22% |
-|  |  | E1 | 1661 | 38 | 264 | 41% | 1845 | 22% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 1540 | 46 | 180 | 42% | 1724 | 27% |
-|  |  | E1 | 1546 | 39 | 268 | 40% | 1782 | 23% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 1341 | 122 | 42 | 24% | 2084 | 10% |
-|  |  | E1 | 1191 | 48 | 182 | 42% | 1436 | 19% |
+| 3.5 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1677 | 36 | 290 | 43% | 1836 | 23% |
+|  |  | P1 | 1669 | 56 | 116 | 48% | 1743 | 22% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1548 | 38 | 272 | 40% | 1781 | 22% |
+|  |  | P1 | 1546 | 46 | 180 | 42% | 1729 | 27% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1199 | 47 | 186 | 42% | 1434 | 18% |
+|  |  | P1 | 1307 | 112 | 46 | 24% | 2025 | 13% |
