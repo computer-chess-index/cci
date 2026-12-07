@@ -8,14 +8,14 @@ Home: https://github.com/arturoiochoam/Prechess-UCI
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.7.9.9 | 2026-08-08 | 386 | 428 | 393 |  |
+| 0.7.9.9 | 2026-08-08 | 386 | 429 | 394 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 0.7.9.9 | 2026-08-08 | 356 | 351 | 347 |  |
+| 0.7.9.9 | 2026-08-08 | 356 | 355 | 348 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 09:39:37
+Generated: 2026-12-07 07:05:08
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 09:39:37
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 0.7.9.9 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 386 | 43 | 212 | 35% | 629 | 37% |
-|  |  | P1 | 347 | 51 | 112 | 47% | 425 | 55% |
-|  |  | E1 | 393 | 43 | 190 | 41% | 520 | 40% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 358 | 45 | 172 | 37% | 547 | 46% |
-|  |  | P1 | 351 | 51 | 112 | 52% | 441 | 61% |
-|  |  | E1 | 428 | 41 | 232 | 36% | 765 | 37% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 377 | 46 | 180 | 36% | 586 | 39% |
+| 0.7.9.9 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 394 | 43 | 190 | 41% | 521 | 40% |
+|  |  | T1 | 386 | 43 | 212 | 35% | 629 | 37% |
+|  |  | P1 | 348 | 51 | 112 | 47% | 425 | 55% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 429 | 42 | 232 | 36% | 765 | 37% |
+|  |  | T1 | 358 | 45 | 172 | 37% | 547 | 46% |
+|  |  | P1 | 355 | 50 | 116 | 52% | 440 | 59% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 386 | 43 | 178 | 45% | 432 | 44% |
+|  |  | T1 | 377 | 46 | 180 | 36% | 586 | 39% |
 |  |  | P1 | 356 | 51 | 122 | 50% | 400 | 48% |
-|  |  | E1 | 386 | 43 | 178 | 45% | 433 | 44% |
