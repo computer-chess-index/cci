@@ -3,7 +3,7 @@
     "Name": "Prechess",
     "Author": "José Lauro Strapasson & Arthur Matheus.",
     "Home": "https://github.com/arturoiochoam/Prechess-UCI",
-    "Generated": "2026-12-06 09:39:37",
+    "Generated": "2026-12-07 07:05:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prechess+<version>&body=###%20Engine%20name%0APrechess%0A%0A###%20Version%0A0.7.9.9"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "0.7.9.9",
           "Published": "2026-08-08",
           "STC": 386,
-          "LTC": 428,
-          "VLTC": 393,
+          "LTC": 429,
+          "VLTC": 394,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "0.7.9.9",
           "Published": "2026-08-08",
           "STC": 356,
-          "LTC": 351,
-          "VLTC": 347,
+          "LTC": 355,
+          "VLTC": 348,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "0.7.9.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 394,
+      "Range": 43,
+      "Matches": 190,
+      "Score": "41%",
+      "AverageOpponentElo": 521.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "0.7.9.9",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 386,
       "Range": 43,
@@ -66,7 +77,7 @@
       "Version": "0.7.9.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 347,
+      "Elo": 348,
       "Range": 51,
       "Matches": 112,
       "Score": "47%",
@@ -75,14 +86,14 @@
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 393,
-      "Range": 43,
-      "Matches": 190,
-      "Score": "41%",
-      "AverageOpponentElo": 520.0,
-      "Draws": "40%"
+      "Elo": 429,
+      "Range": 42,
+      "Matches": 232,
+      "Score": "36%",
+      "AverageOpponentElo": 765.0,
+      "Draws": "37%"
     },
     {
       "Version": "0.7.9.9",
@@ -99,23 +110,23 @@
       "Version": "0.7.9.9",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 351,
-      "Range": 51,
-      "Matches": 112,
+      "Elo": 355,
+      "Range": 50,
+      "Matches": 116,
       "Score": "52%",
-      "AverageOpponentElo": 441.0,
-      "Draws": "61%"
+      "AverageOpponentElo": 440.0,
+      "Draws": "59%"
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 428,
-      "Range": 41,
-      "Matches": 232,
-      "Score": "36%",
-      "AverageOpponentElo": 765.0,
-      "Draws": "37%"
+      "Elo": 386,
+      "Range": 43,
+      "Matches": 178,
+      "Score": "45%",
+      "AverageOpponentElo": 432.0,
+      "Draws": "44%"
     },
     {
       "Version": "0.7.9.9",
@@ -138,17 +149,6 @@
       "Score": "50%",
       "AverageOpponentElo": 400.0,
       "Draws": "48%"
-    },
-    {
-      "Version": "0.7.9.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 386,
-      "Range": 43,
-      "Matches": 178,
-      "Score": "45%",
-      "AverageOpponentElo": 433.0,
-      "Draws": "44%"
     }
   ],
   "TestConditions": {
