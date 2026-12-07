@@ -8,21 +8,21 @@ Home: https://github.com/TaeyangHan09/ChessEngine-Gambit
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2026-11-25 | 2441 | 3043 | 3143 |  |
+| 1.1 | 2026-11-25 | 2442 | 3044 | 3143 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2026-11-25 | 2695 | 3083 | 3198 |  |
+| 1.1 | 2026-11-25 | 2700 | 3089 | 3206 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 2026-11-25 | 2695 | 3083 | 3198 |  |
+| 1.1 | 2026-11-25 | 2700 | 3089 | 3206 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 <a href="https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit+<version>&body=###%20Engine%20name%0AGambit%0A%0A###%20Version%0A1.1" target="_blank">Submit new version</a>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:54:07
+Generated: 2026-12-07 06:21:53
 
 
 
@@ -48,9 +48,9 @@ Generated: 2026-12-06 08:54:07
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3198 | 52 | 104 | 54% | 3120 | 59% |
-|  |  | E1 | 3143 | 31 | 300 | 52% | 3100 | 52% |
-|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3083 | 37 | 212 | 54% | 3033 | 51% |
-|  |  | E1 | 3043 | 30 | 320 | 53% | 3008 | 52% |
-|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2695 | 43 | 174 | 50% | 2689 | 31% |
-|  |  | E1 | 2441 | 35 | 286 | 54% | 2403 | 26% |
+| 1.1 | VLTC <sub>(2m24s+1.12s)</sub> | P1 | 3206 | 51 | 108 | 54% | 3132 | 58% |
+|  |  | E1 | 3143 | 31 | 308 | 52% | 3102 | 52% |
+|  | LTC <sub>(60.0+0.60s)</sub> | P1 | 3089 | 36 | 220 | 54% | 3044 | 50% |
+|  |  | E1 | 3044 | 30 | 320 | 53% | 3011 | 52% |
+|  | STC <sub>(8.0+0.08s)</sub> | P1 | 2700 | 42 | 182 | 50% | 2697 | 31% |
+|  |  | E1 | 2442 | 35 | 286 | 54% | 2404 | 26% |
