@@ -3,7 +3,7 @@
     "Name": "Rista",
     "Author": "Phan Khoi Nguyen",
     "Home": "https://github.com/Nguyen-dev1506/Rista",
-    "Generated": "2026-12-06 09:47:01",
+    "Generated": "2026-12-07 07:12:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rista+<version>&body=###%20Engine%20name%0ARista%0A%0A###%20Version%0A3.9"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "3.9",
           "Published": "2026-11-29",
-          "STC": 2939,
-          "LTC": 3173,
-          "VLTC": 3271,
+          "STC": 2946,
+          "LTC": 3178,
+          "VLTC": 3274,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "3.9",
           "Published": "2026-11-29",
-          "STC": 2942,
-          "LTC": 3167,
-          "VLTC": 3348,
+          "STC": 2954,
+          "LTC": 3183,
+          "VLTC": 3341,
           "Comment": null
         }
       ]
@@ -45,68 +45,68 @@
     {
       "Version": "3.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3348,
-      "Range": 53,
-      "Matches": 98,
-      "Score": "61%",
-      "AverageOpponentElo": 3214.0,
-      "Draws": "62%"
-    },
-    {
-      "Version": "3.9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3271,
+      "Elo": 3274,
       "Range": 32,
       "Matches": 266,
       "Score": "53%",
-      "AverageOpponentElo": 3214.0,
+      "AverageOpponentElo": 3217.0,
       "Draws": "63%"
     },
     {
       "Version": "3.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3167,
-      "Range": 52,
-      "Matches": 104,
-      "Score": "54%",
-      "AverageOpponentElo": 3087.0,
-      "Draws": "61%"
+      "Elo": 3341,
+      "Range": 47,
+      "Matches": 124,
+      "Score": "57%",
+      "AverageOpponentElo": 3249.0,
+      "Draws": "64%"
     },
     {
       "Version": "3.9",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3173,
+      "Elo": 3178,
       "Range": 29,
-      "Matches": 340,
+      "Matches": 348,
       "Score": "54%",
-      "AverageOpponentElo": 3135.0,
+      "AverageOpponentElo": 3139.0,
       "Draws": "54%"
     },
     {
       "Version": "3.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2942,
-      "Range": 71,
-      "Matches": 68,
-      "Score": "65%",
-      "AverageOpponentElo": 2754.0,
-      "Draws": "41%"
+      "Elo": 3183,
+      "Range": 48,
+      "Matches": 120,
+      "Score": "55%",
+      "AverageOpponentElo": 3108.0,
+      "Draws": "63%"
     },
     {
       "Version": "3.9",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2939,
-      "Range": 35,
-      "Matches": 240,
-      "Score": "50%",
-      "AverageOpponentElo": 2932.0,
-      "Draws": "43%"
+      "Elo": 2946,
+      "Range": 33,
+      "Matches": 268,
+      "Score": "51%",
+      "AverageOpponentElo": 2935.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "3.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2954,
+      "Range": 53,
+      "Matches": 112,
+      "Score": "59%",
+      "AverageOpponentElo": 2839.0,
+      "Draws": "45%"
     }
   ],
   "TestConditions": {
