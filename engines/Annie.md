@@ -8,14 +8,14 @@ Home: https://github.com/tsoj/Annie
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2 | 2026-01-17 | 1265 | 1392 | 1461 |  |
+| 1.2 | 2026-01-17 | 1270 | 1395 | 1465 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings P1 <sub>(Ultra 7 265T (1.50 GHz) - P-Core)</sub>
 
 | Version | Published | STC <sub>8.0+0.08s  | LTC <sub>60.0+0.60s | VLTC <sub>2m24s+1.12s | Comment |
 | --- | --- | --- | --- | --- | --- |
-| 1.2 | 2026-01-17 | 1296 | 1396 | 1412 |  |
+| 1.2 | 2026-01-17 | 1301 | 1400 | 1418 |  |
  | | | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | cElo <sub>(∆ prev) | 
 
 ## Elo Ratings T1 <sub>(i5-7500T 2.70GHz)</sub>
@@ -40,7 +40,7 @@ Opening book: 8_moves_v3<br>
  Lists:
 Ratings: <a href=https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv target="_blank">Complete list</a>
 
-Generated: 2026-12-06 08:13:30
+Generated: 2026-12-07 05:41:13
 
 
 
@@ -48,12 +48,12 @@ Generated: 2026-12-06 08:13:30
 
 | Version | Time Control | Variant | Elo  | Range +/- | Matches | Score | Average Opponent Elo | Draws |
 | --- | --- |--- | --- | --- | --- | --- | --- | --- |
-| 1.2 | VLTC <sub>(2m24s+1.12s)</sub> | T1 | 1542 | 26 | 570 | 49% | 1578 | 16% |
-|  |  | P1 | 1412 | 37 | 276 | 54% | 1372 | 17% |
-|  |  | E1 | 1461 | 31 | 394 | 45% | 1555 | 17% |
-|  | LTC <sub>(60.0+0.60s)</sub> | T1 | 1524 | 25 | 652 | 44% | 1596 | 17% |
-|  |  | P1 | 1396 | 44 | 200 | 49% | 1443 | 17% |
-|  |  | E1 | 1392 | 32 | 386 | 49% | 1442 | 15% |
-|  | STC <sub>(8.0+0.08s)</sub> | T1 | 1330 | 27 | 600 | 55% | 1251 | 16% |
-|  |  | P1 | 1296 | 36 | 262 | 51% | 1284 | 24% |
-|  |  | E1 | 1265 | 29 | 412 | 49% | 1287 | 27% |
+| 1.2 | VLTC <sub>(2m24s+1.12s)</sub> | E1 | 1465 | 31 | 394 | 45% | 1559 | 17% |
+|  |  | T1 | 1542 | 26 | 570 | 49% | 1578 | 16% |
+|  |  | P1 | 1418 | 37 | 276 | 54% | 1377 | 17% |
+|  | LTC <sub>(60.0+0.60s)</sub> | E1 | 1395 | 32 | 386 | 49% | 1446 | 15% |
+|  |  | T1 | 1524 | 25 | 652 | 44% | 1596 | 17% |
+|  |  | P1 | 1400 | 44 | 200 | 49% | 1449 | 17% |
+|  | STC <sub>(8.0+0.08s)</sub> | E1 | 1270 | 29 | 416 | 49% | 1288 | 27% |
+|  |  | T1 | 1330 | 27 | 600 | 55% | 1251 | 16% |
+|  |  | P1 | 1301 | 36 | 262 | 51% | 1289 | 24% |
