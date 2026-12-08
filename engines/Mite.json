@@ -3,7 +3,7 @@
     "Name": "Mite",
     "Author": "Viraj Ravani",
     "Home": "https://github.com/v3ravani/mite-chess-engine",
-    "Generated": "2026-12-07 22:30:03",
+    "Generated": "2026-12-08 06:34:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mite+<version>&body=###%20Engine%20name%0AMite%0A%0A###%20Version%0A1.0.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-10-12",
-          "STC": 1632,
-          "LTC": 1951,
-          "VLTC": 2074,
+          "STC": 1634,
+          "LTC": 1952,
+          "VLTC": 2076,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-10-12",
-          "STC": 1658,
-          "LTC": 1983,
-          "VLTC": 2068,
+          "STC": 1655,
+          "LTC": 1978,
+          "VLTC": 2064,
           "Comment": null
         }
       ]
@@ -45,68 +45,68 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2074,
-      "Range": 32,
-      "Matches": 380,
-      "Score": "47%",
-      "AverageOpponentElo": 2140.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2068,
+      "Elo": 2064,
       "Range": 38,
       "Matches": 264,
       "Score": "49%",
-      "AverageOpponentElo": 2088.0,
+      "AverageOpponentElo": 2084.0,
       "Draws": "19%"
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1983,
-      "Range": 35,
-      "Matches": 314,
-      "Score": "49%",
-      "AverageOpponentElo": 1985.0,
-      "Draws": "18%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2076,
+      "Range": 32,
+      "Matches": 380,
+      "Score": "47%",
+      "AverageOpponentElo": 2142.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1951,
+      "Elo": 1952,
       "Range": 32,
       "Matches": 374,
       "Score": "51%",
-      "AverageOpponentElo": 1939.0,
+      "AverageOpponentElo": 1940.0,
       "Draws": "14%"
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1658,
-      "Range": 40,
-      "Matches": 256,
-      "Score": "53%",
-      "AverageOpponentElo": 1616.0,
-      "Draws": "15%"
+      "Elo": 1978,
+      "Range": 35,
+      "Matches": 318,
+      "Score": "49%",
+      "AverageOpponentElo": 1982.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1632,
+      "Elo": 1634,
       "Range": 32,
       "Matches": 364,
       "Score": "53%",
-      "AverageOpponentElo": 1573.0,
+      "AverageOpponentElo": 1575.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1655,
+      "Range": 40,
+      "Matches": 256,
+      "Score": "53%",
+      "AverageOpponentElo": 1613.0,
+      "Draws": "15%"
     }
   ],
   "TestConditions": {
