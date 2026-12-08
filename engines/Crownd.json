@@ -3,7 +3,7 @@
     "Name": "Crownd",
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-07 20:45:22",
+    "Generated": "2026-12-08 05:59:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "1.0",
           "Published": "2026-11-17",
           "STC": 3376,
-          "LTC": 3587,
-          "VLTC": 3622,
+          "LTC": 3590,
+          "VLTC": 3625,
           "Comment": null
         }
       ]
@@ -28,8 +28,8 @@
         {
           "Version": "1.0",
           "Published": "2026-11-17",
-          "STC": 3460,
-          "LTC": 3599,
+          "STC": 3457,
+          "LTC": 3598,
           "VLTC": 3637,
           "Comment": null
         }
@@ -46,11 +46,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3622,
-      "Range": 28,
-      "Matches": 398,
+      "Elo": 3625,
+      "Range": 27,
+      "Matches": 402,
       "Score": "66%",
-      "AverageOpponentElo": 3332.0,
+      "AverageOpponentElo": 3337.0,
       "Draws": "65%"
     },
     {
@@ -58,44 +58,33 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3637,
-      "Range": 35,
-      "Matches": 218,
-      "Score": "64%",
-      "AverageOpponentElo": 3451.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3599,
-      "Range": 38,
-      "Matches": 188,
+      "Range": 34,
+      "Matches": 230,
       "Score": "63%",
-      "AverageOpponentElo": 3397.0,
+      "AverageOpponentElo": 3459.0,
       "Draws": "71%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3587,
+      "Elo": 3590,
       "Range": 26,
       "Matches": 424,
       "Score": "65%",
-      "AverageOpponentElo": 3340.0,
+      "AverageOpponentElo": 3343.0,
       "Draws": "66%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3460,
-      "Range": 34,
-      "Matches": 218,
-      "Score": "58%",
-      "AverageOpponentElo": 3328.0,
-      "Draws": "76%"
+      "Elo": 3598,
+      "Range": 37,
+      "Matches": 196,
+      "Score": "63%",
+      "AverageOpponentElo": 3403.0,
+      "Draws": "72%"
     },
     {
       "Version": "1.0",
@@ -103,10 +92,21 @@
       "Variant": "E1",
       "Elo": 3376,
       "Range": 24,
-      "Matches": 478,
+      "Matches": 486,
       "Score": "60%",
-      "AverageOpponentElo": 3204.0,
-      "Draws": "63%"
+      "AverageOpponentElo": 3209.0,
+      "Draws": "62%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3457,
+      "Range": 34,
+      "Matches": 218,
+      "Score": "58%",
+      "AverageOpponentElo": 3325.0,
+      "Draws": "76%"
     }
   ],
   "TestConditions": {
