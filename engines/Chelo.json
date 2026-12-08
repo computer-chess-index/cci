@@ -3,7 +3,7 @@
     "Name": "Chelo",
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-07 20:28:13",
+    "Generated": "2026-12-08 05:52:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "1.0",
           "Published": "2026-11-27",
-          "STC": 517,
-          "LTC": 618,
+          "STC": 524,
+          "LTC": 620,
           "VLTC": 697,
           "Comment": null
         }
@@ -28,9 +28,9 @@
         {
           "Version": "1.0",
           "Published": "2026-11-27",
-          "STC": 382,
+          "STC": 383,
           "LTC": 500,
-          "VLTC": 733,
+          "VLTC": 732,
           "Comment": null
         }
       ]
@@ -50,18 +50,18 @@
       "Range": 44,
       "Matches": 246,
       "Score": "31%",
-      "AverageOpponentElo": 965.0,
+      "AverageOpponentElo": 967.0,
       "Draws": "22%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 733,
+      "Elo": 732,
       "Range": 142,
       "Matches": 36,
       "Score": "10%",
-      "AverageOpponentElo": 1362.0,
+      "AverageOpponentElo": 1359.0,
       "Draws": "14%"
     },
     {
@@ -72,25 +72,25 @@
       "Range": 97,
       "Matches": 48,
       "Score": "30%",
-      "AverageOpponentElo": 938.0,
+      "AverageOpponentElo": 937.0,
       "Draws": "27%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 618,
+      "Elo": 620,
       "Range": 43,
-      "Matches": 224,
-      "Score": "36%",
-      "AverageOpponentElo": 913.0,
+      "Matches": 230,
+      "Score": "37%",
+      "AverageOpponentElo": 902.0,
       "Draws": "33%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 382,
+      "Elo": 383,
       "Range": 72,
       "Matches": 76,
       "Score": "26%",
@@ -101,12 +101,12 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 517,
+      "Elo": 524,
       "Range": 44,
-      "Matches": 220,
-      "Score": "30%",
-      "AverageOpponentElo": 845.0,
-      "Draws": "32%"
+      "Matches": 224,
+      "Score": "32%",
+      "AverageOpponentElo": 836.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
