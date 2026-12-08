@@ -3,7 +3,7 @@
     "Name": "Superultra",
     "Author": "Alexander Liang",
     "Home": "https://github.com/A1exL1ang/Superultra",
-    "Generated": "2026-12-07 23:25:42",
+    "Generated": "2026-12-08 07:03:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Superultra+<version>&body=###%20Engine%20name%0ASuperultra%0A%0A###%20Version%0A2.0"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "2.0",
           "Published": "2024-02-02",
           "STC": null,
-          "LTC": 3264,
-          "VLTC": 3330,
+          "LTC": 3267,
+          "VLTC": 3335,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "2.0",
           "Published": "2024-02-02",
           "STC": null,
-          "LTC": 3308,
-          "VLTC": 3370,
+          "LTC": 3305,
+          "VLTC": 3366,
           "Comment": null
         }
       ]
@@ -54,6 +54,28 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3366,
+      "Range": 27,
+      "Matches": 356,
+      "Score": "52%",
+      "AverageOpponentElo": 3349.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3335,
+      "Range": 22,
+      "Matches": 516,
+      "Score": "49%",
+      "AverageOpponentElo": 3340.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3379,
       "Range": 11,
@@ -64,25 +86,25 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3370,
-      "Range": 27,
-      "Matches": 352,
+      "Elo": 3305,
+      "Range": 26,
+      "Matches": 386,
       "Score": "52%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "68%"
+      "AverageOpponentElo": 3289.0,
+      "Draws": "70%"
     },
     {
       "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3330,
-      "Range": 23,
-      "Matches": 500,
-      "Score": "49%",
-      "AverageOpponentElo": 3339.0,
-      "Draws": "68%"
+      "Elo": 3267,
+      "Range": 24,
+      "Matches": 444,
+      "Score": "50%",
+      "AverageOpponentElo": 3263.0,
+      "Draws": "62%"
     },
     {
       "Version": "2.0",
@@ -94,28 +116,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3313.0,
       "Draws": "67%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3308,
-      "Range": 26,
-      "Matches": 374,
-      "Score": "52%",
-      "AverageOpponentElo": 3290.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3264,
-      "Range": 24,
-      "Matches": 444,
-      "Score": "50%",
-      "AverageOpponentElo": 3260.0,
-      "Draws": "62%"
     },
     {
       "Version": "2.0",
