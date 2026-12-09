@@ -3,7 +3,7 @@
     "Name": "Algae",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-08 05:38:11",
+    "Generated": "2026-12-09 05:38:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Algae+<version>&body=###%20Engine%20name%0AAlgae%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -58,28 +58,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1323,
-      "Range": 40,
-      "Matches": 240,
-      "Score": "48%",
-      "AverageOpponentElo": 1353.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1376,
-      "Range": 32,
-      "Matches": 376,
-      "Score": "51%",
-      "AverageOpponentElo": 1355.0,
-      "Draws": "15%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1355,
       "Range": 24,
@@ -87,6 +65,28 @@
       "Score": "58%",
       "AverageOpponentElo": 1241.0,
       "Draws": "12%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1335,
+      "Range": 40,
+      "Matches": 240,
+      "Score": "48%",
+      "AverageOpponentElo": 1365.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1377,
+      "Range": 32,
+      "Matches": 376,
+      "Score": "51%",
+      "AverageOpponentElo": 1357.0,
+      "Draws": "15%"
     }
   ],
   "TestConditions": {
