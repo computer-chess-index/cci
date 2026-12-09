@@ -3,7 +3,7 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-08 06:17:04",
+    "Generated": "2026-12-09 06:17:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3054,
+          "STC": 3055,
           "LTC": 3372,
-          "VLTC": 3430,
+          "VLTC": 3433,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3156,
-          "LTC": 3386,
-          "VLTC": 3433,
+          "STC": 3167,
+          "LTC": 3397,
+          "VLTC": 3443,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3433,
-      "Range": 29,
-      "Matches": 302,
-      "Score": "56%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3430,
-      "Range": 26,
-      "Matches": 394,
-      "Score": "54%",
-      "AverageOpponentElo": 3362.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3434,
       "Range": 22,
@@ -86,13 +64,46 @@
     },
     {
       "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3443,
+      "Range": 29,
+      "Matches": 306,
+      "Score": "56%",
+      "AverageOpponentElo": 3360.0,
+      "Draws": "72%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3433,
+      "Range": 26,
+      "Matches": 398,
+      "Score": "55%",
+      "AverageOpponentElo": 3364.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3397,
+      "Range": 31,
+      "Matches": 274,
+      "Score": "53%",
+      "AverageOpponentElo": 3353.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3372,
-      "Range": 25,
-      "Matches": 448,
+      "Range": 24,
+      "Matches": 460,
       "Score": "53%",
-      "AverageOpponentElo": 3293.0,
+      "AverageOpponentElo": 3297.0,
       "Draws": "64%"
     },
     {
@@ -108,24 +119,24 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3386,
-      "Range": 31,
-      "Matches": 274,
-      "Score": "53%",
-      "AverageOpponentElo": 3343.0,
-      "Draws": "66%"
+      "Elo": 3167,
+      "Range": 27,
+      "Matches": 386,
+      "Score": "47%",
+      "AverageOpponentElo": 3195.0,
+      "Draws": "51%"
     },
     {
       "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3054,
+      "Elo": 3055,
       "Range": 23,
       "Matches": 530,
       "Score": "47%",
-      "AverageOpponentElo": 3081.0,
+      "AverageOpponentElo": 3083.0,
       "Draws": "48%"
     },
     {
@@ -138,17 +149,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3120.0,
       "Draws": "56%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3156,
-      "Range": 27,
-      "Matches": 386,
-      "Score": "47%",
-      "AverageOpponentElo": 3183.0,
-      "Draws": "51%"
     }
   ],
   "TestConditions": {
