@@ -3,7 +3,7 @@
     "Name": "Rybka",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-08 06:54:04",
+    "Generated": "2026-12-09 06:55:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a"
   },
   "Ratings": {
@@ -47,12 +47,23 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2762,
+      "Range": 27,
+      "Matches": 450,
+      "Score": "52%",
+      "AverageOpponentElo": 2732.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2738,
+      "Elo": 2750,
       "Range": 36,
       "Matches": 272,
       "Score": "55%",
-      "AverageOpponentElo": 2608.0,
+      "AverageOpponentElo": 2619.0,
       "Draws": "29%"
     },
     {
@@ -68,24 +79,24 @@
     },
     {
       "Version": "2.3.2a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2761,
-      "Range": 27,
-      "Matches": 450,
-      "Score": "52%",
-      "AverageOpponentElo": 2731.0,
-      "Draws": "31%"
+      "Elo": 1987,
+      "Range": 29,
+      "Matches": 460,
+      "Score": "43%",
+      "AverageOpponentElo": 2067.0,
+      "Draws": "21%"
     },
     {
       "Version": "2.3.2a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2036,
+      "Elo": 2048,
       "Range": 35,
       "Matches": 304,
       "Score": "44%",
-      "AverageOpponentElo": 2099.0,
+      "AverageOpponentElo": 2110.0,
       "Draws": "21%"
     },
     {
@@ -98,17 +109,6 @@
       "Score": "45%",
       "AverageOpponentElo": 2368.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1983,
-      "Range": 29,
-      "Matches": 456,
-      "Score": "42%",
-      "AverageOpponentElo": 2067.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
