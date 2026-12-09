@@ -3,7 +3,7 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-08 06:13:54",
+    "Generated": "2026-12-09 06:14:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "2026.02.08",
           "Published": "2026-02-08",
-          "STC": 1323,
-          "LTC": 1466,
-          "VLTC": 1519,
+          "STC": 1326,
+          "LTC": 1467,
+          "VLTC": 1520,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "2026.02.08",
           "Published": "2026-02-08",
-          "STC": 1374,
-          "LTC": 1516,
-          "VLTC": 1489,
+          "STC": 1386,
+          "LTC": 1531,
+          "VLTC": 1501,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1489,
-      "Range": 37,
-      "Matches": 240,
-      "Score": "45%",
-      "AverageOpponentElo": 1597.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1519,
-      "Range": 29,
-      "Matches": 406,
-      "Score": "51%",
-      "AverageOpponentElo": 1542.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1582,
       "Range": 24,
@@ -86,9 +64,42 @@
     },
     {
       "Version": "2026.02.08",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1501,
+      "Range": 37,
+      "Matches": 240,
+      "Score": "45%",
+      "AverageOpponentElo": 1609.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1520,
+      "Range": 29,
+      "Matches": 410,
+      "Score": "51%",
+      "AverageOpponentElo": 1542.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1531,
+      "Range": 33,
+      "Matches": 314,
+      "Score": "43%",
+      "AverageOpponentElo": 1646.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "2026.02.08",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1466,
+      "Elo": 1467,
       "Range": 30,
       "Matches": 370,
       "Score": "48%",
@@ -108,24 +119,24 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1516,
+      "Elo": 1386,
       "Range": 34,
-      "Matches": 306,
-      "Score": "42%",
-      "AverageOpponentElo": 1638.0,
-      "Draws": "32%"
+      "Matches": 260,
+      "Score": "53%",
+      "AverageOpponentElo": 1364.0,
+      "Draws": "41%"
     },
     {
       "Version": "2026.02.08",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1323,
+      "Elo": 1326,
       "Range": 30,
-      "Matches": 348,
+      "Matches": 352,
       "Score": "50%",
-      "AverageOpponentElo": 1320.0,
+      "AverageOpponentElo": 1322.0,
       "Draws": "36%"
     },
     {
@@ -138,17 +149,6 @@
       "Score": "56%",
       "AverageOpponentElo": 1283.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1374,
-      "Range": 34,
-      "Matches": 260,
-      "Score": "53%",
-      "AverageOpponentElo": 1351.0,
-      "Draws": "41%"
     }
   ],
   "TestConditions": {
