@@ -3,7 +3,7 @@
     "Name": "DiscoCheck",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-08 06:03:13",
+    "Generated": "2026-12-09 06:03:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DiscoCheck+<version>&body=###%20Engine%20name%0ADiscoCheck%0A%0A###%20Version%0A5.2.1"
   },
   "Ratings": {
@@ -47,6 +47,17 @@
     {
       "Version": "5.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2703,
+      "Range": 32,
+      "Matches": 370,
+      "Score": "54%",
+      "AverageOpponentElo": 2579.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "5.2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2719,
       "Range": 14,
@@ -59,23 +70,23 @@
       "Version": "5.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2697,
+      "Elo": 2699,
       "Range": 28,
       "Matches": 460,
       "Score": "51%",
-      "AverageOpponentElo": 2664.0,
+      "AverageOpponentElo": 2665.0,
       "Draws": "26%"
     },
     {
       "Version": "5.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2691,
-      "Range": 32,
-      "Matches": 370,
-      "Score": "54%",
-      "AverageOpponentElo": 2568.0,
-      "Draws": "25%"
+      "Elo": 2441,
+      "Range": 35,
+      "Matches": 286,
+      "Score": "50%",
+      "AverageOpponentElo": 2446.0,
+      "Draws": "24%"
     },
     {
       "Version": "5.2.1",
@@ -92,22 +103,11 @@
       "Version": "5.2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2399,
+      "Elo": 2400,
       "Range": 29,
       "Matches": 404,
       "Score": "48%",
-      "AverageOpponentElo": 2411.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "5.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2431,
-      "Range": 35,
-      "Matches": 286,
-      "Score": "50%",
-      "AverageOpponentElo": 2435.0,
+      "AverageOpponentElo": 2412.0,
       "Draws": "24%"
     }
   ],
