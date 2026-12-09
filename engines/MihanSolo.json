@@ -3,7 +3,7 @@
     "Name": "MihanSolo",
     "Author": "Benaragama Mihan",
     "Home": "https://github.com/montypylons/mihansolo_bot",
-    "Generated": "2026-12-08 06:33:00",
+    "Generated": "2026-12-09 06:34:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MihanSolo+<version>&body=###%20Engine%20name%0AMihanSolo%0A%0A###%20Version%0A9.0.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "9.0.0",
           "Published": "2025-10-01",
-          "STC": 1224,
+          "STC": 1226,
           "LTC": 1374,
-          "VLTC": 1415,
+          "VLTC": 1418,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "9.0.0",
           "Published": "2025-10-01",
-          "STC": 1177,
-          "LTC": 1335,
-          "VLTC": 1386,
+          "STC": 1189,
+          "LTC": 1346,
+          "VLTC": 1399,
           "Comment": null
         }
       ]
@@ -54,10 +54,21 @@
     {
       "Version": "9.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1399,
+      "Range": 40,
+      "Matches": 218,
+      "Score": "46%",
+      "AverageOpponentElo": 1430.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "9.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1415,
+      "Elo": 1418,
       "Range": 29,
-      "Matches": 374,
+      "Matches": 378,
       "Score": "50%",
       "AverageOpponentElo": 1453.0,
       "Draws": "43%"
@@ -75,14 +86,14 @@
     },
     {
       "Version": "9.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1386,
-      "Range": 40,
-      "Matches": 218,
-      "Score": "46%",
-      "AverageOpponentElo": 1419.0,
-      "Draws": "29%"
+      "Elo": 1346,
+      "Range": 36,
+      "Matches": 248,
+      "Score": "51%",
+      "AverageOpponentElo": 1330.0,
+      "Draws": "38%"
     },
     {
       "Version": "9.0.0",
@@ -92,7 +103,7 @@
       "Range": 32,
       "Matches": 330,
       "Score": "50%",
-      "AverageOpponentElo": 1419.0,
+      "AverageOpponentElo": 1420.0,
       "Draws": "37%"
     },
     {
@@ -108,24 +119,13 @@
     },
     {
       "Version": "9.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1335,
-      "Range": 36,
-      "Matches": 248,
-      "Score": "51%",
-      "AverageOpponentElo": 1319.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "9.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1224,
+      "Elo": 1226,
       "Range": 28,
       "Matches": 438,
       "Score": "51%",
-      "AverageOpponentElo": 1224.0,
+      "AverageOpponentElo": 1227.0,
       "Draws": "33%"
     },
     {
@@ -143,11 +143,11 @@
       "Version": "9.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1177,
+      "Elo": 1189,
       "Range": 37,
       "Matches": 238,
       "Score": "51%",
-      "AverageOpponentElo": 1195.0,
+      "AverageOpponentElo": 1207.0,
       "Draws": "34%"
     }
   ],
