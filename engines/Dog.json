@@ -3,7 +3,7 @@
     "Name": "Dog",
     "Author": "Folkert van Heusden",
     "Home": "https://github.com/folkertvanheusden/Dog",
-    "Generated": "2026-12-08 06:03:31",
+    "Generated": "2026-12-09 06:03:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dog+<version>&body=###%20Engine%20name%0ADog%0A%0A###%20Version%0A4.10.2"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "4.10.2",
           "Published": "2025-12-05",
-          "STC": 2697,
-          "LTC": 2994,
-          "VLTC": 3081,
+          "STC": 2699,
+          "LTC": 2996,
+          "VLTC": 3083,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "4.10.2",
           "Published": "2025-12-05",
-          "STC": 2768,
-          "LTC": 3008,
-          "VLTC": 3071,
+          "STC": 2778,
+          "LTC": 3019,
+          "VLTC": 3082,
           "Comment": null
         }
       ]
@@ -54,12 +54,23 @@
     {
       "Version": "4.10.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3082,
+      "Range": 34,
+      "Matches": 260,
+      "Score": "55%",
+      "AverageOpponentElo": 3012.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "4.10.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3081,
+      "Elo": 3083,
       "Range": 26,
       "Matches": 438,
       "Score": "53%",
-      "AverageOpponentElo": 3047.0,
+      "AverageOpponentElo": 3048.0,
       "Draws": "48%"
     },
     {
@@ -75,14 +86,25 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3071,
-      "Range": 34,
-      "Matches": 260,
-      "Score": "55%",
-      "AverageOpponentElo": 3001.0,
+      "Elo": 3019,
+      "Range": 27,
+      "Matches": 388,
+      "Score": "51%",
+      "AverageOpponentElo": 2989.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "4.10.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2996,
+      "Range": 25,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 2975.0,
+      "Draws": "45%"
     },
     {
       "Version": "4.10.2",
@@ -97,25 +119,14 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3008,
-      "Range": 27,
-      "Matches": 388,
-      "Score": "51%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "4.10.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2994,
-      "Range": 25,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 2974.0,
-      "Draws": "45%"
+      "Elo": 2699,
+      "Range": 26,
+      "Matches": 472,
+      "Score": "47%",
+      "AverageOpponentElo": 2731.0,
+      "Draws": "35%"
     },
     {
       "Version": "4.10.2",
@@ -132,23 +143,12 @@
       "Version": "4.10.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2768,
+      "Elo": 2778,
       "Range": 30,
       "Matches": 352,
       "Score": "46%",
-      "AverageOpponentElo": 2815.0,
+      "AverageOpponentElo": 2826.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "4.10.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2697,
-      "Range": 26,
-      "Matches": 472,
-      "Score": "47%",
-      "AverageOpponentElo": 2730.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
