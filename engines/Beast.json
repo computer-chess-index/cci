@@ -3,7 +3,7 @@
     "Name": "Beast",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/beast",
-    "Generated": "2026-12-09 05:45:14",
+    "Generated": "2026-12-10 05:44:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "3.3.3",
           "Published": "2026-04-29",
-          "STC": 682,
+          "STC": 672,
           "LTC": 884,
-          "VLTC": 940,
+          "VLTC": 938,
           "Comment": null
         }
       ]
@@ -29,7 +29,7 @@
           "Version": "3.3.3",
           "Published": "2026-04-29",
           "STC": 667,
-          "LTC": 921,
+          "LTC": 922,
           "VLTC": 980,
           "Comment": null
         }
@@ -77,11 +77,11 @@
       "Version": "3.3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 940,
+      "Elo": 938,
       "Range": 36,
       "Matches": 312,
       "Score": "45%",
-      "AverageOpponentElo": 1114.0,
+      "AverageOpponentElo": 1112.0,
       "Draws": "22%"
     },
     {
@@ -99,12 +99,12 @@
       "Version": "3.3.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 921,
-      "Range": 47,
-      "Matches": 162,
+      "Elo": 922,
+      "Range": 46,
+      "Matches": 166,
       "Score": "47%",
-      "AverageOpponentElo": 1027.0,
-      "Draws": "28%"
+      "AverageOpponentElo": 1026.0,
+      "Draws": "29%"
     },
     {
       "Version": "3.3.3",
@@ -136,18 +136,18 @@
       "Range": 56,
       "Matches": 124,
       "Score": "50%",
-      "AverageOpponentElo": 667.0,
+      "AverageOpponentElo": 668.0,
       "Draws": "15%"
     },
     {
       "Version": "3.3.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 682,
+      "Elo": 672,
       "Range": 41,
-      "Matches": 252,
-      "Score": "45%",
-      "AverageOpponentElo": 853.0,
+      "Matches": 256,
+      "Score": "44%",
+      "AverageOpponentElo": 851.0,
       "Draws": "16%"
     }
   ],
