@@ -3,7 +3,7 @@
     "Name": "Fishrod",
     "Author": "Murat Can Isbilen",
     "Home": "https://github.com/Xelma123/Fishrod",
-    "Generated": "2026-12-09 06:10:14",
+    "Generated": "2026-12-10 06:09:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fishrod+<version>&body=###%20Engine%20name%0AFishrod%0A%0A###%20Version%0A0.1.0"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-11-21",
           "STC": 1899,
           "LTC": 2198,
-          "VLTC": 2295,
+          "VLTC": 2303,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.1.0",
           "Published": "2026-11-21",
-          "STC": 2007,
-          "LTC": 2221,
-          "VLTC": 2237,
+          "STC": 2009,
+          "LTC": 2222,
+          "VLTC": 2238,
           "Comment": null
         }
       ]
@@ -46,33 +46,33 @@
       "Version": "0.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2237,
+      "Elo": 2238,
       "Range": 72,
       "Matches": 64,
       "Score": "50%",
-      "AverageOpponentElo": 2234.0,
+      "AverageOpponentElo": 2237.0,
       "Draws": "28%"
     },
     {
       "Version": "0.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2295,
-      "Range": 57,
-      "Matches": 104,
-      "Score": "47%",
-      "AverageOpponentElo": 2323.0,
-      "Draws": "28%"
+      "Elo": 2303,
+      "Range": 56,
+      "Matches": 108,
+      "Score": "48%",
+      "AverageOpponentElo": 2322.0,
+      "Draws": "27%"
     },
     {
       "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2221,
+      "Elo": 2222,
       "Range": 69,
       "Matches": 74,
       "Score": "45%",
-      "AverageOpponentElo": 2273.0,
+      "AverageOpponentElo": 2276.0,
       "Draws": "20%"
     },
     {
@@ -90,11 +90,11 @@
       "Version": "0.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2007,
+      "Elo": 2009,
       "Range": 78,
       "Matches": 60,
       "Score": "49%",
-      "AverageOpponentElo": 2017.0,
+      "AverageOpponentElo": 2020.0,
       "Draws": "12%"
     },
     {
@@ -102,7 +102,7 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1899,
-      "Range": 59,
+      "Range": 60,
       "Matches": 110,
       "Score": "43%",
       "AverageOpponentElo": 1968.0,
