@@ -3,7 +3,7 @@
     "Name": "Paradox",
     "Author": null,
     "Home": "https://github.com/AdrianGHUB15/Simple-Engine-Paradox",
-    "Generated": "2026-12-09 06:43:32",
+    "Generated": "2026-12-10 06:41:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Paradox+<version>&body=###%20Engine%20name%0AParadox%0A%0A###%20Version%0A2"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-07-09",
           "STC": 937,
           "LTC": 1338,
-          "VLTC": 1550,
+          "VLTC": 1548,
           "Comment": null
         }
       ]
@@ -77,23 +77,12 @@
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1550,
+      "Elo": 1548,
       "Range": 28,
-      "Matches": 418,
+      "Matches": 422,
       "Score": "47%",
-      "AverageOpponentElo": 1602.0,
+      "AverageOpponentElo": 1601.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1513,
-      "Range": 30,
-      "Matches": 370,
-      "Score": "47%",
-      "AverageOpponentElo": 1557.0,
-      "Draws": "31%"
     },
     {
       "Version": "2",
@@ -119,14 +108,14 @@
     },
     {
       "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1000,
-      "Range": 33,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 1006.0,
-      "Draws": "27%"
+      "Elo": 1513,
+      "Range": 30,
+      "Matches": 370,
+      "Score": "47%",
+      "AverageOpponentElo": 1557.0,
+      "Draws": "31%"
     },
     {
       "Version": "2",
@@ -149,6 +138,17 @@
       "Score": "48%",
       "AverageOpponentElo": 979.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1000,
+      "Range": 33,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 1006.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
