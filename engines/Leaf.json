@@ -3,7 +3,7 @@
     "Name": "Leaf",
     "Author": null,
     "Home": "https://github.com/taperihn0/Leaf-Engine",
-    "Generated": "2026-12-09 06:27:40",
+    "Generated": "2026-12-10 06:26:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leaf+<version>&body=###%20Engine%20name%0ALeaf%0A%0A###%20Version%0A1.0.1"
   },
   "Ratings": {
@@ -15,7 +15,7 @@
           "Version": "1.0.1",
           "Published": "2026-07-29",
           "STC": 2558,
-          "LTC": 2790,
+          "LTC": 2792,
           "VLTC": 2842,
           "Comment": null
         }
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.1",
           "Published": "2026-07-29",
-          "STC": 2603,
-          "LTC": 2803,
-          "VLTC": 2881,
+          "STC": 2610,
+          "LTC": 2801,
+          "VLTC": 2884,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2881,
-      "Range": 31,
-      "Matches": 336,
-      "Score": "50%",
-      "AverageOpponentElo": 2884.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2842,
-      "Range": 28,
-      "Matches": 430,
-      "Score": "49%",
-      "AverageOpponentElo": 2850.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2873,
       "Range": 31,
@@ -86,25 +64,25 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2803,
-      "Range": 33,
-      "Matches": 294,
-      "Score": "47%",
-      "AverageOpponentElo": 2830.0,
-      "Draws": "37%"
+      "Elo": 2884,
+      "Range": 31,
+      "Matches": 336,
+      "Score": "50%",
+      "AverageOpponentElo": 2885.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2790,
-      "Range": 25,
-      "Matches": 528,
-      "Score": "48%",
-      "AverageOpponentElo": 2808.0,
-      "Draws": "35%"
+      "Elo": 2842,
+      "Range": 27,
+      "Matches": 438,
+      "Score": "49%",
+      "AverageOpponentElo": 2850.0,
+      "Draws": "32%"
     },
     {
       "Version": "1.0.1",
@@ -119,14 +97,25 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2558,
-      "Range": 28,
-      "Matches": 436,
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2801,
+      "Range": 33,
+      "Matches": 298,
       "Score": "46%",
-      "AverageOpponentElo": 2577.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2831.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2792,
+      "Range": 25,
+      "Matches": 530,
+      "Score": "48%",
+      "AverageOpponentElo": 2807.0,
+      "Draws": "35%"
     },
     {
       "Version": "1.0.1",
@@ -143,12 +132,23 @@
       "Version": "1.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2603,
-      "Range": 29,
-      "Matches": 400,
+      "Elo": 2610,
+      "Range": 28,
+      "Matches": 408,
       "Score": "46%",
-      "AverageOpponentElo": 2643.0,
-      "Draws": "32%"
+      "AverageOpponentElo": 2646.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2558,
+      "Range": 28,
+      "Matches": 436,
+      "Score": "46%",
+      "AverageOpponentElo": 2577.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
