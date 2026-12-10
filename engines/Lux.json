@@ -3,7 +3,7 @@
     "Name": "Lux",
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-09 06:30:21",
+    "Generated": "2026-12-10 06:28:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "5.0",
           "Published": "2026-04-10",
-          "STC": 2230,
+          "STC": 2229,
           "LTC": 2576,
           "VLTC": 2661,
           "Comment": null
@@ -28,9 +28,9 @@
         {
           "Version": "5.0",
           "Published": "2026-04-10",
-          "STC": 2264,
-          "LTC": 2597,
-          "VLTC": 2722,
+          "STC": 2267,
+          "LTC": 2595,
+          "VLTC": 2724,
           "Comment": null
         }
       ]
@@ -54,12 +54,23 @@
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2700,
+      "Range": 24,
+      "Matches": 556,
+      "Score": "50%",
+      "AverageOpponentElo": 2704.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2722,
+      "Elo": 2724,
       "Range": 34,
       "Matches": 278,
       "Score": "47%",
-      "AverageOpponentElo": 2761.0,
+      "AverageOpponentElo": 2762.0,
       "Draws": "36%"
     },
     {
@@ -75,25 +86,14 @@
     },
     {
       "Version": "5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2700,
-      "Range": 24,
-      "Matches": 556,
-      "Score": "50%",
-      "AverageOpponentElo": 2704.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2597,
-      "Range": 31,
-      "Matches": 368,
+      "Elo": 2595,
+      "Range": 30,
+      "Matches": 376,
       "Score": "49%",
-      "AverageOpponentElo": 2588.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2591.0,
+      "Draws": "28%"
     },
     {
       "Version": "5.0",
@@ -103,7 +103,7 @@
       "Range": 27,
       "Matches": 464,
       "Score": "51%",
-      "AverageOpponentElo": 2568.0,
+      "AverageOpponentElo": 2566.0,
       "Draws": "28%"
     },
     {
@@ -120,8 +120,19 @@
     {
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2267,
+      "Range": 35,
+      "Matches": 284,
+      "Score": "48%",
+      "AverageOpponentElo": 2273.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2230,
+      "Elo": 2229,
       "Range": 28,
       "Matches": 456,
       "Score": "50%",
@@ -138,17 +149,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2344.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2264,
-      "Range": 35,
-      "Matches": 284,
-      "Score": "48%",
-      "AverageOpponentElo": 2272.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
