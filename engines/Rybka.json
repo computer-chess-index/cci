@@ -3,7 +3,7 @@
     "Name": "Rybka",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-09 06:55:45",
+    "Generated": "2026-12-10 06:53:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a"
   },
   "Ratings": {
@@ -48,9 +48,9 @@
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2762,
+      "Elo": 2763,
       "Range": 27,
-      "Matches": 450,
+      "Matches": 458,
       "Score": "52%",
       "AverageOpponentElo": 2732.0,
       "Draws": "31%"
@@ -59,11 +59,11 @@
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2750,
+      "Elo": 2751,
       "Range": 36,
       "Matches": 272,
       "Score": "55%",
-      "AverageOpponentElo": 2619.0,
+      "AverageOpponentElo": 2620.0,
       "Draws": "29%"
     },
     {
@@ -80,23 +80,12 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1987,
-      "Range": 29,
-      "Matches": 460,
-      "Score": "43%",
-      "AverageOpponentElo": 2067.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2048,
+      "Elo": 2049,
       "Range": 35,
       "Matches": 304,
       "Score": "44%",
-      "AverageOpponentElo": 2110.0,
+      "AverageOpponentElo": 2111.0,
       "Draws": "21%"
     },
     {
@@ -109,6 +98,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2368.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1986,
+      "Range": 29,
+      "Matches": 460,
+      "Score": "43%",
+      "AverageOpponentElo": 2066.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
