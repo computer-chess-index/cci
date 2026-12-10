@@ -3,7 +3,7 @@
     "Name": "Challenger",
     "Author": "Simjanovski Nikola",
     "Home": "https://github.com/SimjanovskiNikola/FRI_Challenger",
-    "Generated": "2026-12-09 05:53:00",
+    "Generated": "2026-12-10 05:52:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Challenger+<version>&body=###%20Engine%20name%0AChallenger%0A%0A###%20Version%0A0.6.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.6.0",
           "Published": "2025-10-02",
-          "STC": 1909,
-          "LTC": 2259,
-          "VLTC": 2400,
+          "STC": 1910,
+          "LTC": 2257,
+          "VLTC": 2395,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.6.0",
           "Published": "2025-10-02",
-          "STC": 1980,
-          "LTC": 2304,
-          "VLTC": 2502,
+          "STC": 1983,
+          "LTC": 2307,
+          "VLTC": 2504,
           "Comment": null
         }
       ]
@@ -54,6 +54,28 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2504,
+      "Range": 37,
+      "Matches": 260,
+      "Score": "48%",
+      "AverageOpponentElo": 2535.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2395,
+      "Range": 31,
+      "Matches": 396,
+      "Score": "49%",
+      "AverageOpponentElo": 2406.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2481,
       "Range": 27,
@@ -64,25 +86,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2502,
-      "Range": 37,
-      "Matches": 260,
-      "Score": "48%",
-      "AverageOpponentElo": 2534.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2400,
-      "Range": 32,
-      "Matches": 384,
-      "Score": "49%",
-      "AverageOpponentElo": 2407.0,
-      "Draws": "21%"
+      "Elo": 2257,
+      "Range": 31,
+      "Matches": 382,
+      "Score": "54%",
+      "AverageOpponentElo": 2207.0,
+      "Draws": "23%"
     },
     {
       "Version": "0.6.0",
@@ -99,42 +110,20 @@
       "Version": "0.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2304,
+      "Elo": 2307,
       "Range": 35,
       "Matches": 286,
       "Score": "51%",
-      "AverageOpponentElo": 2310.0,
+      "AverageOpponentElo": 2311.0,
       "Draws": "28%"
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2259,
-      "Range": 31,
-      "Matches": 382,
-      "Score": "54%",
-      "AverageOpponentElo": 2209.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1980,
-      "Range": 38,
-      "Matches": 252,
-      "Score": "49%",
-      "AverageOpponentElo": 2009.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "0.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1909,
+      "Elo": 1910,
       "Range": 28,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "47%",
       "AverageOpponentElo": 1925.0,
       "Draws": "27%"
@@ -149,6 +138,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2063.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1983,
+      "Range": 38,
+      "Matches": 252,
+      "Score": "49%",
+      "AverageOpponentElo": 2010.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
