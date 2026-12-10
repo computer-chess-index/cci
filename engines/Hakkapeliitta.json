@@ -3,7 +3,7 @@
     "Name": "Hakkapeliitta",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-09 06:16:46",
+    "Generated": "2026-12-10 06:15:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hakkapeliitta+<version>&body=###%20Engine%20name%0AHakkapeliitta%0A%0A###%20Version%0A3.0"
   },
   "Ratings": {
@@ -61,19 +61,19 @@
       "Variant": "P1",
       "Elo": 2809,
       "Range": 30,
-      "Matches": 392,
+      "Matches": 396,
       "Score": "56%",
-      "AverageOpponentElo": 2747.0,
+      "AverageOpponentElo": 2750.0,
       "Draws": "28%"
     },
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2723,
-      "Range": 28,
-      "Matches": 436,
-      "Score": "49%",
+      "Elo": 2730,
+      "Range": 27,
+      "Matches": 460,
+      "Score": "50%",
       "AverageOpponentElo": 2726.0,
       "Draws": "31%"
     },
@@ -91,24 +91,24 @@
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2450,
-      "Range": 28,
-      "Matches": 431,
-      "Score": "51%",
-      "AverageOpponentElo": 2444.0,
-      "Draws": "31%"
+      "Variant": "P1",
+      "Elo": 2510,
+      "Range": 34,
+      "Matches": 306,
+      "Score": "49%",
+      "AverageOpponentElo": 2541.0,
+      "Draws": "26%"
     },
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2500,
-      "Range": 35,
-      "Matches": 294,
-      "Score": "48%",
-      "AverageOpponentElo": 2542.0,
-      "Draws": "27%"
+      "Variant": "E1",
+      "Elo": 2449,
+      "Range": 28,
+      "Matches": 435,
+      "Score": "50%",
+      "AverageOpponentElo": 2444.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
