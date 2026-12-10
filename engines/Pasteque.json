@@ -3,7 +3,7 @@
     "Name": "Pasteque",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/pasteque",
-    "Generated": "2026-12-09 06:43:44",
+    "Generated": "2026-12-10 06:41:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pasteque+<version>&body=###%20Engine%20name%0APasteque%0A%0A###%20Version%0A0.0.0"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-09-21",
           "STC": 273,
           "LTC": 306,
-          "VLTC": 305,
+          "VLTC": 304,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.0.0",
           "Published": "2026-09-21",
-          "STC": 255,
-          "LTC": 259,
-          "VLTC": 242,
+          "STC": 252,
+          "LTC": 261,
+          "VLTC": 243,
           "Comment": null
         }
       ]
@@ -66,7 +66,7 @@
       "Version": "0.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 242,
+      "Elo": 243,
       "Range": 73,
       "Matches": 50,
       "Score": "50%",
@@ -77,11 +77,11 @@
       "Version": "0.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 305,
+      "Elo": 304,
       "Range": 31,
       "Matches": 296,
       "Score": "45%",
-      "AverageOpponentElo": 470.0,
+      "AverageOpponentElo": 468.0,
       "Draws": "60%"
     },
     {
@@ -99,11 +99,11 @@
       "Version": "0.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 259,
-      "Range": 60,
-      "Matches": 76,
-      "Score": "44%",
-      "AverageOpponentElo": 305.0,
+      "Elo": 261,
+      "Range": 57,
+      "Matches": 84,
+      "Score": "46%",
+      "AverageOpponentElo": 290.0,
       "Draws": "57%"
     },
     {
@@ -132,11 +132,11 @@
       "Version": "0.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 255,
-      "Range": 63,
-      "Matches": 60,
-      "Score": "53%",
-      "AverageOpponentElo": 228.0,
+      "Elo": 252,
+      "Range": 61,
+      "Matches": 64,
+      "Score": "54%",
+      "AverageOpponentElo": 223.0,
       "Draws": "77%"
     },
     {
@@ -147,7 +147,7 @@
       "Range": 36,
       "Matches": 224,
       "Score": "44%",
-      "AverageOpponentElo": 446.0,
+      "AverageOpponentElo": 444.0,
       "Draws": "61%"
     }
   ],
