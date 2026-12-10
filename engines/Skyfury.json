@@ -3,7 +3,7 @@
     "Name": "Skyfury",
     "Author": "Artanis Plays",
     "Home": "https://github.com/ArtanisPlays/skyfury",
-    "Generated": "2026-12-09 07:00:46",
+    "Generated": "2026-12-10 06:57:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skyfury+<version>&body=###%20Engine%20name%0ASkyfury%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "1.0",
           "Published": "2026-11-24",
-          "STC": 2758,
+          "STC": 2757,
           "LTC": 3040,
           "VLTC": 3132,
           "Comment": null
@@ -28,9 +28,9 @@
         {
           "Version": "1.0",
           "Published": "2026-11-24",
-          "STC": 2859,
-          "LTC": 3106,
-          "VLTC": 3195,
+          "STC": 2861,
+          "LTC": 3108,
+          "VLTC": 3198,
           "Comment": null
         }
       ]
@@ -46,11 +46,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3195,
+      "Elo": 3198,
       "Range": 33,
       "Matches": 252,
       "Score": "56%",
-      "AverageOpponentElo": 3137.0,
+      "AverageOpponentElo": 3139.0,
       "Draws": "57%"
     },
     {
@@ -61,18 +61,18 @@
       "Range": 32,
       "Matches": 290,
       "Score": "50%",
-      "AverageOpponentElo": 3117.0,
+      "AverageOpponentElo": 3116.0,
       "Draws": "51%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3106,
+      "Elo": 3108,
       "Range": 32,
       "Matches": 280,
       "Score": "51%",
-      "AverageOpponentElo": 3089.0,
+      "AverageOpponentElo": 3090.0,
       "Draws": "52%"
     },
     {
@@ -81,7 +81,7 @@
       "Variant": "E1",
       "Elo": 3040,
       "Range": 27,
-      "Matches": 416,
+      "Matches": 420,
       "Score": "54%",
       "AverageOpponentElo": 2994.0,
       "Draws": "46%"
@@ -90,23 +90,23 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2859,
+      "Elo": 2861,
       "Range": 33,
       "Matches": 290,
       "Score": "48%",
-      "AverageOpponentElo": 2874.0,
+      "AverageOpponentElo": 2876.0,
       "Draws": "39%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2758,
+      "Elo": 2757,
       "Range": 29,
-      "Matches": 384,
+      "Matches": 396,
       "Score": "53%",
       "AverageOpponentElo": 2720.0,
-      "Draws": "33%"
+      "Draws": "34%"
     }
   ],
   "TestConditions": {
