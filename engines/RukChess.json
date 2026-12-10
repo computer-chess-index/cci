@@ -3,7 +3,7 @@
     "Name": "RukChess",
     "Author": "Ilya Rukavishnikov",
     "Home": "https://github.com/Ilya-Ruk/RukChess",
-    "Generated": "2026-12-09 06:55:11",
+    "Generated": "2026-12-10 06:52:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RukChess+<version>&body=###%20Engine%20name%0ARukChess%0A%0A###%20Version%0A4.2.0"
   },
   "Ratings": {
@@ -28,9 +28,9 @@
         {
           "Version": "4.2.0",
           "Published": "2026-01-11",
-          "STC": 2832,
-          "LTC": 3163,
-          "VLTC": 3239,
+          "STC": 2835,
+          "LTC": 3164,
+          "VLTC": 3240,
           "Comment": null
         }
       ]
@@ -66,11 +66,11 @@
       "Version": "4.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3239,
+      "Elo": 3240,
       "Range": 30,
       "Matches": 320,
       "Score": "52%",
-      "AverageOpponentElo": 3209.0,
+      "AverageOpponentElo": 3210.0,
       "Draws": "55%"
     },
     {
@@ -87,23 +87,12 @@
     {
       "Version": "4.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3139,
-      "Range": 23,
-      "Matches": 536,
-      "Score": "51%",
-      "AverageOpponentElo": 3131.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "4.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3163,
+      "Elo": 3164,
       "Range": 29,
       "Matches": 352,
       "Score": "51%",
-      "AverageOpponentElo": 3136.0,
+      "AverageOpponentElo": 3137.0,
       "Draws": "47%"
     },
     {
@@ -119,24 +108,24 @@
     },
     {
       "Version": "4.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2826,
-      "Range": 21,
-      "Matches": 714,
+      "Elo": 3139,
+      "Range": 23,
+      "Matches": 536,
       "Score": "51%",
-      "AverageOpponentElo": 2815.0,
-      "Draws": "34%"
+      "AverageOpponentElo": 3131.0,
+      "Draws": "51%"
     },
     {
       "Version": "4.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2832,
+      "Elo": 2835,
       "Range": 26,
       "Matches": 444,
       "Score": "47%",
-      "AverageOpponentElo": 2871.0,
+      "AverageOpponentElo": 2873.0,
       "Draws": "41%"
     },
     {
@@ -145,10 +134,21 @@
       "Variant": "E1",
       "Elo": 2735,
       "Range": 25,
-      "Matches": 496,
+      "Matches": 508,
       "Score": "47%",
       "AverageOpponentElo": 2761.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "4.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2826,
+      "Range": 21,
+      "Matches": 714,
+      "Score": "51%",
+      "AverageOpponentElo": 2815.0,
+      "Draws": "34%"
     }
   ],
   "TestConditions": {
