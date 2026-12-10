@@ -3,7 +3,7 @@
     "Name": "NirvanaChess",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-09 06:40:47",
+    "Generated": "2026-12-10 06:38:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NirvanaChess+<version>&body=###%20Engine%20name%0ANirvanaChess%0A%0A###%20Version%0A2.5"
   },
   "Ratings": {
@@ -48,11 +48,11 @@
       "Version": "2.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2958,
+      "Elo": 2961,
       "Range": 29,
       "Matches": 378,
       "Score": "51%",
-      "AverageOpponentElo": 2925.0,
+      "AverageOpponentElo": 2928.0,
       "Draws": "36%"
     },
     {
@@ -80,17 +80,6 @@
     {
       "Version": "2.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2638,
-      "Range": 29,
-      "Matches": 404,
-      "Score": "50%",
-      "AverageOpponentElo": 2645.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2692,
       "Range": 12,
@@ -109,6 +98,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2662.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2641,
+      "Range": 29,
+      "Matches": 408,
+      "Score": "50%",
+      "AverageOpponentElo": 2647.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
