@@ -3,7 +3,7 @@
     "Name": "Anubis",
     "Author": "Jose Carlos Martinez Galan",
     "Home": "https://github.com/Lacovipo/Anubis-chess-engine",
-    "Generated": "2026-12-10 05:40:11",
+    "Generated": "2026-12-11 05:40:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anubis+<version>&body=###%20Engine%20name%0AAnubis%0A%0A###%20Version%0A3.0.6"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "3.0.6",
           "Published": "2025-10-02",
-          "STC": 2333,
-          "LTC": 2835,
-          "VLTC": 2962,
+          "STC": 2317,
+          "LTC": 2815,
+          "VLTC": 2942,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "3.0.6",
           "Published": "2025-10-02",
-          "STC": 2352,
-          "LTC": 2870,
-          "VLTC": 3019,
+          "STC": 2367,
+          "LTC": 2885,
+          "VLTC": 3035,
           "Comment": null
         }
       ]
@@ -55,22 +55,22 @@
       "Version": "3.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3019,
+      "Elo": 3035,
       "Range": 32,
-      "Matches": 290,
+      "Matches": 298,
       "Score": "53%",
-      "AverageOpponentElo": 2967.0,
+      "AverageOpponentElo": 2984.0,
       "Draws": "43%"
     },
     {
       "Version": "3.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2962,
+      "Elo": 2942,
       "Range": 26,
       "Matches": 440,
       "Score": "50%",
-      "AverageOpponentElo": 2951.0,
+      "AverageOpponentElo": 2932.0,
       "Draws": "43%"
     },
     {
@@ -88,11 +88,11 @@
       "Version": "3.0.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2835,
+      "Elo": 2815,
       "Range": 26,
       "Matches": 492,
       "Score": "46%",
-      "AverageOpponentElo": 2874.0,
+      "AverageOpponentElo": 2855.0,
       "Draws": "35%"
     },
     {
@@ -110,22 +110,22 @@
       "Version": "3.0.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2870,
+      "Elo": 2885,
       "Range": 33,
       "Matches": 276,
       "Score": "51%",
-      "AverageOpponentElo": 2859.0,
+      "AverageOpponentElo": 2874.0,
       "Draws": "42%"
     },
     {
       "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2333,
-      "Range": 30,
-      "Matches": 424,
-      "Score": "46%",
-      "AverageOpponentElo": 2381.0,
+      "Elo": 2317,
+      "Range": 29,
+      "Matches": 428,
+      "Score": "47%",
+      "AverageOpponentElo": 2361.0,
       "Draws": "20%"
     },
     {
@@ -143,11 +143,11 @@
       "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2352,
+      "Elo": 2367,
       "Range": 36,
       "Matches": 272,
       "Score": "48%",
-      "AverageOpponentElo": 2369.0,
+      "AverageOpponentElo": 2383.0,
       "Draws": "22%"
     }
   ],
