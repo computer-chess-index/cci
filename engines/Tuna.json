@@ -3,7 +3,7 @@
     "Name": "Tuna",
     "Author": "Bill Chow",
     "Home": "https://github.com/billchow98/chess",
-    "Generated": "2026-12-10 07:07:06",
+    "Generated": "2026-12-11 07:08:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tuna+<version>&body=###%20Engine%20name%0ATuna%0A%0A###%20Version%0A1.0.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0.0",
           "Published": "2025-09-28",
-          "STC": 2022,
-          "LTC": 2385,
-          "VLTC": 2479,
+          "STC": 2002,
+          "LTC": 2365,
+          "VLTC": 2457,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.0",
           "Published": "2025-09-28",
-          "STC": 2040,
-          "LTC": 2390,
-          "VLTC": 2500,
+          "STC": 2059,
+          "LTC": 2404,
+          "VLTC": 2515,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2457,
+      "Range": 29,
+      "Matches": 432,
+      "Score": "46%",
+      "AverageOpponentElo": 2510.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2512,
       "Range": 27,
@@ -66,45 +77,12 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2500,
+      "Elo": 2515,
       "Range": 36,
       "Matches": 270,
       "Score": "53%",
-      "AverageOpponentElo": 2473.0,
+      "AverageOpponentElo": 2489.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2479,
-      "Range": 29,
-      "Matches": 420,
-      "Score": "46%",
-      "AverageOpponentElo": 2531.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2390,
-      "Range": 33,
-      "Matches": 304,
-      "Score": "52%",
-      "AverageOpponentElo": 2380.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2385,
-      "Range": 29,
-      "Matches": 412,
-      "Score": "49%",
-      "AverageOpponentElo": 2381.0,
-      "Draws": "27%"
     },
     {
       "Version": "1.0.0",
@@ -119,24 +97,24 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2040,
-      "Range": 34,
+      "Elo": 2404,
+      "Range": 33,
       "Matches": 304,
-      "Score": "50%",
-      "AverageOpponentElo": 2036.0,
+      "Score": "52%",
+      "AverageOpponentElo": 2395.0,
       "Draws": "28%"
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2022,
+      "Elo": 2365,
       "Range": 29,
-      "Matches": 410,
-      "Score": "48%",
-      "AverageOpponentElo": 2052.0,
+      "Matches": 414,
+      "Score": "49%",
+      "AverageOpponentElo": 2361.0,
       "Draws": "27%"
     },
     {
@@ -148,6 +126,28 @@
       "Matches": 652,
       "Score": "52%",
       "AverageOpponentElo": 2118.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2059,
+      "Range": 34,
+      "Matches": 308,
+      "Score": "50%",
+      "AverageOpponentElo": 2049.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2002,
+      "Range": 29,
+      "Matches": 410,
+      "Score": "48%",
+      "AverageOpponentElo": 2030.0,
       "Draws": "27%"
     }
   ],
