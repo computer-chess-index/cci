@@ -3,7 +3,7 @@
     "Name": "Ice4",
     "Author": "Carlson Mark",
     "Home": "https://github.com/MinusKelvin/ice4",
-    "Generated": "2026-12-10 06:18:48",
+    "Generated": "2026-12-11 06:18:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ice4+<version>&body=###%20Engine%20name%0AIce4%0A%0A###%20Version%0A6.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "6.1",
           "Published": "2025-10-27",
-          "STC": 2426,
-          "LTC": 2858,
-          "VLTC": 2955,
+          "STC": 2406,
+          "LTC": 2838,
+          "VLTC": 2935,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "6.1",
           "Published": "2025-10-27",
-          "STC": 2549,
-          "LTC": 2924,
-          "VLTC": 2974,
+          "STC": 2568,
+          "LTC": 2935,
+          "VLTC": 2990,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2935,
+      "Range": 24,
+      "Matches": 508,
+      "Score": "52%",
+      "AverageOpponentElo": 2904.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3023,
       "Range": 23,
@@ -66,45 +77,23 @@
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2974,
+      "Elo": 2990,
       "Range": 30,
-      "Matches": 336,
+      "Matches": 344,
       "Score": "56%",
-      "AverageOpponentElo": 2890.0,
+      "AverageOpponentElo": 2907.0,
       "Draws": "44%"
     },
     {
       "Version": "6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2955,
-      "Range": 24,
-      "Matches": 508,
-      "Score": "52%",
-      "AverageOpponentElo": 2923.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2924,
-      "Range": 33,
-      "Matches": 290,
-      "Score": "50%",
-      "AverageOpponentElo": 2909.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "6.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2858,
+      "Elo": 2838,
       "Range": 26,
-      "Matches": 486,
+      "Matches": 490,
       "Score": "54%",
-      "AverageOpponentElo": 2793.0,
-      "Draws": "40%"
+      "AverageOpponentElo": 2774.0,
+      "Draws": "41%"
     },
     {
       "Version": "6.1",
@@ -119,25 +108,14 @@
     },
     {
       "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2549,
+      "Elo": 2935,
       "Range": 33,
-      "Matches": 290,
-      "Score": "50%",
-      "AverageOpponentElo": 2562.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2426,
-      "Range": 27,
-      "Matches": 476,
-      "Score": "47%",
-      "AverageOpponentElo": 2452.0,
-      "Draws": "30%"
+      "Matches": 294,
+      "Score": "49%",
+      "AverageOpponentElo": 2924.0,
+      "Draws": "39%"
     },
     {
       "Version": "6.1",
@@ -149,6 +127,28 @@
       "Score": "50%",
       "AverageOpponentElo": 2547.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2568,
+      "Range": 33,
+      "Matches": 298,
+      "Score": "50%",
+      "AverageOpponentElo": 2577.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2406,
+      "Range": 27,
+      "Matches": 476,
+      "Score": "47%",
+      "AverageOpponentElo": 2431.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
