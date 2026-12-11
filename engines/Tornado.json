@@ -3,7 +3,7 @@
     "Name": "Tornado",
     "Author": "Engin Ustun",
     "Home": null,
-    "Generated": "2026-12-10 07:06:03",
+    "Generated": "2026-12-11 07:07:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "9.0",
           "Published": "2020-12-15",
           "STC": null,
-          "LTC": 2932,
-          "VLTC": 3040,
+          "LTC": 2913,
+          "VLTC": 3020,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "9.0",
           "Published": "2020-12-15",
           "STC": null,
-          "LTC": 2988,
-          "VLTC": 3121,
+          "LTC": 3002,
+          "VLTC": 3135,
           "Comment": null
         }
       ]
@@ -55,22 +55,22 @@
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3040,
+      "Elo": 3020,
       "Range": 26,
       "Matches": 448,
       "Score": "52%",
-      "AverageOpponentElo": 3006.0,
+      "AverageOpponentElo": 2988.0,
       "Draws": "52%"
     },
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3121,
+      "Elo": 3135,
       "Range": 30,
       "Matches": 318,
       "Score": "55%",
-      "AverageOpponentElo": 3073.0,
+      "AverageOpponentElo": 3087.0,
       "Draws": "53%"
     },
     {
@@ -88,22 +88,22 @@
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2932,
+      "Elo": 2913,
       "Range": 24,
       "Matches": 532,
       "Score": "53%",
-      "AverageOpponentElo": 2894.0,
+      "AverageOpponentElo": 2874.0,
       "Draws": "44%"
     },
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2988,
+      "Elo": 3002,
       "Range": 26,
-      "Matches": 440,
+      "Matches": 448,
       "Score": "47%",
-      "AverageOpponentElo": 3008.0,
+      "AverageOpponentElo": 3023.0,
       "Draws": "50%"
     },
     {
