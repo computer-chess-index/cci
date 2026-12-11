@@ -3,7 +3,7 @@
     "Name": "Fatpanda",
     "Author": "Rahul Biradar",
     "Home": "https://github.com/Rahulbiradar9/FatPanda",
-    "Generated": "2026-12-10 06:08:27",
+    "Generated": "2026-12-11 06:08:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fatpanda+<version>&body=###%20Engine%20name%0AFatpanda%0A%0A###%20Version%0A0.1.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.1.0",
           "Published": "2026-09-26",
-          "STC": 1239,
-          "LTC": 1490,
-          "VLTC": 1521,
+          "STC": 1216,
+          "LTC": 1470,
+          "VLTC": 1503,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.1.0",
           "Published": "2026-09-26",
-          "STC": 1250,
-          "LTC": 1488,
-          "VLTC": 1546,
+          "STC": 1264,
+          "LTC": 1501,
+          "VLTC": 1559,
           "Comment": null
         }
       ]
@@ -54,6 +54,28 @@
     {
       "Version": "0.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1559,
+      "Range": 39,
+      "Matches": 226,
+      "Score": "50%",
+      "AverageOpponentElo": 1565.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1503,
+      "Range": 32,
+      "Matches": 322,
+      "Score": "51%",
+      "AverageOpponentElo": 1496.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1594,
       "Range": 44,
@@ -64,46 +86,13 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1546,
-      "Range": 39,
-      "Matches": 226,
-      "Score": "50%",
-      "AverageOpponentElo": 1551.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1521,
-      "Range": 32,
-      "Matches": 322,
-      "Score": "51%",
-      "AverageOpponentElo": 1515.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1488,
-      "Range": 37,
-      "Matches": 240,
-      "Score": "54%",
-      "AverageOpponentElo": 1447.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1490,
+      "Elo": 1470,
       "Range": 30,
       "Matches": 368,
       "Score": "54%",
-      "AverageOpponentElo": 1453.0,
+      "AverageOpponentElo": 1434.0,
       "Draws": "31%"
     },
     {
@@ -119,24 +108,24 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1250,
+      "Elo": 1501,
       "Range": 37,
-      "Matches": 270,
-      "Score": "53%",
-      "AverageOpponentElo": 1222.0,
-      "Draws": "27%"
+      "Matches": 244,
+      "Score": "54%",
+      "AverageOpponentElo": 1461.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1239,
-      "Range": 30,
-      "Matches": 392,
+      "Elo": 1216,
+      "Range": 29,
+      "Matches": 400,
       "Score": "54%",
-      "AverageOpponentElo": 1192.0,
+      "AverageOpponentElo": 1172.0,
       "Draws": "30%"
     },
     {
@@ -149,6 +138,17 @@
       "Score": "46%",
       "AverageOpponentElo": 1296.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1264,
+      "Range": 37,
+      "Matches": 270,
+      "Score": "53%",
+      "AverageOpponentElo": 1234.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
