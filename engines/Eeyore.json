@@ -3,7 +3,7 @@
     "Name": "Eeyore",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-11 06:04:58",
+    "Generated": "2026-12-12 06:03:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eeyore+<version>&body=###%20Engine%20name%0AEeyore%0A%0A###%20Version%0A1.52"
   },
   "Ratings": {
@@ -58,17 +58,6 @@
     {
       "Version": "1.52",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1885,
-      "Range": 30,
-      "Matches": 420,
-      "Score": "49%",
-      "AverageOpponentElo": 1902.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "1.52",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1995,
       "Range": 13,
@@ -80,13 +69,24 @@
     {
       "Version": "1.52",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1887,
+      "Range": 30,
+      "Matches": 420,
+      "Score": "49%",
+      "AverageOpponentElo": 1905.0,
+      "Draws": "19%"
+    },
+    {
+      "Version": "1.52",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1941,
+      "Elo": 1943,
       "Range": 38,
-      "Matches": 246,
+      "Matches": 250,
       "Score": "48%",
       "AverageOpponentElo": 1986.0,
-      "Draws": "24%"
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
