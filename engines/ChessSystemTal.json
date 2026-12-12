@@ -3,7 +3,7 @@
     "Name": "ChessSystemTal",
     "Author": "Chris Wittington",
     "Home": null,
-    "Generated": "2026-12-11 05:55:17",
+    "Generated": "2026-12-12 05:54:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessSystemTal+<version>&body=###%20Engine%20name%0AChessSystemTal%0A%0A###%20Version%0AExtreme"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "Extreme",
           "Published": "2026-01-07",
-          "STC": 2836,
-          "LTC": 3094,
-          "VLTC": 3170,
+          "STC": 2839,
+          "LTC": 3097,
+          "VLTC": 3174,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "Extreme",
           "Published": "2026-01-07",
-          "STC": 2967,
-          "LTC": 3170,
-          "VLTC": 3256,
+          "STC": 2973,
+          "LTC": 3174,
+          "VLTC": 3259,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "Extreme",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3256,
-      "Range": 32,
-      "Matches": 314,
-      "Score": "49%",
-      "AverageOpponentElo": 3263.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "Extreme",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3170,
-      "Range": 24,
-      "Matches": 542,
-      "Score": "53%",
-      "AverageOpponentElo": 3135.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "Extreme",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3236,
       "Range": 24,
@@ -86,13 +64,46 @@
     },
     {
       "Version": "Extreme",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3259,
+      "Range": 32,
+      "Matches": 314,
+      "Score": "49%",
+      "AverageOpponentElo": 3266.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "Extreme",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3174,
+      "Range": 24,
+      "Matches": 542,
+      "Score": "53%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "Extreme",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3174,
+      "Range": 27,
+      "Matches": 430,
+      "Score": "54%",
+      "AverageOpponentElo": 3135.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "Extreme",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3094,
+      "Elo": 3097,
       "Range": 25,
       "Matches": 534,
       "Score": "53%",
-      "AverageOpponentElo": 3052.0,
+      "AverageOpponentElo": 3055.0,
       "Draws": "34%"
     },
     {
@@ -108,24 +119,24 @@
     },
     {
       "Version": "Extreme",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3170,
-      "Range": 27,
-      "Matches": 426,
-      "Score": "54%",
-      "AverageOpponentElo": 3132.0,
-      "Draws": "43%"
+      "Elo": 2973,
+      "Range": 29,
+      "Matches": 388,
+      "Score": "49%",
+      "AverageOpponentElo": 2979.0,
+      "Draws": "31%"
     },
     {
       "Version": "Extreme",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2836,
+      "Elo": 2839,
       "Range": 25,
       "Matches": 504,
       "Score": "47%",
-      "AverageOpponentElo": 2861.0,
+      "AverageOpponentElo": 2863.0,
       "Draws": "32%"
     },
     {
@@ -138,17 +149,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2943.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "Extreme",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2967,
-      "Range": 29,
-      "Matches": 384,
-      "Score": "49%",
-      "AverageOpponentElo": 2977.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
