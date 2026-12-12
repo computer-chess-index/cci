@@ -3,7 +3,7 @@
     "Name": "Critter",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-11 05:58:35",
+    "Generated": "2026-12-12 05:57:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Critter+<version>&body=###%20Engine%20name%0ACritter%0A%0A###%20Version%0A1.6a"
   },
   "Ratings": {
@@ -58,12 +58,23 @@
     {
       "Version": "1.6a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1717,
+      "Range": 31,
+      "Matches": 492,
+      "Score": "39%",
+      "AverageOpponentElo": 1893.0,
+      "Draws": "14%"
+    },
+    {
+      "Version": "1.6a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1804,
       "Range": 37,
       "Matches": 352,
       "Score": "38%",
-      "AverageOpponentElo": 1985.0,
+      "AverageOpponentElo": 1986.0,
       "Draws": "11%"
     },
     {
@@ -76,17 +87,6 @@
       "Score": "55%",
       "AverageOpponentElo": 2446.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "1.6a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1715,
-      "Range": 31,
-      "Matches": 492,
-      "Score": "39%",
-      "AverageOpponentElo": 1890.0,
-      "Draws": "14%"
     }
   ],
   "TestConditions": {
