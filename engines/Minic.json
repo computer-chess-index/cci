@@ -3,7 +3,7 @@
     "Name": "Minic",
     "Author": "Vivien Clauzon",
     "Home": "https://github.com/tryingsomestuff/Minic",
-    "Generated": "2026-12-11 06:32:32",
+    "Generated": "2026-12-12 06:29:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Minic+<version>&body=###%20Engine%20name%0AMinic%0A%0A###%20Version%0A3.41"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "3.41",
           "Published": "2024-01-18",
-          "STC": 2911,
-          "LTC": 3228,
-          "VLTC": 3309,
+          "STC": 2913,
+          "LTC": 3233,
+          "VLTC": 3314,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "3.41",
           "Published": "2024-01-18",
           "STC": 3012,
-          "LTC": 3310,
-          "VLTC": 3362,
+          "LTC": 3313,
+          "VLTC": 3364,
           "Comment": null
         }
       ]
@@ -66,22 +66,22 @@
       "Version": "3.41",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3362,
+      "Elo": 3364,
       "Range": 28,
       "Matches": 336,
       "Score": "53%",
-      "AverageOpponentElo": 3335.0,
+      "AverageOpponentElo": 3337.0,
       "Draws": "64%"
     },
     {
       "Version": "3.41",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3309,
+      "Elo": 3314,
       "Range": 23,
-      "Matches": 482,
+      "Matches": 486,
       "Score": "49%",
-      "AverageOpponentElo": 3312.0,
+      "AverageOpponentElo": 3316.0,
       "Draws": "67%"
     },
     {
@@ -99,22 +99,22 @@
       "Version": "3.41",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3310,
+      "Elo": 3313,
       "Range": 28,
       "Matches": 336,
       "Score": "50%",
-      "AverageOpponentElo": 3305.0,
+      "AverageOpponentElo": 3308.0,
       "Draws": "69%"
     },
     {
       "Version": "3.41",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3228,
+      "Elo": 3233,
       "Range": 24,
       "Matches": 468,
       "Score": "52%",
-      "AverageOpponentElo": 3206.0,
+      "AverageOpponentElo": 3210.0,
       "Draws": "68%"
     },
     {
@@ -134,20 +134,20 @@
       "Variant": "P1",
       "Elo": 3012,
       "Range": 29,
-      "Matches": 340,
-      "Score": "52%",
-      "AverageOpponentElo": 2997.0,
-      "Draws": "54%"
+      "Matches": 344,
+      "Score": "51%",
+      "AverageOpponentElo": 3000.0,
+      "Draws": "53%"
     },
     {
       "Version": "3.41",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2911,
+      "Elo": 2913,
       "Range": 23,
       "Matches": 522,
       "Score": "50%",
-      "AverageOpponentElo": 2912.0,
+      "AverageOpponentElo": 2916.0,
       "Draws": "50%"
     }
   ],
