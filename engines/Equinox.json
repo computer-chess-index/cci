@@ -3,7 +3,7 @@
     "Name": "Equinox",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-11 06:06:34",
+    "Generated": "2026-12-12 06:04:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Equinox+<version>&body=###%20Engine%20name%0AEquinox%0A%0A###%20Version%0A3.30"
   },
   "Ratings": {
@@ -59,45 +59,23 @@
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2963,
+      "Elo": 2966,
       "Range": 31,
-      "Matches": 344,
+      "Matches": 348,
       "Score": "52%",
-      "AverageOpponentElo": 2909.0,
-      "Draws": "34%"
+      "AverageOpponentElo": 2913.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2928,
+      "Elo": 2931,
       "Range": 24,
-      "Matches": 542,
+      "Matches": 550,
       "Score": "51%",
-      "AverageOpponentElo": 2908.0,
+      "AverageOpponentElo": 2912.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "3.30",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2714,
-      "Range": 30,
-      "Matches": 370,
-      "Score": "50%",
-      "AverageOpponentElo": 2720.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "3.30",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2645,
-      "Range": 27,
-      "Matches": 440,
-      "Score": "48%",
-      "AverageOpponentElo": 2658.0,
-      "Draws": "33%"
     },
     {
       "Version": "3.30",
@@ -109,6 +87,28 @@
       "Score": "52%",
       "AverageOpponentElo": 2701.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "3.30",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2715,
+      "Range": 30,
+      "Matches": 370,
+      "Score": "50%",
+      "AverageOpponentElo": 2722.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "3.30",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2653,
+      "Range": 27,
+      "Matches": 452,
+      "Score": "49%",
+      "AverageOpponentElo": 2662.0,
+      "Draws": "33%"
     }
   ],
   "TestConditions": {
