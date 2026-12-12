@@ -3,7 +3,7 @@
     "Name": "Prometheus",
     "Author": "Gisi Alex",
     "Home": "https://github.com/AlexGisi/prometheus-chess",
-    "Generated": "2026-12-11 06:46:01",
+    "Generated": "2026-12-12 06:41:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prometheus+<version>&body=###%20Engine%20name%0APrometheus%0A%0A###%20Version%0A0.2.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.2.1",
           "Published": "2025-08-18",
-          "STC": 1347,
-          "LTC": 1435,
-          "VLTC": 1480,
+          "STC": 1353,
+          "LTC": 1440,
+          "VLTC": 1484,
           "Comment": null
         }
       ]
@@ -29,7 +29,7 @@
           "Version": "0.2.1",
           "Published": "2025-08-18",
           "STC": 1380,
-          "LTC": 1504,
+          "LTC": 1505,
           "VLTC": 1608,
           "Comment": null
         }
@@ -70,18 +70,18 @@
       "Range": 42,
       "Matches": 220,
       "Score": "45%",
-      "AverageOpponentElo": 1701.0,
+      "AverageOpponentElo": 1702.0,
       "Draws": "18%"
     },
     {
       "Version": "0.2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1480,
+      "Elo": 1484,
       "Range": 31,
       "Matches": 394,
       "Score": "46%",
-      "AverageOpponentElo": 1573.0,
+      "AverageOpponentElo": 1577.0,
       "Draws": "21%"
     },
     {
@@ -99,22 +99,22 @@
       "Version": "0.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1504,
+      "Elo": 1505,
       "Range": 38,
       "Matches": 242,
       "Score": "47%",
-      "AverageOpponentElo": 1532.0,
+      "AverageOpponentElo": 1534.0,
       "Draws": "21%"
     },
     {
       "Version": "0.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1435,
-      "Range": 31,
-      "Matches": 414,
+      "Elo": 1440,
+      "Range": 30,
+      "Matches": 418,
       "Score": "46%",
-      "AverageOpponentElo": 1505.0,
+      "AverageOpponentElo": 1509.0,
       "Draws": "14%"
     },
     {
@@ -143,11 +143,11 @@
       "Version": "0.2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1347,
+      "Elo": 1353,
       "Range": 31,
       "Matches": 354,
       "Score": "50%",
-      "AverageOpponentElo": 1346.0,
+      "AverageOpponentElo": 1351.0,
       "Draws": "23%"
     }
   ],
