@@ -1,21 +1,39 @@
 {
   "Engine": {
     "Name": "Sargon",
-    "Author": null,
-    "Home": null,
-    "Generated": "2026-12-11 06:53:51",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A"
+    "Author": "D. Spracklen, K. Spracklen, B. Forster",
+    "Home": "https://github.com/billforsternz/retro-sargon",
+    "Generated": "2026-12-12 06:48:36",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c"
   },
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.01c",
+          "Published": "2026-12-02",
+          "STC": 873,
+          "LTC": 1129,
+          "VLTC": 1269,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.01c",
+          "Published": "2026-12-02",
+          "STC": 1035,
+          "LTC": 1894,
+          "VLTC": 1218,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -23,7 +41,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "1.01c",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1269,
+      "Range": 63,
+      "Matches": 100,
+      "Score": "35%",
+      "AverageOpponentElo": 1450.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1218,
+      "Range": 151,
+      "Matches": 28,
+      "Score": "16%",
+      "AverageOpponentElo": 1744.0,
+      "Draws": "11%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1129,
+      "Range": 66,
+      "Matches": 98,
+      "Score": "35%",
+      "AverageOpponentElo": 1385.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1894,
+      "Range": 346,
+      "Matches": 4,
+      "Score": "0%",
+      "AverageOpponentElo": 2336.0,
+      "Draws": "0%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1035,
+      "Range": 78,
+      "Matches": 78,
+      "Score": "30%",
+      "AverageOpponentElo": 1347.0,
+      "Draws": "14%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 873,
+      "Range": 68,
+      "Matches": 98,
+      "Score": "37%",
+      "AverageOpponentElo": 1161.0,
+      "Draws": "20%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
