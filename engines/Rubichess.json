@@ -3,7 +3,7 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-11 06:52:17",
+    "Generated": "2026-12-12 06:47:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3259,
-          "LTC": 3492,
-          "VLTC": 3536,
+          "STC": 3263,
+          "LTC": 3498,
+          "VLTC": 3540,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3387,
-          "LTC": 3561,
-          "VLTC": 3599,
+          "STC": 3393,
+          "LTC": 3565,
+          "VLTC": 3603,
           "Comment": null
         }
       ]
@@ -54,12 +54,23 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3603,
+      "Range": 36,
+      "Matches": 176,
+      "Score": "49%",
+      "AverageOpponentElo": 3607.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3536,
+      "Elo": 3540,
       "Range": 32,
       "Matches": 232,
       "Score": "50%",
-      "AverageOpponentElo": 3537.0,
+      "AverageOpponentElo": 3541.0,
       "Draws": "86%"
     },
     {
@@ -75,24 +86,13 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3599,
-      "Range": 36,
-      "Matches": 176,
-      "Score": "49%",
-      "AverageOpponentElo": 3605.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "20240817",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3492,
+      "Elo": 3498,
       "Range": 28,
       "Matches": 308,
       "Score": "50%",
-      "AverageOpponentElo": 3492.0,
+      "AverageOpponentElo": 3497.0,
       "Draws": "79%"
     },
     {
@@ -110,12 +110,23 @@
       "Version": "20240817",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3561,
+      "Elo": 3565,
       "Range": 37,
       "Matches": 164,
       "Score": "50%",
-      "AverageOpponentElo": 3557.0,
+      "AverageOpponentElo": 3561.0,
       "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3263,
+      "Range": 23,
+      "Matches": 494,
+      "Score": "46%",
+      "AverageOpponentElo": 3290.0,
+      "Draws": "63%"
     },
     {
       "Version": "20240817",
@@ -132,23 +143,12 @@
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3387,
+      "Elo": 3393,
       "Range": 28,
-      "Matches": 328,
+      "Matches": 332,
       "Score": "50%",
-      "AverageOpponentElo": 3389.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3259,
-      "Range": 23,
-      "Matches": 494,
-      "Score": "46%",
-      "AverageOpponentElo": 3286.0,
-      "Draws": "63%"
+      "AverageOpponentElo": 3391.0,
+      "Draws": "64%"
     }
   ],
   "TestConditions": {
