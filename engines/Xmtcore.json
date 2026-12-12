@@ -1,21 +1,39 @@
 {
   "Engine": {
     "Name": "Xmtcore",
-    "Author": null,
-    "Home": null,
-    "Generated": "2026-12-11 07:12:49",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xmtcore+<version>&body=###%20Engine%20name%0AXmtcore%0A%0A###%20Version%0A"
+    "Author": "André Semitan",
+    "Home": "https://github.com/amito12309856/XMTCore",
+    "Generated": "2026-12-12 07:05:29",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xmtcore+<version>&body=###%20Engine%20name%0AXmtcore%0A%0A###%20Version%0A2.1.1"
   },
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "2.1.1",
+          "Published": "2026-12-05",
+          "STC": 2230,
+          "LTC": 2520,
+          "VLTC": 2549,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "2.1.1",
+          "Published": "2026-12-05",
+          "STC": 2269,
+          "LTC": 2506,
+          "VLTC": 2658,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -23,7 +41,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "2.1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2658,
+      "Range": 186,
+      "Matches": 8,
+      "Score": "75%",
+      "AverageOpponentElo": 2465.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2549,
+      "Range": 90,
+      "Matches": 44,
+      "Score": "72%",
+      "AverageOpponentElo": 2344.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2506,
+      "Range": 149,
+      "Matches": 16,
+      "Score": "63%",
+      "AverageOpponentElo": 2394.0,
+      "Draws": "13%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2520,
+      "Range": 85,
+      "Matches": 48,
+      "Score": "60%",
+      "AverageOpponentElo": 2418.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2269,
+      "Range": 118,
+      "Matches": 24,
+      "Score": "56%",
+      "AverageOpponentElo": 2211.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2230,
+      "Range": 66,
+      "Matches": 80,
+      "Score": "50%",
+      "AverageOpponentElo": 2234.0,
+      "Draws": "20%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
