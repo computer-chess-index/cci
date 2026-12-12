@@ -3,7 +3,7 @@
     "Name": "MangoAC",
     "Author": "José Andrés Morales Linares",
     "Home": "https://github.com/mango-computer/mango-paola-xboard",
-    "Generated": "2026-12-11 06:29:55",
+    "Generated": "2026-12-12 06:26:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MangoAC+<version>&body=###%20Engine%20name%0AMangoAC%0A%0A###%20Version%0A1.2.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.2.0",
           "Published": "2026-09-06",
-          "STC": 1720,
-          "LTC": 2013,
-          "VLTC": 2090,
+          "STC": 1723,
+          "LTC": 2017,
+          "VLTC": 2095,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.2.0",
           "Published": "2026-09-06",
-          "STC": 1808,
-          "LTC": 2101,
-          "VLTC": 2196,
+          "STC": 1809,
+          "LTC": 2102,
+          "VLTC": 2198,
           "Comment": null
         }
       ]
@@ -66,7 +66,7 @@
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2196,
+      "Elo": 2198,
       "Range": 37,
       "Matches": 260,
       "Score": "50%",
@@ -77,33 +77,33 @@
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2090,
+      "Elo": 2095,
       "Range": 29,
       "Matches": 432,
       "Score": "48%",
-      "AverageOpponentElo": 2114.0,
+      "AverageOpponentElo": 2120.0,
       "Draws": "23%"
     },
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2101,
+      "Elo": 2102,
       "Range": 33,
       "Matches": 316,
       "Score": "53%",
-      "AverageOpponentElo": 2067.0,
+      "AverageOpponentElo": 2068.0,
       "Draws": "23%"
     },
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2013,
+      "Elo": 2017,
       "Range": 30,
       "Matches": 400,
       "Score": "50%",
-      "AverageOpponentElo": 2007.0,
+      "AverageOpponentElo": 2013.0,
       "Draws": "23%"
     },
     {
@@ -121,22 +121,22 @@
       "Version": "1.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1808,
+      "Elo": 1809,
       "Range": 40,
-      "Matches": 224,
+      "Matches": 228,
       "Score": "50%",
       "AverageOpponentElo": 1816.0,
-      "Draws": "19%"
+      "Draws": "18%"
     },
     {
       "Version": "1.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1720,
+      "Elo": 1723,
       "Range": 28,
       "Matches": 466,
       "Score": "49%",
-      "AverageOpponentElo": 1731.0,
+      "AverageOpponentElo": 1735.0,
       "Draws": "23%"
     },
     {
