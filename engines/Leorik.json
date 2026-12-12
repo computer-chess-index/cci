@@ -3,7 +3,7 @@
     "Name": "Leorik",
     "Author": "Thomas Jahn",
     "Home": "https://github.com/lithander/Leorik",
-    "Generated": "2026-12-11 06:26:41",
+    "Generated": "2026-12-12 06:23:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leorik+<version>&body=###%20Engine%20name%0ALeorik%0A%0A###%20Version%0A3.2"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "3.2",
           "Published": "2026-01-06",
-          "STC": 339,
-          "LTC": 375,
+          "STC": 340,
+          "LTC": 366,
           "VLTC": 409,
           "Comment": null
         }
@@ -54,17 +54,6 @@
     {
       "Version": "3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 409,
-      "Range": 40,
-      "Matches": 254,
-      "Score": "30%",
-      "AverageOpponentElo": 845.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 431,
       "Range": 34,
@@ -86,25 +75,14 @@
     },
     {
       "Version": "3.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 375,
-      "Range": 33,
-      "Matches": 320,
-      "Score": "41%",
-      "AverageOpponentElo": 613.0,
-      "Draws": "50%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 396,
-      "Range": 36,
-      "Matches": 388,
-      "Score": "21%",
-      "AverageOpponentElo": 878.0,
-      "Draws": "35%"
+      "Elo": 409,
+      "Range": 40,
+      "Matches": 254,
+      "Score": "30%",
+      "AverageOpponentElo": 846.0,
+      "Draws": "40%"
     },
     {
       "Version": "3.2",
@@ -119,14 +97,25 @@
     },
     {
       "Version": "3.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 366,
+      "Range": 31,
+      "Matches": 360,
+      "Score": "42%",
+      "AverageOpponentElo": 578.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 398,
-      "Range": 32,
-      "Matches": 460,
-      "Score": "22%",
-      "AverageOpponentElo": 838.0,
-      "Draws": "36%"
+      "Elo": 396,
+      "Range": 36,
+      "Matches": 388,
+      "Score": "21%",
+      "AverageOpponentElo": 878.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.2",
@@ -136,19 +125,30 @@
       "Range": 47,
       "Matches": 140,
       "Score": "39%",
-      "AverageOpponentElo": 680.0,
+      "AverageOpponentElo": 682.0,
       "Draws": "56%"
     },
     {
       "Version": "3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 339,
-      "Range": 30,
-      "Matches": 344,
-      "Score": "46%",
-      "AverageOpponentElo": 437.0,
-      "Draws": "57%"
+      "Elo": 340,
+      "Range": 29,
+      "Matches": 356,
+      "Score": "47%",
+      "AverageOpponentElo": 432.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 398,
+      "Range": 32,
+      "Matches": 460,
+      "Score": "22%",
+      "AverageOpponentElo": 838.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
