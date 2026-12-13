@@ -3,7 +3,7 @@
     "Name": "Prechess",
     "Author": "José Lauro Strapasson & Arthur Matheus.",
     "Home": "https://github.com/arturoiochoam/Prechess-UCI",
-    "Generated": "2026-12-12 06:40:44",
+    "Generated": "2026-12-13 06:39:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prechess+<version>&body=###%20Engine%20name%0APrechess%0A%0A###%20Version%0A0.7.9.9"
   },
   "Ratings": {
@@ -54,17 +54,6 @@
     {
       "Version": "0.7.9.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 402,
-      "Range": 35,
-      "Matches": 278,
-      "Score": "51%",
-      "AverageOpponentElo": 392.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "0.7.9.9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 386,
       "Range": 43,
@@ -81,19 +70,19 @@
       "Range": 51,
       "Matches": 112,
       "Score": "47%",
-      "AverageOpponentElo": 435.0,
+      "AverageOpponentElo": 436.0,
       "Draws": "55%"
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 420,
-      "Range": 41,
-      "Matches": 240,
-      "Score": "36%",
-      "AverageOpponentElo": 744.0,
-      "Draws": "38%"
+      "Elo": 402,
+      "Range": 35,
+      "Matches": 278,
+      "Score": "51%",
+      "AverageOpponentElo": 392.0,
+      "Draws": "42%"
     },
     {
       "Version": "0.7.9.9",
@@ -114,8 +103,19 @@
       "Range": 50,
       "Matches": 120,
       "Score": "51%",
-      "AverageOpponentElo": 448.0,
+      "AverageOpponentElo": 450.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "0.7.9.9",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 420,
+      "Range": 41,
+      "Matches": 240,
+      "Score": "36%",
+      "AverageOpponentElo": 744.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.7.9.9",
