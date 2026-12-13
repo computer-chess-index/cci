@@ -3,7 +3,7 @@
     "Name": "Miguedrez",
     "Author": "Manuel Felipe Gamallo Rivero",
     "Home": "https://github.com/arturoiochoam/Miguedrez-UCI",
-    "Generated": "2026-12-12 06:28:45",
+    "Generated": "2026-12-13 06:27:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5"
   },
   "Ratings": {
@@ -29,8 +29,8 @@
           "Version": "0.95.11.5",
           "Published": "2026-08-16",
           "STC": 836,
-          "LTC": 1065,
-          "VLTC": 1121,
+          "LTC": 1067,
+          "VLTC": 1123,
           "Comment": null
         }
       ]
@@ -77,12 +77,23 @@
       "Version": "0.95.11.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1121,
+      "Elo": 1123,
       "Range": 40,
       "Matches": 214,
       "Score": "49%",
-      "AverageOpponentElo": 1165.0,
+      "AverageOpponentElo": 1168.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "0.95.11.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 996,
+      "Range": 33,
+      "Matches": 312,
+      "Score": "50%",
+      "AverageOpponentElo": 1075.0,
+      "Draws": "33%"
     },
     {
       "Version": "0.95.11.5",
@@ -99,23 +110,12 @@
       "Version": "0.95.11.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1065,
+      "Elo": 1067,
       "Range": 36,
       "Matches": 268,
       "Score": "51%",
-      "AverageOpponentElo": 1108.0,
+      "AverageOpponentElo": 1110.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "0.95.11.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 996,
-      "Range": 33,
-      "Matches": 312,
-      "Score": "50%",
-      "AverageOpponentElo": 1075.0,
-      "Draws": "33%"
     },
     {
       "Version": "0.95.11.5",
