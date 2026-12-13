@@ -3,7 +3,7 @@
     "Name": "MangoAC",
     "Author": "José Andrés Morales Linares",
     "Home": "https://github.com/mango-computer/mango-paola-xboard",
-    "Generated": "2026-12-12 06:26:45",
+    "Generated": "2026-12-13 06:25:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MangoAC+<version>&body=###%20Engine%20name%0AMangoAC%0A%0A###%20Version%0A1.2.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.2.0",
           "Published": "2026-09-06",
-          "STC": 1723,
-          "LTC": 2017,
-          "VLTC": 2095,
+          "STC": 1724,
+          "LTC": 2018,
+          "VLTC": 2097,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "1.2.0",
           "Published": "2026-09-06",
           "STC": 1809,
-          "LTC": 2102,
-          "VLTC": 2198,
+          "LTC": 2105,
+          "VLTC": 2201,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2097,
+      "Range": 29,
+      "Matches": 432,
+      "Score": "48%",
+      "AverageOpponentElo": 2121.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2241,
       "Range": 40,
@@ -66,40 +77,18 @@
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2198,
+      "Elo": 2201,
       "Range": 37,
       "Matches": 260,
       "Score": "50%",
-      "AverageOpponentElo": 2209.0,
+      "AverageOpponentElo": 2211.0,
       "Draws": "27%"
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2095,
-      "Range": 29,
-      "Matches": 432,
-      "Score": "48%",
-      "AverageOpponentElo": 2120.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2102,
-      "Range": 33,
-      "Matches": 316,
-      "Score": "53%",
-      "AverageOpponentElo": 2068.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2017,
+      "Elo": 2018,
       "Range": 30,
       "Matches": 400,
       "Score": "50%",
@@ -119,24 +108,13 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1809,
-      "Range": 40,
-      "Matches": 228,
-      "Score": "50%",
-      "AverageOpponentElo": 1816.0,
-      "Draws": "18%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1723,
-      "Range": 28,
-      "Matches": 466,
-      "Score": "49%",
-      "AverageOpponentElo": 1735.0,
+      "Elo": 2105,
+      "Range": 33,
+      "Matches": 316,
+      "Score": "53%",
+      "AverageOpponentElo": 2070.0,
       "Draws": "23%"
     },
     {
@@ -149,6 +127,28 @@
       "Score": "52%",
       "AverageOpponentElo": 1829.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1809,
+      "Range": 40,
+      "Matches": 228,
+      "Score": "50%",
+      "AverageOpponentElo": 1817.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1724,
+      "Range": 28,
+      "Matches": 466,
+      "Score": "49%",
+      "AverageOpponentElo": 1735.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
