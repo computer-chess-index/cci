@@ -3,7 +3,7 @@
     "Name": "Missingpawn",
     "Author": "Kacper Wieczorek",
     "Home": "https://github.com/MissingHacker20/MissingPawn",
-    "Generated": "2026-12-12 06:29:40",
+    "Generated": "2026-12-13 06:28:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Missingpawn+<version>&body=###%20Engine%20name%0AMissingpawn%0A%0A###%20Version%0A2"
   },
   "Ratings": {
@@ -15,7 +15,7 @@
           "Version": "2",
           "Published": "2026-09-05",
           "STC": 814,
-          "LTC": 1072,
+          "LTC": 1073,
           "VLTC": 1216,
           "Comment": null
         }
@@ -29,8 +29,8 @@
           "Version": "2",
           "Published": "2026-09-05",
           "STC": 803,
-          "LTC": 1110,
-          "VLTC": 1242,
+          "LTC": 1111,
+          "VLTC": 1243,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1216,
+      "Range": 41,
+      "Matches": 214,
+      "Score": "49%",
+      "AverageOpponentElo": 1260.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1265,
       "Range": 40,
@@ -66,23 +77,12 @@
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1242,
+      "Elo": 1243,
       "Range": 54,
       "Matches": 114,
       "Score": "50%",
-      "AverageOpponentElo": 1268.0,
+      "AverageOpponentElo": 1269.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1216,
-      "Range": 41,
-      "Matches": 214,
-      "Score": "49%",
-      "AverageOpponentElo": 1260.0,
-      "Draws": "30%"
     },
     {
       "Version": "2",
@@ -99,18 +99,18 @@
       "Version": "2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1110,
+      "Elo": 1111,
       "Range": 56,
       "Matches": 104,
       "Score": "49%",
-      "AverageOpponentElo": 1123.0,
+      "AverageOpponentElo": 1125.0,
       "Draws": "32%"
     },
     {
       "Version": "2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1072,
+      "Elo": 1073,
       "Range": 46,
       "Matches": 162,
       "Score": "48%",
@@ -136,7 +136,7 @@
       "Range": 70,
       "Matches": 74,
       "Score": "39%",
-      "AverageOpponentElo": 1106.0,
+      "AverageOpponentElo": 1107.0,
       "Draws": "31%"
     },
     {
