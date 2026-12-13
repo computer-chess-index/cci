@@ -3,8 +3,8 @@
     "Name": "RatchetHCE",
     "Author": "Tony Harmelink",
     "Home": "https://github.com/ratchet-chess/ratchet-hce",
-    "Generated": "2026-12-12 06:44:06",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.4.0"
+    "Generated": "2026-12-13 06:43:10",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.5.0"
   },
   "Ratings": {
     "E1": {
@@ -12,11 +12,19 @@
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
       "Entries": [
         {
+          "Version": "0.5.0",
+          "Published": "2026-12-11",
+          "STC": 3011,
+          "LTC": 3256,
+          "VLTC": 3353,
+          "Comment": null
+        },
+        {
           "Version": "0.4.0",
           "Published": "2026-11-27",
-          "STC": 2894,
+          "STC": 2896,
           "LTC": 3224,
-          "VLTC": 3306,
+          "VLTC": 3308,
           "Comment": null
         }
       ]
@@ -26,11 +34,19 @@
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
       "Entries": [
         {
+          "Version": "0.5.0",
+          "Published": "2026-12-11",
+          "STC": 3173,
+          "LTC": 3343,
+          "VLTC": 3394,
+          "Comment": null
+        },
+        {
           "Version": "0.4.0",
           "Published": "2026-11-27",
-          "STC": 3044,
-          "LTC": 3282,
-          "VLTC": 3390,
+          "STC": 3051,
+          "LTC": 3286,
+          "VLTC": 3394,
           "Comment": null
         }
       ]
@@ -43,26 +59,103 @@
   },
   "DetailedEvaluationResults": [
     {
-      "Version": "0.4.0",
+      "Version": "0.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3306,
-      "Range": 29,
-      "Matches": 338,
-      "Score": "56%",
-      "AverageOpponentElo": 3224.0,
-      "Draws": "53%"
+      "Elo": 3353,
+      "Range": 46,
+      "Matches": 124,
+      "Score": "50%",
+      "AverageOpponentElo": 3353.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3394,
+      "Range": 155,
+      "Matches": 8,
+      "Score": "50%",
+      "AverageOpponentElo": 3394.0,
+      "Draws": "100%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3343,
+      "Range": 64,
+      "Matches": 64,
+      "Score": "45%",
+      "AverageOpponentElo": 3379.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3256,
+      "Range": 84,
+      "Matches": 36,
+      "Score": "49%",
+      "AverageOpponentElo": 3268.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3173,
+      "Range": 57,
+      "Matches": 84,
+      "Score": "51%",
+      "AverageOpponentElo": 3168.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3011,
+      "Range": 80,
+      "Matches": 44,
+      "Score": "60%",
+      "AverageOpponentElo": 2932.0,
+      "Draws": "52%"
     },
     {
       "Version": "0.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3390,
+      "Elo": 3394,
       "Range": 33,
       "Matches": 250,
       "Score": "56%",
-      "AverageOpponentElo": 3324.0,
+      "AverageOpponentElo": 3328.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3308,
+      "Range": 29,
+      "Matches": 338,
+      "Score": "56%",
+      "AverageOpponentElo": 3225.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3286,
+      "Range": 34,
+      "Matches": 256,
+      "Score": "57%",
+      "AverageOpponentElo": 3198.0,
+      "Draws": "48%"
     },
     {
       "Version": "0.4.0",
@@ -77,31 +170,20 @@
     },
     {
       "Version": "0.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3282,
-      "Range": 34,
-      "Matches": 256,
-      "Score": "57%",
-      "AverageOpponentElo": 3193.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3044,
-      "Range": 36,
-      "Matches": 244,
+      "Elo": 3051,
+      "Range": 35,
+      "Matches": 248,
       "Score": "54%",
-      "AverageOpponentElo": 2993.0,
+      "AverageOpponentElo": 3000.0,
       "Draws": "44%"
     },
     {
       "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2894,
+      "Elo": 2896,
       "Range": 33,
       "Matches": 296,
       "Score": "53%",
@@ -127,5 +209,47 @@
     "VLTC": "2m24s+1.12s",
     "RatingsListUrl": "https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv"
   },
-  "Charts": {}
+  "Charts": {
+    "E1P1": {
+      "Versions": [
+        "0.4.0",
+        "0.5.0"
+      ],
+      "YAxisMin": 2800.0,
+      "YAxisMax": 3400.0,
+      "SeriesColors": [
+        "#a3a3a3",
+        "#222221",
+        "#faa371"
+      ],
+      "E1": {
+        "STC": [
+          2896,
+          3011
+        ],
+        "LTC": [
+          3224,
+          3256
+        ],
+        "VLTC": [
+          3308,
+          3353
+        ]
+      },
+      "P1": {
+        "STC": [
+          3051,
+          3173
+        ],
+        "LTC": [
+          3286,
+          3343
+        ],
+        "VLTC": [
+          3394,
+          3394
+        ]
+      }
+    }
+  }
 }
