@@ -3,7 +3,7 @@
     "Name": "GreKo",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-12 06:11:53",
+    "Generated": "2026-12-13 06:11:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12"
   },
   "Ratings": {
@@ -48,23 +48,23 @@
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2568,
+      "Elo": 2569,
       "Range": 29,
       "Matches": 430,
       "Score": "52%",
-      "AverageOpponentElo": 2527.0,
+      "AverageOpponentElo": 2529.0,
       "Draws": "26%"
     },
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2626,
+      "Elo": 2623,
       "Range": 30,
-      "Matches": 394,
+      "Matches": 402,
       "Score": "51%",
-      "AverageOpponentElo": 2596.0,
-      "Draws": "25%"
+      "AverageOpponentElo": 2601.0,
+      "Draws": "24%"
     },
     {
       "Version": "2021.12",
@@ -82,22 +82,11 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2221,
-      "Range": 30,
-      "Matches": 400,
+      "Range": 29,
+      "Matches": 412,
       "Score": "48%",
-      "AverageOpponentElo": 2241.0,
+      "AverageOpponentElo": 2242.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2277,
-      "Range": 34,
-      "Matches": 308,
-      "Score": "49%",
-      "AverageOpponentElo": 2300.0,
-      "Draws": "23%"
     },
     {
       "Version": "2021.12",
@@ -109,6 +98,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2354.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2282,
+      "Range": 34,
+      "Matches": 308,
+      "Score": "49%",
+      "AverageOpponentElo": 2303.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
