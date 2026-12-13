@@ -3,7 +3,7 @@
     "Name": "Sparkfish",
     "Author": "Charles Everett",
     "Home": "https://github.com/Lester-chess/SparkFish-NNUE-Chess-Engine",
-    "Generated": "2026-12-12 06:54:23",
+    "Generated": "2026-12-13 06:53:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sparkfish+<version>&body=###%20Engine%20name%0ASparkfish%0A%0A###%20Version%0A4.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "4.0",
           "Published": "2026-11-25",
-          "STC": 2900,
+          "STC": 2905,
           "LTC": 3233,
-          "VLTC": 3308,
+          "VLTC": 3309,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "4.0",
           "Published": "2026-11-25",
           "STC": 3023,
-          "LTC": 3316,
-          "VLTC": 3393,
+          "LTC": 3320,
+          "VLTC": 3399,
           "Comment": null
         }
       ]
@@ -46,18 +46,18 @@
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3393,
-      "Range": 37,
-      "Matches": 196,
+      "Elo": 3399,
+      "Range": 36,
+      "Matches": 200,
       "Score": "53%",
-      "AverageOpponentElo": 3343.0,
-      "Draws": "67%"
+      "AverageOpponentElo": 3348.0,
+      "Draws": "68%"
     },
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3308,
+      "Elo": 3309,
       "Range": 29,
       "Matches": 312,
       "Score": "54%",
@@ -68,11 +68,11 @@
       "Version": "4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3316,
+      "Elo": 3320,
       "Range": 33,
       "Matches": 256,
       "Score": "57%",
-      "AverageOpponentElo": 3224.0,
+      "AverageOpponentElo": 3228.0,
       "Draws": "61%"
     },
     {
@@ -81,31 +81,31 @@
       "Variant": "E1",
       "Elo": 3233,
       "Range": 27,
-      "Matches": 372,
+      "Matches": 384,
       "Score": "55%",
-      "AverageOpponentElo": 3178.0,
-      "Draws": "59%"
+      "AverageOpponentElo": 3181.0,
+      "Draws": "60%"
     },
     {
       "Version": "4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3023,
-      "Range": 33,
-      "Matches": 278,
-      "Score": "55%",
-      "AverageOpponentElo": 2974.0,
-      "Draws": "49%"
+      "Range": 32,
+      "Matches": 282,
+      "Score": "54%",
+      "AverageOpponentElo": 2981.0,
+      "Draws": "48%"
     },
     {
       "Version": "4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2900,
-      "Range": 28,
-      "Matches": 406,
-      "Score": "54%",
-      "AverageOpponentElo": 2855.0,
+      "Elo": 2905,
+      "Range": 27,
+      "Matches": 418,
+      "Score": "55%",
+      "AverageOpponentElo": 2857.0,
       "Draws": "43%"
     }
   ],
