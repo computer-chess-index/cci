@@ -3,7 +3,7 @@
     "Name": "Gambit",
     "Author": "Taeyang Han",
     "Home": "https://github.com/TaeyangHan09/ChessEngine-Gambit",
-    "Generated": "2026-12-12 06:09:09",
+    "Generated": "2026-12-13 06:08:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit+<version>&body=###%20Engine%20name%0AGambit%0A%0A###%20Version%0A1.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.1",
           "Published": "2026-11-25",
-          "STC": 2439,
-          "LTC": 3038,
-          "VLTC": 3129,
+          "STC": 2442,
+          "LTC": 3042,
+          "VLTC": 3133,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.1",
           "Published": "2026-11-25",
-          "STC": 2726,
-          "LTC": 3117,
-          "VLTC": 3236,
+          "STC": 2728,
+          "LTC": 3121,
+          "VLTC": 3240,
           "Comment": null
         }
       ]
@@ -45,67 +45,67 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3129,
-      "Range": 29,
-      "Matches": 348,
-      "Score": "51%",
-      "AverageOpponentElo": 3097.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3236,
+      "Elo": 3240,
       "Range": 49,
       "Matches": 116,
       "Score": "54%",
-      "AverageOpponentElo": 3163.0,
+      "AverageOpponentElo": 3167.0,
       "Draws": "59%"
     },
     {
       "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3038,
-      "Range": 30,
-      "Matches": 328,
-      "Score": "53%",
-      "AverageOpponentElo": 3002.0,
-      "Draws": "51%"
+      "Elo": 3133,
+      "Range": 29,
+      "Matches": 352,
+      "Score": "51%",
+      "AverageOpponentElo": 3098.0,
+      "Draws": "52%"
     },
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3117,
+      "Elo": 3121,
       "Range": 35,
       "Matches": 232,
       "Score": "54%",
-      "AverageOpponentElo": 3074.0,
+      "AverageOpponentElo": 3079.0,
       "Draws": "50%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3042,
+      "Range": 29,
+      "Matches": 332,
+      "Score": "54%",
+      "AverageOpponentElo": 3004.0,
+      "Draws": "51%"
     },
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2726,
+      "Elo": 2728,
       "Range": 39,
       "Matches": 216,
       "Score": "50%",
-      "AverageOpponentElo": 2723.0,
+      "AverageOpponentElo": 2727.0,
       "Draws": "30%"
     },
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2439,
-      "Range": 33,
-      "Matches": 326,
+      "Elo": 2442,
+      "Range": 32,
+      "Matches": 330,
       "Score": "54%",
-      "AverageOpponentElo": 2403.0,
+      "AverageOpponentElo": 2406.0,
       "Draws": "25%"
     }
   ],
