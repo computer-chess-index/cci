@@ -3,7 +3,7 @@
     "Name": "Zugblitz",
     "Author": null,
     "Home": "https://github.com/P1X3R/zugblitz",
-    "Generated": "2026-12-12 07:07:45",
+    "Generated": "2026-12-13 07:06:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zugblitz+<version>&body=###%20Engine%20name%0AZugblitz%0A%0A###%20Version%0A1.3.2"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "1.3.2",
           "Published": "2026-06-13",
-          "STC": 1567,
-          "LTC": 1755,
+          "STC": 1569,
+          "LTC": 1756,
           "VLTC": 1821,
           "Comment": null
         },
@@ -23,8 +23,8 @@
           "Version": "1.3.1",
           "Published": "2026-01-10",
           "STC": 1404,
-          "LTC": 1901,
-          "VLTC": 1953,
+          "LTC": 1902,
+          "VLTC": 1955,
           "Comment": null
         }
       ]
@@ -36,17 +36,17 @@
         {
           "Version": "1.3.2",
           "Published": "2026-06-13",
-          "STC": 1607,
-          "LTC": 1804,
-          "VLTC": 1990,
+          "STC": 1608,
+          "LTC": 1813,
+          "VLTC": 1993,
           "Comment": null
         },
         {
           "Version": "1.3.1",
           "Published": "2026-01-10",
-          "STC": 1516,
-          "LTC": 1885,
-          "VLTC": 2053,
+          "STC": 1517,
+          "LTC": 1886,
+          "VLTC": 2056,
           "Comment": null
         }
       ]
@@ -90,11 +90,11 @@
       "Version": "1.3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1990,
+      "Elo": 1993,
       "Range": 35,
       "Matches": 302,
       "Score": "48%",
-      "AverageOpponentElo": 2028.0,
+      "AverageOpponentElo": 2030.0,
       "Draws": "21%"
     },
     {
@@ -105,7 +105,7 @@
       "Range": 27,
       "Matches": 514,
       "Score": "55%",
-      "AverageOpponentElo": 1770.0,
+      "AverageOpponentElo": 1771.0,
       "Draws": "21%"
     },
     {
@@ -123,18 +123,18 @@
       "Version": "1.3.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1804,
+      "Elo": 1813,
       "Range": 30,
-      "Matches": 430,
+      "Matches": 438,
       "Score": "42%",
-      "AverageOpponentElo": 1902.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 1901.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.3.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1755,
+      "Elo": 1756,
       "Range": 30,
       "Matches": 398,
       "Score": "50%",
@@ -156,22 +156,22 @@
       "Version": "1.3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1607,
+      "Elo": 1608,
       "Range": 31,
       "Matches": 390,
       "Score": "47%",
-      "AverageOpponentElo": 1635.0,
+      "AverageOpponentElo": 1636.0,
       "Draws": "19%"
     },
     {
       "Version": "1.3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1567,
+      "Elo": 1569,
       "Range": 27,
       "Matches": 508,
       "Score": "45%",
-      "AverageOpponentElo": 1613.0,
+      "AverageOpponentElo": 1615.0,
       "Draws": "22%"
     },
     {
@@ -189,45 +189,23 @@
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2053,
+      "Elo": 2056,
       "Range": 49,
       "Matches": 146,
       "Score": "52%",
-      "AverageOpponentElo": 2034.0,
+      "AverageOpponentElo": 2037.0,
       "Draws": "26%"
     },
     {
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1953,
+      "Elo": 1955,
       "Range": 45,
       "Matches": 184,
       "Score": "51%",
       "AverageOpponentElo": 1959.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1885,
-      "Range": 46,
-      "Matches": 176,
-      "Score": "39%",
-      "AverageOpponentElo": 2022.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1901,
-      "Range": 37,
-      "Matches": 262,
-      "Score": "42%",
-      "AverageOpponentElo": 1998.0,
-      "Draws": "26%"
     },
     {
       "Version": "1.3.1",
@@ -242,13 +220,35 @@
     },
     {
       "Version": "1.3.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1886,
+      "Range": 46,
+      "Matches": 176,
+      "Score": "39%",
+      "AverageOpponentElo": 2025.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.3.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1902,
+      "Range": 37,
+      "Matches": 262,
+      "Score": "42%",
+      "AverageOpponentElo": 1999.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "1.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1516,
+      "Elo": 1517,
       "Range": 46,
       "Matches": 192,
       "Score": "43%",
-      "AverageOpponentElo": 1654.0,
+      "AverageOpponentElo": 1656.0,
       "Draws": "18%"
     },
     {
@@ -259,7 +259,7 @@
       "Range": 45,
       "Matches": 210,
       "Score": "40%",
-      "AverageOpponentElo": 1575.0,
+      "AverageOpponentElo": 1577.0,
       "Draws": "17%"
     },
     {
@@ -308,29 +308,29 @@
       "E1": {
         "STC": [
           1404,
-          1567
+          1569
         ],
         "LTC": [
-          1901,
-          1755
+          1902,
+          1756
         ],
         "VLTC": [
-          1953,
+          1955,
           1821
         ]
       },
       "P1": {
         "STC": [
-          1516,
-          1607
+          1517,
+          1608
         ],
         "LTC": [
-          1885,
-          1804
+          1886,
+          1813
         ],
         "VLTC": [
-          2053,
-          1990
+          2056,
+          1993
         ]
       }
     },
