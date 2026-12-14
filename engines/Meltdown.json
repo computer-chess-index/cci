@@ -3,7 +3,7 @@
     "Name": "Meltdown",
     "Author": "Hans Binderup, Clara Shepherd",
     "Home": "https://github.com/hansbinderup/meltdown-chess-engine",
-    "Generated": "2026-12-13 06:27:05",
+    "Generated": "2026-12-14 06:28:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Meltdown+<version>&body=###%20Engine%20name%0AMeltdown%0A%0A###%20Version%0A1.11"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.11",
           "Published": "2025-11-15",
-          "STC": 2607,
+          "STC": 2610,
           "LTC": 2865,
-          "VLTC": 2898,
+          "VLTC": 2897,
           "Comment": null
         }
       ]
@@ -28,8 +28,8 @@
         {
           "Version": "1.11",
           "Published": "2025-11-15",
-          "STC": 2657,
-          "LTC": 2884,
+          "STC": 2655,
+          "LTC": 2885,
           "VLTC": 2950,
           "Comment": null
         }
@@ -77,11 +77,11 @@
       "Version": "1.11",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2898,
+      "Elo": 2897,
       "Range": 26,
-      "Matches": 480,
+      "Matches": 484,
       "Score": "51%",
-      "AverageOpponentElo": 2885.0,
+      "AverageOpponentElo": 2886.0,
       "Draws": "36%"
     },
     {
@@ -99,12 +99,12 @@
       "Version": "1.11",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2884,
+      "Elo": 2885,
       "Range": 28,
-      "Matches": 398,
-      "Score": "47%",
-      "AverageOpponentElo": 2907.0,
-      "Draws": "37%"
+      "Matches": 402,
+      "Score": "48%",
+      "AverageOpponentElo": 2905.0,
+      "Draws": "36%"
     },
     {
       "Version": "1.11",
@@ -114,30 +114,8 @@
       "Range": 26,
       "Matches": 512,
       "Score": "55%",
-      "AverageOpponentElo": 2766.0,
+      "AverageOpponentElo": 2768.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "1.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2657,
-      "Range": 30,
-      "Matches": 344,
-      "Score": "48%",
-      "AverageOpponentElo": 2673.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "1.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2607,
-      "Range": 25,
-      "Matches": 506,
-      "Score": "48%",
-      "AverageOpponentElo": 2630.0,
-      "Draws": "36%"
     },
     {
       "Version": "1.11",
@@ -149,6 +127,28 @@
       "Score": "50%",
       "AverageOpponentElo": 2668.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "1.11",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2655,
+      "Range": 30,
+      "Matches": 344,
+      "Score": "48%",
+      "AverageOpponentElo": 2673.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "1.11",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2610,
+      "Range": 25,
+      "Matches": 510,
+      "Score": "48%",
+      "AverageOpponentElo": 2631.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
