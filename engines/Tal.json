@@ -3,7 +3,7 @@
     "Name": "Tal",
     "Author": "Chris Whittington",
     "Home": "https://github.com/ChrisWhittington/Chess-System-Tal-NNUE-2",
-    "Generated": "2026-12-13 06:56:03",
+    "Generated": "2026-12-14 06:59:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tal+<version>&body=###%20Engine%20name%0ATal%0A%0A###%20Version%0A2.07"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "2.07",
           "Published": "2026-06-20",
-          "STC": 3151,
+          "STC": 3150,
           "LTC": 3414,
-          "VLTC": 3474,
+          "VLTC": 3472,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "2.07",
           "Published": "2026-06-20",
           "STC": 3293,
-          "LTC": 3491,
-          "VLTC": 3538,
+          "LTC": 3490,
+          "VLTC": 3537,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "2.07",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3538,
-      "Range": 32,
-      "Matches": 242,
-      "Score": "51%",
-      "AverageOpponentElo": 3529.0,
-      "Draws": "77%"
-    },
-    {
-      "Version": "2.07",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3474,
-      "Range": 26,
-      "Matches": 360,
-      "Score": "48%",
-      "AverageOpponentElo": 3486.0,
-      "Draws": "76%"
-    },
-    {
-      "Version": "2.07",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3502,
       "Range": 23,
@@ -86,13 +64,24 @@
     },
     {
       "Version": "2.07",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3537,
+      "Range": 32,
+      "Matches": 242,
+      "Score": "51%",
+      "AverageOpponentElo": 3528.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "2.07",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3414,
-      "Range": 23,
-      "Matches": 470,
+      "Elo": 3472,
+      "Range": 26,
+      "Matches": 360,
       "Score": "48%",
-      "AverageOpponentElo": 3426.0,
+      "AverageOpponentElo": 3486.0,
       "Draws": "76%"
     },
     {
@@ -110,22 +99,44 @@
       "Version": "2.07",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3491,
+      "Elo": 3490,
       "Range": 30,
       "Matches": 262,
       "Score": "50%",
-      "AverageOpponentElo": 3494.0,
+      "AverageOpponentElo": 3492.0,
       "Draws": "79%"
+    },
+    {
+      "Version": "2.07",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3414,
+      "Range": 23,
+      "Matches": 474,
+      "Score": "48%",
+      "AverageOpponentElo": 3425.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "2.07",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3293,
+      "Range": 28,
+      "Matches": 324,
+      "Score": "49%",
+      "AverageOpponentElo": 3299.0,
+      "Draws": "64%"
     },
     {
       "Version": "2.07",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3151,
+      "Elo": 3150,
       "Range": 23,
       "Matches": 516,
       "Score": "47%",
-      "AverageOpponentElo": 3174.0,
+      "AverageOpponentElo": 3173.0,
       "Draws": "58%"
     },
     {
@@ -138,17 +149,6 @@
       "Score": "53%",
       "AverageOpponentElo": 3232.0,
       "Draws": "62%"
-    },
-    {
-      "Version": "2.07",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3293,
-      "Range": 29,
-      "Matches": 320,
-      "Score": "49%",
-      "AverageOpponentElo": 3299.0,
-      "Draws": "63%"
     }
   ],
   "TestConditions": {
