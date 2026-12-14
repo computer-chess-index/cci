@@ -3,7 +3,7 @@
     "Name": "Kociolek",
     "Author": "Kociolek",
     "Home": "https://github.com/Koci0l/NNUE-Chess-engine",
-    "Generated": "2026-12-13 06:20:54",
+    "Generated": "2026-12-14 06:22:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kociolek+<version>&body=###%20Engine%20name%0AKociolek%0A%0A###%20Version%0A2.1"
   },
   "Ratings": {
@@ -54,6 +54,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 281,
+      "Range": 26,
+      "Matches": 444,
+      "Score": "38%",
+      "AverageOpponentElo": 559.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 344,
       "Range": 37,
@@ -72,17 +83,6 @@
       "Score": "46%",
       "AverageOpponentElo": 315.0,
       "Draws": "89%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 281,
-      "Range": 26,
-      "Matches": 444,
-      "Score": "38%",
-      "AverageOpponentElo": 559.0,
-      "Draws": "64%"
     },
     {
       "Version": "2.1",
