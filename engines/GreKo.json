@@ -3,7 +3,7 @@
     "Name": "GreKo",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-13 06:11:30",
+    "Generated": "2026-12-14 06:12:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12"
   },
   "Ratings": {
@@ -59,10 +59,10 @@
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2623,
+      "Elo": 2622,
       "Range": 30,
-      "Matches": 402,
-      "Score": "51%",
+      "Matches": 406,
+      "Score": "50%",
       "AverageOpponentElo": 2601.0,
       "Draws": "24%"
     },
@@ -80,13 +80,13 @@
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2221,
-      "Range": 29,
-      "Matches": 412,
-      "Score": "48%",
-      "AverageOpponentElo": 2242.0,
-      "Draws": "25%"
+      "Variant": "P1",
+      "Elo": 2283,
+      "Range": 34,
+      "Matches": 308,
+      "Score": "49%",
+      "AverageOpponentElo": 2306.0,
+      "Draws": "23%"
     },
     {
       "Version": "2021.12",
@@ -102,13 +102,13 @@
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2282,
-      "Range": 34,
-      "Matches": 308,
-      "Score": "49%",
-      "AverageOpponentElo": 2303.0,
-      "Draws": "23%"
+      "Variant": "E1",
+      "Elo": 2222,
+      "Range": 29,
+      "Matches": 412,
+      "Score": "48%",
+      "AverageOpponentElo": 2244.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
