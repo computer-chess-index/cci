@@ -3,7 +3,7 @@
     "Name": "ChessGM",
     "Author": "Ilyin Yegor",
     "Home": "https://github.com/CoreJust/ChessGM",
-    "Generated": "2026-12-13 05:53:16",
+    "Generated": "2026-12-14 05:53:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGM+<version>&body=###%20Engine%20name%0AChessGM%0A%0A###%20Version%0A0.7.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.7.1",
           "Published": "2026-12-09",
-          "STC": 2317,
-          "LTC": 2531,
-          "VLTC": 2655,
+          "STC": 2322,
+          "LTC": 2533,
+          "VLTC": 2660,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.7.1",
           "Published": "2026-12-09",
-          "STC": 2385,
-          "LTC": 2580,
-          "VLTC": 2751,
+          "STC": 2387,
+          "LTC": 2696,
+          "VLTC": 2750,
           "Comment": null
         }
       ]
@@ -45,68 +45,68 @@
     {
       "Version": "0.7.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2655,
-      "Range": 44,
-      "Matches": 174,
-      "Score": "54%",
-      "AverageOpponentElo": 2610.0,
-      "Draws": "30%"
+      "Variant": "P1",
+      "Elo": 2750,
+      "Range": 47,
+      "Matches": 144,
+      "Score": "51%",
+      "AverageOpponentElo": 2741.0,
+      "Draws": "37%"
     },
     {
       "Version": "0.7.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2751,
-      "Range": 49,
-      "Matches": 132,
-      "Score": "51%",
-      "AverageOpponentElo": 2741.0,
-      "Draws": "36%"
+      "Variant": "E1",
+      "Elo": 2660,
+      "Range": 41,
+      "Matches": 196,
+      "Score": "54%",
+      "AverageOpponentElo": 2615.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.7.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2580,
-      "Range": 99,
-      "Matches": 36,
-      "Score": "54%",
-      "AverageOpponentElo": 2535.0,
-      "Draws": "19%"
+      "Elo": 2696,
+      "Range": 52,
+      "Matches": 126,
+      "Score": "58%",
+      "AverageOpponentElo": 2612.0,
+      "Draws": "26%"
     },
     {
       "Version": "0.7.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2531,
-      "Range": 38,
-      "Matches": 222,
-      "Score": "57%",
-      "AverageOpponentElo": 2464.0,
-      "Draws": "33%"
+      "Elo": 2533,
+      "Range": 36,
+      "Matches": 262,
+      "Score": "56%",
+      "AverageOpponentElo": 2477.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.7.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2385,
+      "Elo": 2387,
       "Range": 83,
       "Matches": 48,
       "Score": "50%",
-      "AverageOpponentElo": 2383.0,
+      "AverageOpponentElo": 2385.0,
       "Draws": "25%"
     },
     {
       "Version": "0.7.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2317,
-      "Range": 47,
-      "Matches": 156,
-      "Score": "47%",
+      "Elo": 2322,
+      "Range": 46,
+      "Matches": 164,
+      "Score": "48%",
       "AverageOpponentElo": 2344.0,
-      "Draws": "24%"
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
