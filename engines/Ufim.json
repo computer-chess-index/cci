@@ -3,7 +3,7 @@
     "Name": "Ufim",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-13 07:00:33",
+    "Generated": "2026-12-14 07:03:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ufim+<version>&body=###%20Engine%20name%0AUfim%0A%0A###%20Version%0A8.02"
   },
   "Ratings": {
@@ -58,6 +58,17 @@
     {
       "Version": "8.02",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2061,
+      "Range": 33,
+      "Matches": 326,
+      "Score": "51%",
+      "AverageOpponentElo": 2059.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "8.02",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2138,
       "Range": 14,
@@ -70,23 +81,12 @@
       "Version": "8.02",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2022,
+      "Elo": 2025,
       "Range": 29,
       "Matches": 448,
       "Score": "44%",
-      "AverageOpponentElo": 2124.0,
+      "AverageOpponentElo": 2125.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "8.02",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2059,
-      "Range": 33,
-      "Matches": 326,
-      "Score": "51%",
-      "AverageOpponentElo": 2056.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
