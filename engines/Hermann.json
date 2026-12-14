@@ -3,7 +3,7 @@
     "Name": "Hermann",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-13 06:13:29",
+    "Generated": "2026-12-14 06:14:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hermann+<version>&body=###%20Engine%20name%0AHermann%0A%0A###%20Version%0A2.8"
   },
   "Ratings": {
@@ -58,23 +58,12 @@
     {
       "Version": "2.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2034,
-      "Range": 29,
-      "Matches": 448,
-      "Score": "48%",
-      "AverageOpponentElo": 2070.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2070,
+      "Elo": 2072,
       "Range": 39,
       "Matches": 254,
       "Score": "46%",
-      "AverageOpponentElo": 2133.0,
+      "AverageOpponentElo": 2136.0,
       "Draws": "21%"
     },
     {
@@ -87,6 +76,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2148.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2036,
+      "Range": 29,
+      "Matches": 448,
+      "Score": "48%",
+      "AverageOpponentElo": 2072.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
