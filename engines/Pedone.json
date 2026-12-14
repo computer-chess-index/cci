@@ -3,7 +3,7 @@
     "Name": "Pedone",
     "Author": "Fabio Gobbato",
     "Home": null,
-    "Generated": "2026-12-13 06:36:51",
+    "Generated": "2026-12-14 06:38:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pedone+<version>&body=###%20Engine%20name%0APedone%0A%0A###%20Version%0A3.1"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "3.1",
           "Published": "2021-04-01",
           "STC": 2851,
-          "LTC": 3158,
-          "VLTC": 3278,
+          "LTC": 3155,
+          "VLTC": 3276,
           "Comment": null
         }
       ]
@@ -28,8 +28,8 @@
         {
           "Version": "3.1",
           "Published": "2021-04-01",
-          "STC": 2996,
-          "LTC": 3254,
+          "STC": 2994,
+          "LTC": 3249,
           "VLTC": 3308,
           "Comment": null
         }
@@ -55,9 +55,9 @@
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3278,
+      "Elo": 3276,
       "Range": 25,
-      "Matches": 440,
+      "Matches": 444,
       "Score": "51%",
       "AverageOpponentElo": 3258.0,
       "Draws": "57%"
@@ -87,17 +87,6 @@
     {
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3158,
-      "Range": 26,
-      "Matches": 428,
-      "Score": "52%",
-      "AverageOpponentElo": 3135.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3233,
       "Range": 12,
@@ -110,12 +99,23 @@
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3254,
+      "Elo": 3249,
       "Range": 29,
-      "Matches": 330,
+      "Matches": 334,
       "Score": "49%",
-      "AverageOpponentElo": 3258.0,
+      "AverageOpponentElo": 3256.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3155,
+      "Range": 26,
+      "Matches": 436,
+      "Score": "51%",
+      "AverageOpponentElo": 3135.0,
+      "Draws": "51%"
     },
     {
       "Version": "3.1",
@@ -132,7 +132,7 @@
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2996,
+      "Elo": 2994,
       "Range": 29,
       "Matches": 358,
       "Score": "50%",
@@ -145,10 +145,10 @@
       "Variant": "E1",
       "Elo": 2851,
       "Range": 23,
-      "Matches": 584,
+      "Matches": 588,
       "Score": "48%",
       "AverageOpponentElo": 2867.0,
-      "Draws": "42%"
+      "Draws": "41%"
     }
   ],
   "TestConditions": {
