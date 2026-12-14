@@ -3,7 +3,7 @@
     "Name": "Whitespine",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/whitespine",
-    "Generated": "2026-12-13 07:03:11",
+    "Generated": "2026-12-14 07:06:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Whitespine+<version>&body=###%20Engine%20name%0AWhitespine%0A%0A###%20Version%0A1.4.0"
   },
   "Ratings": {
@@ -23,7 +23,7 @@
           "Version": "1.3.3",
           "Published": "2026-03-26",
           "STC": 771,
-          "LTC": 948,
+          "LTC": 946,
           "VLTC": 1031,
           "Comment": null
         }
@@ -179,8 +179,19 @@
       "Range": 52,
       "Matches": 176,
       "Score": "49%",
-      "AverageOpponentElo": 937.0,
+      "AverageOpponentElo": 938.0,
       "Draws": "11%"
+    },
+    {
+      "Version": "1.3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1031,
+      "Range": 62,
+      "Matches": 140,
+      "Score": "49%",
+      "AverageOpponentElo": 992.0,
+      "Draws": "13%"
     },
     {
       "Version": "1.3.3",
@@ -201,26 +212,26 @@
       "Range": 132,
       "Matches": 32,
       "Score": "25%",
-      "AverageOpponentElo": 1400.0,
+      "AverageOpponentElo": 1401.0,
       "Draws": "6%"
     },
     {
       "Version": "1.3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1031,
-      "Range": 62,
-      "Matches": 140,
-      "Score": "49%",
-      "AverageOpponentElo": 992.0,
-      "Draws": "13%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 833,
+      "Range": 182,
+      "Matches": 28,
+      "Score": "11%",
+      "AverageOpponentElo": 1877.0,
+      "Draws": "7%"
     },
     {
       "Version": "1.3.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 948,
-      "Range": 256,
+      "Elo": 946,
+      "Range": 255,
       "Matches": 32,
       "Score": "2%",
       "AverageOpponentElo": 2376.0,
@@ -239,14 +250,14 @@
     },
     {
       "Version": "1.3.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 833,
-      "Range": 182,
-      "Matches": 28,
-      "Score": "11%",
-      "AverageOpponentElo": 1877.0,
-      "Draws": "7%"
+      "Elo": 909,
+      "Range": 315,
+      "Matches": 26,
+      "Score": "0%",
+      "AverageOpponentElo": 2433.0,
+      "Draws": "0%"
     },
     {
       "Version": "1.3.3",
@@ -256,7 +267,7 @@
       "Range": 144,
       "Matches": 36,
       "Score": "18%",
-      "AverageOpponentElo": 1500.0,
+      "AverageOpponentElo": 1501.0,
       "Draws": "8%"
     },
     {
@@ -269,17 +280,6 @@
       "Score": "42%",
       "AverageOpponentElo": 941.0,
       "Draws": "10%"
-    },
-    {
-      "Version": "1.3.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 909,
-      "Range": 315,
-      "Matches": 26,
-      "Score": "0%",
-      "AverageOpponentElo": 2431.0,
-      "Draws": "0%"
     },
     {
       "Version": "1.3.2",
@@ -352,7 +352,7 @@
           829
         ],
         "LTC": [
-          948,
+          946,
           1019
         ],
         "VLTC": [
