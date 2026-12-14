@@ -3,7 +3,7 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-13 06:10:18",
+    "Generated": "2026-12-14 06:11:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08"
   },
   "Ratings": {
@@ -28,9 +28,9 @@
         {
           "Version": "2026.02.08",
           "Published": "2026-02-08",
-          "STC": 1401,
-          "LTC": 1548,
-          "VLTC": 1513,
+          "STC": 1400,
+          "LTC": 1550,
+          "VLTC": 1515,
           "Comment": null
         }
       ]
@@ -77,23 +77,12 @@
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1513,
+      "Elo": 1515,
       "Range": 37,
       "Matches": 244,
       "Score": "44%",
       "AverageOpponentElo": 1625.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1451,
-      "Range": 30,
-      "Matches": 370,
-      "Score": "48%",
-      "AverageOpponentElo": 1515.0,
-      "Draws": "35%"
     },
     {
       "Version": "2026.02.08",
@@ -110,12 +99,23 @@
       "Version": "2026.02.08",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1548,
+      "Elo": 1550,
       "Range": 33,
       "Matches": 318,
       "Score": "43%",
       "AverageOpponentElo": 1662.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1451,
+      "Range": 30,
+      "Matches": 370,
+      "Score": "48%",
+      "AverageOpponentElo": 1515.0,
+      "Draws": "35%"
     },
     {
       "Version": "2026.02.08",
@@ -132,11 +132,11 @@
       "Version": "2026.02.08",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1401,
+      "Elo": 1400,
       "Range": 34,
       "Matches": 260,
       "Score": "53%",
-      "AverageOpponentElo": 1378.0,
+      "AverageOpponentElo": 1377.0,
       "Draws": "41%"
     },
     {
