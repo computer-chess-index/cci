@@ -3,7 +3,7 @@
     "Name": "Ice4",
     "Author": "Carlson Mark",
     "Home": "https://github.com/MinusKelvin/ice4",
-    "Generated": "2026-12-14 06:16:15",
+    "Generated": "2026-12-15 06:15:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ice4+<version>&body=###%20Engine%20name%0AIce4%0A%0A###%20Version%0A6.1"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "6.1",
           "Published": "2025-10-27",
-          "STC": 2412,
+          "STC": 2411,
           "LTC": 2844,
           "VLTC": 2940,
           "Comment": null
@@ -28,9 +28,9 @@
         {
           "Version": "6.1",
           "Published": "2025-10-27",
-          "STC": 2570,
-          "LTC": 2944,
-          "VLTC": 2998,
+          "STC": 2574,
+          "LTC": 2940,
+          "VLTC": 3001,
           "Comment": null
         }
       ]
@@ -66,11 +66,11 @@
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2998,
+      "Elo": 3001,
       "Range": 30,
       "Matches": 356,
       "Score": "56%",
-      "AverageOpponentElo": 2915.0,
+      "AverageOpponentElo": 2917.0,
       "Draws": "44%"
     },
     {
@@ -87,6 +87,28 @@
     {
       "Version": "6.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2940,
+      "Range": 32,
+      "Matches": 310,
+      "Score": "49%",
+      "AverageOpponentElo": 2934.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2844,
+      "Range": 25,
+      "Matches": 506,
+      "Score": "54%",
+      "AverageOpponentElo": 2781.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2928,
       "Range": 23,
@@ -97,25 +119,25 @@
     },
     {
       "Version": "6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2944,
+      "Elo": 2574,
       "Range": 32,
-      "Matches": 302,
+      "Matches": 310,
       "Score": "50%",
-      "AverageOpponentElo": 2931.0,
-      "Draws": "39%"
+      "AverageOpponentElo": 2587.0,
+      "Draws": "33%"
     },
     {
       "Version": "6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2844,
-      "Range": 25,
-      "Matches": 502,
-      "Score": "54%",
-      "AverageOpponentElo": 2781.0,
-      "Draws": "41%"
+      "Elo": 2411,
+      "Range": 27,
+      "Matches": 476,
+      "Score": "47%",
+      "AverageOpponentElo": 2437.0,
+      "Draws": "30%"
     },
     {
       "Version": "6.1",
@@ -127,28 +149,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2547.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2570,
-      "Range": 32,
-      "Matches": 310,
-      "Score": "50%",
-      "AverageOpponentElo": 2584.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2412,
-      "Range": 27,
-      "Matches": 476,
-      "Score": "47%",
-      "AverageOpponentElo": 2438.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
