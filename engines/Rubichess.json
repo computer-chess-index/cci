@@ -3,7 +3,7 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-14 06:48:30",
+    "Generated": "2026-12-15 06:45:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3263,
-          "LTC": 3497,
+          "STC": 3264,
+          "LTC": 3499,
           "VLTC": 3540,
           "Comment": null
         }
@@ -28,9 +28,9 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3395,
-          "LTC": 3569,
-          "VLTC": 3607,
+          "STC": 3397,
+          "LTC": 3571,
+          "VLTC": 3610,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3607,
-      "Range": 36,
-      "Matches": 176,
-      "Score": "49%",
-      "AverageOpponentElo": 3613.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3540,
-      "Range": 32,
-      "Matches": 232,
-      "Score": "50%",
-      "AverageOpponentElo": 3542.0,
-      "Draws": "86%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3534,
       "Range": 11,
@@ -86,25 +64,25 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3569,
-      "Range": 37,
-      "Matches": 164,
-      "Score": "50%",
-      "AverageOpponentElo": 3565.0,
-      "Draws": "86%"
+      "Elo": 3610,
+      "Range": 36,
+      "Matches": 176,
+      "Score": "49%",
+      "AverageOpponentElo": 3614.0,
+      "Draws": "87%"
     },
     {
       "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3497,
-      "Range": 28,
-      "Matches": 308,
+      "Elo": 3540,
+      "Range": 32,
+      "Matches": 232,
       "Score": "50%",
-      "AverageOpponentElo": 3497.0,
-      "Draws": "79%"
+      "AverageOpponentElo": 3541.0,
+      "Draws": "86%"
     },
     {
       "Version": "20240817",
@@ -119,14 +97,25 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3571,
+      "Range": 37,
+      "Matches": 164,
+      "Score": "50%",
+      "AverageOpponentElo": 3567.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3263,
-      "Range": 23,
-      "Matches": 502,
-      "Score": "46%",
-      "AverageOpponentElo": 3291.0,
-      "Draws": "63%"
+      "Elo": 3499,
+      "Range": 27,
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 3497.0,
+      "Draws": "79%"
     },
     {
       "Version": "20240817",
@@ -143,12 +132,23 @@
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3395,
+      "Elo": 3397,
       "Range": 27,
-      "Matches": 344,
+      "Matches": 348,
       "Score": "50%",
-      "AverageOpponentElo": 3395.0,
+      "AverageOpponentElo": 3397.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3264,
+      "Range": 22,
+      "Matches": 526,
+      "Score": "46%",
+      "AverageOpponentElo": 3289.0,
+      "Draws": "63%"
     }
   ],
   "TestConditions": {
