@@ -3,7 +3,7 @@
     "Name": "Prechess",
     "Author": "José Lauro Strapasson & Arthur Matheus.",
     "Home": "https://github.com/arturoiochoam/Prechess-UCI",
-    "Generated": "2026-12-14 06:41:35",
+    "Generated": "2026-12-15 06:39:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prechess+<version>&body=###%20Engine%20name%0APrechess%0A%0A###%20Version%0A0.7.9.9"
   },
   "Ratings": {
@@ -87,17 +87,6 @@
     {
       "Version": "0.7.9.9",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 358,
-      "Range": 45,
-      "Matches": 172,
-      "Score": "37%",
-      "AverageOpponentElo": 547.0,
-      "Draws": "46%"
-    },
-    {
-      "Version": "0.7.9.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 356,
       "Range": 50,
@@ -119,14 +108,14 @@
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 377,
-      "Range": 46,
-      "Matches": 180,
-      "Score": "36%",
-      "AverageOpponentElo": 586.0,
-      "Draws": "39%"
+      "Elo": 358,
+      "Range": 45,
+      "Matches": 172,
+      "Score": "37%",
+      "AverageOpponentElo": 547.0,
+      "Draws": "46%"
     },
     {
       "Version": "0.7.9.9",
@@ -149,6 +138,17 @@
       "Score": "53%",
       "AverageOpponentElo": 335.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "0.7.9.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 377,
+      "Range": 46,
+      "Matches": 180,
+      "Score": "36%",
+      "AverageOpponentElo": 586.0,
+      "Draws": "39%"
     }
   ],
   "TestConditions": {
