@@ -3,7 +3,7 @@
     "Name": "Crucible",
     "Author": "Rithik Banerjee",
     "Home": "https://github.com/rithikbanerjee314/crucible",
-    "Generated": "2026-12-14 05:58:09",
+    "Generated": "2026-12-15 05:57:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crucible+<version>&body=###%20Engine%20name%0ACrucible%0A%0A###%20Version%0A1.0.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-07-16",
-          "STC": 1777,
-          "LTC": 2047,
-          "VLTC": 2172,
+          "STC": 1775,
+          "LTC": 2045,
+          "VLTC": 2171,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-07-16",
-          "STC": 1889,
-          "LTC": 2149,
-          "VLTC": 2206,
+          "STC": 1891,
+          "LTC": 2152,
+          "VLTC": 2210,
           "Comment": null
         }
       ]
@@ -66,23 +66,45 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2206,
+      "Elo": 2210,
       "Range": 36,
-      "Matches": 284,
-      "Score": "48%",
-      "AverageOpponentElo": 2186.0,
+      "Matches": 288,
+      "Score": "49%",
+      "AverageOpponentElo": 2188.0,
       "Draws": "22%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2172,
+      "Elo": 2171,
       "Range": 29,
       "Matches": 428,
       "Score": "51%",
-      "AverageOpponentElo": 2163.0,
+      "AverageOpponentElo": 2161.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2152,
+      "Range": 37,
+      "Matches": 268,
+      "Score": "51%",
+      "AverageOpponentElo": 2125.0,
+      "Draws": "19%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2045,
+      "Range": 28,
+      "Matches": 478,
+      "Score": "46%",
+      "AverageOpponentElo": 2109.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.0.0",
@@ -97,24 +119,24 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2149,
-      "Range": 37,
-      "Matches": 268,
-      "Score": "51%",
-      "AverageOpponentElo": 2122.0,
-      "Draws": "19%"
+      "Elo": 1891,
+      "Range": 34,
+      "Matches": 318,
+      "Score": "50%",
+      "AverageOpponentElo": 1887.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2047,
-      "Range": 28,
-      "Matches": 478,
-      "Score": "46%",
-      "AverageOpponentElo": 2110.0,
+      "Elo": 1775,
+      "Range": 29,
+      "Matches": 444,
+      "Score": "49%",
+      "AverageOpponentElo": 1800.0,
       "Draws": "20%"
     },
     {
@@ -127,28 +149,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1918.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1889,
-      "Range": 34,
-      "Matches": 318,
-      "Score": "50%",
-      "AverageOpponentElo": 1885.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1777,
-      "Range": 29,
-      "Matches": 440,
-      "Score": "49%",
-      "AverageOpponentElo": 1800.0,
-      "Draws": "20%"
     }
   ],
   "TestConditions": {
