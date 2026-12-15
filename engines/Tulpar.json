@@ -3,7 +3,7 @@
     "Name": "Tulpar",
     "Author": "Şeref Gül",
     "Home": "https://github.com/Resfiu/tulpar-engine",
-    "Generated": "2026-12-14 07:02:52",
+    "Generated": "2026-12-15 06:59:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tulpar+<version>&body=###%20Engine%20name%0ATulpar%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0",
           "Published": "2026-12-07",
-          "STC": 2947,
-          "LTC": 3278,
-          "VLTC": 3344,
+          "STC": 2946,
+          "LTC": 3290,
+          "VLTC": 3348,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0",
           "Published": "2026-12-07",
-          "STC": 3075,
-          "LTC": 3422,
-          "VLTC": 3513,
+          "STC": 3078,
+          "LTC": 3437,
+          "VLTC": 3443,
           "Comment": null
         }
       ]
@@ -46,66 +46,66 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3513,
-      "Range": 130,
-      "Matches": 28,
-      "Score": "80%",
-      "AverageOpponentElo": 3038.0,
-      "Draws": "32%"
+      "Elo": 3443,
+      "Range": 49,
+      "Matches": 112,
+      "Score": "54%",
+      "AverageOpponentElo": 3359.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3344,
-      "Range": 42,
-      "Matches": 166,
-      "Score": "61%",
-      "AverageOpponentElo": 3189.0,
-      "Draws": "61%"
+      "Elo": 3348,
+      "Range": 37,
+      "Matches": 210,
+      "Score": "59%",
+      "AverageOpponentElo": 3222.0,
+      "Draws": "63%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3422,
-      "Range": 100,
-      "Matches": 40,
-      "Score": "74%",
-      "AverageOpponentElo": 3098.0,
-      "Draws": "33%"
+      "Elo": 3437,
+      "Range": 87,
+      "Matches": 48,
+      "Score": "71%",
+      "AverageOpponentElo": 3155.0,
+      "Draws": "42%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3278,
-      "Range": 46,
-      "Matches": 138,
-      "Score": "55%",
-      "AverageOpponentElo": 3195.0,
-      "Draws": "57%"
+      "Elo": 3290,
+      "Range": 36,
+      "Matches": 220,
+      "Score": "54%",
+      "AverageOpponentElo": 3231.0,
+      "Draws": "60%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3075,
-      "Range": 55,
-      "Matches": 104,
-      "Score": "58%",
-      "AverageOpponentElo": 2985.0,
+      "Elo": 3078,
+      "Range": 54,
+      "Matches": 108,
+      "Score": "57%",
+      "AverageOpponentElo": 2990.0,
       "Draws": "46%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2947,
+      "Elo": 2946,
       "Range": 38,
       "Matches": 212,
       "Score": "56%",
-      "AverageOpponentElo": 2877.0,
+      "AverageOpponentElo": 2876.0,
       "Draws": "44%"
     }
   ],
