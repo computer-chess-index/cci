@@ -3,7 +3,7 @@
     "Name": "Cataphract",
     "Author": null,
     "Home": "https://github.com/masceron/Cataphract",
-    "Generated": "2026-12-14 05:49:44",
+    "Generated": "2026-12-15 05:49:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cataphract+<version>&body=###%20Engine%20name%0ACataphract%0A%0A###%20Version%0A1.5.1"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-06-22",
           "STC": 3148,
           "LTC": 3429,
-          "VLTC": 3499,
+          "VLTC": 3498,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.5.1",
           "Published": "2026-06-22",
-          "STC": 3313,
-          "LTC": 3517,
-          "VLTC": 3560,
+          "STC": 3316,
+          "LTC": 3518,
+          "VLTC": 3561,
           "Comment": null
         }
       ]
@@ -54,21 +54,10 @@
     {
       "Version": "1.5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3560,
-      "Range": 34,
-      "Matches": 220,
-      "Score": "55%",
-      "AverageOpponentElo": 3494.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3499,
+      "Elo": 3498,
       "Range": 29,
-      "Matches": 300,
+      "Matches": 304,
       "Score": "55%",
       "AverageOpponentElo": 3401.0,
       "Draws": "76%"
@@ -86,24 +75,13 @@
     },
     {
       "Version": "1.5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3517,
-      "Range": 30,
-      "Matches": 296,
-      "Score": "57%",
-      "AverageOpponentElo": 3436.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3429,
-      "Range": 25,
-      "Matches": 424,
-      "Score": "52%",
-      "AverageOpponentElo": 3384.0,
+      "Elo": 3561,
+      "Range": 34,
+      "Matches": 220,
+      "Score": "55%",
+      "AverageOpponentElo": 3495.0,
       "Draws": "72%"
     },
     {
@@ -119,13 +97,46 @@
     },
     {
       "Version": "1.5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3518,
+      "Range": 30,
+      "Matches": 296,
+      "Score": "57%",
+      "AverageOpponentElo": 3437.0,
+      "Draws": "73%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3429,
+      "Range": 25,
+      "Matches": 424,
+      "Score": "52%",
+      "AverageOpponentElo": 3384.0,
+      "Draws": "72%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3248,
+      "Range": 25,
+      "Matches": 436,
+      "Score": "49%",
+      "AverageOpponentElo": 3240.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "1.5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3313,
+      "Elo": 3316,
       "Range": 27,
       "Matches": 356,
       "Score": "51%",
-      "AverageOpponentElo": 3308.0,
+      "AverageOpponentElo": 3309.0,
       "Draws": "66%"
     },
     {
@@ -138,17 +149,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3167.0,
       "Draws": "53%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3248,
-      "Range": 25,
-      "Matches": 436,
-      "Score": "49%",
-      "AverageOpponentElo": 3240.0,
-      "Draws": "64%"
     }
   ],
   "TestConditions": {
