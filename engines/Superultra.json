@@ -3,7 +3,7 @@
     "Name": "Superultra",
     "Author": "Alexander Liang",
     "Home": "https://github.com/A1exL1ang/Superultra",
-    "Generated": "2026-12-14 06:58:19",
+    "Generated": "2026-12-15 06:55:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Superultra+<version>&body=###%20Engine%20name%0ASuperultra%0A%0A###%20Version%0A2.0"
   },
   "Ratings": {
@@ -29,8 +29,8 @@
           "Version": "2.0",
           "Published": "2024-02-02",
           "STC": null,
-          "LTC": 3340,
-          "VLTC": 3401,
+          "LTC": 3341,
+          "VLTC": 3402,
           "Comment": null
         }
       ]
@@ -66,11 +66,11 @@
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3401,
+      "Elo": 3402,
       "Range": 27,
       "Matches": 360,
       "Score": "52%",
-      "AverageOpponentElo": 3383.0,
+      "AverageOpponentElo": 3384.0,
       "Draws": "69%"
     },
     {
@@ -79,10 +79,32 @@
       "Variant": "E1",
       "Elo": 3321,
       "Range": 22,
-      "Matches": 532,
+      "Matches": 546,
       "Score": "49%",
       "AverageOpponentElo": 3328.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3341,
+      "Range": 25,
+      "Matches": 406,
+      "Score": "52%",
+      "AverageOpponentElo": 3325.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3251,
+      "Range": 24,
+      "Matches": 480,
+      "Score": "50%",
+      "AverageOpponentElo": 3252.0,
+      "Draws": "61%"
     },
     {
       "Version": "2.0",
@@ -94,28 +116,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3313.0,
       "Draws": "67%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3340,
-      "Range": 25,
-      "Matches": 402,
-      "Score": "52%",
-      "AverageOpponentElo": 3324.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3251,
-      "Range": 24,
-      "Matches": 468,
-      "Score": "50%",
-      "AverageOpponentElo": 3249.0,
-      "Draws": "62%"
     },
     {
       "Version": "2.0",
