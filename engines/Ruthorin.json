@@ -3,7 +3,7 @@
     "Name": "Ruthorin",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/Ruthorin-Chess",
-    "Generated": "2026-12-14 06:49:17",
+    "Generated": "2026-12-15 06:46:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "3.6",
           "Published": "2026-12-08",
-          "STC": 3264,
-          "LTC": 3502,
-          "VLTC": 3545,
+          "STC": 3270,
+          "LTC": 3522,
+          "VLTC": 3571,
           "Comment": null
         }
       ]
@@ -24,7 +24,16 @@
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "3.6",
+          "Published": "2026-12-08",
+          "STC": 3436,
+          "LTC": 3529,
+          "VLTC": 3614,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -36,35 +45,68 @@
     {
       "Version": "3.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3614,
+      "Range": 190,
+      "Matches": 24,
+      "Score": "94%",
+      "AverageOpponentElo": 2927.0,
+      "Draws": "13%"
+    },
+    {
+      "Version": "3.6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3545,
-      "Range": 91,
-      "Matches": 64,
-      "Score": "84%",
-      "AverageOpponentElo": 2946.0,
-      "Draws": "30%"
+      "Elo": 3571,
+      "Range": 38,
+      "Matches": 198,
+      "Score": "63%",
+      "AverageOpponentElo": 3349.0,
+      "Draws": "65%"
     },
     {
       "Version": "3.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3502,
-      "Range": 63,
-      "Matches": 90,
-      "Score": "68%",
-      "AverageOpponentElo": 3190.0,
-      "Draws": "48%"
+      "Elo": 3522,
+      "Range": 45,
+      "Matches": 148,
+      "Score": "63%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "3.6",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3529,
+      "Range": 95,
+      "Matches": 44,
+      "Score": "77%",
+      "AverageOpponentElo": 3139.0,
+      "Draws": "45%"
     },
     {
       "Version": "3.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3264,
-      "Range": 58,
-      "Matches": 96,
-      "Score": "64%",
-      "AverageOpponentElo": 3066.0,
-      "Draws": "51%"
+      "Elo": 3270,
+      "Range": 38,
+      "Matches": 196,
+      "Score": "57%",
+      "AverageOpponentElo": 3168.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "3.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3436,
+      "Range": 56,
+      "Matches": 84,
+      "Score": "58%",
+      "AverageOpponentElo": 3326.0,
+      "Draws": "69%"
     }
   ],
   "TestConditions": {
