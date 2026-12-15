@@ -3,7 +3,7 @@
     "Name": "Leorik",
     "Author": "Thomas Jahn",
     "Home": "https://github.com/lithander/Leorik",
-    "Generated": "2026-12-14 06:24:12",
+    "Generated": "2026-12-15 06:22:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leorik+<version>&body=###%20Engine%20name%0ALeorik%0A%0A###%20Version%0A3.2"
   },
   "Ratings": {
@@ -87,17 +87,6 @@
     {
       "Version": "3.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 396,
-      "Range": 36,
-      "Matches": 388,
-      "Score": "21%",
-      "AverageOpponentElo": 878.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 335,
       "Range": 59,
@@ -119,14 +108,14 @@
     },
     {
       "Version": "3.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 398,
-      "Range": 32,
-      "Matches": 460,
-      "Score": "22%",
-      "AverageOpponentElo": 838.0,
-      "Draws": "36%"
+      "Elo": 396,
+      "Range": 36,
+      "Matches": 388,
+      "Score": "21%",
+      "AverageOpponentElo": 878.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.2",
@@ -149,6 +138,17 @@
       "Score": "47%",
       "AverageOpponentElo": 432.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 398,
+      "Range": 32,
+      "Matches": 460,
+      "Score": "22%",
+      "AverageOpponentElo": 838.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
