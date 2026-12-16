@@ -3,7 +3,7 @@
     "Name": "Chesslabnnet",
     "Author": null,
     "Home": "https://github.com/juansaturn2-arch/ChesslabNnet9",
-    "Generated": "2026-12-15 05:54:04",
+    "Generated": "2026-12-16 05:53:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesslabnnet+<version>&body=###%20Engine%20name%0AChesslabnnet%0A%0A###%20Version%0A9.0"
   },
   "Ratings": {
@@ -29,8 +29,8 @@
           "Version": "9.0",
           "Published": "2026-11-15",
           "STC": 2876,
-          "LTC": 3144,
-          "VLTC": 3247,
+          "LTC": 3148,
+          "VLTC": 3251,
           "Comment": null
         }
       ]
@@ -46,10 +46,10 @@
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3247,
-      "Range": 41,
-      "Matches": 162,
-      "Score": "51%",
+      "Elo": 3251,
+      "Range": 40,
+      "Matches": 166,
+      "Score": "52%",
       "AverageOpponentElo": 3235.0,
       "Draws": "60%"
     },
@@ -59,7 +59,7 @@
       "Variant": "E1",
       "Elo": 3178,
       "Range": 31,
-      "Matches": 292,
+      "Matches": 296,
       "Score": "52%",
       "AverageOpponentElo": 3151.0,
       "Draws": "56%"
@@ -68,20 +68,20 @@
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3144,
+      "Elo": 3148,
       "Range": 33,
-      "Matches": 264,
+      "Matches": 272,
       "Score": "50%",
-      "AverageOpponentElo": 3147.0,
-      "Draws": "48%"
+      "AverageOpponentElo": 3148.0,
+      "Draws": "49%"
     },
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3087,
-      "Range": 28,
-      "Matches": 384,
+      "Range": 27,
+      "Matches": 388,
       "Score": "56%",
       "AverageOpponentElo": 3028.0,
       "Draws": "51%"
