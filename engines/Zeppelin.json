@@ -3,7 +3,7 @@
     "Name": "Zeppelin",
     "Author": "Jakub Szczerbinski",
     "Home": "https://github.com/jszczerbinsky/zeppelin",
-    "Generated": "2026-12-15 07:05:16",
+    "Generated": "2026-12-16 07:05:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeppelin+<version>&body=###%20Engine%20name%0AZeppelin%0A%0A###%20Version%0A1.5.0"
   },
   "Ratings": {
@@ -38,14 +38,14 @@
           "Published": "2026-03-27",
           "STC": 1926,
           "LTC": 2071,
-          "VLTC": 2172,
+          "VLTC": 2171,
           "Comment": null
         },
         {
           "Version": "1.4.2",
           "Published": "2026-03-22",
           "STC": 1747,
-          "LTC": 2003,
+          "LTC": 2009,
           "VLTC": 2017,
           "Comment": null
         }
@@ -146,7 +146,7 @@
       "Version": "1.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2172,
+      "Elo": 2171,
       "Range": 33,
       "Matches": 336,
       "Score": "47%",
@@ -183,7 +183,7 @@
       "Range": 37,
       "Matches": 280,
       "Score": "48%",
-      "AverageOpponentElo": 2107.0,
+      "AverageOpponentElo": 2106.0,
       "Draws": "16%"
     },
     {
@@ -249,7 +249,7 @@
       "Range": 55,
       "Matches": 138,
       "Score": "57%",
-      "AverageOpponentElo": 1951.0,
+      "AverageOpponentElo": 1949.0,
       "Draws": "12%"
     },
     {
@@ -278,12 +278,12 @@
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2003,
+      "Elo": 2009,
       "Range": 51,
-      "Matches": 138,
+      "Matches": 140,
       "Score": "49%",
-      "AverageOpponentElo": 2025.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2024.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.4.2",
@@ -612,12 +612,12 @@
           1926
         ],
         "LTC": [
-          2003,
+          2009,
           2071
         ],
         "VLTC": [
           2017,
-          2172
+          2171
         ]
       }
     },
