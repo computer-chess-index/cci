@@ -3,7 +3,7 @@
     "Name": "Xmtcore",
     "Author": "André Semitan",
     "Home": "https://github.com/amito12309856/XMTCore",
-    "Generated": "2026-12-15 07:04:06",
+    "Generated": "2026-12-16 07:03:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xmtcore+<version>&body=###%20Engine%20name%0AXmtcore%0A%0A###%20Version%0A2.1.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "2.1.1",
           "Published": "2026-12-05",
-          "STC": 2198,
-          "LTC": 2483,
-          "VLTC": 2545,
+          "STC": 2209,
+          "LTC": 2484,
+          "VLTC": 2556,
           "Comment": null
         }
       ]
@@ -28,8 +28,8 @@
         {
           "Version": "2.1.1",
           "Published": "2026-12-05",
-          "STC": 2276,
-          "LTC": 2630,
+          "STC": 2269,
+          "LTC": 2626,
           "VLTC": 2643,
           "Comment": null
         }
@@ -57,29 +57,29 @@
       "Version": "2.1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2545,
-      "Range": 51,
-      "Matches": 128,
-      "Score": "57%",
-      "AverageOpponentElo": 2475.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2.1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2630,
-      "Range": 67,
-      "Matches": 76,
-      "Score": "56%",
-      "AverageOpponentElo": 2568.0,
+      "Elo": 2556,
+      "Range": 42,
+      "Matches": 196,
+      "Score": "55%",
+      "AverageOpponentElo": 2502.0,
       "Draws": "28%"
     },
     {
       "Version": "2.1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2626,
+      "Range": 64,
+      "Matches": 84,
+      "Score": "55%",
+      "AverageOpponentElo": 2576.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "2.1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2483,
+      "Elo": 2484,
       "Range": 50,
       "Matches": 136,
       "Score": "51%",
@@ -89,24 +89,24 @@
     {
       "Version": "2.1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2198,
-      "Range": 41,
-      "Matches": 210,
-      "Score": "47%",
-      "AverageOpponentElo": 2230.0,
-      "Draws": "20%"
+      "Variant": "P1",
+      "Elo": 2269,
+      "Range": 62,
+      "Matches": 88,
+      "Score": "52%",
+      "AverageOpponentElo": 2249.0,
+      "Draws": "23%"
     },
     {
       "Version": "2.1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2276,
-      "Range": 64,
-      "Matches": 84,
-      "Score": "53%",
-      "AverageOpponentElo": 2248.0,
-      "Draws": "23%"
+      "Variant": "E1",
+      "Elo": 2209,
+      "Range": 39,
+      "Matches": 224,
+      "Score": "48%",
+      "AverageOpponentElo": 2228.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
