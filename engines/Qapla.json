@@ -3,7 +3,7 @@
     "Name": "Qapla",
     "Author": "Volker Bohm",
     "Home": "https://github.com/Mangar2/Qapla",
-    "Generated": "2026-12-15 06:41:22",
+    "Generated": "2026-12-16 06:41:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Qapla+<version>&body=###%20Engine%20name%0AQapla%0A%0A###%20Version%0A0.4.0"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "0.4.0",
           "Published": "2026-08-28",
-          "STC": 2473,
+          "STC": 2475,
           "LTC": 2750,
           "VLTC": 2812,
           "Comment": null
@@ -29,8 +29,8 @@
           "Version": "0.4.0",
           "Published": "2026-08-28",
           "STC": 2583,
-          "LTC": 2809,
-          "VLTC": 2916,
+          "LTC": 2811,
+          "VLTC": 2917,
           "Comment": null
         }
       ]
@@ -66,9 +66,9 @@
       "Version": "0.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2916,
-      "Range": 28,
-      "Matches": 434,
+      "Elo": 2917,
+      "Range": 27,
+      "Matches": 438,
       "Score": "51%",
       "AverageOpponentElo": 2904.0,
       "Draws": "30%"
@@ -78,22 +78,22 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2812,
-      "Range": 27,
-      "Matches": 474,
+      "Range": 26,
+      "Matches": 478,
       "Score": "50%",
-      "AverageOpponentElo": 2817.0,
+      "AverageOpponentElo": 2819.0,
       "Draws": "31%"
     },
     {
       "Version": "0.4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2809,
+      "Elo": 2811,
       "Range": 32,
-      "Matches": 320,
+      "Matches": 324,
       "Score": "48%",
       "AverageOpponentElo": 2838.0,
-      "Draws": "33%"
+      "Draws": "34%"
     },
     {
       "Version": "0.4.0",
@@ -132,7 +132,7 @@
       "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2473,
+      "Elo": 2475,
       "Range": 25,
       "Matches": 554,
       "Score": "45%",
