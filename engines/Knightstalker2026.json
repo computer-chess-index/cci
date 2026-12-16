@@ -3,7 +3,7 @@
     "Name": "Knightstalker2026",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker-2026",
-    "Generated": "2026-12-15 06:20:25",
+    "Generated": "2026-12-16 06:20:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Knightstalker2026+<version>&body=###%20Engine%20name%0AKnightstalker2026%0A%0A###%20Version%0A2026.6"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-12-12",
           "STC": 2485,
           "LTC": 2847,
-          "VLTC": 3002,
+          "VLTC": 2984,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "2026.6",
           "Published": "2026-12-12",
-          "STC": 2531,
-          "LTC": 2951,
-          "VLTC": 2896,
+          "STC": 2533,
+          "LTC": 2947,
+          "VLTC": 2979,
           "Comment": null
         }
       ]
@@ -46,33 +46,33 @@
       "Version": "2026.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2896,
-      "Range": 92,
-      "Matches": 40,
-      "Score": "64%",
-      "AverageOpponentElo": 2763.0,
-      "Draws": "33%"
+      "Elo": 2979,
+      "Range": 60,
+      "Matches": 90,
+      "Score": "62%",
+      "AverageOpponentElo": 2862.0,
+      "Draws": "38%"
     },
     {
       "Version": "2026.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3002,
-      "Range": 40,
-      "Matches": 192,
-      "Score": "55%",
-      "AverageOpponentElo": 2942.0,
-      "Draws": "43%"
+      "Elo": 2984,
+      "Range": 37,
+      "Matches": 232,
+      "Score": "52%",
+      "AverageOpponentElo": 2951.0,
+      "Draws": "42%"
     },
     {
       "Version": "2026.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2951,
-      "Range": 50,
-      "Matches": 134,
-      "Score": "56%",
-      "AverageOpponentElo": 2884.0,
+      "Elo": 2947,
+      "Range": 48,
+      "Matches": 146,
+      "Score": "55%",
+      "AverageOpponentElo": 2888.0,
       "Draws": "29%"
     },
     {
@@ -80,22 +80,22 @@
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2847,
-      "Range": 41,
-      "Matches": 216,
-      "Score": "57%",
-      "AverageOpponentElo": 2763.0,
+      "Range": 38,
+      "Matches": 248,
+      "Score": "56%",
+      "AverageOpponentElo": 2776.0,
       "Draws": "27%"
     },
     {
       "Version": "2026.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2531,
-      "Range": 86,
-      "Matches": 44,
+      "Elo": 2533,
+      "Range": 82,
+      "Matches": 48,
       "Score": "52%",
-      "AverageOpponentElo": 2508.0,
-      "Draws": "27%"
+      "AverageOpponentElo": 2511.0,
+      "Draws": "29%"
     },
     {
       "Version": "2026.6",
@@ -105,7 +105,7 @@
       "Range": 48,
       "Matches": 144,
       "Score": "51%",
-      "AverageOpponentElo": 2475.0,
+      "AverageOpponentElo": 2476.0,
       "Draws": "28%"
     }
   ],
