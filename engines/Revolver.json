@@ -3,7 +3,7 @@
     "Name": "Revolver",
     "Author": "Deshawn Mohan-Smith",
     "Home": "https://github.com/GoldenRare/Revolver",
-    "Generated": "2026-12-15 06:44:11",
+    "Generated": "2026-12-16 06:43:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Revolver+<version>&body=###%20Engine%20name%0ARevolver%0A%0A###%20Version%0A2.0"
   },
   "Ratings": {
@@ -15,7 +15,7 @@
           "Version": "2.0",
           "Published": "2026-05-01",
           "STC": 2410,
-          "LTC": 2699,
+          "LTC": 2696,
           "VLTC": 2793,
           "Comment": null
         },
@@ -36,7 +36,7 @@
         {
           "Version": "2.0",
           "Published": "2026-05-01",
-          "STC": 2498,
+          "STC": 2496,
           "LTC": 2762,
           "VLTC": 2869,
           "Comment": null
@@ -44,7 +44,7 @@
         {
           "Version": "1.0",
           "Published": "2026-01-01",
-          "STC": 2168,
+          "STC": 2167,
           "LTC": 2525,
           "VLTC": 2624,
           "Comment": null
@@ -125,7 +125,7 @@
       "Variant": "P1",
       "Elo": 2762,
       "Range": 33,
-      "Matches": 312,
+      "Matches": 316,
       "Score": "50%",
       "AverageOpponentElo": 2720.0,
       "Draws": "31%"
@@ -134,10 +134,10 @@
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2699,
+      "Elo": 2696,
       "Range": 26,
-      "Matches": 472,
-      "Score": "50%",
+      "Matches": 476,
+      "Score": "49%",
       "AverageOpponentElo": 2697.0,
       "Draws": "37%"
     },
@@ -156,7 +156,7 @@
       "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2498,
+      "Elo": 2496,
       "Range": 33,
       "Matches": 306,
       "Score": "48%",
@@ -244,11 +244,11 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2168,
+      "Elo": 2167,
       "Range": 52,
       "Matches": 142,
       "Score": "48%",
-      "AverageOpponentElo": 2230.0,
+      "AverageOpponentElo": 2229.0,
       "Draws": "18%"
     },
     {
@@ -312,7 +312,7 @@
         ],
         "LTC": [
           2462,
-          2699
+          2696
         ],
         "VLTC": [
           2499,
@@ -321,8 +321,8 @@
       },
       "P1": {
         "STC": [
-          2168,
-          2498
+          2167,
+          2496
         ],
         "LTC": [
           2525,
