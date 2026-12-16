@@ -3,7 +3,7 @@
     "Name": "RodentV",
     "Author": "Pawel Koziol",
     "Home": "https://github.com/nescitus/Rodent-V",
-    "Generated": "2026-12-15 06:45:20",
+    "Generated": "2026-12-16 06:45:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RodentV+<version>&body=###%20Engine%20name%0ARodentV%0A%0A###%20Version%0A1.1"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "1.1",
           "Published": "2026-08-06",
-          "STC": 2866,
+          "STC": 2865,
           "LTC": 3171,
           "VLTC": 3264,
           "Comment": null
@@ -24,7 +24,7 @@
           "Published": "2026-08-02",
           "STC": 2801,
           "LTC": 3154,
-          "VLTC": 3232,
+          "VLTC": 3231,
           "Comment": null
         }
       ]
@@ -38,7 +38,7 @@
           "Published": "2026-08-06",
           "STC": 2997,
           "LTC": 3274,
-          "VLTC": 3335,
+          "VLTC": 3333,
           "Comment": null
         },
         {
@@ -46,7 +46,7 @@
           "Published": "2026-08-02",
           "STC": 2928,
           "LTC": 3255,
-          "VLTC": 3329,
+          "VLTC": 3336,
           "Comment": null
         }
       ]
@@ -90,9 +90,9 @@
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3335,
+      "Elo": 3333,
       "Range": 28,
-      "Matches": 332,
+      "Matches": 336,
       "Score": "49%",
       "AverageOpponentElo": 3344.0,
       "Draws": "63%"
@@ -102,8 +102,8 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3264,
-      "Range": 24,
-      "Matches": 468,
+      "Range": 23,
+      "Matches": 480,
       "Score": "49%",
       "AverageOpponentElo": 3270.0,
       "Draws": "65%"
@@ -127,7 +127,7 @@
       "Range": 27,
       "Matches": 376,
       "Score": "48%",
-      "AverageOpponentElo": 3290.0,
+      "AverageOpponentElo": 3291.0,
       "Draws": "57%"
     },
     {
@@ -136,7 +136,7 @@
       "Variant": "E1",
       "Elo": 3171,
       "Range": 22,
-      "Matches": 532,
+      "Matches": 536,
       "Score": "47%",
       "AverageOpponentElo": 3191.0,
       "Draws": "61%"
@@ -167,9 +167,9 @@
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2866,
+      "Elo": 2865,
       "Range": 23,
-      "Matches": 566,
+      "Matches": 570,
       "Score": "45%",
       "AverageOpponentElo": 2909.0,
       "Draws": "45%"
@@ -189,18 +189,18 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3329,
+      "Elo": 3336,
       "Range": 49,
-      "Matches": 116,
-      "Score": "57%",
-      "AverageOpponentElo": 3263.0,
+      "Matches": 120,
+      "Score": "58%",
+      "AverageOpponentElo": 3266.0,
       "Draws": "57%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3232,
+      "Elo": 3231,
       "Range": 38,
       "Matches": 192,
       "Score": "53%",
@@ -248,7 +248,7 @@
       "Range": 45,
       "Matches": 148,
       "Score": "56%",
-      "AverageOpponentElo": 2871.0,
+      "AverageOpponentElo": 2873.0,
       "Draws": "44%"
     },
     {
@@ -308,14 +308,14 @@
       "E1": {
         "STC": [
           2801,
-          2866
+          2865
         ],
         "LTC": [
           3154,
           3171
         ],
         "VLTC": [
-          3232,
+          3231,
           3264
         ]
       },
@@ -329,8 +329,8 @@
           3274
         ],
         "VLTC": [
-          3329,
-          3335
+          3336,
+          3333
         ]
       }
     },
