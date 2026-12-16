@@ -3,7 +3,7 @@
     "Name": "Pedone",
     "Author": "Fabio Gobbato",
     "Home": null,
-    "Generated": "2026-12-15 06:36:20",
+    "Generated": "2026-12-16 06:36:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pedone+<version>&body=###%20Engine%20name%0APedone%0A%0A###%20Version%0A3.1"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "3.1",
           "Published": "2021-04-01",
-          "STC": 2853,
+          "STC": 2854,
           "LTC": 3155,
           "VLTC": 3275,
           "Comment": null
@@ -90,9 +90,9 @@
       "Variant": "P1",
       "Elo": 3251,
       "Range": 29,
-      "Matches": 338,
+      "Matches": 342,
       "Score": "49%",
-      "AverageOpponentElo": 3259.0,
+      "AverageOpponentElo": 3258.0,
       "Draws": "55%"
     },
     {
@@ -100,8 +100,8 @@
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3155,
-      "Range": 26,
-      "Matches": 440,
+      "Range": 25,
+      "Matches": 444,
       "Score": "51%",
       "AverageOpponentElo": 3136.0,
       "Draws": "52%"
@@ -125,14 +125,14 @@
       "Range": 29,
       "Matches": 358,
       "Score": "50%",
-      "AverageOpponentElo": 3000.0,
+      "AverageOpponentElo": 3001.0,
       "Draws": "42%"
     },
     {
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2853,
+      "Elo": 2854,
       "Range": 23,
       "Matches": 596,
       "Score": "49%",
