@@ -3,7 +3,7 @@
     "Name": "Aether",
     "Author": "Mohamed",
     "Home": "https://github.com/ma787/aether",
-    "Generated": "2026-12-15 05:36:38",
+    "Generated": "2026-12-16 05:36:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aether+<version>&body=###%20Engine%20name%0AAether%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -30,7 +30,7 @@
           "Published": "2026-07-05",
           "STC": 1719,
           "LTC": 1933,
-          "VLTC": 1993,
+          "VLTC": 1991,
           "Comment": null
         }
       ]
@@ -66,11 +66,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1993,
+      "Elo": 1991,
       "Range": 39,
       "Matches": 240,
       "Score": "49%",
-      "AverageOpponentElo": 2016.0,
+      "AverageOpponentElo": 2014.0,
       "Draws": "23%"
     },
     {
@@ -87,12 +87,23 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1986,
+      "Range": 34,
+      "Matches": 326,
+      "Score": "48%",
+      "AverageOpponentElo": 2007.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1933,
       "Range": 35,
       "Matches": 298,
       "Score": "50%",
-      "AverageOpponentElo": 1937.0,
+      "AverageOpponentElo": 1936.0,
       "Draws": "23%"
     },
     {
@@ -108,14 +119,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1986,
-      "Range": 34,
-      "Matches": 326,
-      "Score": "48%",
-      "AverageOpponentElo": 2007.0,
-      "Draws": "17%"
+      "Elo": 1742,
+      "Range": 32,
+      "Matches": 372,
+      "Score": "49%",
+      "AverageOpponentElo": 1756.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.0",
@@ -138,17 +149,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1615.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1742,
-      "Range": 32,
-      "Matches": 372,
-      "Score": "49%",
-      "AverageOpponentElo": 1756.0,
-      "Draws": "18%"
     }
   ],
   "TestConditions": {
