@@ -3,7 +3,7 @@
     "Name": "Pea",
     "Author": "Warre Gevers",
     "Home": "https://github.com/WGCodings/Pea",
-    "Generated": "2026-12-15 06:36:04",
+    "Generated": "2026-12-16 06:36:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pea+<version>&body=###%20Engine%20name%0APea%0A%0A###%20Version%0A9.1"
   },
   "Ratings": {
@@ -23,8 +23,8 @@
           "Version": "9.1",
           "Published": "2026-08-09",
           "STC": 2776,
-          "LTC": 3078,
-          "VLTC": 3140,
+          "LTC": 3079,
+          "VLTC": 3141,
           "Comment": null
         }
       ]
@@ -45,7 +45,7 @@
           "Version": "9.1",
           "Published": "2026-08-09",
           "STC": 2892,
-          "LTC": 3210,
+          "LTC": 3212,
           "VLTC": 3220,
           "Comment": null
         }
@@ -156,7 +156,7 @@
       "Variant": "E1",
       "Elo": 3351,
       "Range": 25,
-      "Matches": 400,
+      "Matches": 404,
       "Score": "53%",
       "AverageOpponentElo": 3329.0,
       "Draws": "67%"
@@ -189,7 +189,7 @@
       "Variant": "P1",
       "Elo": 3117,
       "Range": 31,
-      "Matches": 294,
+      "Matches": 298,
       "Score": "47%",
       "AverageOpponentElo": 3141.0,
       "Draws": "54%"
@@ -200,7 +200,7 @@
       "Variant": "E1",
       "Elo": 2978,
       "Range": 25,
-      "Matches": 450,
+      "Matches": 454,
       "Score": "50%",
       "AverageOpponentElo": 2978.0,
       "Draws": "50%"
@@ -209,9 +209,9 @@
       "Version": "9.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3140,
+      "Elo": 3141,
       "Range": 23,
-      "Matches": 518,
+      "Matches": 522,
       "Score": "49%",
       "AverageOpponentElo": 3150.0,
       "Draws": "51%"
@@ -242,9 +242,9 @@
       "Version": "9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3078,
+      "Elo": 3079,
       "Range": 25,
-      "Matches": 468,
+      "Matches": 472,
       "Score": "47%",
       "AverageOpponentElo": 3100.0,
       "Draws": "51%"
@@ -264,11 +264,11 @@
       "Version": "9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3210,
+      "Elo": 3212,
       "Range": 30,
       "Matches": 314,
       "Score": "50%",
-      "AverageOpponentElo": 3213.0,
+      "AverageOpponentElo": 3214.0,
       "Draws": "54%"
     },
     {
@@ -639,11 +639,11 @@
           2978
         ],
         "LTC": [
-          3078,
+          3079,
           3262
         ],
         "VLTC": [
-          3140,
+          3141,
           3351
         ]
       },
@@ -653,7 +653,7 @@
           3117
         ],
         "LTC": [
-          3210,
+          3212,
           3359
         ],
         "VLTC": [
