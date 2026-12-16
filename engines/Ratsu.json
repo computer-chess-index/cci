@@ -3,7 +3,7 @@
     "Name": "Ratsu",
     "Author": "Eetu Rantala",
     "Home": "https://github.com/ranzuh/ratsu",
-    "Generated": "2026-12-15 06:42:54",
+    "Generated": "2026-12-16 06:42:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ratsu+<version>&body=###%20Engine%20name%0ARatsu%0A%0A###%20Version%0A2.1.0"
   },
   "Ratings": {
@@ -15,15 +15,15 @@
           "Version": "2.1.0",
           "Published": "2026-06-29",
           "STC": 2284,
-          "LTC": 2626,
-          "VLTC": 2673,
+          "LTC": 2624,
+          "VLTC": 2676,
           "Comment": null
         },
         {
           "Version": "2.0.0",
           "Published": "2026-05-23",
           "STC": 2057,
-          "LTC": 2495,
+          "LTC": 2496,
           "VLTC": 2597,
           "Comment": null
         }
@@ -133,9 +133,9 @@
       "Version": "2.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2673,
+      "Elo": 2676,
       "Range": 28,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "50%",
       "AverageOpponentElo": 2674.0,
       "Draws": "33%"
@@ -166,12 +166,12 @@
       "Version": "2.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2626,
-      "Range": 28,
-      "Matches": 434,
+      "Elo": 2624,
+      "Range": 27,
+      "Matches": 438,
       "Score": "46%",
       "AverageOpponentElo": 2657.0,
-      "Draws": "33%"
+      "Draws": "34%"
     },
     {
       "Version": "2.1.0",
@@ -258,14 +258,14 @@
       "Range": 50,
       "Matches": 132,
       "Score": "52%",
-      "AverageOpponentElo": 2622.0,
+      "AverageOpponentElo": 2620.0,
       "Draws": "32%"
     },
     {
       "Version": "2.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2495,
+      "Elo": 2496,
       "Range": 37,
       "Matches": 232,
       "Score": "51%",
@@ -475,12 +475,12 @@
           2284
         ],
         "LTC": [
-          2495,
-          2626
+          2496,
+          2624
         ],
         "VLTC": [
           2597,
-          2673
+          2676
         ]
       },
       "P1": {
