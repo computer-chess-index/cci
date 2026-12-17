@@ -3,7 +3,7 @@
     "Name": "Coach",
     "Author": "Craig Ruddell",
     "Home": "https://github.com/sirslice71/Coach-Chess-Engine",
-    "Generated": "2026-12-16 05:55:47",
+    "Generated": "2026-12-17 05:55:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coach+<version>&body=###%20Engine%20name%0ACoach%0A%0A###%20Version%0A1.0.1"
   },
   "Ratings": {
@@ -15,14 +15,14 @@
           "Version": "1.0.1",
           "Published": "2026-11-30",
           "STC": 1183,
-          "LTC": 1527,
-          "VLTC": 1655,
+          "LTC": 1528,
+          "VLTC": 1656,
           "Comment": null
         },
         {
           "Version": "1.0.0",
           "Published": "2026-10-13",
-          "STC": 1208,
+          "STC": 1210,
           "LTC": 1485,
           "VLTC": 1655,
           "Comment": null
@@ -73,11 +73,11 @@
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1655,
+      "Elo": 1656,
       "Range": 43,
       "Matches": 184,
       "Score": "50%",
-      "AverageOpponentElo": 1661.0,
+      "AverageOpponentElo": 1662.0,
       "Draws": "24%"
     },
     {
@@ -95,7 +95,7 @@
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1527,
+      "Elo": 1528,
       "Range": 35,
       "Matches": 292,
       "Score": "53%",
@@ -121,7 +121,7 @@
       "Range": 43,
       "Matches": 188,
       "Score": "50%",
-      "AverageOpponentElo": 1183.0,
+      "AverageOpponentElo": 1184.0,
       "Draws": "20%"
     },
     {
@@ -165,7 +165,7 @@
       "Range": 39,
       "Matches": 242,
       "Score": "47%",
-      "AverageOpponentElo": 1517.0,
+      "AverageOpponentElo": 1519.0,
       "Draws": "21%"
     },
     {
@@ -176,18 +176,18 @@
       "Range": 42,
       "Matches": 200,
       "Score": "46%",
-      "AverageOpponentElo": 1353.0,
+      "AverageOpponentElo": 1351.0,
       "Draws": "24%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1208,
+      "Elo": 1210,
       "Range": 42,
       "Matches": 208,
       "Score": "45%",
-      "AverageOpponentElo": 1285.0,
+      "AverageOpponentElo": 1287.0,
       "Draws": "24%"
     }
   ],
@@ -224,16 +224,16 @@
       ],
       "E1": {
         "STC": [
-          1208,
+          1210,
           1183
         ],
         "LTC": [
           1485,
-          1527
+          1528
         ],
         "VLTC": [
           1655,
-          1655
+          1656
         ]
       },
       "P1": {
