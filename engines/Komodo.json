@@ -3,7 +3,7 @@
     "Name": "Komodo",
     "Author": "Dailey Don, Lefler Mark, Kaufmann Larry",
     "Home": null,
-    "Generated": "2026-12-16 06:20:46",
+    "Generated": "2026-12-17 06:20:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Komodo+<version>&body=###%20Engine%20name%0AKomodo%0A%0A###%20Version%0A14.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "14.1",
           "Published": "2020-11-01",
-          "STC": 2889,
-          "LTC": 3225,
-          "VLTC": 3290,
+          "STC": 2890,
+          "LTC": 3227,
+          "VLTC": 3291,
           "Comment": null
         }
       ]
@@ -28,8 +28,8 @@
         {
           "Version": "14.1",
           "Published": "2020-11-01",
-          "STC": 3009,
-          "LTC": 3295,
+          "STC": 3012,
+          "LTC": 3297,
           "VLTC": 3349,
           "Comment": null
         }
@@ -59,19 +59,19 @@
       "Range": 27,
       "Matches": 386,
       "Score": "52%",
-      "AverageOpponentElo": 3332.0,
+      "AverageOpponentElo": 3333.0,
       "Draws": "56%"
     },
     {
       "Version": "14.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3290,
+      "Elo": 3291,
       "Range": 24,
-      "Matches": 468,
+      "Matches": 480,
       "Score": "51%",
-      "AverageOpponentElo": 3274.0,
-      "Draws": "61%"
+      "AverageOpponentElo": 3275.0,
+      "Draws": "62%"
     },
     {
       "Version": "14.1",
@@ -87,23 +87,12 @@
     {
       "Version": "14.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3295,
-      "Range": 28,
-      "Matches": 360,
-      "Score": "49%",
-      "AverageOpponentElo": 3301.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "14.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3225,
+      "Elo": 3227,
       "Range": 25,
       "Matches": 470,
       "Score": "50%",
-      "AverageOpponentElo": 3216.0,
+      "AverageOpponentElo": 3217.0,
       "Draws": "54%"
     },
     {
@@ -119,25 +108,25 @@
     },
     {
       "Version": "14.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3009,
+      "Elo": 3297,
       "Range": 27,
-      "Matches": 392,
-      "Score": "48%",
-      "AverageOpponentElo": 3025.0,
-      "Draws": "48%"
+      "Matches": 364,
+      "Score": "49%",
+      "AverageOpponentElo": 3302.0,
+      "Draws": "57%"
     },
     {
       "Version": "14.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2889,
+      "Elo": 2890,
       "Range": 23,
-      "Matches": 610,
+      "Matches": 614,
       "Score": "49%",
-      "AverageOpponentElo": 2903.0,
-      "Draws": "36%"
+      "AverageOpponentElo": 2904.0,
+      "Draws": "37%"
     },
     {
       "Version": "14.1",
@@ -149,6 +138,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3008.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "14.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3012,
+      "Range": 27,
+      "Matches": 392,
+      "Score": "48%",
+      "AverageOpponentElo": 3027.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
