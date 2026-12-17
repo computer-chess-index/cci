@@ -3,7 +3,7 @@
     "Name": "Houdini",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-16 06:14:07",
+    "Generated": "2026-12-17 06:13:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Houdini+<version>&body=###%20Engine%20name%0AHoudini%0A%0A###%20Version%0A1.5a"
   },
   "Ratings": {
@@ -58,17 +58,6 @@
     {
       "Version": "1.5a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1681,
-      "Range": 31,
-      "Matches": 474,
-      "Score": "39%",
-      "AverageOpponentElo": 1875.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.5a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1841,
       "Range": 38,
@@ -87,6 +76,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2448.0,
       "Draws": "16%"
+    },
+    {
+      "Version": "1.5a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1682,
+      "Range": 31,
+      "Matches": 474,
+      "Score": "39%",
+      "AverageOpponentElo": 1877.0,
+      "Draws": "17%"
     }
   ],
   "TestConditions": {
