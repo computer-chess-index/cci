@@ -3,7 +3,7 @@
     "Name": "Pasteque",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/pasteque",
-    "Generated": "2026-12-16 06:35:36",
+    "Generated": "2026-12-17 06:34:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pasteque+<version>&body=###%20Engine%20name%0APasteque%0A%0A###%20Version%0A0.0.0"
   },
   "Ratings": {
@@ -54,17 +54,6 @@
     {
       "Version": "0.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 281,
-      "Range": 29,
-      "Matches": 340,
-      "Score": "45%",
-      "AverageOpponentElo": 433.0,
-      "Draws": "62%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 328,
       "Range": 52,
@@ -83,6 +72,28 @@
       "Score": "50%",
       "AverageOpponentElo": 289.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 281,
+      "Range": 29,
+      "Matches": 340,
+      "Score": "45%",
+      "AverageOpponentElo": 433.0,
+      "Draws": "62%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 262,
+      "Range": 57,
+      "Matches": 84,
+      "Score": "46%",
+      "AverageOpponentElo": 292.0,
+      "Draws": "57%"
     },
     {
       "Version": "0.0.0",
@@ -108,35 +119,13 @@
     },
     {
       "Version": "0.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 262,
-      "Range": 57,
-      "Matches": 84,
-      "Score": "46%",
-      "AverageOpponentElo": 292.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 290,
-      "Range": 55,
-      "Matches": 144,
-      "Score": "29%",
-      "AverageOpponentElo": 798.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "0.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 259,
       "Range": 60,
       "Matches": 68,
       "Score": "56%",
-      "AverageOpponentElo": 213.0,
+      "AverageOpponentElo": 215.0,
       "Draws": "74%"
     },
     {
@@ -149,6 +138,17 @@
       "Score": "43%",
       "AverageOpponentElo": 424.0,
       "Draws": "61%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 290,
+      "Range": 55,
+      "Matches": 144,
+      "Score": "29%",
+      "AverageOpponentElo": 798.0,
+      "Draws": "40%"
     }
   ],
   "TestConditions": {
