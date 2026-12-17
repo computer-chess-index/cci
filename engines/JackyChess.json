@@ -3,7 +3,7 @@
     "Name": "JackyChess",
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-16 06:16:28",
+    "Generated": "2026-12-17 06:16:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "25.12",
           "Published": "2025-12-03",
           "STC": null,
-          "LTC": 2584,
-          "VLTC": 2738,
+          "LTC": 2585,
+          "VLTC": 2739,
           "Comment": null
         }
       ]
@@ -29,8 +29,8 @@
           "Version": "25.12",
           "Published": "2025-12-03",
           "STC": null,
-          "LTC": 2687,
-          "VLTC": 2746,
+          "LTC": 2688,
+          "VLTC": 2747,
           "Comment": null
         }
       ]
@@ -66,22 +66,22 @@
       "Version": "25.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2746,
+      "Elo": 2747,
       "Range": 30,
       "Matches": 366,
       "Score": "55%",
-      "AverageOpponentElo": 2678.0,
+      "AverageOpponentElo": 2680.0,
       "Draws": "33%"
     },
     {
       "Version": "25.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2738,
+      "Elo": 2739,
       "Range": 25,
-      "Matches": 542,
+      "Matches": 550,
       "Score": "53%",
-      "AverageOpponentElo": 2695.0,
+      "AverageOpponentElo": 2697.0,
       "Draws": "30%"
     },
     {
@@ -99,20 +99,20 @@
       "Version": "25.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2687,
+      "Elo": 2688,
       "Range": 28,
       "Matches": 458,
       "Score": "54%",
-      "AverageOpponentElo": 2616.0,
+      "AverageOpponentElo": 2618.0,
       "Draws": "29%"
     },
     {
       "Version": "25.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2584,
+      "Elo": 2585,
       "Range": 29,
-      "Matches": 394,
+      "Matches": 398,
       "Score": "49%",
       "AverageOpponentElo": 2599.0,
       "Draws": "28%"
