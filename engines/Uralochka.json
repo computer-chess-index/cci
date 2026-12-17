@@ -3,7 +3,7 @@
     "Name": "Uralochka",
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-16 07:00:22",
+    "Generated": "2026-12-17 06:59:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a"
   },
   "Ratings": {
@@ -87,17 +87,6 @@
     {
       "Version": "3.41a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3418,
-      "Range": 26,
-      "Matches": 378,
-      "Score": "51%",
-      "AverageOpponentElo": 3409.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3490,
       "Range": 29,
@@ -116,6 +105,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3453.0,
       "Draws": "81%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3418,
+      "Range": 26,
+      "Matches": 378,
+      "Score": "51%",
+      "AverageOpponentElo": 3409.0,
+      "Draws": "73%"
     },
     {
       "Version": "3.41a",
