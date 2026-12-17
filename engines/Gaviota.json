@@ -3,7 +3,7 @@
     "Name": "Gaviota",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-16 06:08:41",
+    "Generated": "2026-12-17 06:08:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gaviota+<version>&body=###%20Engine%20name%0AGaviota%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -47,12 +47,23 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2654,
+      "Range": 32,
+      "Matches": 360,
+      "Score": "55%",
+      "AverageOpponentElo": 2529.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2626,
-      "Range": 28,
-      "Matches": 480,
+      "Elo": 2623,
+      "Range": 27,
+      "Matches": 484,
       "Score": "51%",
-      "AverageOpponentElo": 2599.0,
+      "AverageOpponentElo": 2600.0,
       "Draws": "24%"
     },
     {
@@ -68,24 +79,13 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2657,
-      "Range": 33,
-      "Matches": 352,
-      "Score": "55%",
-      "AverageOpponentElo": 2525.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2306,
+      "Elo": 2307,
       "Range": 27,
       "Matches": 466,
       "Score": "48%",
-      "AverageOpponentElo": 2322.0,
+      "AverageOpponentElo": 2323.0,
       "Draws": "25%"
     },
     {
@@ -103,7 +103,7 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2444,
+      "Elo": 2445,
       "Range": 35,
       "Matches": 282,
       "Score": "49%",
