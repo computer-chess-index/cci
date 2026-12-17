@@ -3,7 +3,7 @@
     "Name": "Cicada",
     "Author": "Mohammad Kayali",
     "Home": "https://github.com/mkyl/cicada",
-    "Generated": "2026-12-16 05:54:30",
+    "Generated": "2026-12-17 05:54:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cicada+<version>&body=###%20Engine%20name%0ACicada%0A%0A###%20Version%0A0.1"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.1",
           "Published": "2017-03-22",
-          "STC": 1237,
+          "STC": 1238,
           "LTC": 1378,
-          "VLTC": 1485,
+          "VLTC": 1486,
           "Comment": null
         }
       ]
@@ -77,23 +77,12 @@
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1485,
+      "Elo": 1486,
       "Range": 30,
       "Matches": 390,
       "Score": "49%",
-      "AverageOpponentElo": 1508.0,
+      "AverageOpponentElo": 1509.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1516,
-      "Range": 32,
-      "Matches": 344,
-      "Score": "49%",
-      "AverageOpponentElo": 1521.0,
-      "Draws": "24%"
     },
     {
       "Version": "0.1",
@@ -119,14 +108,14 @@
     },
     {
       "Version": "0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1303,
+      "Elo": 1516,
       "Range": 32,
-      "Matches": 358,
+      "Matches": 344,
       "Score": "49%",
-      "AverageOpponentElo": 1310.0,
-      "Draws": "20%"
+      "AverageOpponentElo": 1521.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.1",
@@ -136,19 +125,30 @@
       "Range": 38,
       "Matches": 250,
       "Score": "51%",
-      "AverageOpponentElo": 1382.0,
+      "AverageOpponentElo": 1381.0,
       "Draws": "23%"
     },
     {
       "Version": "0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1237,
+      "Elo": 1238,
       "Range": 29,
       "Matches": 418,
       "Score": "49%",
-      "AverageOpponentElo": 1269.0,
+      "AverageOpponentElo": 1270.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1303,
+      "Range": 32,
+      "Matches": 358,
+      "Score": "49%",
+      "AverageOpponentElo": 1310.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
