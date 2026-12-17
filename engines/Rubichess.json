@@ -3,7 +3,7 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-16 06:45:39",
+    "Generated": "2026-12-17 06:44:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3264,
+          "STC": 3266,
           "LTC": 3499,
           "VLTC": 3540,
           "Comment": null
@@ -29,7 +29,7 @@
           "Version": "20240817",
           "Published": "2024-08-17",
           "STC": 3397,
-          "LTC": 3571,
+          "LTC": 3567,
           "VLTC": 3609,
           "Comment": null
         }
@@ -78,10 +78,10 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3540,
-      "Range": 32,
-      "Matches": 232,
+      "Range": 31,
+      "Matches": 236,
       "Score": "50%",
-      "AverageOpponentElo": 3541.0,
+      "AverageOpponentElo": 3542.0,
       "Draws": "86%"
     },
     {
@@ -99,9 +99,9 @@
       "Version": "20240817",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3571,
-      "Range": 37,
-      "Matches": 164,
+      "Elo": 3567,
+      "Range": 36,
+      "Matches": 176,
       "Score": "50%",
       "AverageOpponentElo": 3567.0,
       "Draws": "86%"
@@ -114,7 +114,7 @@
       "Range": 27,
       "Matches": 324,
       "Score": "50%",
-      "AverageOpponentElo": 3497.0,
+      "AverageOpponentElo": 3498.0,
       "Draws": "79%"
     },
     {
@@ -134,18 +134,18 @@
       "Variant": "P1",
       "Elo": 3397,
       "Range": 27,
-      "Matches": 348,
+      "Matches": 360,
       "Score": "50%",
       "AverageOpponentElo": 3397.0,
-      "Draws": "65%"
+      "Draws": "66%"
     },
     {
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3264,
+      "Elo": 3266,
       "Range": 22,
-      "Matches": 526,
+      "Matches": 530,
       "Score": "46%",
       "AverageOpponentElo": 3290.0,
       "Draws": "63%"
