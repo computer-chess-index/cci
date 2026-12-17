@@ -3,7 +3,7 @@
     "Name": "Sugar",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-16 06:54:30",
+    "Generated": "2026-12-17 06:53:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sugar+<version>&body=###%20Engine%20name%0ASugar%0A%0A###%20Version%0A2.50"
   },
   "Ratings": {
@@ -15,7 +15,7 @@
           "Version": "2.50",
           "Published": "2021-11-15",
           "STC": 3326,
-          "LTC": 3548,
+          "LTC": 3546,
           "VLTC": 3587,
           "Comment": null
         }
@@ -28,7 +28,7 @@
         {
           "Version": "2.50",
           "Published": "2021-11-15",
-          "STC": 3421,
+          "STC": 3422,
           "LTC": 3606,
           "VLTC": 3626,
           "Comment": null
@@ -87,17 +87,6 @@
     {
       "Version": "2.50",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3548,
-      "Range": 27,
-      "Matches": 318,
-      "Score": "50%",
-      "AverageOpponentElo": 3548.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "2.50",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3606,
       "Range": 33,
@@ -119,25 +108,14 @@
     },
     {
       "Version": "2.50",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3326,
-      "Range": 21,
-      "Matches": 586,
-      "Score": "47%",
-      "AverageOpponentElo": 3344.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "2.50",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3421,
-      "Range": 28,
+      "Elo": 3546,
+      "Range": 27,
       "Matches": 322,
-      "Score": "49%",
-      "AverageOpponentElo": 3430.0,
-      "Draws": "70%"
+      "Score": "50%",
+      "AverageOpponentElo": 3548.0,
+      "Draws": "84%"
     },
     {
       "Version": "2.50",
@@ -149,6 +127,28 @@
       "Score": "51%",
       "AverageOpponentElo": 3406.0,
       "Draws": "77%"
+    },
+    {
+      "Version": "2.50",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3326,
+      "Range": 21,
+      "Matches": 586,
+      "Score": "47%",
+      "AverageOpponentElo": 3345.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "2.50",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3422,
+      "Range": 28,
+      "Matches": 326,
+      "Score": "49%",
+      "AverageOpponentElo": 3430.0,
+      "Draws": "70%"
     }
   ],
   "TestConditions": {
