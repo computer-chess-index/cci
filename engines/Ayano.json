@@ -3,7 +3,7 @@
     "Name": "Ayano",
     "Author": "Jonathan Adriel Garcia Estrella",
     "Home": "https://github.com/CloseNoJona/ayano",
-    "Generated": "2026-12-16 05:42:39",
+    "Generated": "2026-12-17 05:42:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ayano+<version>&body=###%20Engine%20name%0AAyano%0A%0A###%20Version%0A0.11.0"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "0.11.0",
           "Published": "2026-11-10",
-          "STC": 3302,
+          "STC": 3301,
           "LTC": 3487,
           "VLTC": 3528,
           "Comment": null
@@ -28,7 +28,7 @@
         {
           "Version": "0.11.0",
           "Published": "2026-11-10",
-          "STC": 3366,
+          "STC": 3367,
           "LTC": 3561,
           "VLTC": 3569,
           "Comment": null
@@ -45,17 +45,6 @@
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3528,
-      "Range": 32,
-      "Matches": 262,
-      "Score": "60%",
-      "AverageOpponentElo": 3363.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3569,
       "Range": 45,
@@ -63,6 +52,17 @@
       "Score": "61%",
       "AverageOpponentElo": 3417.0,
       "Draws": "74%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3528,
+      "Range": 32,
+      "Matches": 262,
+      "Score": "60%",
+      "AverageOpponentElo": 3363.0,
+      "Draws": "73%"
     },
     {
       "Version": "0.11.0",
@@ -90,23 +90,23 @@
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3366,
-      "Range": 27,
-      "Matches": 376,
+      "Elo": 3367,
+      "Range": 26,
+      "Matches": 388,
       "Score": "56%",
-      "AverageOpponentElo": 3295.0,
+      "AverageOpponentElo": 3299.0,
       "Draws": "65%"
     },
     {
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3302,
-      "Range": 27,
-      "Matches": 392,
+      "Elo": 3301,
+      "Range": 26,
+      "Matches": 404,
       "Score": "52%",
-      "AverageOpponentElo": 3247.0,
-      "Draws": "61%"
+      "AverageOpponentElo": 3249.0,
+      "Draws": "62%"
     }
   ],
   "TestConditions": {
