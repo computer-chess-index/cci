@@ -3,7 +3,7 @@
     "Name": "Winter",
     "Author": "Jonathan Rosenthal",
     "Home": "https://github.com/rosenthj/Winter",
-    "Generated": "2026-12-16 07:03:14",
+    "Generated": "2026-12-17 07:02:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Winter+<version>&body=###%20Engine%20name%0AWinter%0A%0A###%20Version%0A5.0"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "5.0",
           "Published": "2026-05-27",
-          "STC": 2962,
-          "LTC": 3272,
+          "STC": 2961,
+          "LTC": 3271,
           "VLTC": 3344,
           "Comment": null
         }
@@ -28,9 +28,9 @@
         {
           "Version": "5.0",
           "Published": "2026-05-27",
-          "STC": 3105,
+          "STC": 3106,
           "LTC": 3352,
-          "VLTC": 3436,
+          "VLTC": 3437,
           "Comment": null
         }
       ]
@@ -66,7 +66,7 @@
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3436,
+      "Elo": 3437,
       "Range": 28,
       "Matches": 326,
       "Score": "55%",
@@ -81,7 +81,7 @@
       "Range": 25,
       "Matches": 436,
       "Score": "54%",
-      "AverageOpponentElo": 3287.0,
+      "AverageOpponentElo": 3289.0,
       "Draws": "66%"
     },
     {
@@ -103,19 +103,19 @@
       "Range": 25,
       "Matches": 436,
       "Score": "53%",
-      "AverageOpponentElo": 3308.0,
+      "AverageOpponentElo": 3309.0,
       "Draws": "64%"
     },
     {
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3272,
-      "Range": 24,
-      "Matches": 508,
-      "Score": "54%",
-      "AverageOpponentElo": 3205.0,
-      "Draws": "57%"
+      "Elo": 3271,
+      "Range": 23,
+      "Matches": 528,
+      "Score": "53%",
+      "AverageOpponentElo": 3209.0,
+      "Draws": "58%"
     },
     {
       "Version": "5.0",
@@ -132,20 +132,20 @@
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3105,
+      "Elo": 3106,
       "Range": 29,
       "Matches": 344,
       "Score": "50%",
-      "AverageOpponentElo": 3108.0,
+      "AverageOpponentElo": 3109.0,
       "Draws": "51%"
     },
     {
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2962,
+      "Elo": 2961,
       "Range": 23,
-      "Matches": 558,
+      "Matches": 562,
       "Score": "47%",
       "AverageOpponentElo": 2989.0,
       "Draws": "48%"
