@@ -3,7 +3,7 @@
     "Name": "Sargon",
     "Author": "D. Spracklen, K. Spracklen, B. Forster",
     "Home": "https://github.com/billforsternz/retro-sargon",
-    "Generated": "2026-12-16 06:47:11",
+    "Generated": "2026-12-17 06:46:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c"
   },
   "Ratings": {
@@ -16,7 +16,7 @@
           "Published": "2026-12-02",
           "STC": 873,
           "LTC": 1146,
-          "VLTC": 1289,
+          "VLTC": 1291,
           "Comment": null
         }
       ]
@@ -47,21 +47,21 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1149,
-      "Range": 123,
+      "Range": 124,
       "Matches": 36,
       "Score": "19%",
-      "AverageOpponentElo": 1632.0,
+      "AverageOpponentElo": 1631.0,
       "Draws": "17%"
     },
     {
       "Version": "1.01c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1289,
+      "Elo": 1291,
       "Range": 58,
       "Matches": 116,
       "Score": "39%",
-      "AverageOpponentElo": 1427.0,
+      "AverageOpponentElo": 1428.0,
       "Draws": "21%"
     },
     {
@@ -89,17 +89,6 @@
     {
       "Version": "1.01c",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1046,
-      "Range": 68,
-      "Matches": 96,
-      "Score": "34%",
-      "AverageOpponentElo": 1292.0,
-      "Draws": "15%"
-    },
-    {
-      "Version": "1.01c",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 873,
       "Range": 68,
@@ -107,6 +96,17 @@
       "Score": "37%",
       "AverageOpponentElo": 1161.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1046,
+      "Range": 68,
+      "Matches": 96,
+      "Score": "34%",
+      "AverageOpponentElo": 1292.0,
+      "Draws": "15%"
     }
   ],
   "TestConditions": {
