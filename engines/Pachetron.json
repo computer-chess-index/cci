@@ -3,7 +3,7 @@
     "Name": "Pachetron",
     "Author": "Juan Manuel Pache Marconell",
     "Home": "https://github.com/jumapama/pachetron",
-    "Generated": "2026-12-17 06:34:22",
+    "Generated": "2026-12-18 06:34:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pachetron+<version>&body=###%20Engine%20name%0APachetron%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.0",
           "Published": "2026-11-27",
-          "STC": 3121,
-          "LTC": 3372,
-          "VLTC": 3436,
+          "STC": 3124,
+          "LTC": 3375,
+          "VLTC": 3438,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0",
           "Published": "2026-11-27",
-          "STC": 3206,
-          "LTC": 3443,
-          "VLTC": 3484,
+          "STC": 3214,
+          "LTC": 3452,
+          "VLTC": 3490,
           "Comment": null
         }
       ]
@@ -46,67 +46,67 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3484,
+      "Elo": 3490,
       "Range": 35,
       "Matches": 222,
       "Score": "60%",
-      "AverageOpponentElo": 3374.0,
+      "AverageOpponentElo": 3379.0,
       "Draws": "66%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3436,
+      "Elo": 3438,
       "Range": 32,
-      "Matches": 266,
+      "Matches": 270,
       "Score": "56%",
-      "AverageOpponentElo": 3328.0,
+      "AverageOpponentElo": 3330.0,
       "Draws": "67%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3443,
+      "Elo": 3452,
       "Range": 32,
-      "Matches": 258,
-      "Score": "56%",
-      "AverageOpponentElo": 3344.0,
-      "Draws": "72%"
+      "Matches": 262,
+      "Score": "57%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "71%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3372,
+      "Elo": 3375,
       "Range": 27,
       "Matches": 370,
       "Score": "53%",
-      "AverageOpponentElo": 3316.0,
+      "AverageOpponentElo": 3317.0,
       "Draws": "62%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3206,
+      "Elo": 3214,
       "Range": 32,
-      "Matches": 282,
+      "Matches": 286,
       "Score": "52%",
-      "AverageOpponentElo": 3166.0,
+      "AverageOpponentElo": 3174.0,
       "Draws": "53%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3121,
-      "Range": 30,
-      "Matches": 324,
+      "Elo": 3124,
+      "Range": 29,
+      "Matches": 328,
       "Score": "53%",
-      "AverageOpponentElo": 3078.0,
-      "Draws": "54%"
+      "AverageOpponentElo": 3082.0,
+      "Draws": "55%"
     }
   ],
   "TestConditions": {
