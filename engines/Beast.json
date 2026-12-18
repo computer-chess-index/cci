@@ -3,7 +3,7 @@
     "Name": "Beast",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/beast",
-    "Generated": "2026-12-17 05:43:37",
+    "Generated": "2026-12-18 05:43:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3"
   },
   "Ratings": {
@@ -54,6 +54,17 @@
     {
       "Version": "3.3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 914,
+      "Range": 36,
+      "Matches": 320,
+      "Score": "45%",
+      "AverageOpponentElo": 1091.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 963,
       "Range": 32,
@@ -75,14 +86,14 @@
     },
     {
       "Version": "3.3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 914,
+      "Elo": 867,
       "Range": 36,
-      "Matches": 320,
-      "Score": "45%",
-      "AverageOpponentElo": 1091.0,
-      "Draws": "21%"
+      "Matches": 348,
+      "Score": "42%",
+      "AverageOpponentElo": 1089.0,
+      "Draws": "16%"
     },
     {
       "Version": "3.3.3",
@@ -108,17 +119,6 @@
     },
     {
       "Version": "3.3.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 867,
-      "Range": 36,
-      "Matches": 348,
-      "Score": "42%",
-      "AverageOpponentElo": 1089.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "3.3.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 660,
@@ -136,7 +136,7 @@
       "Range": 54,
       "Matches": 132,
       "Score": "53%",
-      "AverageOpponentElo": 662.0,
+      "AverageOpponentElo": 660.0,
       "Draws": "16%"
     },
     {
