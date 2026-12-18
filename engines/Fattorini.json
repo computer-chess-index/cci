@@ -3,7 +3,7 @@
     "Name": "Fattorini",
     "Author": "Calogero Zarba",
     "Home": "https://github.com/cigizeta/fattorini",
-    "Generated": "2026-12-17 06:05:19",
+    "Generated": "2026-12-18 06:04:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "2026.11.0",
           "Published": "2026-11-11",
-          "STC": 2651,
-          "LTC": 2988,
-          "VLTC": 3031,
+          "STC": 2654,
+          "LTC": 2992,
+          "VLTC": 3033,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "2026.11.0",
           "Published": "2026-11-11",
-          "STC": 2777,
-          "LTC": 3025,
-          "VLTC": 3114,
+          "STC": 2786,
+          "LTC": 3029,
+          "VLTC": 3121,
           "Comment": null
         }
       ]
@@ -46,66 +46,66 @@
       "Version": "2026.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3114,
+      "Elo": 3121,
       "Range": 37,
-      "Matches": 208,
+      "Matches": 212,
       "Score": "51%",
-      "AverageOpponentElo": 3105.0,
+      "AverageOpponentElo": 3112.0,
       "Draws": "50%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3031,
+      "Elo": 3033,
       "Range": 25,
       "Matches": 478,
       "Score": "54%",
-      "AverageOpponentElo": 2998.0,
+      "AverageOpponentElo": 3001.0,
       "Draws": "44%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3025,
+      "Elo": 3029,
       "Range": 33,
-      "Matches": 266,
-      "Score": "53%",
-      "AverageOpponentElo": 2992.0,
+      "Matches": 270,
+      "Score": "52%",
+      "AverageOpponentElo": 2998.0,
       "Draws": "47%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2988,
+      "Elo": 2992,
       "Range": 28,
-      "Matches": 380,
+      "Matches": 384,
       "Score": "53%",
-      "AverageOpponentElo": 2952.0,
-      "Draws": "44%"
+      "AverageOpponentElo": 2957.0,
+      "Draws": "45%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2777,
+      "Elo": 2786,
       "Range": 35,
-      "Matches": 276,
+      "Matches": 280,
       "Score": "54%",
-      "AverageOpponentElo": 2693.0,
-      "Draws": "30%"
+      "AverageOpponentElo": 2700.0,
+      "Draws": "31%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2651,
+      "Elo": 2654,
       "Range": 31,
       "Matches": 322,
       "Score": "48%",
-      "AverageOpponentElo": 2672.0,
+      "AverageOpponentElo": 2674.0,
       "Draws": "37%"
     }
   ],
