@@ -3,7 +3,7 @@
     "Name": "AnMon",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-17 05:39:31",
+    "Generated": "2026-12-18 05:39:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AnMon+<version>&body=###%20Engine%20name%0AAnMon%0A%0A###%20Version%0A5.75"
   },
   "Ratings": {
@@ -58,12 +58,23 @@
     {
       "Version": "5.75",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2007,
+      "Range": 35,
+      "Matches": 296,
+      "Score": "48%",
+      "AverageOpponentElo": 2030.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "5.75",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1978,
+      "Elo": 1982,
       "Range": 30,
       "Matches": 408,
       "Score": "49%",
-      "AverageOpponentElo": 1998.0,
+      "AverageOpponentElo": 2001.0,
       "Draws": "20%"
     },
     {
@@ -76,17 +87,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2097.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "5.75",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2005,
-      "Range": 35,
-      "Matches": 296,
-      "Score": "48%",
-      "AverageOpponentElo": 2028.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
