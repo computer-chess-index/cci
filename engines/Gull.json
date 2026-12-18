@@ -3,7 +3,7 @@
     "Name": "Gull",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-17 06:11:10",
+    "Generated": "2026-12-18 06:10:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3"
   },
   "Ratings": {
@@ -48,11 +48,11 @@
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2920,
+      "Elo": 2923,
       "Range": 25,
       "Matches": 508,
       "Score": "51%",
-      "AverageOpponentElo": 2905.0,
+      "AverageOpponentElo": 2907.0,
       "Draws": "35%"
     },
     {
@@ -70,23 +70,12 @@
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2988,
+      "Elo": 2990,
       "Range": 28,
-      "Matches": 410,
-      "Score": "50%",
-      "AverageOpponentElo": 2981.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2668,
-      "Range": 28,
-      "Matches": 434,
-      "Score": "47%",
-      "AverageOpponentElo": 2695.0,
-      "Draws": "30%"
+      "Matches": 414,
+      "Score": "49%",
+      "AverageOpponentElo": 2988.0,
+      "Draws": "37%"
     },
     {
       "Version": "3",
@@ -103,12 +92,23 @@
       "Version": "3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2709,
+      "Elo": 2716,
       "Range": 30,
       "Matches": 368,
       "Score": "49%",
-      "AverageOpponentElo": 2720.0,
+      "AverageOpponentElo": 2727.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2670,
+      "Range": 28,
+      "Matches": 434,
+      "Score": "47%",
+      "AverageOpponentElo": 2697.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
