@@ -3,7 +3,7 @@
     "Name": "Owen",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/HSR-projects/Owen",
-    "Generated": "2026-12-17 06:34:00",
+    "Generated": "2026-12-18 06:34:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Owen+<version>&body=###%20Engine%20name%0AOwen%0A%0A###%20Version%0A1.0.0"
   },
   "Ratings": {
@@ -22,9 +22,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-06-20",
-          "STC": 2048,
-          "LTC": 2672,
-          "VLTC": 2790,
+          "STC": 2051,
+          "LTC": 2674,
+          "VLTC": 2793,
           "Comment": null
         }
       ]
@@ -44,9 +44,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-06-20",
-          "STC": 2205,
-          "LTC": 2769,
-          "VLTC": 2876,
+          "STC": 2209,
+          "LTC": 2776,
+          "VLTC": 2882,
           "Comment": null
         }
       ]
@@ -75,7 +75,7 @@
       "Range": 66,
       "Matches": 160,
       "Score": "18%",
-      "AverageOpponentElo": 1438.0,
+      "AverageOpponentElo": 1440.0,
       "Draws": "15%"
     },
     {
@@ -97,7 +97,7 @@
       "Range": 58,
       "Matches": 156,
       "Score": "26%",
-      "AverageOpponentElo": 1114.0,
+      "AverageOpponentElo": 1115.0,
       "Draws": "24%"
     },
     {
@@ -119,7 +119,7 @@
       "Range": 63,
       "Matches": 116,
       "Score": "29%",
-      "AverageOpponentElo": 863.0,
+      "AverageOpponentElo": 864.0,
       "Draws": "26%"
     },
     {
@@ -148,44 +148,44 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2876,
+      "Elo": 2882,
       "Range": 33,
       "Matches": 266,
       "Score": "48%",
-      "AverageOpponentElo": 2889.0,
+      "AverageOpponentElo": 2896.0,
       "Draws": "50%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2790,
+      "Elo": 2793,
       "Range": 27,
-      "Matches": 408,
+      "Matches": 412,
       "Score": "47%",
-      "AverageOpponentElo": 2817.0,
+      "AverageOpponentElo": 2820.0,
       "Draws": "49%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2769,
+      "Elo": 2776,
       "Range": 34,
-      "Matches": 250,
+      "Matches": 258,
       "Score": "49%",
-      "AverageOpponentElo": 2777.0,
+      "AverageOpponentElo": 2784.0,
       "Draws": "49%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2672,
+      "Elo": 2674,
       "Range": 28,
       "Matches": 394,
       "Score": "46%",
-      "AverageOpponentElo": 2700.0,
+      "AverageOpponentElo": 2701.0,
       "Draws": "44%"
     },
     {
@@ -203,22 +203,22 @@
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2205,
+      "Elo": 2209,
       "Range": 36,
       "Matches": 228,
       "Score": "46%",
-      "AverageOpponentElo": 2248.0,
+      "AverageOpponentElo": 2252.0,
       "Draws": "46%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2048,
+      "Elo": 2051,
       "Range": 30,
       "Matches": 348,
       "Score": "43%",
-      "AverageOpponentElo": 2121.0,
+      "AverageOpponentElo": 2124.0,
       "Draws": "44%"
     },
     {
@@ -266,29 +266,29 @@
       ],
       "E1": {
         "STC": [
-          2048,
+          2051,
           332
         ],
         "LTC": [
-          2672,
+          2674,
           400
         ],
         "VLTC": [
-          2790,
+          2793,
           427
         ]
       },
       "P1": {
         "STC": [
-          2205,
+          2209,
           282
         ],
         "LTC": [
-          2769,
+          2776,
           331
         ],
         "VLTC": [
-          2876,
+          2882,
           355
         ]
       }
