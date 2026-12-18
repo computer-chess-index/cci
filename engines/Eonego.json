@@ -3,7 +3,7 @@
     "Name": "Eonego",
     "Author": null,
     "Home": "https://github.com/Houijasu/Eonego",
-    "Generated": "2026-12-17 06:03:43",
+    "Generated": "2026-12-18 06:03:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eonego+<version>&body=###%20Engine%20name%0AEonego%0A%0A###%20Version%0A0.1.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "0.1.0",
           "Published": "2026-07-27",
-          "STC": 3016,
-          "LTC": 3349,
-          "VLTC": 3407,
+          "STC": 3019,
+          "LTC": 3352,
+          "VLTC": 3409,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "0.1.0",
           "Published": "2026-07-27",
-          "STC": 3159,
-          "LTC": 3430,
-          "VLTC": 3509,
+          "STC": 3166,
+          "LTC": 3437,
+          "VLTC": 3514,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "0.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3509,
-      "Range": 30,
-      "Matches": 278,
-      "Score": "52%",
-      "AverageOpponentElo": 3491.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3407,
-      "Range": 24,
-      "Matches": 436,
-      "Score": "50%",
-      "AverageOpponentElo": 3411.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3440,
       "Range": 27,
@@ -86,25 +64,25 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3430,
-      "Range": 27,
-      "Matches": 344,
-      "Score": "50%",
-      "AverageOpponentElo": 3425.0,
-      "Draws": "69%"
+      "Elo": 3514,
+      "Range": 30,
+      "Matches": 278,
+      "Score": "52%",
+      "AverageOpponentElo": 3497.0,
+      "Draws": "72%"
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3349,
-      "Range": 22,
-      "Matches": 536,
+      "Elo": 3409,
+      "Range": 24,
+      "Matches": 444,
       "Score": "49%",
-      "AverageOpponentElo": 3359.0,
-      "Draws": "70%"
+      "AverageOpponentElo": 3414.0,
+      "Draws": "72%"
     },
     {
       "Version": "0.1.0",
@@ -119,14 +97,25 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3437,
+      "Range": 27,
+      "Matches": 348,
+      "Score": "51%",
+      "AverageOpponentElo": 3432.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3016,
-      "Range": 23,
-      "Matches": 546,
+      "Elo": 3352,
+      "Range": 22,
+      "Matches": 536,
       "Score": "49%",
-      "AverageOpponentElo": 3020.0,
-      "Draws": "48%"
+      "AverageOpponentElo": 3362.0,
+      "Draws": "70%"
     },
     {
       "Version": "0.1.0",
@@ -143,12 +132,23 @@
       "Version": "0.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3159,
+      "Elo": 3166,
       "Range": 28,
-      "Matches": 368,
+      "Matches": 370,
       "Score": "47%",
-      "AverageOpponentElo": 3182.0,
-      "Draws": "52%"
+      "AverageOpponentElo": 3189.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3019,
+      "Range": 23,
+      "Matches": 546,
+      "Score": "49%",
+      "AverageOpponentElo": 3023.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
