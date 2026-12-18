@@ -3,7 +3,7 @@
     "Name": "Triumviratus",
     "Author": "Francesco Torsello",
     "Home": "https://github.com/Tors3/Triumviratus",
-    "Generated": "2026-12-17 06:58:02",
+    "Generated": "2026-12-18 06:59:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Triumviratus+<version>&body=###%20Engine%20name%0ATriumviratus%0A%0A###%20Version%0A8.0"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "8.0",
           "Published": "2026-09-30",
-          "STC": 3497,
-          "LTC": 3629,
-          "VLTC": 3648,
+          "STC": 3499,
+          "LTC": 3632,
+          "VLTC": 3650,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "8.0",
           "Published": "2026-09-30",
-          "STC": 3573,
-          "LTC": 3730,
-          "VLTC": 3740,
+          "STC": 3578,
+          "LTC": 3735,
+          "VLTC": 3745,
           "Comment": null
         }
       ]
@@ -45,68 +45,68 @@
     {
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3740,
-      "Range": 35,
-      "Matches": 210,
-      "Score": "60%",
-      "AverageOpponentElo": 3568.0,
-      "Draws": "76%"
+      "Variant": "E1",
+      "Elo": 3650,
+      "Range": 18,
+      "Matches": 720,
+      "Score": "55%",
+      "AverageOpponentElo": 3578.0,
+      "Draws": "86%"
     },
     {
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3745,
+      "Range": 35,
+      "Matches": 210,
+      "Score": "60%",
+      "AverageOpponentElo": 3573.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "8.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3648,
-      "Range": 19,
-      "Matches": 682,
+      "Elo": 3632,
+      "Range": 18,
+      "Matches": 738,
       "Score": "56%",
-      "AverageOpponentElo": 3572.0,
-      "Draws": "85%"
+      "AverageOpponentElo": 3502.0,
+      "Draws": "84%"
     },
     {
       "Version": "8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3730,
+      "Elo": 3735,
       "Range": 33,
       "Matches": 250,
       "Score": "62%",
-      "AverageOpponentElo": 3421.0,
+      "AverageOpponentElo": 3426.0,
       "Draws": "73%"
-    },
-    {
-      "Version": "8.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3629,
-      "Range": 19,
-      "Matches": 706,
-      "Score": "56%",
-      "AverageOpponentElo": 3495.0,
-      "Draws": "83%"
     },
     {
       "Version": "8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3573,
+      "Elo": 3578,
       "Range": 36,
       "Matches": 244,
       "Score": "65%",
-      "AverageOpponentElo": 3105.0,
+      "AverageOpponentElo": 3109.0,
       "Draws": "61%"
     },
     {
       "Version": "8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3497,
+      "Elo": 3499,
       "Range": 25,
-      "Matches": 446,
+      "Matches": 454,
       "Score": "60%",
-      "AverageOpponentElo": 3177.0,
-      "Draws": "66%"
+      "AverageOpponentElo": 3183.0,
+      "Draws": "67%"
     }
   ],
   "TestConditions": {
