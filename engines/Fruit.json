@@ -3,7 +3,7 @@
     "Name": "Fruit",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-17 06:07:53",
+    "Generated": "2026-12-18 06:07:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fruit+<version>&body=###%20Engine%20name%0AFruit%0A%0A###%20Version%0A2.3.1"
   },
   "Ratings": {
@@ -58,12 +58,12 @@
     {
       "Version": "2.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2300,
-      "Range": 33,
-      "Matches": 316,
-      "Score": "49%",
-      "AverageOpponentElo": 2311.0,
+      "Variant": "E1",
+      "Elo": 2221,
+      "Range": 29,
+      "Matches": 416,
+      "Score": "50%",
+      "AverageOpponentElo": 2232.0,
       "Draws": "25%"
     },
     {
@@ -80,12 +80,12 @@
     {
       "Version": "2.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2218,
-      "Range": 29,
-      "Matches": 412,
-      "Score": "50%",
-      "AverageOpponentElo": 2228.0,
+      "Variant": "P1",
+      "Elo": 2304,
+      "Range": 33,
+      "Matches": 316,
+      "Score": "49%",
+      "AverageOpponentElo": 2317.0,
       "Draws": "25%"
     }
   ],
