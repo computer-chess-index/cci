@@ -3,7 +3,7 @@
     "Name": "Laser",
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-17 06:21:08",
+    "Generated": "2026-12-18 06:20:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7"
   },
   "Ratings": {
@@ -14,9 +14,9 @@
         {
           "Version": "1.7",
           "Published": "2019-02-07",
-          "STC": 2705,
-          "LTC": 3021,
-          "VLTC": 3059,
+          "STC": 2708,
+          "LTC": 3024,
+          "VLTC": 3060,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.7",
           "Published": "2019-02-07",
-          "STC": 2797,
-          "LTC": 3087,
-          "VLTC": 3144,
+          "STC": 2804,
+          "LTC": 3093,
+          "VLTC": 3150,
           "Comment": null
         }
       ]
@@ -54,28 +54,6 @@
     {
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3144,
-      "Range": 33,
-      "Matches": 274,
-      "Score": "50%",
-      "AverageOpponentElo": 3135.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3059,
-      "Range": 25,
-      "Matches": 488,
-      "Score": "52%",
-      "AverageOpponentElo": 3035.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3132,
       "Range": 12,
@@ -86,25 +64,25 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3087,
-      "Range": 28,
-      "Matches": 388,
-      "Score": "53%",
-      "AverageOpponentElo": 3047.0,
-      "Draws": "42%"
+      "Elo": 3150,
+      "Range": 33,
+      "Matches": 278,
+      "Score": "50%",
+      "AverageOpponentElo": 3141.0,
+      "Draws": "45%"
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3021,
-      "Range": 24,
-      "Matches": 520,
-      "Score": "51%",
-      "AverageOpponentElo": 3009.0,
-      "Draws": "43%"
+      "Elo": 3060,
+      "Range": 25,
+      "Matches": 492,
+      "Score": "52%",
+      "AverageOpponentElo": 3038.0,
+      "Draws": "41%"
     },
     {
       "Version": "1.7",
@@ -119,14 +97,25 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3093,
+      "Range": 28,
+      "Matches": 388,
+      "Score": "53%",
+      "AverageOpponentElo": 3052.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2705,
-      "Range": 25,
-      "Matches": 538,
-      "Score": "48%",
-      "AverageOpponentElo": 2727.0,
-      "Draws": "31%"
+      "Elo": 3024,
+      "Range": 24,
+      "Matches": 520,
+      "Score": "51%",
+      "AverageOpponentElo": 3012.0,
+      "Draws": "43%"
     },
     {
       "Version": "1.7",
@@ -143,12 +132,23 @@
       "Version": "1.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2797,
+      "Elo": 2804,
       "Range": 33,
-      "Matches": 288,
+      "Matches": 292,
       "Score": "48%",
-      "AverageOpponentElo": 2824.0,
+      "AverageOpponentElo": 2830.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2708,
+      "Range": 25,
+      "Matches": 538,
+      "Score": "48%",
+      "AverageOpponentElo": 2730.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
