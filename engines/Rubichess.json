@@ -3,7 +3,7 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-18 06:45:37",
+    "Generated": "2026-12-19 06:42:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817"
   },
   "Ratings": {
@@ -14,7 +14,7 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3267,
+          "STC": 3270,
           "LTC": 3502,
           "VLTC": 3544,
           "Comment": null
@@ -28,8 +28,8 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3402,
-          "LTC": 3569,
+          "STC": 3401,
+          "LTC": 3568,
           "VLTC": 3613,
           "Comment": null
         }
@@ -70,7 +70,7 @@
       "Range": 36,
       "Matches": 176,
       "Score": "49%",
-      "AverageOpponentElo": 3618.0,
+      "AverageOpponentElo": 3617.0,
       "Draws": "87%"
     },
     {
@@ -99,7 +99,7 @@
       "Version": "20240817",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3569,
+      "Elo": 3568,
       "Range": 35,
       "Matches": 184,
       "Score": "49%",
@@ -114,7 +114,7 @@
       "Range": 27,
       "Matches": 328,
       "Score": "50%",
-      "AverageOpponentElo": 3502.0,
+      "AverageOpponentElo": 3501.0,
       "Draws": "79%"
     },
     {
@@ -132,21 +132,21 @@
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3402,
+      "Elo": 3401,
       "Range": 26,
       "Matches": 368,
       "Score": "50%",
-      "AverageOpponentElo": 3403.0,
+      "AverageOpponentElo": 3402.0,
       "Draws": "66%"
     },
     {
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3267,
+      "Elo": 3270,
       "Range": 22,
-      "Matches": 530,
-      "Score": "46%",
+      "Matches": 538,
+      "Score": "47%",
       "AverageOpponentElo": 3293.0,
       "Draws": "63%"
     }
