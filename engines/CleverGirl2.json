@@ -3,7 +3,7 @@
     "Name": "CleverGirl2",
     "Author": "Seth Kasmann",
     "Home": "https://github.com/aglasscage/clever-girl2",
-    "Generated": "2026-12-19 11:00:52",
+    "Generated": "2026-12-19 22:39:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CleverGirl2+<version>&body=###%20Engine%20name%0ACleverGirl2%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -110,17 +110,6 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3295,
-      "Range": 27,
-      "Matches": 402,
-      "Score": "53%",
-      "AverageOpponentElo": 3229.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3417,
       "Range": 36,
@@ -128,6 +117,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3378.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3295,
+      "Range": 27,
+      "Matches": 402,
+      "Score": "53%",
+      "AverageOpponentElo": 3229.0,
+      "Draws": "57%"
     }
   ],
   "TestConditions": {
