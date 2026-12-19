@@ -3,7 +3,7 @@
     "Name": "Clarity",
     "Author": "Joseph Pasfield",
     "Home": "https://github.com/Vast342/Clarity",
-    "Generated": "2026-12-19 11:00:33",
+    "Generated": "2026-12-19 22:39:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clarity+<version>&body=###%20Engine%20name%0AClarity%0A%0A###%20Version%0A8.0.0",
     "description": null,
     "descriptionShort": null,
@@ -165,23 +165,23 @@
       "Version": "8.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3252,
-      "Range": 113,
-      "Matches": 20,
-      "Score": "45%",
-      "AverageOpponentElo": 3287.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "8.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
       "Elo": 3282,
       "Range": 26,
       "Matches": 380,
       "Score": "50%",
       "AverageOpponentElo": 3282.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "8.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3252,
+      "Range": 113,
+      "Matches": 20,
+      "Score": "45%",
+      "AverageOpponentElo": 3287.0,
+      "Draws": "60%"
     }
   ],
   "TestConditions": {
