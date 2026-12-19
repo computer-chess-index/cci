@@ -3,7 +3,7 @@
     "Name": "Niikoo",
     "Author": "Riwaz Upadhyaya",
     "Home": "https://github.com/Perfyyyyy/Niikoo",
-    "Generated": "2026-12-19 11:38:50",
+    "Generated": "2026-12-19 23:25:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Niikoo+<version>&body=###%20Engine%20name%0ANiikoo%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -66,17 +66,6 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2688,
-      "Range": 34,
-      "Matches": 296,
-      "Score": "53%",
-      "AverageOpponentElo": 2633.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2768,
       "Range": 39,
@@ -84,6 +73,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2759.0,
       "Draws": "36%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2688,
+      "Range": 34,
+      "Matches": 296,
+      "Score": "53%",
+      "AverageOpponentElo": 2633.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.1",
