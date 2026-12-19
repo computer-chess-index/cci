@@ -3,8 +3,12 @@
     "Name": "8Chess",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/EightChess-Team/8chess",
-    "Generated": "2026-12-19 08:42:36",
+    "Generated": "2026-12-19 10:40:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+8Chess+<version>&body=###%20Engine%20name%0A8Chess%0A%0A###%20Version%0A2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -154,17 +158,6 @@
     {
       "Version": "1.0.10",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3714,
-      "Range": 52,
-      "Matches": 80,
-      "Score": "51%",
-      "AverageOpponentElo": 3706.0,
-      "Draws": "93%"
-    },
-    {
-      "Version": "1.0.10",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3641,
       "Range": 22,
@@ -175,14 +168,14 @@
     },
     {
       "Version": "1.0.10",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3717,
-      "Range": 41,
-      "Matches": 132,
-      "Score": "50%",
-      "AverageOpponentElo": 3719.0,
-      "Draws": "89%"
+      "Elo": 3714,
+      "Range": 52,
+      "Matches": 80,
+      "Score": "51%",
+      "AverageOpponentElo": 3706.0,
+      "Draws": "93%"
     },
     {
       "Version": "1.0.10",
@@ -193,6 +186,17 @@
       "Matches": 192,
       "Score": "50%",
       "AverageOpponentElo": 3610.0,
+      "Draws": "89%"
+    },
+    {
+      "Version": "1.0.10",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3717,
+      "Range": 41,
+      "Matches": 132,
+      "Score": "50%",
+      "AverageOpponentElo": 3719.0,
       "Draws": "89%"
     },
     {
