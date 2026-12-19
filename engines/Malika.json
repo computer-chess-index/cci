@@ -3,7 +3,7 @@
     "Name": "Malika",
     "Author": "Fauzi Dabat Akram",
     "Home": "https://github.com/FauziAkram/Malika-releases",
-    "Generated": "2026-12-19 11:31:22",
+    "Generated": "2026-12-19 23:16:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Malika+<version>&body=###%20Engine%20name%0AMalika%0A%0A###%20Version%0A1.821",
     "description": null,
     "descriptionShort": null,
@@ -250,6 +250,17 @@
     {
       "Version": "1.685",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3368,
+      "Range": 28,
+      "Matches": 348,
+      "Score": "49%",
+      "AverageOpponentElo": 3374.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "1.685",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3351,
       "Range": 49,
@@ -268,17 +279,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3320.0,
       "Draws": "55%"
-    },
-    {
-      "Version": "1.685",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3368,
-      "Range": 28,
-      "Matches": 348,
-      "Score": "49%",
-      "AverageOpponentElo": 3374.0,
-      "Draws": "61%"
     },
     {
       "Version": "1.685",
@@ -316,6 +316,17 @@
     {
       "Version": "1.685",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3133,
+      "Range": 42,
+      "Matches": 178,
+      "Score": "53%",
+      "AverageOpponentElo": 3097.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "1.685",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3016,
       "Range": 38,
@@ -334,17 +345,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3117.0,
       "Draws": "50%"
-    },
-    {
-      "Version": "1.685",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3133,
-      "Range": 42,
-      "Matches": 178,
-      "Score": "53%",
-      "AverageOpponentElo": 3097.0,
-      "Draws": "39%"
     },
     {
       "Version": "1.116",
