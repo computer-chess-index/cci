@@ -3,9 +3,31 @@
     "Name": "Erinn",
     "Author": "Elias Niemann",
     "Home": "https://github.com/NichtElias/Erinn",
-    "Generated": "2026-12-19 06:02:46",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erinn+<version>&body=###%20Engine%20name%0AErinn%0A%0A###%20Version%0A1.1"
+    "Generated": "2026-12-19 09:10:30",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erinn+<version>&body=###%20Engine%20name%0AErinn%0A%0A###%20Version%0A1.1",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2",
+      "Published": "2026-10-01",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2026-07-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2026-06-10",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -14,16 +36,16 @@
         {
           "Version": "2",
           "Published": "2026-10-01",
-          "STC": 2178,
-          "LTC": 2884,
+          "STC": 1944,
+          "LTC": 2857,
           "VLTC": 2951,
           "Comment": null
         },
         {
           "Version": "2",
           "Published": "2026-10-01",
-          "STC": 1944,
-          "LTC": 2857,
+          "STC": 2178,
+          "LTC": 2884,
           "VLTC": 2951,
           "Comment": null
         },
@@ -86,6 +108,17 @@
     {
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2951,
+      "Range": 89,
+      "Matches": 44,
+      "Score": "59%",
+      "AverageOpponentElo": 2865.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3047,
       "Range": 30,
@@ -107,14 +140,14 @@
     },
     {
       "Version": "2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2951,
-      "Range": 89,
-      "Matches": 44,
-      "Score": "59%",
-      "AverageOpponentElo": 2865.0,
-      "Draws": "23%"
+      "Elo": 2857,
+      "Range": 88,
+      "Matches": 40,
+      "Score": "60%",
+      "AverageOpponentElo": 2768.0,
+      "Draws": "40%"
     },
     {
       "Version": "2",
@@ -140,14 +173,14 @@
     },
     {
       "Version": "2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2857,
-      "Range": 88,
-      "Matches": 40,
-      "Score": "60%",
-      "AverageOpponentElo": 2768.0,
-      "Draws": "40%"
+      "Elo": 1944,
+      "Range": 109,
+      "Matches": 32,
+      "Score": "64%",
+      "AverageOpponentElo": 1805.0,
+      "Draws": "16%"
     },
     {
       "Version": "2",
@@ -170,17 +203,6 @@
       "Score": "58%",
       "AverageOpponentElo": 2082.0,
       "Draws": "14%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1944,
-      "Range": 109,
-      "Matches": 32,
-      "Score": "64%",
-      "AverageOpponentElo": 1805.0,
-      "Draws": "16%"
     },
     {
       "Version": "1.1",
@@ -251,17 +273,6 @@
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2380,
-      "Range": 26,
-      "Matches": 448,
-      "Score": "47%",
-      "AverageOpponentElo": 2404.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1948,
       "Range": 37,
@@ -280,6 +291,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1670.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2380,
+      "Range": 26,
+      "Matches": 448,
+      "Score": "47%",
+      "AverageOpponentElo": 2404.0,
+      "Draws": "40%"
     },
     {
       "Version": "1.0",
@@ -350,13 +372,13 @@
       "E1": {
         "STC": [
           1665,
-          1944,
-          2178
+          2178,
+          1944
         ],
         "LTC": [
           2538,
-          2857,
-          2884
+          2884,
+          2857
         ],
         "VLTC": [
           2619,
