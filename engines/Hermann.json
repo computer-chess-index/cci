@@ -1,10 +1,14 @@
 {
   "Engine": {
     "Name": "Hermann",
-    "Author": null,
+    "Author": "Volker Annuss",
     "Home": null,
-    "Generated": "2026-12-19 09:19:15",
+    "Generated": "2026-12-19 11:18:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hermann+<version>&body=###%20Engine%20name%0AHermann%0A%0A###%20Version%0A2.8",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -70,17 +74,6 @@
     {
       "Version": "2.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2041,
-      "Range": 28,
-      "Matches": 452,
-      "Score": "48%",
-      "AverageOpponentElo": 2075.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2078,
       "Range": 39,
@@ -99,6 +92,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2148.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2041,
+      "Range": 28,
+      "Matches": 452,
+      "Score": "48%",
+      "AverageOpponentElo": 2075.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
