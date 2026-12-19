@@ -3,7 +3,7 @@
     "Name": "Cadence",
     "Author": "Michael Grounds",
     "Home": "https://github.com/grounzero/cadence",
-    "Generated": "2026-12-19 10:53:24",
+    "Generated": "2026-12-19 22:30:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadence+<version>&body=###%20Engine%20name%0ACadence%0A%0A###%20Version%0A0.7.1",
     "description": null,
     "descriptionShort": null,
@@ -191,17 +191,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3240,
-      "Range": 33,
-      "Matches": 252,
-      "Score": "55%",
-      "AverageOpponentElo": 3186.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3154,
       "Range": 29,
@@ -212,14 +201,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2984,
-      "Range": 32,
-      "Matches": 292,
-      "Score": "53%",
-      "AverageOpponentElo": 2943.0,
-      "Draws": "50%"
+      "Elo": 3240,
+      "Range": 33,
+      "Matches": 252,
+      "Score": "55%",
+      "AverageOpponentElo": 3186.0,
+      "Draws": "57%"
     },
     {
       "Version": "0.7.0",
@@ -231,6 +220,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2863.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2984,
+      "Range": 32,
+      "Matches": 292,
+      "Score": "53%",
+      "AverageOpponentElo": 2943.0,
+      "Draws": "50%"
     },
     {
       "Version": "0.6.0",
