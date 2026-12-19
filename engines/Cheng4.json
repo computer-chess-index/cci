@@ -3,9 +3,26 @@
     "Name": "Cheng4",
     "Author": "Martin Sedlak",
     "Home": "https://github.com/kmar/cheng4_releases",
-    "Generated": "2026-12-19 05:50:27",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cheng4+<version>&body=###%20Engine%20name%0ACheng4%0A%0A###%20Version%0A4.49"
+    "Generated": "2026-12-19 08:58:01",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cheng4+<version>&body=###%20Engine%20name%0ACheng4%0A%0A###%20Version%0A4.49",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "4.49",
+      "Published": "2026-09-03",
+      "Comment": null
+    },
+    {
+      "Version": "4.48",
+      "Published": "2026-07-12",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -78,6 +95,17 @@
     {
       "Version": "4.49",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3279,
+      "Range": 23,
+      "Matches": 490,
+      "Score": "49%",
+      "AverageOpponentElo": 3290.0,
+      "Draws": "59%"
+    },
+    {
+      "Version": "4.49",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3310,
       "Range": 34,
@@ -96,17 +124,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3348.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "4.49",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3279,
-      "Range": 23,
-      "Matches": 490,
-      "Score": "49%",
-      "AverageOpponentElo": 3290.0,
-      "Draws": "59%"
     },
     {
       "Version": "4.49",
@@ -177,6 +194,17 @@
     {
       "Version": "4.48",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3286,
+      "Range": 25,
+      "Matches": 432,
+      "Score": "53%",
+      "AverageOpponentElo": 3252.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "4.48",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3312,
       "Range": 42,
@@ -195,28 +223,6 @@
       "Score": "57%",
       "AverageOpponentElo": 3146.0,
       "Draws": "58%"
-    },
-    {
-      "Version": "4.48",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3286,
-      "Range": 25,
-      "Matches": 432,
-      "Score": "53%",
-      "AverageOpponentElo": 3252.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "4.48",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3160,
-      "Range": 34,
-      "Matches": 244,
-      "Score": "51%",
-      "AverageOpponentElo": 3151.0,
-      "Draws": "54%"
     },
     {
       "Version": "4.48",
@@ -242,14 +248,14 @@
     },
     {
       "Version": "4.48",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2927,
+      "Elo": 3160,
       "Range": 34,
-      "Matches": 272,
-      "Score": "55%",
-      "AverageOpponentElo": 2834.0,
-      "Draws": "40%"
+      "Matches": 244,
+      "Score": "51%",
+      "AverageOpponentElo": 3151.0,
+      "Draws": "54%"
     },
     {
       "Version": "4.48",
@@ -272,6 +278,17 @@
       "Score": "57%",
       "AverageOpponentElo": 2901.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "4.48",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2927,
+      "Range": 34,
+      "Matches": 272,
+      "Score": "55%",
+      "AverageOpponentElo": 2834.0,
+      "Draws": "40%"
     }
   ],
   "TestConditions": {
