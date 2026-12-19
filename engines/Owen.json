@@ -3,8 +3,12 @@
     "Name": "Owen",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/HSR-projects/Owen",
-    "Generated": "2026-12-19 09:39:39",
+    "Generated": "2026-12-19 11:40:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Owen+<version>&body=###%20Engine%20name%0AOwen%0A%0A###%20Version%0A1.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -158,17 +162,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2882,
-      "Range": 33,
-      "Matches": 266,
-      "Score": "48%",
-      "AverageOpponentElo": 2896.0,
-      "Draws": "50%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2796,
       "Range": 27,
@@ -187,6 +180,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2923.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2882,
+      "Range": 33,
+      "Matches": 266,
+      "Score": "48%",
+      "AverageOpponentElo": 2896.0,
+      "Draws": "50%"
     },
     {
       "Version": "1.0.0",
@@ -224,17 +228,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2052,
-      "Range": 30,
-      "Matches": 348,
-      "Score": "43%",
-      "AverageOpponentElo": 2125.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2261,
       "Range": 25,
@@ -253,6 +246,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2249.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2052,
+      "Range": 30,
+      "Matches": 348,
+      "Score": "43%",
+      "AverageOpponentElo": 2125.0,
+      "Draws": "44%"
     }
   ],
   "TestConditions": {
