@@ -3,8 +3,12 @@
     "Name": "Potential",
     "Author": "Eren Araz",
     "Home": "https://github.com/ProgramciDusunur/Potential",
-    "Generated": "2026-12-19 09:43:35",
+    "Generated": "2026-12-19 11:44:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Potential+<version>&body=###%20Engine%20name%0APotential%0A%0A###%20Version%0Aunlocked",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -283,17 +287,6 @@
     {
       "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2865,
-      "Range": 29,
-      "Matches": 380,
-      "Score": "49%",
-      "AverageOpponentElo": 2873.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2785,
       "Range": 41,
@@ -315,14 +308,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2545,
-      "Range": 27,
-      "Matches": 452,
+      "Elo": 2865,
+      "Range": 29,
+      "Matches": 380,
       "Score": "49%",
-      "AverageOpponentElo": 2549.0,
-      "Draws": "30%"
+      "AverageOpponentElo": 2873.0,
+      "Draws": "34%"
     },
     {
       "Version": "3.0.0",
@@ -345,6 +338,17 @@
       "Score": "44%",
       "AverageOpponentElo": 2419.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2545,
+      "Range": 27,
+      "Matches": 452,
+      "Score": "49%",
+      "AverageOpponentElo": 2549.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
