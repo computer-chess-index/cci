@@ -3,7 +3,7 @@
     "Name": "Dog",
     "Author": "Folkert van Heusden",
     "Home": "https://github.com/folkertvanheusden/Dog",
-    "Generated": "2026-12-19 11:06:23",
+    "Generated": "2026-12-19 22:46:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dog+<version>&body=###%20Engine%20name%0ADog%0A%0A###%20Version%0A4.10.2",
     "description": null,
     "descriptionShort": null,
@@ -110,17 +110,6 @@
     {
       "Version": "4.10.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3113,
-      "Range": 32,
-      "Matches": 292,
-      "Score": "54%",
-      "AverageOpponentElo": 3051.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "4.10.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3066,
       "Range": 25,
@@ -142,14 +131,14 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2990,
-      "Range": 24,
-      "Matches": 540,
-      "Score": "51%",
-      "AverageOpponentElo": 2966.0,
-      "Draws": "45%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3113,
+      "Range": 32,
+      "Matches": 292,
+      "Score": "54%",
+      "AverageOpponentElo": 3051.0,
+      "Draws": "52%"
     },
     {
       "Version": "4.10.2",
@@ -175,14 +164,14 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2687,
-      "Range": 26,
-      "Matches": 488,
-      "Score": "47%",
-      "AverageOpponentElo": 2718.0,
-      "Draws": "35%"
+      "Elo": 2990,
+      "Range": 24,
+      "Matches": 540,
+      "Score": "51%",
+      "AverageOpponentElo": 2966.0,
+      "Draws": "45%"
     },
     {
       "Version": "4.10.2",
@@ -205,6 +194,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2853.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "4.10.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2687,
+      "Range": 26,
+      "Matches": 488,
+      "Score": "47%",
+      "AverageOpponentElo": 2718.0,
+      "Draws": "35%"
     }
   ],
   "TestConditions": {
