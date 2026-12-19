@@ -3,7 +3,7 @@
     "Name": "Marty",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/Marty",
-    "Generated": "2026-12-18 06:24:58",
+    "Generated": "2026-12-19 06:23:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Marty+<version>&body=###%20Engine%20name%0AMarty%0A%0A###%20Version%0A2.1"
   },
   "Ratings": {
@@ -14,8 +14,8 @@
         {
           "Version": "2.1",
           "Published": "2026-11-29",
-          "STC": 2974,
-          "LTC": 3244,
+          "STC": 2977,
+          "LTC": 3245,
           "VLTC": 3333,
           "Comment": null
         }
@@ -28,8 +28,8 @@
         {
           "Version": "2.1",
           "Published": "2026-11-29",
-          "STC": 3052,
-          "LTC": 3349,
+          "STC": 3054,
+          "LTC": 3347,
           "VLTC": 3398,
           "Comment": null
         }
@@ -48,10 +48,10 @@
       "Variant": "E1",
       "Elo": 3333,
       "Range": 30,
-      "Matches": 324,
+      "Matches": 328,
       "Score": "56%",
-      "AverageOpponentElo": 3251.0,
-      "Draws": "57%"
+      "AverageOpponentElo": 3252.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.1",
@@ -59,53 +59,53 @@
       "Variant": "P1",
       "Elo": 3398,
       "Range": 34,
-      "Matches": 220,
+      "Matches": 224,
       "Score": "53%",
       "AverageOpponentElo": 3359.0,
-      "Draws": "68%"
+      "Draws": "69%"
     },
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3244,
+      "Elo": 3245,
       "Range": 29,
-      "Matches": 336,
+      "Matches": 340,
       "Score": "54%",
-      "AverageOpponentElo": 3190.0,
+      "AverageOpponentElo": 3191.0,
       "Draws": "57%"
     },
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3349,
+      "Elo": 3347,
       "Range": 31,
-      "Matches": 288,
-      "Score": "55%",
-      "AverageOpponentElo": 3281.0,
+      "Matches": 296,
+      "Score": "54%",
+      "AverageOpponentElo": 3282.0,
       "Draws": "56%"
     },
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2974,
+      "Elo": 2977,
       "Range": 31,
-      "Matches": 316,
+      "Matches": 324,
       "Score": "54%",
-      "AverageOpponentElo": 2927.0,
+      "AverageOpponentElo": 2930.0,
       "Draws": "46%"
     },
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3052,
+      "Elo": 3054,
       "Range": 32,
-      "Matches": 296,
-      "Score": "50%",
-      "AverageOpponentElo": 3043.0,
+      "Matches": 300,
+      "Score": "51%",
+      "AverageOpponentElo": 3042.0,
       "Draws": "46%"
     }
   ],
