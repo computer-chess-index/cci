@@ -3,7 +3,7 @@
     "Name": "Fatpanda",
     "Author": "Rahul Biradar",
     "Home": "https://github.com/Rahulbiradar9/FatPanda",
-    "Generated": "2026-12-19 11:11:11",
+    "Generated": "2026-12-19 22:52:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fatpanda+<version>&body=###%20Engine%20name%0AFatpanda%0A%0A###%20Version%0A0.1.0",
     "description": null,
     "descriptionShort": null,
@@ -103,6 +103,17 @@
     {
       "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1528,
+      "Range": 44,
+      "Matches": 192,
+      "Score": "43%",
+      "AverageOpponentElo": 1617.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1507,
       "Range": 37,
@@ -124,14 +135,14 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1528,
-      "Range": 44,
-      "Matches": 192,
-      "Score": "43%",
-      "AverageOpponentElo": 1617.0,
-      "Draws": "25%"
+      "Elo": 1256,
+      "Range": 42,
+      "Matches": 198,
+      "Score": "46%",
+      "AverageOpponentElo": 1296.0,
+      "Draws": "26%"
     },
     {
       "Version": "0.1.0",
@@ -154,17 +165,6 @@
       "Score": "53%",
       "AverageOpponentElo": 1177.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1256,
-      "Range": 42,
-      "Matches": 198,
-      "Score": "46%",
-      "AverageOpponentElo": 1296.0,
-      "Draws": "26%"
     }
   ],
   "TestConditions": {
