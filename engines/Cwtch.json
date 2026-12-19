@@ -3,7 +3,7 @@
     "Name": "Cwtch",
     "Author": "Colin Jenkins",
     "Home": "https://github.com/op12no2/cwtch",
-    "Generated": "2026-12-19 11:03:24",
+    "Generated": "2026-12-19 22:42:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cwtch+<version>&body=###%20Engine%20name%0ACwtch%0A%0A###%20Version%0A6",
     "description": null,
     "descriptionShort": null,
@@ -132,6 +132,17 @@
     {
       "Version": "6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3374,
+      "Range": 26,
+      "Matches": 380,
+      "Score": "50%",
+      "AverageOpponentElo": 3374.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3312,
       "Range": 23,
@@ -150,17 +161,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3295.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3374,
-      "Range": 26,
-      "Matches": 380,
-      "Score": "50%",
-      "AverageOpponentElo": 3374.0,
-      "Draws": "63%"
     },
     {
       "Version": "6",
