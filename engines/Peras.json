@@ -3,7 +3,7 @@
     "Name": "Peras",
     "Author": "Jesse Sissala",
     "Home": "https://github.com/FirePlank/Peras",
-    "Generated": "2026-12-19 11:42:37",
+    "Generated": "2026-12-19 23:30:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Peras+<version>&body=###%20Engine%20name%0APeras%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
@@ -138,17 +138,6 @@
     {
       "Version": "3.6.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3559,
-      "Range": 35,
-      "Matches": 192,
-      "Score": "52%",
-      "AverageOpponentElo": 3545.0,
-      "Draws": "82%"
-    },
-    {
-      "Version": "3.6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3483,
       "Range": 25,
@@ -159,14 +148,14 @@
     },
     {
       "Version": "3.6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3318,
-      "Range": 24,
-      "Matches": 460,
-      "Score": "47%",
-      "AverageOpponentElo": 3339.0,
-      "Draws": "69%"
+      "Elo": 3559,
+      "Range": 35,
+      "Matches": 192,
+      "Score": "52%",
+      "AverageOpponentElo": 3545.0,
+      "Draws": "82%"
     },
     {
       "Version": "3.6.1",
@@ -180,15 +169,15 @@
       "Draws": "64%"
     },
     {
-      "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3519,
-      "Range": 30,
-      "Matches": 268,
-      "Score": "48%",
-      "AverageOpponentElo": 3532.0,
-      "Draws": "82%"
+      "Version": "3.6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3318,
+      "Range": 24,
+      "Matches": 460,
+      "Score": "47%",
+      "AverageOpponentElo": 3339.0,
+      "Draws": "69%"
     },
     {
       "Version": "3.0.0",
@@ -214,14 +203,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3459,
-      "Range": 28,
-      "Matches": 308,
-      "Score": "49%",
-      "AverageOpponentElo": 3468.0,
-      "Draws": "78%"
+      "Elo": 3519,
+      "Range": 30,
+      "Matches": 268,
+      "Score": "48%",
+      "AverageOpponentElo": 3532.0,
+      "Draws": "82%"
     },
     {
       "Version": "3.0.0",
@@ -247,14 +236,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3283,
-      "Range": 33,
-      "Matches": 240,
-      "Score": "52%",
-      "AverageOpponentElo": 3259.0,
-      "Draws": "62%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3459,
+      "Range": 28,
+      "Matches": 308,
+      "Score": "49%",
+      "AverageOpponentElo": 3468.0,
+      "Draws": "78%"
     },
     {
       "Version": "3.0.0",
@@ -277,6 +266,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3240.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3283,
+      "Range": 33,
+      "Matches": 240,
+      "Score": "52%",
+      "AverageOpponentElo": 3259.0,
+      "Draws": "62%"
     }
   ],
   "TestConditions": {
