@@ -3,8 +3,12 @@
     "Name": "Askaig",
     "Author": "Nguyen Van Thang",
     "Home": "https://github.com/sophiathedev/askaig",
-    "Generated": "2026-12-19 08:48:21",
+    "Generated": "2026-12-19 10:46:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Askaig+<version>&body=###%20Engine%20name%0AAskaig%0A%0A###%20Version%0A20260811",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -202,17 +206,6 @@
     {
       "Version": "20260811",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3294,
-      "Range": 29,
-      "Matches": 338,
-      "Score": "49%",
-      "AverageOpponentElo": 3299.0,
-      "Draws": "54%"
-    },
-    {
-      "Version": "20260811",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3355,
       "Range": 35,
@@ -234,14 +227,14 @@
     },
     {
       "Version": "20260811",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3266,
-      "Range": 28,
-      "Matches": 376,
-      "Score": "48%",
-      "AverageOpponentElo": 3278.0,
-      "Draws": "49%"
+      "Elo": 3294,
+      "Range": 29,
+      "Matches": 338,
+      "Score": "49%",
+      "AverageOpponentElo": 3299.0,
+      "Draws": "54%"
     },
     {
       "Version": "20260811",
@@ -267,14 +260,14 @@
     },
     {
       "Version": "20260811",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3006,
-      "Range": 27,
-      "Matches": 428,
-      "Score": "51%",
-      "AverageOpponentElo": 2992.0,
-      "Draws": "36%"
+      "Elo": 3266,
+      "Range": 28,
+      "Matches": 376,
+      "Score": "48%",
+      "AverageOpponentElo": 3278.0,
+      "Draws": "49%"
     },
     {
       "Version": "20260811",
@@ -296,6 +289,17 @@
       "Matches": 376,
       "Score": "49%",
       "AverageOpponentElo": 2939.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "20260811",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3006,
+      "Range": 27,
+      "Matches": 428,
+      "Score": "51%",
+      "AverageOpponentElo": 2992.0,
       "Draws": "36%"
     },
     {
