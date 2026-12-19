@@ -3,7 +3,7 @@
     "Name": "Ice4",
     "Author": "Carlson Mark",
     "Home": "https://github.com/MinusKelvin/ice4",
-    "Generated": "2026-12-19 11:20:38",
+    "Generated": "2026-12-19 23:04:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ice4+<version>&body=###%20Engine%20name%0AIce4%0A%0A###%20Version%0A6.1",
     "description": null,
     "descriptionShort": null,
@@ -105,6 +105,17 @@
     {
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3008,
+      "Range": 29,
+      "Matches": 368,
+      "Score": "56%",
+      "AverageOpponentElo": 2927.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2946,
       "Range": 24,
@@ -122,17 +133,6 @@
       "Matches": 588,
       "Score": "49%",
       "AverageOpponentElo": 3029.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3008,
-      "Range": 29,
-      "Matches": 368,
-      "Score": "56%",
-      "AverageOpponentElo": 2927.0,
       "Draws": "44%"
     },
     {
@@ -171,6 +171,17 @@
     {
       "Version": "6.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2414,
+      "Range": 26,
+      "Matches": 480,
+      "Score": "47%",
+      "AverageOpponentElo": 2439.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2558,
       "Range": 20,
@@ -189,17 +200,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2592.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2414,
-      "Range": 26,
-      "Matches": 480,
-      "Score": "47%",
-      "AverageOpponentElo": 2439.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
