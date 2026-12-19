@@ -3,7 +3,7 @@
     "Name": "Leaf",
     "Author": null,
     "Home": "https://github.com/taperihn0/Leaf-Engine",
-    "Generated": "2026-12-19 11:27:58",
+    "Generated": "2026-12-19 23:12:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leaf+<version>&body=###%20Engine%20name%0ALeaf%0A%0A###%20Version%0A1.0.1",
     "description": null,
     "descriptionShort": null,
@@ -108,6 +108,17 @@
     {
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2858,
+      "Range": 30,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 2853.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2836,
       "Range": 32,
@@ -129,14 +140,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2858,
+      "Elo": 2668,
       "Range": 30,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 2853.0,
-      "Draws": "35%"
+      "Matches": 362,
+      "Score": "51%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0.1",
@@ -159,17 +170,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2565.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2668,
-      "Range": 30,
-      "Matches": 362,
-      "Score": "51%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
