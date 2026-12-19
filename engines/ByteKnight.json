@@ -3,8 +3,12 @@
     "Name": "ByteKnight",
     "Author": "Paul T",
     "Home": "https://github.com/DeveloperPaul123/byte-knight",
-    "Generated": "2026-12-19 08:54:28",
+    "Generated": "2026-12-19 10:53:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ByteKnight+<version>&body=###%20Engine%20name%0AByteKnight%0A%0A###%20Version%0A4.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -81,6 +85,17 @@
     {
       "Version": "4.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2723,
+      "Range": 26,
+      "Matches": 492,
+      "Score": "51%",
+      "AverageOpponentElo": 2701.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2757,
       "Range": 27,
@@ -102,14 +117,14 @@
     },
     {
       "Version": "4.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2723,
-      "Range": 26,
-      "Matches": 492,
-      "Score": "51%",
-      "AverageOpponentElo": 2701.0,
-      "Draws": "37%"
+      "Elo": 2649,
+      "Range": 28,
+      "Matches": 458,
+      "Score": "52%",
+      "AverageOpponentElo": 2612.0,
+      "Draws": "29%"
     },
     {
       "Version": "4.0.0",
@@ -132,17 +147,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2735.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2649,
-      "Range": 28,
-      "Matches": 458,
-      "Score": "52%",
-      "AverageOpponentElo": 2612.0,
-      "Draws": "29%"
     },
     {
       "Version": "4.0.0",
