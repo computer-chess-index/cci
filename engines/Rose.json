@@ -3,7 +3,7 @@
     "Name": "Rose",
     "Author": null,
     "Home": "https://github.com/87flowers/Rose",
-    "Generated": "2026-12-19 11:51:18",
+    "Generated": "2026-12-19 23:41:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rose+<version>&body=###%20Engine%20name%0ARose%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -162,17 +162,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3364,
-      "Range": 23,
-      "Matches": 462,
-      "Score": "49%",
-      "AverageOpponentElo": 3370.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3406,
       "Range": 25,
@@ -194,14 +183,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3285,
+      "Elo": 3364,
       "Range": 23,
-      "Matches": 510,
-      "Score": "48%",
-      "AverageOpponentElo": 3298.0,
-      "Draws": "65%"
+      "Matches": 462,
+      "Score": "49%",
+      "AverageOpponentElo": 3370.0,
+      "Draws": "70%"
     },
     {
       "Version": "1.0.0",
@@ -227,14 +216,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3121,
-      "Range": 28,
-      "Matches": 364,
-      "Score": "50%",
-      "AverageOpponentElo": 3112.0,
-      "Draws": "57%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3285,
+      "Range": 23,
+      "Matches": 510,
+      "Score": "48%",
+      "AverageOpponentElo": 3298.0,
+      "Draws": "65%"
     },
     {
       "Version": "1.0.0",
@@ -257,6 +246,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3031.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3121,
+      "Range": 28,
+      "Matches": 364,
+      "Score": "50%",
+      "AverageOpponentElo": 3112.0,
+      "Draws": "57%"
     }
   ],
   "TestConditions": {
