@@ -3,8 +3,12 @@
     "Name": "Skyfury",
     "Author": "Artanis Plays",
     "Home": "https://github.com/ArtanisPlays/skyfury",
-    "Generated": "2026-12-19 09:55:07",
+    "Generated": "2026-12-19 11:56:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skyfury+<version>&body=###%20Engine%20name%0ASkyfury%0A%0A###%20Version%0A2.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -100,17 +104,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3100,
-      "Range": 32,
-      "Matches": 276,
-      "Score": "49%",
-      "AverageOpponentElo": 3108.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3218,
       "Range": 78,
@@ -121,14 +114,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2839,
-      "Range": 38,
-      "Matches": 216,
-      "Score": "50%",
-      "AverageOpponentElo": 2836.0,
-      "Draws": "38%"
+      "Elo": 3100,
+      "Range": 32,
+      "Matches": 276,
+      "Score": "49%",
+      "AverageOpponentElo": 3108.0,
+      "Draws": "55%"
     },
     {
       "Version": "2.0",
@@ -140,6 +133,17 @@
       "Score": "55%",
       "AverageOpponentElo": 2982.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2839,
+      "Range": 38,
+      "Matches": 216,
+      "Score": "50%",
+      "AverageOpponentElo": 2836.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.0",
