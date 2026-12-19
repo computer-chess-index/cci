@@ -3,9 +3,51 @@
     "Name": "Oxide",
     "Author": "Miguel Angel De la Vega Rodríguez",
     "Home": "https://github.com/Miguevrgo/Oxide",
-    "Generated": "2026-12-19 06:32:37",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oxide+<version>&body=###%20Engine%20name%0AOxide%0A%0A###%20Version%0A3.0.0"
+    "Generated": "2026-12-19 09:39:46",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oxide+<version>&body=###%20Engine%20name%0AOxide%0A%0A###%20Version%0A3.0.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.0.0",
+      "Published": "2026-08-31",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2025-08-01",
+      "Comment": "Virustotal detections"
+    },
+    {
+      "Version": "1.4.0",
+      "Published": "2025-07-17",
+      "Comment": null
+    },
+    {
+      "Version": "1.3.0",
+      "Published": "2025-07-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.0",
+      "Published": "2025-07-05",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2025-07-03",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.0",
+      "Published": "2025-06-22",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +96,6 @@
     {
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3364,
-      "Range": 24,
-      "Matches": 442,
-      "Score": "50%",
-      "AverageOpponentElo": 3364.0,
-      "Draws": "76%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3384,
       "Range": 27,
@@ -83,6 +114,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3433.0,
       "Draws": "77%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3364,
+      "Range": 24,
+      "Matches": 442,
+      "Score": "50%",
+      "AverageOpponentElo": 3364.0,
+      "Draws": "76%"
     },
     {
       "Version": "3.0.0",
