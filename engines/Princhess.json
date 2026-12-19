@@ -3,9 +3,186 @@
     "Name": "Princhess",
     "Author": "Lana Samson",
     "Home": "https://github.com/princesslana/princhess",
-    "Generated": "2026-12-19 06:37:01",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Princhess+<version>&body=###%20Engine%20name%0APrinchess%0A%0A###%20Version%0A0.22.0"
+    "Generated": "2026-12-19 09:44:06",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Princhess+<version>&body=###%20Engine%20name%0APrinchess%0A%0A###%20Version%0A0.22.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "0.22.0",
+      "Published": "2026-08-16",
+      "Comment": null
+    },
+    {
+      "Version": "0.21.0",
+      "Published": "2025-10-13",
+      "Comment": null
+    },
+    {
+      "Version": "0.20.0",
+      "Published": "2025-03-05",
+      "Comment": null
+    },
+    {
+      "Version": "0.19.0",
+      "Published": "2024-09-29",
+      "Comment": null
+    },
+    {
+      "Version": "0.18.0",
+      "Published": "2024-07-09",
+      "Comment": null
+    },
+    {
+      "Version": "0.15.2",
+      "Published": "2024-06-27",
+      "Comment": null
+    },
+    {
+      "Version": "0.17.0",
+      "Published": "2024-06-03",
+      "Comment": null
+    },
+    {
+      "Version": "0.16.0",
+      "Published": "2024-03-12",
+      "Comment": null
+    },
+    {
+      "Version": "0.15.1",
+      "Published": "2023-12-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.15.0",
+      "Published": "2023-12-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.14.1",
+      "Published": "2023-11-10",
+      "Comment": null
+    },
+    {
+      "Version": "0.14.0",
+      "Published": "2023-11-10",
+      "Comment": null
+    },
+    {
+      "Version": "0.13.0",
+      "Published": "2023-09-26",
+      "Comment": null
+    },
+    {
+      "Version": "0.12.2",
+      "Published": "2023-09-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.12.1",
+      "Published": "2023-09-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.12.0",
+      "Published": "2023-07-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.11.0",
+      "Published": "2023-05-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.10.0",
+      "Published": "2023-04-20",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.0",
+      "Published": "2023-01-22",
+      "Comment": null
+    },
+    {
+      "Version": "0.8.0",
+      "Published": "2022-11-26",
+      "Comment": null
+    },
+    {
+      "Version": "0.7.0",
+      "Published": "2022-03-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.6.0",
+      "Published": "2021-12-17",
+      "Comment": null
+    },
+    {
+      "Version": "0.5.1",
+      "Published": "2021-11-10",
+      "Comment": null
+    },
+    {
+      "Version": "0.5.0",
+      "Published": "2021-11-02",
+      "Comment": null
+    },
+    {
+      "Version": "0.4.0",
+      "Published": "2021-10-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.3.1",
+      "Published": "2021-09-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.3.0",
+      "Published": "2021-09-06",
+      "Comment": null
+    },
+    {
+      "Version": "0.2.1",
+      "Published": "2021-08-23",
+      "Comment": null
+    },
+    {
+      "Version": "0.2.0",
+      "Published": "2021-08-23",
+      "Comment": null
+    },
+    {
+      "Version": "0.1.0",
+      "Published": "2021-08-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.0.6",
+      "Published": "2021-08-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.0.5",
+      "Published": "2021-08-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.0.4",
+      "Published": "2021-08-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.0.3",
+      "Published": "2021-08-13",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -78,17 +255,6 @@
     {
       "Version": "0.22.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3177,
-      "Range": 33,
-      "Matches": 256,
-      "Score": "50%",
-      "AverageOpponentElo": 3174.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "0.22.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3240,
       "Range": 27,
@@ -107,6 +273,28 @@
       "Score": "50%",
       "AverageOpponentElo": 3152.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "0.22.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3177,
+      "Range": 33,
+      "Matches": 256,
+      "Score": "50%",
+      "AverageOpponentElo": 3174.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "0.22.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3098,
+      "Range": 23,
+      "Matches": 524,
+      "Score": "51%",
+      "AverageOpponentElo": 3089.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.22.0",
@@ -132,14 +320,14 @@
     },
     {
       "Version": "0.22.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3098,
-      "Range": 23,
-      "Matches": 524,
-      "Score": "51%",
-      "AverageOpponentElo": 3089.0,
-      "Draws": "51%"
+      "Elo": 2870,
+      "Range": 24,
+      "Matches": 526,
+      "Score": "50%",
+      "AverageOpponentElo": 2869.0,
+      "Draws": "41%"
     },
     {
       "Version": "0.22.0",
@@ -162,17 +350,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2921.0,
       "Draws": "42%"
-    },
-    {
-      "Version": "0.22.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2870,
-      "Range": 24,
-      "Matches": 526,
-      "Score": "50%",
-      "AverageOpponentElo": 2869.0,
-      "Draws": "41%"
     },
     {
       "Version": "0.21.0",
@@ -210,6 +387,17 @@
     {
       "Version": "0.21.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3086,
+      "Range": 23,
+      "Matches": 542,
+      "Score": "50%",
+      "AverageOpponentElo": 3082.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "0.21.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3140,
       "Range": 41,
@@ -231,14 +419,14 @@
     },
     {
       "Version": "0.21.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3086,
-      "Range": 23,
-      "Matches": 542,
-      "Score": "50%",
-      "AverageOpponentElo": 3082.0,
-      "Draws": "50%"
+      "Elo": 2844,
+      "Range": 21,
+      "Matches": 728,
+      "Score": "51%",
+      "AverageOpponentElo": 2834.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.21.0",
@@ -261,17 +449,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2799.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "0.21.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2844,
-      "Range": 21,
-      "Matches": 728,
-      "Score": "51%",
-      "AverageOpponentElo": 2834.0,
-      "Draws": "38%"
     }
   ],
   "TestConditions": {
