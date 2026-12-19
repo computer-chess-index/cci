@@ -3,8 +3,12 @@
     "Name": "Blackmarlin",
     "Author": "Doruk Sekercioglu",
     "Home": "https://github.com/jnlt3/blackmarlin",
-    "Generated": "2026-12-19 08:52:20",
+    "Generated": "2026-12-19 10:50:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blackmarlin+<version>&body=###%20Engine%20name%0ABlackmarlin%0A%0A###%20Version%0A9.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -106,17 +110,6 @@
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3397,
-      "Range": 25,
-      "Matches": 402,
-      "Score": "51%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3428,
       "Range": 11,
@@ -138,14 +131,14 @@
     },
     {
       "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3391,
-      "Range": 11,
-      "Matches": 2056,
-      "Score": "50%",
-      "AverageOpponentElo": 3395.0,
-      "Draws": "71%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3397,
+      "Range": 25,
+      "Matches": 402,
+      "Score": "51%",
+      "AverageOpponentElo": 3387.0,
+      "Draws": "66%"
     },
     {
       "Version": "9.0",
@@ -171,14 +164,14 @@
     },
     {
       "Version": "9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3194,
+      "Elo": 3391,
       "Range": 11,
-      "Matches": 2216,
-      "Score": "51%",
-      "AverageOpponentElo": 3167.0,
-      "Draws": "56%"
+      "Matches": 2056,
+      "Score": "50%",
+      "AverageOpponentElo": 3395.0,
+      "Draws": "71%"
     },
     {
       "Version": "9.0",
@@ -201,6 +194,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3132.0,
       "Draws": "50%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3194,
+      "Range": 11,
+      "Matches": 2216,
+      "Score": "51%",
+      "AverageOpponentElo": 3167.0,
+      "Draws": "56%"
     }
   ],
   "TestConditions": {
