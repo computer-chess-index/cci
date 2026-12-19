@@ -3,9 +3,91 @@
     "Name": "Lux",
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-19 06:22:13",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0"
+    "Generated": "2026-12-19 09:29:33",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "5.0",
+      "Published": "2026-04-10",
+      "Comment": null
+    },
+    {
+      "Version": "4.2",
+      "Published": "2024-04-04",
+      "Comment": null
+    },
+    {
+      "Version": "4.1",
+      "Published": "2024-02-01",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2023-11-15",
+      "Comment": null
+    },
+    {
+      "Version": "3.5",
+      "Published": "2023-11-13",
+      "Comment": null
+    },
+    {
+      "Version": "3.4",
+      "Published": "2023-11-01",
+      "Comment": null
+    },
+    {
+      "Version": "3.3",
+      "Published": "2023-10-20",
+      "Comment": null
+    },
+    {
+      "Version": "3.2",
+      "Published": "2023-09-27",
+      "Comment": null
+    },
+    {
+      "Version": "3.1",
+      "Published": "2023-09-25",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2023-09-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.3",
+      "Published": "2023-09-13",
+      "Comment": null
+    },
+    {
+      "Version": "2.2",
+      "Published": "2023-09-13",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2023-09-11",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2023-09-09",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2023-09-07",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -87,6 +169,17 @@
     {
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2637,
+      "Range": 23,
+      "Matches": 598,
+      "Score": "48%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2612,
       "Range": 29,
@@ -108,14 +201,14 @@
     },
     {
       "Version": "5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2637,
-      "Range": 23,
-      "Matches": 598,
-      "Score": "48%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "34%"
+      "Elo": 2354,
+      "Range": 24,
+      "Matches": 604,
+      "Score": "50%",
+      "AverageOpponentElo": 2344.0,
+      "Draws": "27%"
     },
     {
       "Version": "5.0",
@@ -138,17 +231,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2214.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2354,
-      "Range": 24,
-      "Matches": 604,
-      "Score": "50%",
-      "AverageOpponentElo": 2344.0,
-      "Draws": "27%"
     }
   ],
   "TestConditions": {
