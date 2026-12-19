@@ -3,8 +3,12 @@
     "Name": "Endspiel",
     "Author": "Thilo Horstmann",
     "Home": "https://github.com/thilo11/endspiel",
-    "Generated": "2026-12-19 09:09:57",
+    "Generated": "2026-12-19 11:09:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Endspiel+<version>&body=###%20Engine%20name%0AEndspiel%0A%0A###%20Version%0A2.4.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -237,17 +241,6 @@
     {
       "Version": "2.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3306,
-      "Range": 31,
-      "Matches": 277,
-      "Score": "55%",
-      "AverageOpponentElo": 3254.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3379,
       "Range": 35,
@@ -258,14 +251,14 @@
     },
     {
       "Version": "2.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2965,
-      "Range": 32,
-      "Matches": 288,
-      "Score": "52%",
-      "AverageOpponentElo": 2948.0,
-      "Draws": "48%"
+      "Elo": 3306,
+      "Range": 31,
+      "Matches": 277,
+      "Score": "55%",
+      "AverageOpponentElo": 3254.0,
+      "Draws": "65%"
     },
     {
       "Version": "2.3.0",
@@ -276,6 +269,17 @@
       "Matches": 242,
       "Score": "55%",
       "AverageOpponentElo": 3047.0,
+      "Draws": "48%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2965,
+      "Range": 32,
+      "Matches": 288,
+      "Score": "52%",
+      "AverageOpponentElo": 2948.0,
       "Draws": "48%"
     },
     {
