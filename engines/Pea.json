@@ -3,7 +3,7 @@
     "Name": "Pea",
     "Author": "Warre Gevers",
     "Home": "https://github.com/WGCodings/Pea",
-    "Generated": "2026-12-19 11:42:13",
+    "Generated": "2026-12-19 23:29:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pea+<version>&body=###%20Engine%20name%0APea%0A%0A###%20Version%0A9.1",
     "description": null,
     "descriptionShort": null,
@@ -274,6 +274,17 @@
     {
       "Version": "9.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3228,
+      "Range": 28,
+      "Matches": 354,
+      "Score": "48%",
+      "AverageOpponentElo": 3240.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "9.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3146,
       "Range": 23,
@@ -292,17 +303,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3217.0,
       "Draws": "56%"
-    },
-    {
-      "Version": "9.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3228,
-      "Range": 28,
-      "Matches": 354,
-      "Score": "48%",
-      "AverageOpponentElo": 3240.0,
-      "Draws": "55%"
     },
     {
       "Version": "9.1",
