@@ -3,8 +3,12 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-19 09:39:33",
+    "Generated": "2026-12-19 11:40:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,17 +70,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1789,
-      "Range": 62,
-      "Matches": 104,
-      "Score": "48%",
-      "AverageOpponentElo": 1814.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1715,
       "Range": 41,
@@ -94,6 +87,17 @@
       "Matches": 96,
       "Score": "47%",
       "AverageOpponentElo": 1883.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1789,
+      "Range": 62,
+      "Matches": 104,
+      "Score": "48%",
+      "AverageOpponentElo": 1814.0,
       "Draws": "17%"
     },
     {
@@ -132,17 +136,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1373,
-      "Range": 46,
-      "Matches": 182,
-      "Score": "45%",
-      "AverageOpponentElo": 1482.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1349,
       "Range": 60,
@@ -161,6 +154,17 @@
       "Score": "41%",
       "AverageOpponentElo": 1570.0,
       "Draws": "13%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1373,
+      "Range": 46,
+      "Matches": 182,
+      "Score": "45%",
+      "AverageOpponentElo": 1482.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
