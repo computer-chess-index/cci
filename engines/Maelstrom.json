@@ -3,8 +3,12 @@
     "Name": "Maelstrom",
     "Author": "Saigautam Bonam",
     "Home": "https://github.com/saisree27/Maelstrom",
-    "Generated": "2026-12-19 09:30:08",
+    "Generated": "2026-12-19 11:30:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maelstrom+<version>&body=###%20Engine%20name%0AMaelstrom%0A%0A###%20Version%0A3.3.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -106,6 +110,17 @@
     {
       "Version": "3.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3131,
+      "Range": 24,
+      "Matches": 528,
+      "Score": "55%",
+      "AverageOpponentElo": 3047.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "3.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3177,
       "Range": 23,
@@ -127,14 +142,14 @@
     },
     {
       "Version": "3.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3131,
-      "Range": 24,
-      "Matches": 528,
-      "Score": "55%",
-      "AverageOpponentElo": 3047.0,
-      "Draws": "52%"
+      "Elo": 3040,
+      "Range": 23,
+      "Matches": 566,
+      "Score": "50%",
+      "AverageOpponentElo": 3029.0,
+      "Draws": "51%"
     },
     {
       "Version": "3.3.0",
@@ -157,17 +172,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3065.0,
       "Draws": "47%"
-    },
-    {
-      "Version": "3.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3040,
-      "Range": 23,
-      "Matches": 566,
-      "Score": "50%",
-      "AverageOpponentElo": 3029.0,
-      "Draws": "51%"
     },
     {
       "Version": "3.3.0",
