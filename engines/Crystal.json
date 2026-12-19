@@ -3,7 +3,7 @@
     "Name": "Crystal",
     "Author": "Joseph Ellis",
     "Home": "https://github.com/jhellis3/Stockfish",
-    "Generated": "2026-12-19 11:03:09",
+    "Generated": "2026-12-19 22:42:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crystal+<version>&body=###%20Engine%20name%0ACrystal%0A%0A###%20Version%0A9",
     "description": null,
     "descriptionShort": null,
@@ -164,17 +164,6 @@
     {
       "Version": "9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3681,
-      "Range": 35,
-      "Matches": 178,
-      "Score": "51%",
-      "AverageOpponentElo": 3676.0,
-      "Draws": "94%"
-    },
-    {
-      "Version": "9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3602,
       "Range": 31,
@@ -193,6 +182,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3617.0,
       "Draws": "91%"
+    },
+    {
+      "Version": "9",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3681,
+      "Range": 35,
+      "Matches": 178,
+      "Score": "51%",
+      "AverageOpponentElo": 3676.0,
+      "Draws": "94%"
     },
     {
       "Version": "9",
