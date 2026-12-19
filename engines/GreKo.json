@@ -1,10 +1,14 @@
 {
   "Engine": {
     "Name": "GreKo",
-    "Author": null,
+    "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2026-12-19 09:17:22",
+    "Generated": "2026-12-19 11:17:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -59,13 +63,13 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2592,
-      "Range": 13,
-      "Matches": 1876,
-      "Score": "50%",
-      "AverageOpponentElo": 2591.0,
-      "Draws": "31%"
+      "Variant": "E1",
+      "Elo": 2565,
+      "Range": 28,
+      "Matches": 458,
+      "Score": "51%",
+      "AverageOpponentElo": 2534.0,
+      "Draws": "25%"
     },
     {
       "Version": "2021.12",
@@ -81,23 +85,23 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2565,
-      "Range": 28,
-      "Matches": 458,
-      "Score": "51%",
-      "AverageOpponentElo": 2534.0,
-      "Draws": "25%"
+      "Variant": "T1",
+      "Elo": 2592,
+      "Range": 13,
+      "Matches": 1876,
+      "Score": "50%",
+      "AverageOpponentElo": 2591.0,
+      "Draws": "31%"
     },
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2338,
-      "Range": 13,
-      "Matches": 2152,
-      "Score": "49%",
-      "AverageOpponentElo": 2354.0,
+      "Variant": "E1",
+      "Elo": 2226,
+      "Range": 29,
+      "Matches": 420,
+      "Score": "48%",
+      "AverageOpponentElo": 2245.0,
       "Draws": "25%"
     },
     {
@@ -114,12 +118,12 @@
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2226,
-      "Range": 29,
-      "Matches": 420,
-      "Score": "48%",
-      "AverageOpponentElo": 2245.0,
+      "Variant": "T1",
+      "Elo": 2338,
+      "Range": 13,
+      "Matches": 2152,
+      "Score": "49%",
+      "AverageOpponentElo": 2354.0,
       "Draws": "25%"
     }
   ],
