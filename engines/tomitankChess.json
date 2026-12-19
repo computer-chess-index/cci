@@ -3,9 +3,71 @@
     "Name": "tomitankChess",
     "Author": "Tamas Kuzmics",
     "Home": "https://github.com/tomitank/tomitankChess",
-    "Generated": "2026-12-19 06:54:36",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+tomitankChess+<version>&body=###%20Engine%20name%0AtomitankChess%0A%0A###%20Version%0A7.0"
+    "Generated": "2026-12-19 10:01:52",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+tomitankChess+<version>&body=###%20Engine%20name%0AtomitankChess%0A%0A###%20Version%0A7.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "7.0",
+      "Published": "2026-07-06",
+      "Comment": null
+    },
+    {
+      "Version": "6.0",
+      "Published": "2026-03-31",
+      "Comment": null
+    },
+    {
+      "Version": "5.3",
+      "Published": "2025-09-26",
+      "Comment": null
+    },
+    {
+      "Version": "5.1",
+      "Published": "2024-03-24",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "2021-04-07",
+      "Comment": null
+    },
+    {
+      "Version": "4.2",
+      "Published": "2020-09-23",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2020-01-24",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2019-02-23",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2019-01-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2018-11-26",
+      "Comment": null
+    },
+    {
+      "Version": "1.5",
+      "Published": "2018-07-11",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -152,17 +214,6 @@
     {
       "Version": "7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2537,
-      "Range": 29,
-      "Matches": 388,
-      "Score": "48%",
-      "AverageOpponentElo": 2554.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2546,
       "Range": 33,
@@ -183,15 +234,15 @@
       "Draws": "31%"
     },
     {
-      "Version": "6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2893,
-      "Range": 49,
-      "Matches": 128,
+      "Version": "7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2537,
+      "Range": 29,
+      "Matches": 388,
       "Score": "48%",
-      "AverageOpponentElo": 2907.0,
-      "Draws": "39%"
+      "AverageOpponentElo": 2554.0,
+      "Draws": "27%"
     },
     {
       "Version": "6.0",
@@ -217,14 +268,14 @@
     },
     {
       "Version": "6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2766,
-      "Range": 37,
-      "Matches": 242,
-      "Score": "49%",
-      "AverageOpponentElo": 2768.0,
-      "Draws": "38%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2893,
+      "Range": 49,
+      "Matches": 128,
+      "Score": "48%",
+      "AverageOpponentElo": 2907.0,
+      "Draws": "39%"
     },
     {
       "Version": "6.0",
@@ -250,14 +301,14 @@
     },
     {
       "Version": "6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2388,
-      "Range": 39,
-      "Matches": 236,
-      "Score": "45%",
-      "AverageOpponentElo": 2461.0,
-      "Draws": "25%"
+      "Elo": 2766,
+      "Range": 37,
+      "Matches": 242,
+      "Score": "49%",
+      "AverageOpponentElo": 2768.0,
+      "Draws": "38%"
     },
     {
       "Version": "6.0",
@@ -280,6 +331,17 @@
       "Score": "58%",
       "AverageOpponentElo": 2422.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2388,
+      "Range": 39,
+      "Matches": 236,
+      "Score": "45%",
+      "AverageOpponentElo": 2461.0,
+      "Draws": "25%"
     },
     {
       "Version": "5.3",
