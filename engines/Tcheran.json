@@ -3,9 +3,126 @@
     "Name": "Tcheran",
     "Author": "Jonathan Gilchrist",
     "Home": "https://github.com/tcheran-chess/tcheran",
-    "Generated": "2026-12-19 06:52:46",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tcheran+<version>&body=###%20Engine%20name%0ATcheran%0A%0A###%20Version%0A13.0"
+    "Generated": "2026-12-19 09:59:56",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tcheran+<version>&body=###%20Engine%20name%0ATcheran%0A%0A###%20Version%0A13.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "14.0",
+      "Published": "2026-10-14",
+      "Comment": null
+    },
+    {
+      "Version": "13.0",
+      "Published": "2026-07-17",
+      "Comment": null
+    },
+    {
+      "Version": "12.0",
+      "Published": "2026-05-08",
+      "Comment": null
+    },
+    {
+      "Version": "11.0",
+      "Published": "2026-02-13",
+      "Comment": null
+    },
+    {
+      "Version": "10.0",
+      "Published": "2025-12-28",
+      "Comment": null
+    },
+    {
+      "Version": "9.0",
+      "Published": "2025-12-08",
+      "Comment": null
+    },
+    {
+      "Version": "8.0",
+      "Published": "2025-11-27",
+      "Comment": null
+    },
+    {
+      "Version": "7.0",
+      "Published": "2025-11-07",
+      "Comment": null
+    },
+    {
+      "Version": "6.0",
+      "Published": "2025-10-21",
+      "Comment": null
+    },
+    {
+      "Version": "5.1",
+      "Published": "2025-01-01",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "2024-12-05",
+      "Comment": null
+    },
+    {
+      "Version": "4.1",
+      "Published": "2024-11-24",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2024-10-18",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2024-09-09",
+      "Comment": null
+    },
+    {
+      "Version": "2.5",
+      "Published": "2024-07-25",
+      "Comment": null
+    },
+    {
+      "Version": "2.4",
+      "Published": "2024-07-08",
+      "Comment": null
+    },
+    {
+      "Version": "2.3",
+      "Published": "2024-05-09",
+      "Comment": null
+    },
+    {
+      "Version": "2.2",
+      "Published": "2024-04-09",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2024-01-25",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2024-01-18",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2024-01-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2023-12-07",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -184,17 +301,6 @@
     {
       "Version": "13.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3522,
-      "Range": 28,
-      "Matches": 290,
-      "Score": "48%",
-      "AverageOpponentElo": 3537.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "13.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3534,
       "Range": 23,
@@ -213,6 +319,28 @@
       "Score": "51%",
       "AverageOpponentElo": 3602.0,
       "Draws": "84%"
+    },
+    {
+      "Version": "13.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3522,
+      "Range": 28,
+      "Matches": 290,
+      "Score": "48%",
+      "AverageOpponentElo": 3537.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "13.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3537,
+      "Range": 33,
+      "Matches": 220,
+      "Score": "48%",
+      "AverageOpponentElo": 3552.0,
+      "Draws": "81%"
     },
     {
       "Version": "13.0",
@@ -238,14 +366,14 @@
     },
     {
       "Version": "13.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3537,
-      "Range": 33,
-      "Matches": 220,
-      "Score": "48%",
-      "AverageOpponentElo": 3552.0,
-      "Draws": "81%"
+      "Elo": 3367,
+      "Range": 29,
+      "Matches": 296,
+      "Score": "49%",
+      "AverageOpponentElo": 3376.0,
+      "Draws": "68%"
     },
     {
       "Version": "13.0",
@@ -268,17 +396,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3332.0,
       "Draws": "70%"
-    },
-    {
-      "Version": "13.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3367,
-      "Range": 29,
-      "Matches": 296,
-      "Score": "49%",
-      "AverageOpponentElo": 3376.0,
-      "Draws": "68%"
     },
     {
       "Version": "12.0",
