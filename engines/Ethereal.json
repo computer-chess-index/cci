@@ -3,7 +3,7 @@
     "Name": "Ethereal",
     "Author": "Andrew Grant",
     "Home": "https://github.com/AndyGrant/Ethereal",
-    "Generated": "2026-12-19 11:09:59",
+    "Generated": "2026-12-19 22:51:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ethereal+<version>&body=###%20Engine%20name%0AEthereal%0A%0A###%20Version%0A13.07",
     "description": null,
     "descriptionShort": null,
@@ -200,6 +200,17 @@
     {
       "Version": "13.07",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3333,
+      "Range": 29,
+      "Matches": 330,
+      "Score": "52%",
+      "AverageOpponentElo": 3322.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "13.07",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3248,
       "Range": 25,
@@ -218,28 +229,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3283.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "13.07",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3333,
-      "Range": 29,
-      "Matches": 330,
-      "Score": "52%",
-      "AverageOpponentElo": 3322.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "13.07",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3217,
-      "Range": 12,
-      "Matches": 1940,
-      "Score": "50%",
-      "AverageOpponentElo": 3218.0,
-      "Draws": "54%"
     },
     {
       "Version": "13.07",
@@ -265,14 +254,14 @@
     },
     {
       "Version": "13.07",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2957,
+      "Elo": 3217,
       "Range": 12,
-      "Matches": 2080,
-      "Score": "51%",
-      "AverageOpponentElo": 2947.0,
-      "Draws": "43%"
+      "Matches": 1940,
+      "Score": "50%",
+      "AverageOpponentElo": 3218.0,
+      "Draws": "54%"
     },
     {
       "Version": "13.07",
@@ -295,6 +284,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2893.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "13.07",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2957,
+      "Range": 12,
+      "Matches": 2080,
+      "Score": "51%",
+      "AverageOpponentElo": 2947.0,
+      "Draws": "43%"
     }
   ],
   "TestConditions": {
