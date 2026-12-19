@@ -3,7 +3,7 @@
     "Name": "Booot",
     "Author": "Alex Morozov",
     "Home": "https://github.com/booot76/Booot-chess-engine",
-    "Generated": "2026-12-19 10:51:37",
+    "Generated": "2026-12-19 22:28:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Booot+<version>&body=###%20Engine%20name%0ABooot%0A%0A###%20Version%0A7.4",
     "description": null,
     "descriptionShort": null,
@@ -189,6 +189,17 @@
     {
       "Version": "7.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3456,
+      "Range": 21,
+      "Matches": 572,
+      "Score": "50%",
+      "AverageOpponentElo": 3445.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "7.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3497,
       "Range": 35,
@@ -207,17 +218,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3341.0,
       "Draws": "75%"
-    },
-    {
-      "Version": "7.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3456,
-      "Range": 21,
-      "Matches": 572,
-      "Score": "50%",
-      "AverageOpponentElo": 3445.0,
-      "Draws": "76%"
     },
     {
       "Version": "7.4",
@@ -299,17 +299,6 @@
     {
       "Version": "7.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3218,
-      "Range": 91,
-      "Matches": 40,
-      "Score": "55%",
-      "AverageOpponentElo": 3143.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "7.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3075,
       "Range": 38,
@@ -317,6 +306,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3093.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "7.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3218,
+      "Range": 91,
+      "Matches": 40,
+      "Score": "55%",
+      "AverageOpponentElo": 3143.0,
+      "Draws": "35%"
     }
   ],
   "TestConditions": {
