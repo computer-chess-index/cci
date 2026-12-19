@@ -3,7 +3,7 @@
     "Name": "Sapling",
     "Author": "Timothy Jones",
     "Home": "https://github.com/Timmoth/Sapling",
-    "Generated": "2026-12-19 11:52:51",
+    "Generated": "2026-12-19 23:43:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sapling+<version>&body=###%20Engine%20name%0ASapling%0A%0A###%20Version%0A2.1.0",
     "description": null,
     "descriptionShort": null,
@@ -197,17 +197,6 @@
     {
       "Version": "2.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3421,
-      "Range": 34,
-      "Matches": 204,
-      "Score": "50%",
-      "AverageOpponentElo": 3422.0,
-      "Draws": "77%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3356,
       "Range": 25,
@@ -215,6 +204,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3353.0,
       "Draws": "72%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3421,
+      "Range": 34,
+      "Matches": 204,
+      "Score": "50%",
+      "AverageOpponentElo": 3422.0,
+      "Draws": "77%"
     },
     {
       "Version": "2.1.0",
@@ -263,17 +263,6 @@
     {
       "Version": "2.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3333,
-      "Range": 28,
-      "Matches": 404,
-      "Score": "59%",
-      "AverageOpponentElo": 3009.0,
-      "Draws": "53%"
-    },
-    {
-      "Version": "2.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3397,
       "Range": 37,
@@ -284,14 +273,14 @@
     },
     {
       "Version": "2.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3260,
-      "Range": 25,
-      "Matches": 480,
+      "Elo": 3333,
+      "Range": 28,
+      "Matches": 404,
       "Score": "59%",
-      "AverageOpponentElo": 2996.0,
-      "Draws": "54%"
+      "AverageOpponentElo": 3009.0,
+      "Draws": "53%"
     },
     {
       "Version": "2.0.0",
@@ -303,6 +292,17 @@
       "Score": "64%",
       "AverageOpponentElo": 2869.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "2.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3260,
+      "Range": 25,
+      "Matches": 480,
+      "Score": "59%",
+      "AverageOpponentElo": 2996.0,
+      "Draws": "54%"
     },
     {
       "Version": "2.0.0",
