@@ -3,9 +3,26 @@
     "Name": "Wasp",
     "Author": "John Stanback",
     "Home": null,
-    "Generated": "2026-12-19 06:58:18",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasp+<version>&body=###%20Engine%20name%0AWasp%0A%0A###%20Version%0A6.5.0"
+    "Generated": "2026-12-19 10:05:47",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasp+<version>&body=###%20Engine%20name%0AWasp%0A%0A###%20Version%0A6.5.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "7.0.0",
+      "Published": "2024-06-04",
+      "Comment": null
+    },
+    {
+      "Version": "6.5.0",
+      "Published": "2023-02-28",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +71,6 @@
     {
       "Version": "6.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3359,
-      "Range": 27,
-      "Matches": 360,
-      "Score": "52%",
-      "AverageOpponentElo": 3345.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3336,
       "Range": 12,
@@ -83,6 +89,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3321.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3359,
+      "Range": 27,
+      "Matches": 360,
+      "Score": "52%",
+      "AverageOpponentElo": 3345.0,
+      "Draws": "66%"
     },
     {
       "Version": "6.5.0",
