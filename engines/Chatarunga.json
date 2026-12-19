@@ -3,8 +3,12 @@
     "Name": "Chatarunga",
     "Author": "Deedy Das",
     "Home": "https://github.com/deedy/chess-chatarunga",
-    "Generated": "2026-12-19 08:57:33",
+    "Generated": "2026-12-19 10:56:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chatarunga+<version>&body=###%20Engine%20name%0AChatarunga%0A%0A###%20Version%0A2.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -106,17 +110,6 @@
     {
       "Version": "2.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3194,
-      "Range": 34,
-      "Matches": 246,
-      "Score": "52%",
-      "AverageOpponentElo": 3160.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "2.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3093,
       "Range": 29,
@@ -124,6 +117,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3078.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "2.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3194,
+      "Range": 34,
+      "Matches": 246,
+      "Score": "52%",
+      "AverageOpponentElo": 3160.0,
+      "Draws": "57%"
     }
   ],
   "TestConditions": {
