@@ -3,9 +3,46 @@
     "Name": "Ratsu",
     "Author": "Eetu Rantala",
     "Home": "https://github.com/ranzuh/ratsu",
-    "Generated": "2026-12-19 06:39:56",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ratsu+<version>&body=###%20Engine%20name%0ARatsu%0A%0A###%20Version%0A2.1.0"
+    "Generated": "2026-12-19 09:46:59",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ratsu+<version>&body=###%20Engine%20name%0ARatsu%0A%0A###%20Version%0A2.1.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2.1.0",
+      "Published": "2026-06-29",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2026-05-23",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.0",
+      "Published": "2026-05-07",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2026-04-21",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.0",
+      "Published": "2026-02-20",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.0",
+      "Published": "2026-01-21",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -110,17 +147,6 @@
     {
       "Version": "2.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2819,
-      "Range": 32,
-      "Matches": 298,
-      "Score": "49%",
-      "AverageOpponentElo": 2827.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2822,
       "Range": 37,
@@ -138,6 +164,28 @@
       "Matches": 428,
       "Score": "50%",
       "AverageOpponentElo": 2678.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2819,
+      "Range": 32,
+      "Matches": 298,
+      "Score": "49%",
+      "AverageOpponentElo": 2827.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2630,
+      "Range": 27,
+      "Matches": 458,
+      "Score": "46%",
+      "AverageOpponentElo": 2660.0,
       "Draws": "33%"
     },
     {
@@ -164,14 +212,14 @@
     },
     {
       "Version": "2.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2630,
-      "Range": 27,
-      "Matches": 458,
+      "Elo": 2286,
+      "Range": 28,
+      "Matches": 464,
       "Score": "46%",
-      "AverageOpponentElo": 2660.0,
-      "Draws": "33%"
+      "AverageOpponentElo": 2337.0,
+      "Draws": "26%"
     },
     {
       "Version": "2.1.0",
@@ -194,17 +242,6 @@
       "Score": "45%",
       "AverageOpponentElo": 2398.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2286,
-      "Range": 28,
-      "Matches": 464,
-      "Score": "46%",
-      "AverageOpponentElo": 2337.0,
-      "Draws": "26%"
     },
     {
       "Version": "2.0.0",
