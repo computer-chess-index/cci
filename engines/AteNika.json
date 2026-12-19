@@ -3,7 +3,7 @@
     "Name": "AteNika",
     "Author": "Yevhenii Sekhin",
     "Home": "https://github.com/LesterEvSe/AteNika",
-    "Generated": "2026-12-19 10:46:52",
+    "Generated": "2026-12-19 22:22:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AteNika+<version>&body=###%20Engine%20name%0AAteNika%0A%0A###%20Version%0A0.7.0",
     "description": null,
     "descriptionShort": null,
@@ -140,17 +140,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3129,
-      "Range": 45,
-      "Matches": 134,
-      "Score": "46%",
-      "AverageOpponentElo": 3166.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3127,
       "Range": 45,
@@ -172,14 +161,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3081,
-      "Range": 42,
-      "Matches": 158,
-      "Score": "52%",
-      "AverageOpponentElo": 3063.0,
-      "Draws": "55%"
+      "Elo": 3129,
+      "Range": 45,
+      "Matches": 134,
+      "Score": "46%",
+      "AverageOpponentElo": 3166.0,
+      "Draws": "60%"
     },
     {
       "Version": "0.7.0",
@@ -205,14 +194,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2743,
-      "Range": 51,
-      "Matches": 116,
-      "Score": "53%",
-      "AverageOpponentElo": 2716.0,
-      "Draws": "39%"
+      "Elo": 3081,
+      "Range": 42,
+      "Matches": 158,
+      "Score": "52%",
+      "AverageOpponentElo": 3063.0,
+      "Draws": "55%"
     },
     {
       "Version": "0.7.0",
@@ -234,6 +223,17 @@
       "Matches": 260,
       "Score": "48%",
       "AverageOpponentElo": 2665.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2743,
+      "Range": 51,
+      "Matches": 116,
+      "Score": "53%",
+      "AverageOpponentElo": 2716.0,
       "Draws": "39%"
     },
     {
