@@ -3,8 +3,12 @@
     "Name": "Scoria",
     "Author": "Ian Nathan Kusmiantoro",
     "Home": "https://github.com/iannathan-k/scoria",
-    "Generated": "2026-12-19 09:51:53",
+    "Generated": "2026-12-19 11:53:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scoria+<version>&body=###%20Engine%20name%0AScoria%0A%0A###%20Version%0A4.4.7",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -105,17 +109,6 @@
     {
       "Version": "4.4.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2591,
-      "Range": 30,
-      "Matches": 366,
-      "Score": "48%",
-      "AverageOpponentElo": 2610.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "4.4.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2654,
       "Range": 30,
@@ -137,14 +130,14 @@
     },
     {
       "Version": "4.4.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2444,
-      "Range": 31,
-      "Matches": 334,
-      "Score": "52%",
-      "AverageOpponentElo": 2418.0,
-      "Draws": "33%"
+      "Elo": 2591,
+      "Range": 30,
+      "Matches": 366,
+      "Score": "48%",
+      "AverageOpponentElo": 2610.0,
+      "Draws": "31%"
     },
     {
       "Version": "4.4.7",
@@ -167,6 +160,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2550.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "4.4.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2444,
+      "Range": 31,
+      "Matches": 334,
+      "Score": "52%",
+      "AverageOpponentElo": 2418.0,
+      "Draws": "33%"
     },
     {
       "Version": "4.4.7",
@@ -237,17 +241,6 @@
     {
       "Version": "3.8.51",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1530,
-      "Range": 26,
-      "Matches": 498,
-      "Score": "49%",
-      "AverageOpponentElo": 1566.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "3.8.51",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1490,
       "Range": 46,
@@ -269,14 +262,14 @@
     },
     {
       "Version": "3.8.51",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1257,
-      "Range": 25,
-      "Matches": 576,
-      "Score": "54%",
-      "AverageOpponentElo": 1196.0,
-      "Draws": "34%"
+      "Elo": 1530,
+      "Range": 26,
+      "Matches": 498,
+      "Score": "49%",
+      "AverageOpponentElo": 1566.0,
+      "Draws": "38%"
     },
     {
       "Version": "3.8.51",
@@ -299,6 +292,17 @@
       "Score": "41%",
       "AverageOpponentElo": 1386.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "3.8.51",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1257,
+      "Range": 25,
+      "Matches": 576,
+      "Score": "54%",
+      "AverageOpponentElo": 1196.0,
+      "Draws": "34%"
     }
   ],
   "TestConditions": {
