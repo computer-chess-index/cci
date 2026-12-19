@@ -3,7 +3,7 @@
     "Name": "Meltdown",
     "Author": "Hans Binderup, Clara Shepherd",
     "Home": "https://github.com/hansbinderup/meltdown-chess-engine",
-    "Generated": "2026-12-19 11:32:45",
+    "Generated": "2026-12-19 23:18:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Meltdown+<version>&body=###%20Engine%20name%0AMeltdown%0A%0A###%20Version%0A1.11",
     "description": null,
     "descriptionShort": null,
@@ -95,17 +95,17 @@
         {
           "Version": "1.12",
           "Published": "2026-12-16",
-          "STC": 2746,
-          "LTC": 2938,
-          "VLTC": 2992,
+          "STC": 2854,
+          "LTC": 2896,
+          "VLTC": 3017,
           "Comment": null
         },
         {
           "Version": "1.12",
           "Published": "2026-12-16",
-          "STC": 2854,
-          "LTC": 2896,
-          "VLTC": 3017,
+          "STC": 2746,
+          "LTC": 2938,
+          "VLTC": 2992,
           "Comment": null
         },
         {
@@ -167,6 +167,17 @@
     {
       "Version": "1.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3017,
+      "Range": 83,
+      "Matches": 40,
+      "Score": "59%",
+      "AverageOpponentElo": 2959.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "1.12",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3112,
       "Range": 43,
@@ -196,17 +207,6 @@
       "Score": "63%",
       "AverageOpponentElo": 3071.0,
       "Draws": "58%"
-    },
-    {
-      "Version": "1.12",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3017,
-      "Range": 83,
-      "Matches": 40,
-      "Score": "59%",
-      "AverageOpponentElo": 2959.0,
-      "Draws": "53%"
     },
     {
       "Version": "1.12",
@@ -299,6 +299,17 @@
     {
       "Version": "1.11",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2925,
+      "Range": 23,
+      "Matches": 562,
+      "Score": "49%",
+      "AverageOpponentElo": 2931.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "1.11",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2959,
       "Range": 32,
@@ -320,14 +331,14 @@
     },
     {
       "Version": "1.11",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2925,
+      "Elo": 2884,
       "Range": 23,
-      "Matches": 562,
-      "Score": "49%",
-      "AverageOpponentElo": 2931.0,
-      "Draws": "40%"
+      "Matches": 610,
+      "Score": "52%",
+      "AverageOpponentElo": 2865.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.11",
@@ -353,14 +364,14 @@
     },
     {
       "Version": "1.11",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2884,
-      "Range": 23,
-      "Matches": 610,
-      "Score": "52%",
-      "AverageOpponentElo": 2865.0,
-      "Draws": "38%"
+      "Elo": 2680,
+      "Range": 20,
+      "Matches": 840,
+      "Score": "50%",
+      "AverageOpponentElo": 2668.0,
+      "Draws": "35%"
     },
     {
       "Version": "1.11",
@@ -383,17 +394,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2633.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "1.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2680,
-      "Range": 20,
-      "Matches": 840,
-      "Score": "50%",
-      "AverageOpponentElo": 2668.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
@@ -431,18 +431,18 @@
       "E1": {
         "STC": [
           2608,
-          2854,
-          2746
+          2746,
+          2854
         ],
         "LTC": [
           2867,
-          2896,
-          2938
+          2938,
+          2896
         ],
         "VLTC": [
           2903,
-          3017,
-          2992
+          2992,
+          3017
         ]
       },
       "P1": {
