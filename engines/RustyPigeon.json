@@ -3,9 +3,31 @@
     "Name": "RustyPigeon",
     "Author": "Scarinci Daniele",
     "Home": "https://github.com/TrinTragula/rusty-pigeon",
-    "Generated": "2026-12-19 06:43:14",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RustyPigeon+<version>&body=###%20Engine%20name%0ARustyPigeon%0A%0A###%20Version%0A1.2.0"
+    "Generated": "2026-12-19 09:50:24",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RustyPigeon+<version>&body=###%20Engine%20name%0ARustyPigeon%0A%0A###%20Version%0A1.2.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "1.2.0",
+      "Published": "2026-12-13",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2023-09-05",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.0",
+      "Published": "2022-08-28",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -45,17 +67,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1716,
-      "Range": 34,
-      "Matches": 316,
-      "Score": "42%",
-      "AverageOpponentElo": 1802.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1710,
       "Range": 73,
@@ -66,14 +77,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1608,
-      "Range": 47,
-      "Matches": 180,
-      "Score": "44%",
-      "AverageOpponentElo": 1685.0,
-      "Draws": "16%"
+      "Elo": 1716,
+      "Range": 34,
+      "Matches": 316,
+      "Score": "42%",
+      "AverageOpponentElo": 1802.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.2.0",
@@ -85,6 +96,17 @@
       "Score": "41%",
       "AverageOpponentElo": 1779.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1608,
+      "Range": 47,
+      "Matches": 180,
+      "Score": "44%",
+      "AverageOpponentElo": 1685.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.2.0",
