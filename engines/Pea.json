@@ -3,8 +3,12 @@
     "Name": "Pea",
     "Author": "Warre Gevers",
     "Home": "https://github.com/WGCodings/Pea",
-    "Generated": "2026-12-19 09:40:54",
+    "Generated": "2026-12-19 11:42:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pea+<version>&body=###%20Engine%20name%0APea%0A%0A###%20Version%0A9.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -270,6 +274,17 @@
     {
       "Version": "9.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3146,
+      "Range": 23,
+      "Matches": 522,
+      "Score": "49%",
+      "AverageOpponentElo": 3154.0,
+      "Draws": "51%"
+    },
+    {
+      "Version": "9.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3220,
       "Range": 29,
@@ -287,28 +302,6 @@
       "Matches": 354,
       "Score": "48%",
       "AverageOpponentElo": 3240.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "9.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3146,
-      "Range": 23,
-      "Matches": 522,
-      "Score": "49%",
-      "AverageOpponentElo": 3154.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "9.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3221,
-      "Range": 29,
-      "Matches": 322,
-      "Score": "50%",
-      "AverageOpponentElo": 3222.0,
       "Draws": "55%"
     },
     {
@@ -335,14 +328,14 @@
     },
     {
       "Version": "9.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2898,
-      "Range": 32,
-      "Matches": 300,
-      "Score": "48%",
-      "AverageOpponentElo": 2920.0,
-      "Draws": "43%"
+      "Elo": 3221,
+      "Range": 29,
+      "Matches": 322,
+      "Score": "50%",
+      "AverageOpponentElo": 3222.0,
+      "Draws": "55%"
     },
     {
       "Version": "9.1",
@@ -365,6 +358,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2886.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "9.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2898,
+      "Range": 32,
+      "Matches": 300,
+      "Score": "48%",
+      "AverageOpponentElo": 2920.0,
+      "Draws": "43%"
     },
     {
       "Version": "9.0",
