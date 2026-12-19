@@ -3,9 +3,21 @@
     "Name": "Komodo",
     "Author": "Dailey Don, Lefler Mark, Kaufmann Larry",
     "Home": null,
-    "Generated": "2026-12-19 06:18:54",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Komodo+<version>&body=###%20Engine%20name%0AKomodo%0A%0A###%20Version%0A14.1"
+    "Generated": "2026-12-19 09:26:23",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Komodo+<version>&body=###%20Engine%20name%0AKomodo%0A%0A###%20Version%0A14.1",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "14.1",
+      "Published": "2020-11-01",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -87,6 +99,17 @@
     {
       "Version": "14.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3302,
+      "Range": 27,
+      "Matches": 368,
+      "Score": "49%",
+      "AverageOpponentElo": 3309.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "14.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3233,
       "Range": 24,
@@ -108,14 +131,14 @@
     },
     {
       "Version": "14.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3302,
+      "Elo": 3017,
       "Range": 27,
-      "Matches": 368,
-      "Score": "49%",
-      "AverageOpponentElo": 3309.0,
-      "Draws": "57%"
+      "Matches": 396,
+      "Score": "48%",
+      "AverageOpponentElo": 3031.0,
+      "Draws": "48%"
     },
     {
       "Version": "14.1",
@@ -138,17 +161,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3008.0,
       "Draws": "46%"
-    },
-    {
-      "Version": "14.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3017,
-      "Range": 27,
-      "Matches": 396,
-      "Score": "48%",
-      "AverageOpponentElo": 3031.0,
-      "Draws": "48%"
     }
   ],
   "TestConditions": {
