@@ -1,0 +1,112 @@
+{
+  "Engine": {
+    "Name": "UciChessEngine",
+    "Author": null,
+    "Home": "https://github.com/jeffreyan11/uci-chess-engine",
+    "Generated": "2026-12-19 23:58:59",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+UciChessEngine+<version>&body=###%20Engine%20name%0AUciChessEngine%0A%0A###%20Version%0A",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
+  },
+  "Versions": [
+    {
+      "Version": "1.7",
+      "Published": "2019-02-07",
+      "Comment": null
+    },
+    {
+      "Version": "1.6",
+      "Published": "2018-07-14",
+      "Comment": null
+    },
+    {
+      "Version": "1.5",
+      "Published": "2017-12-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.4",
+      "Published": "2017-05-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.3",
+      "Published": "2017-01-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.2",
+      "Published": "2016-09-17",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2016-04-18",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2015-12-24",
+      "Comment": null
+    },
+    {
+      "Version": "0.2.1",
+      "Published": "2015-10-30",
+      "Comment": null
+    },
+    {
+      "Version": "0.2",
+      "Published": "2015-10-28",
+      "Comment": null
+    },
+    {
+      "Version": "0.1",
+      "Published": "2015-08-26",
+      "Comment": null
+    }
+  ],
+  "Ratings": {
+    "E1": {
+      "Title": "Elo Ratings E1",
+      "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
+      "Entries": []
+    },
+    "P1": {
+      "Title": "Elo Ratings P1",
+      "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
+      "Entries": []
+    },
+    "T1": {
+      "Title": "Elo Ratings T1",
+      "CPU": "i5-7500T 2.70GHz",
+      "Entries": []
+    }
+  },
+  "DetailedEvaluationResults": [],
+  "TestConditions": {
+    "GUI": {
+      "Name": "Cute-Chess",
+      "Url": "https://github.com/cutechess/cutechess"
+    },
+    "EloCalculation": {
+      "Name": "Bayesian-Elo",
+      "Url": "https://www.remi-coulom.fr/Bayesian-Elo/"
+    },
+    "CPUForP1": "Intel(R) Core(TM) Ultra 7 265T (1.50 GHz) - P-Core",
+    "CPUForE1": "Intel(R) Core(TM) Ultra 7 265T (1.50 GHz) - E-Core",
+    "CPUForT1": "Intel(R) Core(TM) i5-7500T 2.70GHz",
+    "OpeningBook": "8_moves_v3",
+    "STC": "8.0+0.08s",
+    "LTC": "60.0+0.60s",
+    "VLTC": "2m24s+1.12s",
+    "RatingsListUrl": "https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv"
+  },
+  "Charts": {}
+}
