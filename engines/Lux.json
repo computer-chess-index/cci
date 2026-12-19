@@ -3,8 +3,12 @@
     "Name": "Lux",
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-19 09:29:33",
+    "Generated": "2026-12-19 11:30:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -136,6 +140,17 @@
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2658,
+      "Range": 28,
+      "Matches": 432,
+      "Score": "51%",
+      "AverageOpponentElo": 2643.0,
+      "Draws": "32%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2700,
       "Range": 24,
@@ -157,14 +172,14 @@
     },
     {
       "Version": "5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2658,
-      "Range": 28,
-      "Matches": 432,
+      "Elo": 2569,
+      "Range": 26,
+      "Matches": 508,
       "Score": "51%",
-      "AverageOpponentElo": 2643.0,
-      "Draws": "32%"
+      "AverageOpponentElo": 2556.0,
+      "Draws": "28%"
     },
     {
       "Version": "5.0",
@@ -186,17 +201,6 @@
       "Matches": 402,
       "Score": "48%",
       "AverageOpponentElo": 2618.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2569,
-      "Range": 26,
-      "Matches": 508,
-      "Score": "51%",
-      "AverageOpponentElo": 2556.0,
       "Draws": "28%"
     },
     {
