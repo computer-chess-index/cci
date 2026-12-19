@@ -3,9 +3,71 @@
     "Name": "Pounce",
     "Author": "Alex Flick",
     "Home": "https://github.com/0xflick/pounce",
-    "Generated": "2026-12-19 06:36:34",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pounce+<version>&body=###%20Engine%20name%0APounce%0A%0A###%20Version%0A3.0.0"
+    "Generated": "2026-12-19 09:43:39",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pounce+<version>&body=###%20Engine%20name%0APounce%0A%0A###%20Version%0A3.0.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.0.0",
+      "Published": "2025-10-13",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.3",
+      "Published": "2025-09-15",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.0",
+      "Published": "2025-09-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.1",
+      "Published": "2025-08-17",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2025-08-17",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.4",
+      "Published": "2025-05-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.3",
+      "Published": "2025-05-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.2",
+      "Published": "2025-05-26",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.1",
+      "Published": "2025-05-26",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.0",
+      "Published": "2025-05-26",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2025-05-25",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +116,6 @@
     {
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3017,
-      "Range": 22,
-      "Matches": 580,
-      "Score": "48%",
-      "AverageOpponentElo": 3038.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3027,
       "Range": 31,
@@ -83,6 +134,28 @@
       "Score": "48%",
       "AverageOpponentElo": 2998.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3017,
+      "Range": 22,
+      "Matches": 580,
+      "Score": "48%",
+      "AverageOpponentElo": 3038.0,
+      "Draws": "48%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2894,
+      "Range": 26,
+      "Matches": 452,
+      "Score": "52%",
+      "AverageOpponentElo": 2874.0,
+      "Draws": "46%"
     },
     {
       "Version": "3.0.0",
@@ -108,14 +181,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2894,
-      "Range": 26,
-      "Matches": 452,
-      "Score": "52%",
-      "AverageOpponentElo": 2874.0,
-      "Draws": "46%"
+      "Elo": 2624,
+      "Range": 27,
+      "Matches": 440,
+      "Score": "48%",
+      "AverageOpponentElo": 2641.0,
+      "Draws": "30%"
     },
     {
       "Version": "3.0.0",
@@ -138,17 +211,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2743.0,
       "Draws": "49%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2624,
-      "Range": 27,
-      "Matches": 440,
-      "Score": "48%",
-      "AverageOpponentElo": 2641.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
