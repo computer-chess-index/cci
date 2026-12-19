@@ -3,8 +3,12 @@
     "Name": "Amira",
     "Author": "Fauzi Dabat Akram",
     "Home": "https://github.com/FauziAkram/amira",
-    "Generated": "2026-12-19 08:45:42",
+    "Generated": "2026-12-19 10:43:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Amira+<version>&body=###%20Engine%20name%0AAmira%0A%0A###%20Version%0A1.82",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -110,17 +114,6 @@
     {
       "Version": "1.82",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2585,
-      "Range": 27,
-      "Matches": 500,
-      "Score": "54%",
-      "AverageOpponentElo": 2538.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.82",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2634,
       "Range": 22,
@@ -142,14 +135,14 @@
     },
     {
       "Version": "1.82",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2453,
-      "Range": 28,
-      "Matches": 462,
-      "Score": "50%",
-      "AverageOpponentElo": 2438.0,
-      "Draws": "27%"
+      "Elo": 2585,
+      "Range": 27,
+      "Matches": 500,
+      "Score": "54%",
+      "AverageOpponentElo": 2538.0,
+      "Draws": "26%"
     },
     {
       "Version": "1.82",
@@ -171,6 +164,17 @@
       "Matches": 318,
       "Score": "52%",
       "AverageOpponentElo": 2547.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.82",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2453,
+      "Range": 28,
+      "Matches": 462,
+      "Score": "50%",
+      "AverageOpponentElo": 2438.0,
       "Draws": "27%"
     },
     {
@@ -209,6 +213,17 @@
     {
       "Version": "1.71",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2479,
+      "Range": 49,
+      "Matches": 158,
+      "Score": "51%",
+      "AverageOpponentElo": 2458.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "1.71",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2476,
       "Range": 40,
@@ -230,14 +245,14 @@
     },
     {
       "Version": "1.71",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2479,
-      "Range": 49,
-      "Matches": 158,
-      "Score": "51%",
-      "AverageOpponentElo": 2458.0,
-      "Draws": "16%"
+      "Elo": 2338,
+      "Range": 39,
+      "Matches": 246,
+      "Score": "48%",
+      "AverageOpponentElo": 2358.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.71",
@@ -260,17 +275,6 @@
       "Score": "44%",
       "AverageOpponentElo": 2471.0,
       "Draws": "17%"
-    },
-    {
-      "Version": "1.71",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2338,
-      "Range": 39,
-      "Matches": 246,
-      "Score": "48%",
-      "AverageOpponentElo": 2358.0,
-      "Draws": "19%"
     },
     {
       "Version": "1.71",
