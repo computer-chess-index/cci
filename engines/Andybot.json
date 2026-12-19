@@ -3,8 +3,12 @@
     "Name": "Andybot",
     "Author": "Hyeonung Cho",
     "Home": "https://github.com/hc2985/AndyBot",
-    "Generated": "2026-12-19 08:46:16",
+    "Generated": "2026-12-19 10:44:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Andybot+<version>&body=###%20Engine%20name%0AAndybot%0A%0A###%20Version%0A1.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -111,17 +115,6 @@
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3360,
-      "Range": 44,
-      "Matches": 132,
-      "Score": "47%",
-      "AverageOpponentElo": 3379.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3445,
       "Range": 90,
@@ -129,6 +122,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3457.0,
       "Draws": "82%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3360,
+      "Range": 44,
+      "Matches": 132,
+      "Score": "47%",
+      "AverageOpponentElo": 3379.0,
+      "Draws": "70%"
     },
     {
       "Version": "1.0",
