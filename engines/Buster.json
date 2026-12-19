@@ -3,7 +3,7 @@
     "Name": "Buster",
     "Author": "Anders Carlsson",
     "Home": "https://github.com/andersrcarlsson-stack/Buster-Chess",
-    "Generated": "2026-12-19 10:52:45",
+    "Generated": "2026-12-19 22:29:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Buster+<version>&body=###%20Engine%20name%0ABuster%0A%0A###%20Version%0A7.0.4",
     "description": null,
     "descriptionShort": null,
@@ -169,17 +169,6 @@
     {
       "Version": "7.0.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2561,
-      "Range": 35,
-      "Matches": 284,
-      "Score": "52%",
-      "AverageOpponentElo": 2531.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "7.0.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2597,
       "Range": 44,
@@ -187,6 +176,17 @@
       "Score": "58%",
       "AverageOpponentElo": 2510.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "7.0.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2561,
+      "Range": 35,
+      "Matches": 284,
+      "Score": "52%",
+      "AverageOpponentElo": 2531.0,
+      "Draws": "26%"
     },
     {
       "Version": "7.0.3",
@@ -213,17 +213,6 @@
     {
       "Version": "7.0.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2238,
-      "Range": 41,
-      "Matches": 222,
-      "Score": "57%",
-      "AverageOpponentElo": 2148.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "7.0.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2142,
       "Range": 38,
@@ -231,6 +220,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2064.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "7.0.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2238,
+      "Range": 41,
+      "Matches": 222,
+      "Score": "57%",
+      "AverageOpponentElo": 2148.0,
+      "Draws": "27%"
     },
     {
       "Version": "7.0.2",
