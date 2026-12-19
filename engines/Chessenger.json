@@ -3,9 +3,91 @@
     "Name": "Chessenger",
     "Author": "Dariusz Domagała",
     "Home": "https://github.com/chessengeriadoteu/chessenger",
-    "Generated": "2026-12-19 05:52:04",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chessenger+<version>&body=###%20Engine%20name%0AChessenger%0A%0A###%20Version%0A4.2"
+    "Generated": "2026-12-19 08:59:45",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chessenger+<version>&body=###%20Engine%20name%0AChessenger%0A%0A###%20Version%0A4.2",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "4.2",
+      "Published": "2026-11-12",
+      "Comment": null
+    },
+    {
+      "Version": "3.6",
+      "Published": "2026-11-01",
+      "Comment": null
+    },
+    {
+      "Version": "3.1",
+      "Published": "2026-10-21",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2026-10-17",
+      "Comment": null
+    },
+    {
+      "Version": "2.9.5",
+      "Published": "2026-10-15",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2026-10-10",
+      "Comment": null
+    },
+    {
+      "Version": "1.6",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.9",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.8",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.5",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.4",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.3",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.2",
+      "Published": "2026-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.1",
+      "Published": "2026-10-07",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -345,17 +427,6 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3218,
-      "Range": 31,
-      "Matches": 274,
-      "Score": "49%",
-      "AverageOpponentElo": 3228.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3298,
       "Range": 49,
@@ -366,14 +437,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2768,
-      "Range": 41,
-      "Matches": 174,
-      "Score": "53%",
-      "AverageOpponentElo": 2738.0,
-      "Draws": "45%"
+      "Elo": 3218,
+      "Range": 31,
+      "Matches": 274,
+      "Score": "49%",
+      "AverageOpponentElo": 3228.0,
+      "Draws": "64%"
     },
     {
       "Version": "3.0",
@@ -385,6 +456,17 @@
       "Score": "57%",
       "AverageOpponentElo": 2877.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2768,
+      "Range": 41,
+      "Matches": 174,
+      "Score": "53%",
+      "AverageOpponentElo": 2738.0,
+      "Draws": "45%"
     },
     {
       "Version": "2.9.5",
