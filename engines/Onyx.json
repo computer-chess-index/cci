@@ -3,7 +3,7 @@
     "Name": "Onyx",
     "Author": "Dylan Hogarth",
     "Home": "https://github.com/dylan2554/onyx",
-    "Generated": "2026-12-19 11:40:36",
+    "Generated": "2026-12-19 23:27:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onyx+<version>&body=###%20Engine%20name%0AOnyx%0A%0A###%20Version%0A2.0",
     "description": null,
     "descriptionShort": null,
@@ -231,6 +231,17 @@
     {
       "Version": "1.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2942,
+      "Range": 34,
+      "Matches": 264,
+      "Score": "46%",
+      "AverageOpponentElo": 2973.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "1.6",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2967,
       "Range": 47,
@@ -249,17 +260,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2889.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "1.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2942,
-      "Range": 34,
-      "Matches": 264,
-      "Score": "46%",
-      "AverageOpponentElo": 2973.0,
-      "Draws": "41%"
     },
     {
       "Version": "1.6",
