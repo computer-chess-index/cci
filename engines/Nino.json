@@ -3,8 +3,12 @@
     "Name": "Nino",
     "Author": "Luzon Alfredo Jose",
     "Home": "https://github.com/allfre2/nino",
-    "Generated": "2026-12-19 09:37:46",
+    "Generated": "2026-12-19 11:38:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nino+<version>&body=###%20Engine%20name%0ANino%0A%0A###%20Version%0A0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -79,17 +83,6 @@
     {
       "Version": "0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1021,
-      "Range": 31,
-      "Matches": 348,
-      "Score": "48%",
-      "AverageOpponentElo": 1031.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1131,
       "Range": 40,
@@ -100,14 +93,14 @@
     },
     {
       "Version": "0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1089,
-      "Range": 43,
-      "Matches": 182,
-      "Score": "51%",
-      "AverageOpponentElo": 1062.0,
-      "Draws": "31%"
+      "Elo": 1021,
+      "Range": 31,
+      "Matches": 348,
+      "Score": "48%",
+      "AverageOpponentElo": 1031.0,
+      "Draws": "36%"
     },
     {
       "Version": "0.0",
@@ -119,6 +112,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1196.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1089,
+      "Range": 43,
+      "Matches": 182,
+      "Score": "51%",
+      "AverageOpponentElo": 1062.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
