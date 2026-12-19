@@ -3,8 +3,12 @@
     "Name": "Aqueval",
     "Author": "Deniz",
     "Home": "https://github.com/scarcities/aqueval-chess",
-    "Generated": "2026-12-19 08:47:11",
+    "Generated": "2026-12-19 10:45:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aqueval+<version>&body=###%20Engine%20name%0AAqueval%0A%0A###%20Version%0A1.1.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -62,17 +66,6 @@
     {
       "Version": "1.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3210,
-      "Range": 42,
-      "Matches": 172,
-      "Score": "56%",
-      "AverageOpponentElo": 3144.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3148,
       "Range": 29,
@@ -80,6 +73,17 @@
       "Score": "57%",
       "AverageOpponentElo": 3073.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3210,
+      "Range": 42,
+      "Matches": 172,
+      "Score": "56%",
+      "AverageOpponentElo": 3144.0,
+      "Draws": "47%"
     },
     {
       "Version": "1.1.0",
