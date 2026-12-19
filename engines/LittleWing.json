@@ -3,8 +3,12 @@
     "Name": "LittleWing",
     "Author": "Vincent Ollivier",
     "Home": "https://github.com/vinc/littlewing",
-    "Generated": "2026-12-19 09:28:33",
+    "Generated": "2026-12-19 11:29:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+LittleWing+<version>&body=###%20Engine%20name%0ALittleWing%0A%0A###%20Version%0A0.8.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -153,17 +157,6 @@
     {
       "Version": "0.8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2407,
-      "Range": 26,
-      "Matches": 516,
-      "Score": "51%",
-      "AverageOpponentElo": 2398.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "0.8.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2407,
       "Range": 41,
@@ -185,14 +178,14 @@
     },
     {
       "Version": "0.8.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2344,
+      "Elo": 2407,
       "Range": 26,
-      "Matches": 524,
-      "Score": "53%",
-      "AverageOpponentElo": 2313.0,
-      "Draws": "23%"
+      "Matches": 516,
+      "Score": "51%",
+      "AverageOpponentElo": 2398.0,
+      "Draws": "22%"
     },
     {
       "Version": "0.8.0",
@@ -218,14 +211,14 @@
     },
     {
       "Version": "0.8.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2074,
-      "Range": 24,
-      "Matches": 644,
-      "Score": "52%",
-      "AverageOpponentElo": 2052.0,
-      "Draws": "20%"
+      "Elo": 2344,
+      "Range": 26,
+      "Matches": 524,
+      "Score": "53%",
+      "AverageOpponentElo": 2313.0,
+      "Draws": "23%"
     },
     {
       "Version": "0.8.0",
@@ -247,6 +240,17 @@
       "Matches": 328,
       "Score": "46%",
       "AverageOpponentElo": 1989.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "0.8.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2074,
+      "Range": 24,
+      "Matches": 644,
+      "Score": "52%",
+      "AverageOpponentElo": 2052.0,
       "Draws": "20%"
     }
   ],
