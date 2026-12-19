@@ -3,8 +3,12 @@
     "Name": "Beast",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/beast",
-    "Generated": "2026-12-19 08:50:43",
+    "Generated": "2026-12-19 10:49:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -156,17 +160,6 @@
     {
       "Version": "3.3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 914,
-      "Range": 36,
-      "Matches": 320,
-      "Score": "45%",
-      "AverageOpponentElo": 1091.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "3.3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 963,
       "Range": 32,
@@ -185,6 +178,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1030.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 914,
+      "Range": 36,
+      "Matches": 320,
+      "Score": "45%",
+      "AverageOpponentElo": 1091.0,
+      "Draws": "21%"
     },
     {
       "Version": "3.3.3",
@@ -222,17 +226,6 @@
     {
       "Version": "3.3.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 660,
-      "Range": 35,
-      "Matches": 388,
-      "Score": "41%",
-      "AverageOpponentElo": 856.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "3.3.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 683,
       "Range": 54,
@@ -250,6 +243,17 @@
       "Matches": 260,
       "Score": "45%",
       "AverageOpponentElo": 825.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 660,
+      "Range": 35,
+      "Matches": 388,
+      "Score": "41%",
+      "AverageOpponentElo": 856.0,
       "Draws": "16%"
     }
   ],
