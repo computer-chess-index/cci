@@ -3,8 +3,12 @@
     "Name": "Velvet",
     "Author": "Mhonert",
     "Home": "https://github.com/mhonert/velvet-chess",
-    "Generated": "2026-12-19 10:04:40",
+    "Generated": "2026-12-19 12:06:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Velvet+<version>&body=###%20Engine%20name%0AVelvet%0A%0A###%20Version%0A8.1.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -327,17 +331,6 @@
     {
       "Version": "8.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3465,
-      "Range": 52,
-      "Matches": 95,
-      "Score": "59%",
-      "AverageOpponentElo": 3402.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "8.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3484,
       "Range": 32,
@@ -356,6 +349,17 @@
       "Score": "69%",
       "AverageOpponentElo": 3166.0,
       "Draws": "50%"
+    },
+    {
+      "Version": "8.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3465,
+      "Range": 52,
+      "Matches": 95,
+      "Score": "59%",
+      "AverageOpponentElo": 3402.0,
+      "Draws": "72%"
     },
     {
       "Version": "8.1.0",
@@ -393,17 +397,6 @@
     {
       "Version": "8.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3278,
-      "Range": 36,
-      "Matches": 208,
-      "Score": "48%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "8.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3336,
       "Range": 37,
@@ -422,6 +415,17 @@
       "Score": "46%",
       "AverageOpponentElo": 3225.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "8.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3278,
+      "Range": 36,
+      "Matches": 208,
+      "Score": "48%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "58%"
     },
     {
       "Version": "8.0.0",
