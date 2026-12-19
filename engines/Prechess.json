@@ -3,7 +3,7 @@
     "Name": "Prechess",
     "Author": "José Lauro Strapasson & Arthur Matheus.",
     "Home": "https://github.com/arturoiochoam/Prechess-UCI",
-    "Generated": "2026-12-19 11:45:11",
+    "Generated": "2026-12-19 23:33:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prechess+<version>&body=###%20Engine%20name%0APrechess%0A%0A###%20Version%0A0.7.9.9",
     "description": null,
     "descriptionShort": null,
@@ -70,17 +70,6 @@
     {
       "Version": "0.7.9.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 402,
-      "Range": 35,
-      "Matches": 278,
-      "Score": "51%",
-      "AverageOpponentElo": 392.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "0.7.9.9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 386,
       "Range": 43,
@@ -102,14 +91,14 @@
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 420,
-      "Range": 41,
-      "Matches": 240,
-      "Score": "36%",
-      "AverageOpponentElo": 744.0,
-      "Draws": "38%"
+      "Elo": 402,
+      "Range": 35,
+      "Matches": 278,
+      "Score": "51%",
+      "AverageOpponentElo": 392.0,
+      "Draws": "42%"
     },
     {
       "Version": "0.7.9.9",
@@ -135,14 +124,14 @@
     },
     {
       "Version": "0.7.9.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 377,
-      "Range": 46,
-      "Matches": 180,
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 420,
+      "Range": 41,
+      "Matches": 240,
       "Score": "36%",
-      "AverageOpponentElo": 586.0,
-      "Draws": "39%"
+      "AverageOpponentElo": 744.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.7.9.9",
@@ -165,6 +154,17 @@
       "Score": "53%",
       "AverageOpponentElo": 335.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "0.7.9.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 377,
+      "Range": 46,
+      "Matches": 180,
+      "Score": "36%",
+      "AverageOpponentElo": 586.0,
+      "Draws": "39%"
     }
   ],
   "TestConditions": {
