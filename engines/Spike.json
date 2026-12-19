@@ -3,7 +3,7 @@
     "Name": "Spike",
     "Author": "Volker Böhm, Ralf Schäfer",
     "Home": "https://github.com/Mangar2/Spike",
-    "Generated": "2026-12-19 11:58:40",
+    "Generated": "2026-12-19 23:50:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spike+<version>&body=###%20Engine%20name%0ASpike%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -104,6 +104,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2824,
+      "Range": 26,
+      "Matches": 478,
+      "Score": "51%",
+      "AverageOpponentElo": 2815.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2843,
       "Range": 35,
@@ -122,17 +133,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2866.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2824,
-      "Range": 26,
-      "Matches": 478,
-      "Score": "51%",
-      "AverageOpponentElo": 2815.0,
-      "Draws": "33%"
     },
     {
       "Version": "1.4.2",
