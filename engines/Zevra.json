@@ -3,8 +3,12 @@
     "Name": "Zevra",
     "Author": "Oleg Smirnov",
     "Home": "https://github.com/sovaz1997/Zevra2",
-    "Generated": "2026-12-19 10:08:51",
+    "Generated": "2026-12-19 12:10:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zevra+<version>&body=###%20Engine%20name%0AZevra%0A%0A###%20Version%0A2.7",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -125,6 +129,17 @@
     {
       "Version": "2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3042,
+      "Range": 30,
+      "Matches": 304,
+      "Score": "50%",
+      "AverageOpponentElo": 3040.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2998,
       "Range": 23,
@@ -143,17 +158,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3090.0,
       "Draws": "50%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3042,
-      "Range": 30,
-      "Matches": 304,
-      "Score": "50%",
-      "AverageOpponentElo": 3040.0,
-      "Draws": "54%"
     },
     {
       "Version": "2.7",
@@ -224,6 +228,17 @@
     {
       "Version": "2.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2569,
+      "Range": 33,
+      "Matches": 316,
+      "Score": "52%",
+      "AverageOpponentElo": 2526.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2614,
       "Range": 43,
@@ -242,17 +257,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2568.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2569,
-      "Range": 33,
-      "Matches": 316,
-      "Score": "52%",
-      "AverageOpponentElo": 2526.0,
-      "Draws": "29%"
     },
     {
       "Version": "2.5",
