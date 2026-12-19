@@ -3,8 +3,12 @@
     "Name": "Echo",
     "Author": "Ali Moumneh",
     "Home": "https://github.com/AM-ML/Echo",
-    "Generated": "2026-12-19 09:08:54",
+    "Generated": "2026-12-19 11:08:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Echo+<version>&body=###%20Engine%20name%0AEcho%0A%0A###%20Version%0A1.0.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -76,17 +80,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2288,
-      "Range": 33,
-      "Matches": 320,
-      "Score": "50%",
-      "AverageOpponentElo": 2283.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2246,
       "Range": 37,
@@ -108,14 +101,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2241,
+      "Elo": 2288,
       "Range": 33,
-      "Matches": 324,
-      "Score": "49%",
-      "AverageOpponentElo": 2226.0,
-      "Draws": "27%"
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 2283.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.0.1",
@@ -141,14 +134,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1995,
+      "Elo": 2241,
       "Range": 33,
-      "Matches": 330,
-      "Score": "52%",
-      "AverageOpponentElo": 1970.0,
-      "Draws": "20%"
+      "Matches": 324,
+      "Score": "49%",
+      "AverageOpponentElo": 2226.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.0.1",
@@ -171,6 +164,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1870.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1995,
+      "Range": 33,
+      "Matches": 330,
+      "Score": "52%",
+      "AverageOpponentElo": 1970.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
