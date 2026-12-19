@@ -3,7 +3,7 @@
     "Name": "Blackmarlin",
     "Author": "Doruk Sekercioglu",
     "Home": "https://github.com/jnlt3/blackmarlin",
-    "Generated": "2026-12-19 10:50:48",
+    "Generated": "2026-12-19 22:27:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blackmarlin+<version>&body=###%20Engine%20name%0ABlackmarlin%0A%0A###%20Version%0A9.0",
     "description": null,
     "descriptionShort": null,
@@ -143,6 +143,17 @@
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3391,
+      "Range": 11,
+      "Matches": 2056,
+      "Score": "50%",
+      "AverageOpponentElo": 3395.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3422,
       "Range": 26,
@@ -161,17 +172,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3355.0,
       "Draws": "64%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3391,
-      "Range": 11,
-      "Matches": 2056,
-      "Score": "50%",
-      "AverageOpponentElo": 3395.0,
-      "Draws": "71%"
     },
     {
       "Version": "9.0",
