@@ -3,8 +3,12 @@
     "Name": "Lambergar",
     "Author": "Jabolcni Strudelj",
     "Home": "https://github.com/jabolcni/Lambergar",
-    "Generated": "2026-12-19 09:26:58",
+    "Generated": "2026-12-19 11:27:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lambergar+<version>&body=###%20Engine%20name%0ALambergar%0A%0A###%20Version%0A1.5",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -193,17 +197,6 @@
     {
       "Version": "1.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3285,
-      "Range": 26,
-      "Matches": 404,
-      "Score": "53%",
-      "AverageOpponentElo": 3262.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3312,
       "Range": 30,
@@ -225,14 +218,14 @@
     },
     {
       "Version": "1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3060,
-      "Range": 27,
-      "Matches": 392,
-      "Score": "50%",
-      "AverageOpponentElo": 3058.0,
-      "Draws": "51%"
+      "Elo": 3285,
+      "Range": 26,
+      "Matches": 404,
+      "Score": "53%",
+      "AverageOpponentElo": 3262.0,
+      "Draws": "61%"
     },
     {
       "Version": "1.5",
@@ -257,6 +250,28 @@
       "Draws": "48%"
     },
     {
+      "Version": "1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3060,
+      "Range": 27,
+      "Matches": 392,
+      "Score": "50%",
+      "AverageOpponentElo": 3058.0,
+      "Draws": "51%"
+    },
+    {
+      "Version": "1.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3237,
+      "Range": 34,
+      "Matches": 244,
+      "Score": "53%",
+      "AverageOpponentElo": 3200.0,
+      "Draws": "57%"
+    },
+    {
       "Version": "1.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
@@ -277,17 +292,6 @@
       "Score": "59%",
       "AverageOpponentElo": 3178.0,
       "Draws": "59%"
-    },
-    {
-      "Version": "1.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3237,
-      "Range": 34,
-      "Matches": 244,
-      "Score": "53%",
-      "AverageOpponentElo": 3200.0,
-      "Draws": "57%"
     },
     {
       "Version": "1.3",
