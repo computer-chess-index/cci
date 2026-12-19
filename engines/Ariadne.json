@@ -3,7 +3,7 @@
     "Name": "Ariadne",
     "Author": "Liam Galvin",
     "Home": "https://github.com/liamg/ariadne",
-    "Generated": "2026-12-19 10:46:03",
+    "Generated": "2026-12-19 22:21:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ariadne+<version>&body=###%20Engine%20name%0AAriadne%0A%0A###%20Version%0A0.6.0",
     "description": null,
     "descriptionShort": null,
@@ -284,6 +284,17 @@
     {
       "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1963,
+      "Range": 37,
+      "Matches": 256,
+      "Score": "50%",
+      "AverageOpponentElo": 1962.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1931,
       "Range": 46,
@@ -301,17 +312,6 @@
       "Matches": 236,
       "Score": "54%",
       "AverageOpponentElo": 1818.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "0.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1963,
-      "Range": 37,
-      "Matches": 256,
-      "Score": "50%",
-      "AverageOpponentElo": 1962.0,
       "Draws": "21%"
     }
   ],
