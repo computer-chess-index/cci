@@ -3,7 +3,7 @@
     "Name": "Eeyore",
     "Author": "Anton Maydell",
     "Home": null,
-    "Generated": "2026-12-19 11:08:19",
+    "Generated": "2026-12-19 22:48:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eeyore+<version>&body=###%20Engine%20name%0AEeyore%0A%0A###%20Version%0A1.52",
     "description": null,
     "descriptionShort": null,
@@ -74,6 +74,17 @@
     {
       "Version": "1.52",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1958,
+      "Range": 37,
+      "Matches": 254,
+      "Score": "49%",
+      "AverageOpponentElo": 1994.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.52",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1995,
       "Range": 13,
@@ -92,17 +103,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1912.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "1.52",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1958,
-      "Range": 37,
-      "Matches": 254,
-      "Score": "49%",
-      "AverageOpponentElo": 1994.0,
-      "Draws": "25%"
     }
   ],
   "TestConditions": {
