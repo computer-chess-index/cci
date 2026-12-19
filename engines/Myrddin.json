@@ -3,9 +3,61 @@
     "Name": "Myrddin",
     "Author": "John Merlino",
     "Home": "https://github.com/JVMerlino/Myrddin",
-    "Generated": "2026-12-19 06:28:07",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Myrddin+<version>&body=###%20Engine%20name%0AMyrddin%0A%0A###%20Version%0A0.96"
+    "Generated": "2026-12-19 09:35:23",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Myrddin+<version>&body=###%20Engine%20name%0AMyrddin%0A%0A###%20Version%0A0.96",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "Myrddin097",
+      "Published": "2026-12-13",
+      "Comment": null
+    },
+    {
+      "Version": "0.96",
+      "Published": "2026-06-08",
+      "Comment": null
+    },
+    {
+      "Version": "0.95",
+      "Published": "2026-04-23",
+      "Comment": null
+    },
+    {
+      "Version": "0.94",
+      "Published": "2025-12-11",
+      "Comment": null
+    },
+    {
+      "Version": "0.93",
+      "Published": "2025-04-23",
+      "Comment": null
+    },
+    {
+      "Version": "0.92",
+      "Published": "2024-12-08",
+      "Comment": null
+    },
+    {
+      "Version": "0.91",
+      "Published": "2024-10-19",
+      "Comment": null
+    },
+    {
+      "Version": "0.90",
+      "Published": "2023-06-12",
+      "Comment": null
+    },
+    {
+      "Version": "0.89",
+      "Published": "2023-03-10",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -185,6 +237,17 @@
     {
       "Version": "0.95",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3031,
+      "Range": 29,
+      "Matches": 370,
+      "Score": "51%",
+      "AverageOpponentElo": 3021.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "0.95",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3093,
       "Range": 49,
@@ -206,14 +269,14 @@
     },
     {
       "Version": "0.95",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3031,
+      "Elo": 2951,
       "Range": 29,
-      "Matches": 370,
-      "Score": "51%",
-      "AverageOpponentElo": 3021.0,
-      "Draws": "43%"
+      "Matches": 366,
+      "Score": "49%",
+      "AverageOpponentElo": 2961.0,
+      "Draws": "41%"
     },
     {
       "Version": "0.95",
@@ -236,17 +299,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2916.0,
       "Draws": "43%"
-    },
-    {
-      "Version": "0.95",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2951,
-      "Range": 29,
-      "Matches": 366,
-      "Score": "49%",
-      "AverageOpponentElo": 2961.0,
-      "Draws": "41%"
     },
     {
       "Version": "0.95",
