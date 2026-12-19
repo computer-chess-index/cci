@@ -3,8 +3,12 @@
     "Name": "Whitespine",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/whitespine",
-    "Generated": "2026-12-19 10:06:24",
+    "Generated": "2026-12-19 12:08:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Whitespine+<version>&body=###%20Engine%20name%0AWhitespine%0A%0A###%20Version%0A1.4.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -123,17 +127,6 @@
     {
       "Version": "1.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1069,
-      "Range": 57,
-      "Matches": 124,
-      "Score": "41%",
-      "AverageOpponentElo": 1210.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1067,
       "Range": 48,
@@ -155,14 +148,14 @@
     },
     {
       "Version": "1.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 948,
-      "Range": 66,
-      "Matches": 102,
-      "Score": "36%",
-      "AverageOpponentElo": 1274.0,
-      "Draws": "17%"
+      "Elo": 1069,
+      "Range": 57,
+      "Matches": 124,
+      "Score": "41%",
+      "AverageOpponentElo": 1210.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.4.0",
@@ -185,6 +178,17 @@
       "Score": "54%",
       "AverageOpponentElo": 880.0,
       "Draws": "12%"
+    },
+    {
+      "Version": "1.4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 948,
+      "Range": 66,
+      "Matches": 102,
+      "Score": "36%",
+      "AverageOpponentElo": 1274.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.4.0",
