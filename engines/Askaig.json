@@ -3,7 +3,7 @@
     "Name": "Askaig",
     "Author": "Nguyen Van Thang",
     "Home": "https://github.com/sophiathedev/askaig",
-    "Generated": "2026-12-19 10:46:26",
+    "Generated": "2026-12-19 22:22:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Askaig+<version>&body=###%20Engine%20name%0AAskaig%0A%0A###%20Version%0A20260811",
     "description": null,
     "descriptionShort": null,
@@ -206,6 +206,17 @@
     {
       "Version": "20260811",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3294,
+      "Range": 29,
+      "Matches": 338,
+      "Score": "49%",
+      "AverageOpponentElo": 3299.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "20260811",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3355,
       "Range": 35,
@@ -224,17 +235,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3274.0,
       "Draws": "53%"
-    },
-    {
-      "Version": "20260811",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3294,
-      "Range": 29,
-      "Matches": 338,
-      "Score": "49%",
-      "AverageOpponentElo": 3299.0,
-      "Draws": "54%"
     },
     {
       "Version": "20260811",
