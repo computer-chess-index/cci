@@ -3,9 +3,91 @@
     "Name": "Seer",
     "Author": "Connor McMonigle",
     "Home": "https://github.com/connormcmonigle/seer-nnue",
-    "Generated": "2026-12-19 06:45:20",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Seer+<version>&body=###%20Engine%20name%0ASeer%0A%0A###%20Version%0A2.8"
+    "Generated": "2026-12-19 09:52:29",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Seer+<version>&body=###%20Engine%20name%0ASeer%0A%0A###%20Version%0A2.8",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2.9.0",
+      "Published": "2026-12-06",
+      "Comment": null
+    },
+    {
+      "Version": "2.8",
+      "Published": "2023-12-31",
+      "Comment": null
+    },
+    {
+      "Version": "2.7.0",
+      "Published": "2023-10-26",
+      "Comment": null
+    },
+    {
+      "Version": "2.6.0",
+      "Published": "2022-10-22",
+      "Comment": null
+    },
+    {
+      "Version": "2.5.0",
+      "Published": "2022-04-25",
+      "Comment": null
+    },
+    {
+      "Version": "2.4.0",
+      "Published": "2021-12-03",
+      "Comment": null
+    },
+    {
+      "Version": "2.3.0",
+      "Published": "2021-08-13",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.0",
+      "Published": "2021-07-27",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.0",
+      "Published": "2021-07-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.1",
+      "Published": "2021-04-29",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2021-04-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.1",
+      "Published": "2020-11-19",
+      "Comment": null
+    },
+    {
+      "Version": "1.2",
+      "Published": "2020-11-18",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2020-11-02",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2020-10-19",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -136,17 +218,6 @@
     {
       "Version": "2.8",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3548,
-      "Range": 35,
-      "Matches": 192,
-      "Score": "48%",
-      "AverageOpponentElo": 3556.0,
-      "Draws": "79%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3482,
       "Range": 11,
@@ -165,6 +236,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3451.0,
       "Draws": "76%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3548,
+      "Range": 35,
+      "Matches": 192,
+      "Score": "48%",
+      "AverageOpponentElo": 3556.0,
+      "Draws": "79%"
     },
     {
       "Version": "2.8",
