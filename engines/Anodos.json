@@ -3,9 +3,91 @@
     "Name": "Anodos",
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-19 05:39:26",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anodos+<version>&body=###%20Engine%20name%0AAnodos%0A%0A###%20Version%0A1.3.0"
+    "Generated": "2026-12-19 08:46:41",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anodos+<version>&body=###%20Engine%20name%0AAnodos%0A%0A###%20Version%0A1.3.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "1.3.0",
+      "Published": "2026-02-16",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.0",
+      "Published": "2026-02-01",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2026-01-16",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.0",
+      "Published": "2026-01-02",
+      "Comment": "Previously: chess-rs"
+    },
+    {
+      "Version": "0.7.0",
+      "Published": "2025-12-31",
+      "Comment": null
+    },
+    {
+      "Version": "0.6.0",
+      "Published": "2025-11-11",
+      "Comment": null
+    },
+    {
+      "Version": "0.5.1",
+      "Published": "2025-11-04",
+      "Comment": null
+    },
+    {
+      "Version": "0.5.0",
+      "Published": "2025-11-03",
+      "Comment": null
+    },
+    {
+      "Version": "0.4.2",
+      "Published": "2025-10-13",
+      "Comment": null
+    },
+    {
+      "Version": "0.4.1",
+      "Published": "2025-10-09",
+      "Comment": null
+    },
+    {
+      "Version": "0.4.0",
+      "Published": "2025-10-09",
+      "Comment": null
+    },
+    {
+      "Version": "0.3.0",
+      "Published": "2025-10-05",
+      "Comment": null
+    },
+    {
+      "Version": "0.2.0",
+      "Published": "2023-03-12",
+      "Comment": null
+    },
+    {
+      "Version": "0.1.1",
+      "Published": "2022-12-03",
+      "Comment": null
+    },
+    {
+      "Version": "0.1.0",
+      "Published": "2022-12-03",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -94,6 +176,17 @@
     {
       "Version": "1.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2500,
+      "Range": 26,
+      "Matches": 494,
+      "Score": "49%",
+      "AverageOpponentElo": 2507.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "1.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2525,
       "Range": 34,
@@ -112,28 +205,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2488.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "1.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2500,
-      "Range": 26,
-      "Matches": 494,
-      "Score": "49%",
-      "AverageOpponentElo": 2507.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2346,
-      "Range": 28,
-      "Matches": 438,
-      "Score": "48%",
-      "AverageOpponentElo": 2364.0,
-      "Draws": "26%"
     },
     {
       "Version": "1.3.0",
@@ -159,14 +230,14 @@
     },
     {
       "Version": "1.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2024,
-      "Range": 29,
-      "Matches": 456,
-      "Score": "46%",
-      "AverageOpponentElo": 2072.0,
-      "Draws": "20%"
+      "Elo": 2346,
+      "Range": 28,
+      "Matches": 438,
+      "Score": "48%",
+      "AverageOpponentElo": 2364.0,
+      "Draws": "26%"
     },
     {
       "Version": "1.3.0",
@@ -191,15 +262,15 @@
       "Draws": "23%"
     },
     {
-      "Version": "1.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2395,
-      "Range": 38,
-      "Matches": 244,
-      "Score": "52%",
-      "AverageOpponentElo": 2375.0,
-      "Draws": "25%"
+      "Version": "1.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2024,
+      "Range": 29,
+      "Matches": 456,
+      "Score": "46%",
+      "AverageOpponentElo": 2072.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.2.0",
@@ -225,6 +296,28 @@
     },
     {
       "Version": "1.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2395,
+      "Range": 38,
+      "Matches": 244,
+      "Score": "52%",
+      "AverageOpponentElo": 2375.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2219,
+      "Range": 43,
+      "Matches": 193,
+      "Score": "50%",
+      "AverageOpponentElo": 2229.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2313,
@@ -247,14 +340,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2219,
-      "Range": 43,
-      "Matches": 193,
-      "Score": "50%",
-      "AverageOpponentElo": 2229.0,
-      "Draws": "24%"
+      "Elo": 1866,
+      "Range": 47,
+      "Matches": 168,
+      "Score": "45%",
+      "AverageOpponentElo": 1924.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.2.0",
@@ -277,17 +370,6 @@
       "Score": "53%",
       "AverageOpponentElo": 1963.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1866,
-      "Range": 47,
-      "Matches": 168,
-      "Score": "45%",
-      "AverageOpponentElo": 1924.0,
-      "Draws": "20%"
     },
     {
       "Version": "1.1.0",
