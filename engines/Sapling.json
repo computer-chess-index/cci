@@ -3,8 +3,12 @@
     "Name": "Sapling",
     "Author": "Timothy Jones",
     "Home": "https://github.com/Timmoth/Sapling",
-    "Generated": "2026-12-19 09:51:18",
+    "Generated": "2026-12-19 11:52:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sapling+<version>&body=###%20Engine%20name%0ASapling%0A%0A###%20Version%0A2.1.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -215,17 +219,6 @@
     {
       "Version": "2.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3266,
-      "Range": 23,
-      "Matches": 478,
-      "Score": "50%",
-      "AverageOpponentElo": 3268.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3345,
       "Range": 24,
@@ -236,14 +229,14 @@
     },
     {
       "Version": "2.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3011,
-      "Range": 27,
-      "Matches": 392,
-      "Score": "51%",
-      "AverageOpponentElo": 3005.0,
-      "Draws": "47%"
+      "Elo": 3266,
+      "Range": 23,
+      "Matches": 478,
+      "Score": "50%",
+      "AverageOpponentElo": 3268.0,
+      "Draws": "64%"
     },
     {
       "Version": "2.1.0",
@@ -257,15 +250,15 @@
       "Draws": "57%"
     },
     {
-      "Version": "2.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3397,
-      "Range": 37,
-      "Matches": 270,
-      "Score": "66%",
-      "AverageOpponentElo": 2795.0,
-      "Draws": "49%"
+      "Version": "2.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3011,
+      "Range": 27,
+      "Matches": 392,
+      "Score": "51%",
+      "AverageOpponentElo": 3005.0,
+      "Draws": "47%"
     },
     {
       "Version": "2.0.0",
@@ -280,14 +273,14 @@
     },
     {
       "Version": "2.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3359,
-      "Range": 32,
-      "Matches": 314,
-      "Score": "64%",
-      "AverageOpponentElo": 2869.0,
-      "Draws": "55%"
+      "Elo": 3397,
+      "Range": 37,
+      "Matches": 270,
+      "Score": "66%",
+      "AverageOpponentElo": 2795.0,
+      "Draws": "49%"
     },
     {
       "Version": "2.0.0",
@@ -299,6 +292,17 @@
       "Score": "59%",
       "AverageOpponentElo": 2996.0,
       "Draws": "54%"
+    },
+    {
+      "Version": "2.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3359,
+      "Range": 32,
+      "Matches": 314,
+      "Score": "64%",
+      "AverageOpponentElo": 2869.0,
+      "Draws": "55%"
     },
     {
       "Version": "2.0.0",
