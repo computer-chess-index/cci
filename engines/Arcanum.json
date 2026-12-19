@@ -3,8 +3,12 @@
     "Name": "Arcanum",
     "Author": "Lars Aurud",
     "Home": "https://github.com/LarsAur/Arcanum",
-    "Generated": "2026-12-19 08:47:40",
+    "Generated": "2026-12-19 10:45:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arcanum+<version>&body=###%20Engine%20name%0AArcanum%0A%0A###%20Version%0A2.8",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -155,17 +159,6 @@
     {
       "Version": "2.8",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3209,
-      "Range": 25,
-      "Matches": 442,
-      "Score": "51%",
-      "AverageOpponentElo": 3178.0,
-      "Draws": "62%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3293,
       "Range": 24,
@@ -184,6 +177,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3293.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3209,
+      "Range": 25,
+      "Matches": 442,
+      "Score": "51%",
+      "AverageOpponentElo": 3178.0,
+      "Draws": "62%"
     },
     {
       "Version": "2.8",
@@ -254,17 +258,6 @@
     {
       "Version": "2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3272,
-      "Range": 27,
-      "Matches": 394,
-      "Score": "54%",
-      "AverageOpponentElo": 3237.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3330,
       "Range": 97,
@@ -286,14 +279,14 @@
     },
     {
       "Version": "2.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3212,
-      "Range": 26,
-      "Matches": 424,
-      "Score": "50%",
-      "AverageOpponentElo": 3193.0,
-      "Draws": "57%"
+      "Elo": 3272,
+      "Range": 27,
+      "Matches": 394,
+      "Score": "54%",
+      "AverageOpponentElo": 3237.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.7",
@@ -319,14 +312,14 @@
     },
     {
       "Version": "2.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2907,
-      "Range": 23,
-      "Matches": 554,
-      "Score": "49%",
-      "AverageOpponentElo": 2905.0,
-      "Draws": "44%"
+      "Elo": 3212,
+      "Range": 26,
+      "Matches": 424,
+      "Score": "50%",
+      "AverageOpponentElo": 3193.0,
+      "Draws": "57%"
     },
     {
       "Version": "2.7",
@@ -349,6 +342,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2681.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2907,
+      "Range": 23,
+      "Matches": 554,
+      "Score": "49%",
+      "AverageOpponentElo": 2905.0,
+      "Draws": "44%"
     }
   ],
   "TestConditions": {
