@@ -3,7 +3,7 @@
     "Name": "Potential",
     "Author": "Eren Araz",
     "Home": "https://github.com/ProgramciDusunur/Potential",
-    "Generated": "2026-12-19 11:44:59",
+    "Generated": "2026-12-19 23:33:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Potential+<version>&body=###%20Engine%20name%0APotential%0A%0A###%20Version%0Aunlocked",
     "description": null,
     "descriptionShort": null,
@@ -287,6 +287,17 @@
     {
       "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2865,
+      "Range": 29,
+      "Matches": 380,
+      "Score": "49%",
+      "AverageOpponentElo": 2873.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2785,
       "Range": 41,
@@ -305,17 +316,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2792.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2865,
-      "Range": 29,
-      "Matches": 380,
-      "Score": "49%",
-      "AverageOpponentElo": 2873.0,
-      "Draws": "34%"
     },
     {
       "Version": "3.0.0",
