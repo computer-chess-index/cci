@@ -3,9 +3,91 @@
     "Name": "RukChess",
     "Author": "Ilya Rukavishnikov",
     "Home": "https://github.com/Ilya-Ruk/RukChess",
-    "Generated": "2026-12-19 06:43:00",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RukChess+<version>&body=###%20Engine%20name%0ARukChess%0A%0A###%20Version%0A4.2.0"
+    "Generated": "2026-12-19 09:50:09",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RukChess+<version>&body=###%20Engine%20name%0ARukChess%0A%0A###%20Version%0A4.2.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "4.3.1",
+      "Published": "2026-12-16",
+      "Comment": null
+    },
+    {
+      "Version": "4.3.0",
+      "Published": "2026-12-11",
+      "Comment": null
+    },
+    {
+      "Version": "4.2.0",
+      "Published": "2026-01-11",
+      "Comment": null
+    },
+    {
+      "Version": "4.1.0",
+      "Published": "2025-06-08",
+      "Comment": null
+    },
+    {
+      "Version": "4.0.2",
+      "Published": "2025-02-15",
+      "Comment": null
+    },
+    {
+      "Version": "4.0.1",
+      "Published": "2024-12-19",
+      "Comment": null
+    },
+    {
+      "Version": "4.0.0",
+      "Published": "2024-12-10",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.19",
+      "Published": "2024-05-08",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.18",
+      "Published": "2023-12-16",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.17",
+      "Published": "2023-11-17",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.16",
+      "Published": "2023-10-23",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.15",
+      "Published": "2023-02-05",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.13",
+      "Published": "2023-01-01",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.12",
+      "Published": "2022-12-29",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2022-09-06",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -70,17 +152,6 @@
     {
       "Version": "4.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3312,
-      "Range": 45,
-      "Matches": 134,
-      "Score": "53%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "4.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3190,
       "Range": 34,
@@ -91,14 +162,14 @@
     },
     {
       "Version": "4.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3213,
-      "Range": 36,
-      "Matches": 220,
-      "Score": "50%",
-      "AverageOpponentElo": 3212.0,
-      "Draws": "50%"
+      "Elo": 3312,
+      "Range": 45,
+      "Matches": 134,
+      "Score": "53%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "57%"
     },
     {
       "Version": "4.3.0",
@@ -110,6 +181,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3137.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "4.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3213,
+      "Range": 36,
+      "Matches": 220,
+      "Score": "50%",
+      "AverageOpponentElo": 3212.0,
+      "Draws": "50%"
     },
     {
       "Version": "4.3.0",
@@ -169,6 +251,17 @@
     {
       "Version": "4.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3139,
+      "Range": 23,
+      "Matches": 536,
+      "Score": "51%",
+      "AverageOpponentElo": 3131.0,
+      "Draws": "51%"
+    },
+    {
+      "Version": "4.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3194,
       "Range": 29,
@@ -190,14 +283,14 @@
     },
     {
       "Version": "4.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3139,
-      "Range": 23,
-      "Matches": 536,
+      "Elo": 2826,
+      "Range": 21,
+      "Matches": 714,
       "Score": "51%",
-      "AverageOpponentElo": 3131.0,
-      "Draws": "51%"
+      "AverageOpponentElo": 2815.0,
+      "Draws": "34%"
     },
     {
       "Version": "4.2.0",
@@ -220,17 +313,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2749.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "4.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2826,
-      "Range": 21,
-      "Matches": 714,
-      "Score": "51%",
-      "AverageOpponentElo": 2815.0,
-      "Draws": "34%"
     }
   ],
   "TestConditions": {
