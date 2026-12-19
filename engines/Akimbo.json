@@ -3,7 +3,7 @@
     "Name": "Akimbo",
     "Author": "Jamie Whiting",
     "Home": "https://github.com/jw1912/akimbo",
-    "Generated": "2026-12-19 10:42:20",
+    "Generated": "2026-12-19 22:17:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Akimbo+<version>&body=###%20Engine%20name%0AAkimbo%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -153,17 +153,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3387,
-      "Range": 26,
-      "Matches": 374,
-      "Score": "52%",
-      "AverageOpponentElo": 3368.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3297,
       "Range": 23,
@@ -185,14 +174,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3227,
-      "Range": 25,
-      "Matches": 438,
-      "Score": "48%",
-      "AverageOpponentElo": 3241.0,
-      "Draws": "58%"
+      "Elo": 3387,
+      "Range": 26,
+      "Matches": 374,
+      "Score": "52%",
+      "AverageOpponentElo": 3368.0,
+      "Draws": "67%"
     },
     {
       "Version": "1.0.0",
@@ -214,6 +203,17 @@
       "Matches": 2082,
       "Score": "50%",
       "AverageOpponentElo": 3175.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3227,
+      "Range": 25,
+      "Matches": 438,
+      "Score": "48%",
+      "AverageOpponentElo": 3241.0,
       "Draws": "58%"
     }
   ],
