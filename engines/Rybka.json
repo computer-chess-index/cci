@@ -3,9 +3,21 @@
     "Name": "Rybka",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-19 06:43:36",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a"
+    "Generated": "2026-12-19 09:50:46",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2.3.2a",
+      "Published": "2010-06-04",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -80,6 +92,17 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1978,
+      "Range": 28,
+      "Matches": 464,
+      "Score": "43%",
+      "AverageOpponentElo": 2055.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2071,
       "Range": 35,
@@ -98,17 +121,6 @@
       "Score": "45%",
       "AverageOpponentElo": 2368.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1978,
-      "Range": 28,
-      "Matches": 464,
-      "Score": "43%",
-      "AverageOpponentElo": 2055.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
