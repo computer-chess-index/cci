@@ -3,8 +3,12 @@
     "Name": "Midge",
     "Author": "Ryan Chen",
     "Home": "https://github.com/rc397/mayfly-chess",
-    "Generated": "2026-12-19 09:32:24",
+    "Generated": "2026-12-19 11:33:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Midge+<version>&body=###%20Engine%20name%0AMidge%0A%0A###%20Version%0A0.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -77,17 +81,6 @@
     {
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2277,
-      "Range": 46,
-      "Matches": 176,
-      "Score": "47%",
-      "AverageOpponentElo": 2309.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2277,
       "Range": 38,
@@ -95,6 +88,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2267.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2277,
+      "Range": 46,
+      "Matches": 176,
+      "Score": "47%",
+      "AverageOpponentElo": 2309.0,
+      "Draws": "16%"
     },
     {
       "Version": "0.2",
