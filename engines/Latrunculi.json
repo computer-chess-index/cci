@@ -3,7 +3,7 @@
     "Name": "Latrunculi",
     "Author": null,
     "Home": "https://github.com/zm-bm/latrunculi",
-    "Generated": "2026-12-19 11:27:40",
+    "Generated": "2026-12-19 23:12:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Latrunculi+<version>&body=###%20Engine%20name%0ALatrunculi%0A%0A###%20Version%0A2.0.1",
     "description": null,
     "descriptionShort": null,
@@ -86,17 +86,6 @@
     {
       "Version": "2.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3206,
-      "Range": 27,
-      "Matches": 376,
-      "Score": "54%",
-      "AverageOpponentElo": 3155.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3286,
       "Range": 44,
@@ -107,14 +96,14 @@
     },
     {
       "Version": "2.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3104,
-      "Range": 32,
-      "Matches": 288,
-      "Score": "51%",
-      "AverageOpponentElo": 3067.0,
-      "Draws": "51%"
+      "Elo": 3206,
+      "Range": 27,
+      "Matches": 376,
+      "Score": "54%",
+      "AverageOpponentElo": 3155.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.0.1",
@@ -126,6 +115,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3189.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3104,
+      "Range": 32,
+      "Matches": 288,
+      "Score": "51%",
+      "AverageOpponentElo": 3067.0,
+      "Draws": "51%"
     },
     {
       "Version": "2.0.1",
