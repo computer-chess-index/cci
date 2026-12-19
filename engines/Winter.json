@@ -3,9 +3,81 @@
     "Name": "Winter",
     "Author": "Jonathan Rosenthal",
     "Home": "https://github.com/rosenthj/Winter",
-    "Generated": "2026-12-19 06:59:11",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Winter+<version>&body=###%20Engine%20name%0AWinter%0A%0A###%20Version%0A5.0"
+    "Generated": "2026-12-19 10:06:42",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Winter+<version>&body=###%20Engine%20name%0AWinter%0A%0A###%20Version%0A5.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "5.0",
+      "Published": "2026-05-27",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2024-06-29",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2024-02-03",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2023-01-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2022-10-30",
+      "Comment": null
+    },
+    {
+      "Version": "0.9",
+      "Published": "2020-10-05",
+      "Comment": null
+    },
+    {
+      "Version": "0.8",
+      "Published": "2020-05-25",
+      "Comment": null
+    },
+    {
+      "Version": "0.7",
+      "Published": "2019-09-21",
+      "Comment": null
+    },
+    {
+      "Version": "0.6",
+      "Published": "2019-05-27",
+      "Comment": null
+    },
+    {
+      "Version": "0.5",
+      "Published": "2019-02-19",
+      "Comment": null
+    },
+    {
+      "Version": "0.4a",
+      "Published": "2019-01-21",
+      "Comment": null
+    },
+    {
+      "Version": "0.3",
+      "Published": "2018-12-13",
+      "Comment": null
+    },
+    {
+      "Version": "0.2",
+      "Published": "2018-08-05",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,6 +126,17 @@
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3348,
+      "Range": 24,
+      "Matches": 444,
+      "Score": "54%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3394,
       "Range": 29,
@@ -72,17 +155,6 @@
       "Score": "55%",
       "AverageOpponentElo": 3379.0,
       "Draws": "70%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3348,
-      "Range": 24,
-      "Matches": 444,
-      "Score": "54%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "66%"
     },
     {
       "Version": "5.0",
