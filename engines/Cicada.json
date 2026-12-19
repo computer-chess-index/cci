@@ -3,7 +3,7 @@
     "Name": "Cicada",
     "Author": "Mohammad Kayali",
     "Home": "https://github.com/mkyl/cicada",
-    "Generated": "2026-12-18 05:54:20",
+    "Generated": "2026-12-19 05:53:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cicada+<version>&body=###%20Engine%20name%0ACicada%0A%0A###%20Version%0A0.1"
   },
   "Ratings": {
@@ -29,7 +29,7 @@
           "Version": "0.1",
           "Published": "2017-03-22",
           "STC": 1342,
-          "LTC": 1492,
+          "LTC": 1497,
           "VLTC": 1571,
           "Comment": null
         }
@@ -54,23 +54,12 @@
     {
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1543,
-      "Range": 31,
-      "Matches": 380,
-      "Score": "46%",
-      "AverageOpponentElo": 1590.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1571,
       "Range": 37,
       "Matches": 264,
       "Score": "52%",
-      "AverageOpponentElo": 1555.0,
+      "AverageOpponentElo": 1557.0,
       "Draws": "21%"
     },
     {
@@ -83,6 +72,28 @@
       "Score": "49%",
       "AverageOpponentElo": 1509.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1543,
+      "Range": 31,
+      "Matches": 380,
+      "Score": "46%",
+      "AverageOpponentElo": 1590.0,
+      "Draws": "19%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1380,
+      "Range": 30,
+      "Matches": 388,
+      "Score": "49%",
+      "AverageOpponentElo": 1393.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.1",
@@ -99,23 +110,23 @@
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1492,
-      "Range": 39,
-      "Matches": 230,
+      "Elo": 1497,
+      "Range": 38,
+      "Matches": 234,
       "Score": "51%",
-      "AverageOpponentElo": 1482.0,
+      "AverageOpponentElo": 1484.0,
       "Draws": "24%"
     },
     {
       "Version": "0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1380,
-      "Range": 30,
-      "Matches": 388,
+      "Elo": 1241,
+      "Range": 29,
+      "Matches": 426,
       "Score": "49%",
-      "AverageOpponentElo": 1393.0,
-      "Draws": "24%"
+      "AverageOpponentElo": 1269.0,
+      "Draws": "23%"
     },
     {
       "Version": "0.1",
@@ -137,17 +148,6 @@
       "Matches": 250,
       "Score": "51%",
       "AverageOpponentElo": 1382.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1241,
-      "Range": 29,
-      "Matches": 426,
-      "Score": "49%",
-      "AverageOpponentElo": 1269.0,
       "Draws": "23%"
     }
   ],
