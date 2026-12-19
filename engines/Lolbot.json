@@ -3,8 +3,12 @@
     "Name": "Lolbot",
     "Author": "Lorentz Vedeler",
     "Home": "https://github.com/loldot/lolbot",
-    "Generated": "2026-12-19 09:28:50",
+    "Generated": "2026-12-19 11:29:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lolbot+<version>&body=###%20Engine%20name%0ALolbot%0A%0A###%20Version%0A0.3.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -238,17 +242,6 @@
     {
       "Version": "0.2.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2242,
-      "Range": 37,
-      "Matches": 268,
-      "Score": "55%",
-      "AverageOpponentElo": 2205.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "0.2.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2321,
       "Range": 31,
@@ -270,14 +263,14 @@
     },
     {
       "Version": "0.2.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2163,
-      "Range": 46,
-      "Matches": 166,
+      "Elo": 2242,
+      "Range": 37,
+      "Matches": 268,
       "Score": "55%",
-      "AverageOpponentElo": 2107.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2205.0,
+      "Draws": "20%"
     },
     {
       "Version": "0.2.3",
@@ -300,6 +293,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2236.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2163,
+      "Range": 46,
+      "Matches": 166,
+      "Score": "55%",
+      "AverageOpponentElo": 2107.0,
+      "Draws": "22%"
     },
     {
       "Version": "0.2.3",
