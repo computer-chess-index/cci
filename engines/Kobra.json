@@ -3,7 +3,7 @@
     "Name": "Kobra",
     "Author": "Jasper Sinclair",
     "Home": "https://github.com/jasper-sinclair/kobra",
-    "Generated": "2026-12-19 11:26:23",
+    "Generated": "2026-12-19 23:10:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kobra+<version>&body=###%20Engine%20name%0AKobra%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -115,6 +115,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3150,
+      "Range": 31,
+      "Matches": 284,
+      "Score": "52%",
+      "AverageOpponentElo": 3131.0,
+      "Draws": "59%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3042,
       "Range": 24,
@@ -132,17 +143,6 @@
       "Matches": 560,
       "Score": "51%",
       "AverageOpponentElo": 3105.0,
-      "Draws": "59%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3150,
-      "Range": 31,
-      "Matches": 284,
-      "Score": "52%",
-      "AverageOpponentElo": 3131.0,
       "Draws": "59%"
     },
     {
@@ -181,6 +181,17 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2620,
+      "Range": 25,
+      "Matches": 506,
+      "Score": "48%",
+      "AverageOpponentElo": 2635.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2718,
       "Range": 22,
@@ -199,17 +210,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2704.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2620,
-      "Range": 25,
-      "Matches": 506,
-      "Score": "48%",
-      "AverageOpponentElo": 2635.0,
-      "Draws": "37%"
     }
   ],
   "TestConditions": {
