@@ -3,8 +3,12 @@
     "Name": "Fructosita",
     "Author": "Antonio Espinosa",
     "Home": "https://github.com/josantesbo/Fructosita-Chess-Engine",
-    "Generated": "2026-12-19 09:14:23",
+    "Generated": "2026-12-19 11:13:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fructosita+<version>&body=###%20Engine%20name%0AFructosita%0A%0A###%20Version%0A3.5.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -159,17 +163,6 @@
     {
       "Version": "3.5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3025,
-      "Range": 34,
-      "Matches": 248,
-      "Score": "51%",
-      "AverageOpponentElo": 3020.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "3.5.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3082,
       "Range": 47,
@@ -180,14 +173,14 @@
     },
     {
       "Version": "3.5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2920,
-      "Range": 33,
-      "Matches": 272,
-      "Score": "49%",
-      "AverageOpponentElo": 2925.0,
-      "Draws": "45%"
+      "Elo": 3025,
+      "Range": 34,
+      "Matches": 248,
+      "Score": "51%",
+      "AverageOpponentElo": 3020.0,
+      "Draws": "47%"
     },
     {
       "Version": "3.5.2",
@@ -202,14 +195,14 @@
     },
     {
       "Version": "3.5.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2643,
-      "Range": 37,
-      "Matches": 224,
-      "Score": "51%",
-      "AverageOpponentElo": 2631.0,
-      "Draws": "37%"
+      "Elo": 2920,
+      "Range": 33,
+      "Matches": 272,
+      "Score": "49%",
+      "AverageOpponentElo": 2925.0,
+      "Draws": "45%"
     },
     {
       "Version": "3.5.2",
@@ -221,6 +214,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2726.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "3.5.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2643,
+      "Range": 37,
+      "Matches": 224,
+      "Score": "51%",
+      "AverageOpponentElo": 2631.0,
+      "Draws": "37%"
     },
     {
       "Version": "3.4.0",
