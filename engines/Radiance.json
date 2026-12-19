@@ -3,9 +3,51 @@
     "Name": "Radiance",
     "Author": "Paul-Elie Pipelin",
     "Home": "https://github.com/ppipelin/radiance",
-    "Generated": "2026-12-19 06:39:09",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Radiance+<version>&body=###%20Engine%20name%0ARadiance%0A%0A###%20Version%0A4.4"
+    "Generated": "2026-12-19 09:46:15",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Radiance+<version>&body=###%20Engine%20name%0ARadiance%0A%0A###%20Version%0A4.4",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "5.0",
+      "Published": "2026-10-10",
+      "Comment": null
+    },
+    {
+      "Version": "4.4",
+      "Published": "2026-04-23",
+      "Comment": null
+    },
+    {
+      "Version": "4.3",
+      "Published": "2026-03-25",
+      "Comment": null
+    },
+    {
+      "Version": "4.2",
+      "Published": "2026-01-17",
+      "Comment": null
+    },
+    {
+      "Version": "4.1",
+      "Published": "2025-08-16",
+      "Comment": null
+    },
+    {
+      "Version": "4.0.1",
+      "Published": "2025-04-17",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2025-04-16",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -86,17 +128,6 @@
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2920,
-      "Range": 34,
-      "Matches": 272,
-      "Score": "55%",
-      "AverageOpponentElo": 2867.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2807,
       "Range": 31,
@@ -104,6 +135,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2781.0,
       "Draws": "36%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2920,
+      "Range": 34,
+      "Matches": 272,
+      "Score": "55%",
+      "AverageOpponentElo": 2867.0,
+      "Draws": "37%"
     },
     {
       "Version": "5.0",
