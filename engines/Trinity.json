@@ -3,8 +3,12 @@
     "Name": "Trinity",
     "Author": "Ayman Mikhail",
     "Home": "https://github.com/ayman803/trinity",
-    "Generated": "2026-12-19 10:02:36",
+    "Generated": "2026-12-19 12:04:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Trinity+<version>&body=###%20Engine%20name%0ATrinity%0A%0A###%20Version%0A1.2.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -144,17 +148,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3422,
-      "Range": 29,
-      "Matches": 322,
-      "Score": "51%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3499,
       "Range": 29,
@@ -165,14 +158,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3352,
-      "Range": 27,
-      "Matches": 360,
-      "Score": "55%",
-      "AverageOpponentElo": 3294.0,
-      "Draws": "63%"
+      "Elo": 3422,
+      "Range": 29,
+      "Matches": 322,
+      "Score": "51%",
+      "AverageOpponentElo": 3387.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0.0",
@@ -187,14 +180,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3047,
-      "Range": 31,
-      "Matches": 296,
-      "Score": "53%",
-      "AverageOpponentElo": 3013.0,
-      "Draws": "50%"
+      "Elo": 3352,
+      "Range": 27,
+      "Matches": 360,
+      "Score": "55%",
+      "AverageOpponentElo": 3294.0,
+      "Draws": "63%"
     },
     {
       "Version": "1.0.0",
@@ -206,6 +199,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3155.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3047,
+      "Range": 31,
+      "Matches": 296,
+      "Score": "53%",
+      "AverageOpponentElo": 3013.0,
+      "Draws": "50%"
     }
   ],
   "TestConditions": {
