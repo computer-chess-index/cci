@@ -3,7 +3,7 @@
     "Name": "Mite",
     "Author": "Viraj Ravani",
     "Home": "https://github.com/v3ravani/mite-chess-engine",
-    "Generated": "2026-12-19 11:34:30",
+    "Generated": "2026-12-19 23:20:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mite+<version>&body=###%20Engine%20name%0AMite%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -61,17 +61,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2066,
-      "Range": 31,
-      "Matches": 400,
-      "Score": "47%",
-      "AverageOpponentElo": 2129.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2103,
       "Range": 38,
@@ -79,6 +68,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2122.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2066,
+      "Range": 31,
+      "Matches": 400,
+      "Score": "47%",
+      "AverageOpponentElo": 2129.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.0.0",
@@ -105,17 +105,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1697,
-      "Range": 38,
-      "Matches": 276,
-      "Score": "53%",
-      "AverageOpponentElo": 1647.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1629,
       "Range": 32,
@@ -123,6 +112,17 @@
       "Score": "54%",
       "AverageOpponentElo": 1566.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1697,
+      "Range": 38,
+      "Matches": 276,
+      "Score": "53%",
+      "AverageOpponentElo": 1647.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
