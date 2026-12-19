@@ -3,7 +3,7 @@
     "Name": "Fattorini",
     "Author": "Calogero Zarba",
     "Home": "https://github.com/cigizeta/fattorini",
-    "Generated": "2026-12-19 11:11:15",
+    "Generated": "2026-12-19 22:52:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0",
     "description": null,
     "descriptionShort": null,
@@ -61,17 +61,6 @@
     {
       "Version": "2026.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3036,
-      "Range": 25,
-      "Matches": 478,
-      "Score": "54%",
-      "AverageOpponentElo": 3002.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "2026.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3119,
       "Range": 36,
@@ -82,13 +71,13 @@
     },
     {
       "Version": "2026.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2990,
-      "Range": 28,
-      "Matches": 396,
-      "Score": "52%",
-      "AverageOpponentElo": 2959.0,
+      "Elo": 3036,
+      "Range": 25,
+      "Matches": 478,
+      "Score": "54%",
+      "AverageOpponentElo": 3002.0,
       "Draws": "44%"
     },
     {
@@ -101,6 +90,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2997.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "2026.11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2990,
+      "Range": 28,
+      "Matches": 396,
+      "Score": "52%",
+      "AverageOpponentElo": 2959.0,
+      "Draws": "44%"
     },
     {
       "Version": "2026.11.0",
