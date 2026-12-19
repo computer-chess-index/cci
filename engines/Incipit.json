@@ -3,8 +3,12 @@
     "Name": "Incipit",
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/incipit",
-    "Generated": "2026-12-19 09:21:16",
+    "Generated": "2026-12-19 11:21:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Incipit+<version>&body=###%20Engine%20name%0AIncipit%0A%0A###%20Version%0A0.6.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -190,17 +194,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3402,
-      "Range": 26,
-      "Matches": 362,
-      "Score": "50%",
-      "AverageOpponentElo": 3402.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3507,
       "Range": 34,
@@ -210,15 +203,15 @@
       "Draws": "78%"
     },
     {
-      "Version": "0.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3603,
-      "Range": 36,
-      "Matches": 212,
-      "Score": "62%",
-      "AverageOpponentElo": 3444.0,
-      "Draws": "69%"
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3402,
+      "Range": 26,
+      "Matches": 362,
+      "Score": "50%",
+      "AverageOpponentElo": 3402.0,
+      "Draws": "73%"
     },
     {
       "Version": "0.5.0",
@@ -233,14 +226,14 @@
     },
     {
       "Version": "0.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3575,
-      "Range": 40,
-      "Matches": 172,
-      "Score": "63%",
-      "AverageOpponentElo": 3326.0,
-      "Draws": "70%"
+      "Elo": 3603,
+      "Range": 36,
+      "Matches": 212,
+      "Score": "62%",
+      "AverageOpponentElo": 3444.0,
+      "Draws": "69%"
     },
     {
       "Version": "0.5.0",
@@ -251,6 +244,17 @@
       "Matches": 312,
       "Score": "54%",
       "AverageOpponentElo": 3390.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3575,
+      "Range": 40,
+      "Matches": 172,
+      "Score": "63%",
+      "AverageOpponentElo": 3326.0,
       "Draws": "70%"
     },
     {
