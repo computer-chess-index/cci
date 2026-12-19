@@ -3,7 +3,7 @@
     "Name": "Justbot",
     "Author": "Hassan Fakih",
     "Home": "https://github.com/HasanFakih21/JustBot",
-    "Generated": "2026-12-19 11:24:09",
+    "Generated": "2026-12-19 23:08:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Justbot+<version>&body=###%20Engine%20name%0AJustbot%0A%0A###%20Version%0A0.5.0",
     "description": null,
     "descriptionShort": null,
@@ -159,17 +159,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3619,
-      "Range": 32,
-      "Matches": 216,
-      "Score": "50%",
-      "AverageOpponentElo": 3618.0,
-      "Draws": "89%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3617,
       "Range": 97,
@@ -177,6 +166,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3613.0,
       "Draws": "83%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3619,
+      "Range": 32,
+      "Matches": 216,
+      "Score": "50%",
+      "AverageOpponentElo": 3618.0,
+      "Draws": "89%"
     },
     {
       "Version": "0.6.0",
