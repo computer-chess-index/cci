@@ -3,8 +3,12 @@
     "Name": "Kociolek",
     "Author": "Kociolek",
     "Home": "https://github.com/Koci0l/NNUE-Chess-engine",
-    "Generated": "2026-12-19 09:26:05",
+    "Generated": "2026-12-19 11:26:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kociolek+<version>&body=###%20Engine%20name%0AKociolek%0A%0A###%20Version%0A2.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -114,17 +118,6 @@
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 351,
-      "Range": 36,
-      "Matches": 396,
-      "Score": "20%",
-      "AverageOpponentElo": 841.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 263,
       "Range": 52,
@@ -146,14 +139,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 313,
+      "Elo": 351,
       "Range": 36,
-      "Matches": 382,
-      "Score": "19%",
-      "AverageOpponentElo": 794.0,
-      "Draws": "36%"
+      "Matches": 396,
+      "Score": "20%",
+      "AverageOpponentElo": 841.0,
+      "Draws": "35%"
     },
     {
       "Version": "2.1",
@@ -176,6 +169,17 @@
       "Score": "42%",
       "AverageOpponentElo": 329.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 313,
+      "Range": 36,
+      "Matches": 382,
+      "Score": "19%",
+      "AverageOpponentElo": 794.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
