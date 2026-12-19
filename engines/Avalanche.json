@@ -3,8 +3,12 @@
     "Name": "Avalanche",
     "Author": "Yinuo Huang",
     "Home": "https://github.com/SnowballSH/Avalanche",
-    "Generated": "2026-12-19 08:49:11",
+    "Generated": "2026-12-19 10:47:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Avalanche+<version>&body=###%20Engine%20name%0AAvalanche%0A%0A###%20Version%0A4.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -312,17 +316,6 @@
     {
       "Version": "4.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3194,
-      "Range": 29,
-      "Matches": 312,
-      "Score": "49%",
-      "AverageOpponentElo": 3204.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3189,
       "Range": 31,
@@ -341,6 +334,17 @@
       "Score": "46%",
       "AverageOpponentElo": 3086.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3194,
+      "Range": 29,
+      "Matches": 312,
+      "Score": "49%",
+      "AverageOpponentElo": 3204.0,
+      "Draws": "63%"
     },
     {
       "Version": "3.0.0",
