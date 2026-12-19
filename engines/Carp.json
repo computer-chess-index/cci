@@ -3,8 +3,12 @@
     "Name": "Carp",
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-19 08:55:43",
+    "Generated": "2026-12-19 10:54:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -96,6 +100,17 @@
     {
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3349,
+      "Range": 11,
+      "Matches": 2114,
+      "Score": "49%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "3.0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3317,
       "Range": 21,
@@ -114,17 +129,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3374.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "3.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3349,
-      "Range": 11,
-      "Matches": 2114,
-      "Score": "49%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "70%"
     },
     {
       "Version": "3.0.1",
@@ -162,17 +166,6 @@
     {
       "Version": "3.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3024,
-      "Range": 12,
-      "Matches": 2040,
-      "Score": "51%",
-      "AverageOpponentElo": 3011.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "3.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2952,
       "Range": 23,
@@ -191,6 +184,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3075.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "3.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3024,
+      "Range": 12,
+      "Matches": 2040,
+      "Score": "51%",
+      "AverageOpponentElo": 3011.0,
+      "Draws": "47%"
     }
   ],
   "TestConditions": {
