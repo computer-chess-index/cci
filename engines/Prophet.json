@@ -3,7 +3,7 @@
     "Name": "Prophet",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/prophet",
-    "Generated": "2026-12-19 11:45:57",
+    "Generated": "2026-12-19 23:34:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prophet+<version>&body=###%20Engine%20name%0AProphet%0A%0A###%20Version%0A5.2",
     "description": null,
     "descriptionShort": null,
@@ -261,6 +261,17 @@
     {
       "Version": "5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2430,
+      "Range": 28,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 2445.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2434,
       "Range": 45,
@@ -279,17 +290,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2329.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2430,
-      "Range": 28,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 2445.0,
-      "Draws": "30%"
     },
     {
       "Version": "5.1",
