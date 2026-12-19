@@ -3,7 +3,7 @@
     "Name": "Dorky",
     "Author": "Matt KcKnight",
     "Home": "https://github.com/matt-dot-net/dorky-release",
-    "Generated": "2026-12-19 11:06:37",
+    "Generated": "2026-12-19 22:46:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dorky+<version>&body=###%20Engine%20name%0ADorky%0A%0A###%20Version%0A5.1",
     "description": null,
     "descriptionShort": null,
@@ -169,17 +169,6 @@
     {
       "Version": "5.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2215,
-      "Range": 36,
-      "Matches": 264,
-      "Score": "46%",
-      "AverageOpponentElo": 2255.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "5.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2365,
       "Range": 51,
@@ -187,6 +176,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2352.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "5.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2215,
+      "Range": 36,
+      "Matches": 264,
+      "Score": "46%",
+      "AverageOpponentElo": 2255.0,
+      "Draws": "27%"
     },
     {
       "Version": "5.2",
@@ -290,6 +290,17 @@
     {
       "Version": "5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2658,
+      "Range": 33,
+      "Matches": 328,
+      "Score": "44%",
+      "AverageOpponentElo": 2722.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2579,
       "Range": 30,
@@ -308,17 +319,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2631.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2658,
-      "Range": 33,
-      "Matches": 328,
-      "Score": "44%",
-      "AverageOpponentElo": 2722.0,
-      "Draws": "27%"
     },
     {
       "Version": "5.1",
