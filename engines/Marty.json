@@ -3,8 +3,12 @@
     "Name": "Marty",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/Marty",
-    "Generated": "2026-12-19 09:30:59",
+    "Generated": "2026-12-19 11:31:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Marty+<version>&body=###%20Engine%20name%0AMarty%0A%0A###%20Version%0A2.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -67,17 +71,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3398,
-      "Range": 34,
-      "Matches": 224,
-      "Score": "53%",
-      "AverageOpponentElo": 3359.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3333,
       "Range": 30,
@@ -88,14 +81,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3347,
-      "Range": 31,
-      "Matches": 296,
-      "Score": "54%",
-      "AverageOpponentElo": 3282.0,
-      "Draws": "56%"
+      "Elo": 3398,
+      "Range": 34,
+      "Matches": 224,
+      "Score": "53%",
+      "AverageOpponentElo": 3359.0,
+      "Draws": "69%"
     },
     {
       "Version": "2.1",
@@ -110,14 +103,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3054,
-      "Range": 32,
-      "Matches": 300,
-      "Score": "51%",
-      "AverageOpponentElo": 3042.0,
-      "Draws": "46%"
+      "Elo": 3347,
+      "Range": 31,
+      "Matches": 296,
+      "Score": "54%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.1",
@@ -128,6 +121,17 @@
       "Matches": 324,
       "Score": "54%",
       "AverageOpponentElo": 2930.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3054,
+      "Range": 32,
+      "Matches": 300,
+      "Score": "51%",
+      "AverageOpponentElo": 3042.0,
       "Draws": "46%"
     }
   ],
