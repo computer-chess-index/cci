@@ -3,7 +3,7 @@
     "Name": "Akerbeltz",
     "Author": "Julen Aristondo",
     "Home": "https://github.com/neluj/Akerbeltz",
-    "Generated": "2026-12-19 10:42:12",
+    "Generated": "2026-12-19 22:17:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Akerbeltz+<version>&body=###%20Engine%20name%0AAkerbeltz%0A%0A###%20Version%0A1.1.0",
     "description": null,
     "descriptionShort": null,
@@ -83,6 +83,17 @@
     {
       "Version": "1.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2310,
+      "Range": 26,
+      "Matches": 520,
+      "Score": "51%",
+      "AverageOpponentElo": 2309.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2291,
       "Range": 36,
@@ -101,28 +112,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2261.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2310,
-      "Range": 26,
-      "Matches": 520,
-      "Score": "51%",
-      "AverageOpponentElo": 2309.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2093,
-      "Range": 28,
-      "Matches": 466,
-      "Score": "49%",
-      "AverageOpponentElo": 2111.0,
-      "Draws": "18%"
     },
     {
       "Version": "1.1.0",
@@ -148,6 +137,28 @@
     },
     {
       "Version": "1.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2093,
+      "Range": 28,
+      "Matches": 466,
+      "Score": "49%",
+      "AverageOpponentElo": 2111.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1912,
+      "Range": 37,
+      "Matches": 274,
+      "Score": "50%",
+      "AverageOpponentElo": 1917.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1833,
@@ -167,17 +178,6 @@
       "Score": "48%",
       "AverageOpponentElo": 1967.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1912,
-      "Range": 37,
-      "Matches": 274,
-      "Score": "50%",
-      "AverageOpponentElo": 1917.0,
-      "Draws": "16%"
     },
     {
       "Version": "1.0.0",
