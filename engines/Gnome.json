@@ -3,7 +3,7 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-19 11:15:51",
+    "Generated": "2026-12-19 22:58:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08",
     "description": null,
     "descriptionShort": null,
@@ -70,17 +70,6 @@
     {
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1519,
-      "Range": 27,
-      "Matches": 462,
-      "Score": "51%",
-      "AverageOpponentElo": 1531.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1582,
       "Range": 24,
@@ -102,13 +91,13 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1453,
-      "Range": 30,
-      "Matches": 382,
-      "Score": "48%",
-      "AverageOpponentElo": 1515.0,
+      "Elo": 1519,
+      "Range": 27,
+      "Matches": 462,
+      "Score": "51%",
+      "AverageOpponentElo": 1531.0,
       "Draws": "35%"
     },
     {
@@ -132,6 +121,17 @@
       "Score": "43%",
       "AverageOpponentElo": 1666.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1453,
+      "Range": 30,
+      "Matches": 382,
+      "Score": "48%",
+      "AverageOpponentElo": 1515.0,
+      "Draws": "35%"
     },
     {
       "Version": "2026.02.08",
