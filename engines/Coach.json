@@ -3,7 +3,7 @@
     "Name": "Coach",
     "Author": "Craig Ruddell",
     "Home": "https://github.com/sirslice71/Coach-Chess-Engine",
-    "Generated": "2026-12-19 11:01:26",
+    "Generated": "2026-12-19 22:40:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coach+<version>&body=###%20Engine%20name%0ACoach%0A%0A###%20Version%0A2.0.0",
     "description": null,
     "descriptionShort": null,
@@ -267,17 +267,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1597,
-      "Range": 51,
-      "Matches": 132,
-      "Score": "50%",
-      "AverageOpponentElo": 1601.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 1486,
       "Range": 39,
@@ -288,14 +277,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1305,
-      "Range": 42,
-      "Matches": 200,
-      "Score": "46%",
-      "AverageOpponentElo": 1353.0,
-      "Draws": "24%"
+      "Elo": 1597,
+      "Range": 51,
+      "Matches": 132,
+      "Score": "50%",
+      "AverageOpponentElo": 1601.0,
+      "Draws": "25%"
     },
     {
       "Version": "1.0.0",
@@ -306,6 +295,17 @@
       "Matches": 208,
       "Score": "45%",
       "AverageOpponentElo": 1287.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1305,
+      "Range": 42,
+      "Matches": 200,
+      "Score": "46%",
+      "AverageOpponentElo": 1353.0,
       "Draws": "24%"
     }
   ],
