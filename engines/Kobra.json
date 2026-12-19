@@ -3,8 +3,12 @@
     "Name": "Kobra",
     "Author": "Jasper Sinclair",
     "Home": "https://github.com/jasper-sinclair/kobra",
-    "Generated": "2026-12-19 09:26:02",
+    "Generated": "2026-12-19 11:26:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kobra+<version>&body=###%20Engine%20name%0AKobra%0A%0A###%20Version%0A2.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -111,6 +115,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3042,
+      "Range": 24,
+      "Matches": 464,
+      "Score": "52%",
+      "AverageOpponentElo": 3019.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3112,
       "Range": 22,
@@ -132,14 +147,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3042,
+      "Elo": 2957,
       "Range": 24,
-      "Matches": 464,
-      "Score": "52%",
-      "AverageOpponentElo": 3019.0,
-      "Draws": "60%"
+      "Matches": 520,
+      "Score": "51%",
+      "AverageOpponentElo": 2936.0,
+      "Draws": "48%"
     },
     {
       "Version": "2.1",
@@ -162,17 +177,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3066.0,
       "Draws": "52%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2957,
-      "Range": 24,
-      "Matches": 520,
-      "Score": "51%",
-      "AverageOpponentElo": 2936.0,
-      "Draws": "48%"
     },
     {
       "Version": "2.1",
