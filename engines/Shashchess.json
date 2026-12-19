@@ -3,8 +3,12 @@
     "Name": "Shashchess",
     "Author": "Andrea Manzo",
     "Home": "https://github.com/amchess/ShashChess",
-    "Generated": "2026-12-19 09:53:25",
+    "Generated": "2026-12-19 11:55:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shashchess+<version>&body=###%20Engine%20name%0AShashchess%0A%0A###%20Version%0A41.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -625,17 +629,6 @@
     {
       "Version": "42.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3613,
-      "Range": 43,
-      "Matches": 128,
-      "Score": "49%",
-      "AverageOpponentElo": 3619.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "42.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3517,
       "Range": 26,
@@ -643,6 +636,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3511.0,
       "Draws": "79%"
+    },
+    {
+      "Version": "42.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3613,
+      "Range": 43,
+      "Matches": 128,
+      "Score": "49%",
+      "AverageOpponentElo": 3619.0,
+      "Draws": "84%"
     },
     {
       "Version": "42",
@@ -669,17 +673,6 @@
     {
       "Version": "42",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3650,
-      "Range": 38,
-      "Matches": 156,
-      "Score": "53%",
-      "AverageOpponentElo": 3632.0,
-      "Draws": "92%"
-    },
-    {
-      "Version": "42",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3683,
       "Range": 58,
@@ -690,14 +683,14 @@
     },
     {
       "Version": "42",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3511,
-      "Range": 32,
-      "Matches": 236,
-      "Score": "49%",
-      "AverageOpponentElo": 3517.0,
-      "Draws": "82%"
+      "Elo": 3650,
+      "Range": 38,
+      "Matches": 156,
+      "Score": "53%",
+      "AverageOpponentElo": 3632.0,
+      "Draws": "92%"
     },
     {
       "Version": "42",
@@ -709,6 +702,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3677.0,
       "Draws": "88%"
+    },
+    {
+      "Version": "42",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3511,
+      "Range": 32,
+      "Matches": 236,
+      "Score": "49%",
+      "AverageOpponentElo": 3517.0,
+      "Draws": "82%"
     },
     {
       "Version": "41.2",
