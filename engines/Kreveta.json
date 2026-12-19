@@ -3,9 +3,81 @@
     "Name": "Kreveta",
     "Author": "Daniel Michna",
     "Home": "https://github.com/ZlomenyMesic/Kreveta",
-    "Generated": "2026-12-19 06:19:01",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kreveta+<version>&body=###%20Engine%20name%0AKreveta%0A%0A###%20Version%0A2.3.1"
+    "Generated": "2026-12-19 09:26:31",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kreveta+<version>&body=###%20Engine%20name%0AKreveta%0A%0A###%20Version%0A2.3.1",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2.3.1",
+      "Published": "2026-05-12",
+      "Comment": null
+    },
+    {
+      "Version": "2.3.0",
+      "Published": "2026-04-20",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.5",
+      "Published": "2026-03-15",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.4",
+      "Published": "2026-03-05",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.3",
+      "Published": "2026-02-05",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.2",
+      "Published": "2026-01-13",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.1",
+      "Published": "2025-12-25",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.0",
+      "Published": "2025-12-23",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2025-12-01",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.4",
+      "Published": "2025-11-17",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.3",
+      "Published": "2025-10-31",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.3",
+      "Published": "2025-10-26",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2025-09-10",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -150,6 +222,17 @@
     {
       "Version": "2.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2319,
+      "Range": 37,
+      "Matches": 252,
+      "Score": "49%",
+      "AverageOpponentElo": 2331.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "2.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2240,
       "Range": 31,
@@ -168,28 +251,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2300.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "2.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2319,
-      "Range": 37,
-      "Matches": 252,
-      "Score": "49%",
-      "AverageOpponentElo": 2331.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "2.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2237,
-      "Range": 29,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 2249.0,
-      "Draws": "26%"
     },
     {
       "Version": "2.3.1",
@@ -215,6 +276,28 @@
     },
     {
       "Version": "2.3.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2237,
+      "Range": 29,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 2249.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "2.3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1752,
+      "Range": 26,
+      "Matches": 532,
+      "Score": "46%",
+      "AverageOpponentElo": 1812.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "2.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1967,
@@ -234,17 +317,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1871.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "2.3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1752,
-      "Range": 26,
-      "Matches": 532,
-      "Score": "46%",
-      "AverageOpponentElo": 1812.0,
-      "Draws": "23%"
     },
     {
       "Version": "2.3.0",
