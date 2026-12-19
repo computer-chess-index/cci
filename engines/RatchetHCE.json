@@ -3,8 +3,12 @@
     "Name": "RatchetHCE",
     "Author": "Tony Harmelink",
     "Home": "https://github.com/ratchet-chess/ratchet-hce",
-    "Generated": "2026-12-19 09:46:56",
+    "Generated": "2026-12-19 11:48:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.5.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -78,17 +82,6 @@
     {
       "Version": "0.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3390,
-      "Range": 27,
-      "Matches": 352,
-      "Score": "52%",
-      "AverageOpponentElo": 3372.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "0.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3455,
       "Range": 47,
@@ -99,14 +92,14 @@
     },
     {
       "Version": "0.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3287,
-      "Range": 34,
-      "Matches": 222,
-      "Score": "51%",
-      "AverageOpponentElo": 3281.0,
-      "Draws": "64%"
+      "Elo": 3390,
+      "Range": 27,
+      "Matches": 352,
+      "Score": "52%",
+      "AverageOpponentElo": 3372.0,
+      "Draws": "61%"
     },
     {
       "Version": "0.5.0",
@@ -121,14 +114,14 @@
     },
     {
       "Version": "0.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3042,
-      "Range": 30,
-      "Matches": 314,
-      "Score": "54%",
-      "AverageOpponentElo": 3012.0,
-      "Draws": "48%"
+      "Elo": 3287,
+      "Range": 34,
+      "Matches": 222,
+      "Score": "51%",
+      "AverageOpponentElo": 3281.0,
+      "Draws": "64%"
     },
     {
       "Version": "0.5.0",
@@ -140,6 +133,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3179.0,
       "Draws": "54%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3042,
+      "Range": 30,
+      "Matches": 314,
+      "Score": "54%",
+      "AverageOpponentElo": 3012.0,
+      "Draws": "48%"
     },
     {
       "Version": "0.4.0",
