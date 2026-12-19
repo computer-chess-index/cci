@@ -3,9 +3,61 @@
     "Name": "Koivisto",
     "Author": "Finn Eggers",
     "Home": "https://github.com/Luecx/Koivisto",
-    "Generated": "2026-12-19 06:18:43",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Koivisto+<version>&body=###%20Engine%20name%0AKoivisto%0A%0A###%20Version%0A9.0"
+    "Generated": "2026-12-19 09:26:12",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Koivisto+<version>&body=###%20Engine%20name%0AKoivisto%0A%0A###%20Version%0A9.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "9.0",
+      "Published": "2023-01-15",
+      "Comment": null
+    },
+    {
+      "Version": "8.0",
+      "Published": "2022-03-15",
+      "Comment": null
+    },
+    {
+      "Version": "7.0",
+      "Published": "2021-10-31",
+      "Comment": null
+    },
+    {
+      "Version": "6.0",
+      "Published": "2021-07-21",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "2021-07-07",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2020-11-09",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "2020-10-17",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2020-09-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2020-09-02",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,6 +106,17 @@
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3528,
+      "Range": 33,
+      "Matches": 216,
+      "Score": "52%",
+      "AverageOpponentElo": 3511.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3464,
       "Range": 28,
@@ -72,17 +135,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3470.0,
       "Draws": "78%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3528,
-      "Range": 33,
-      "Matches": 216,
-      "Score": "52%",
-      "AverageOpponentElo": 3511.0,
-      "Draws": "76%"
     },
     {
       "Version": "9.0",
