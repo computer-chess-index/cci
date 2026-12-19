@@ -3,9 +3,81 @@
     "Name": "Lacrima",
     "Author": null,
     "Home": "https://github.com/Iron627/lacrima",
-    "Generated": "2026-12-19 06:19:20",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lacrima+<version>&body=###%20Engine%20name%0ALacrima%0A%0A###%20Version%0A1.1.1"
+    "Generated": "2026-12-19 09:26:47",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lacrima+<version>&body=###%20Engine%20name%0ALacrima%0A%0A###%20Version%0A1.1.1",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "1.1.1",
+      "Published": "2026-07-02",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2026-06-24",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9.9",
+      "Published": "2026-06-19",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9.8",
+      "Published": "2026-06-14",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9.7",
+      "Published": "2026-06-13",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9.6",
+      "Published": "2026-06-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9.5",
+      "Published": "2026-06-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.9",
+      "Published": "2026-06-09",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.8",
+      "Published": "2026-06-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.7",
+      "Published": "2026-06-05",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.6",
+      "Published": "2026-06-04",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.5",
+      "Published": "2026-06-03",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.4",
+      "Published": "2026-06-01",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,6 +126,17 @@
     {
       "Version": "1.1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2225,
+      "Range": 30,
+      "Matches": 374,
+      "Score": "51%",
+      "AverageOpponentElo": 2207.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2338,
       "Range": 30,
@@ -75,14 +158,14 @@
     },
     {
       "Version": "1.1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2225,
-      "Range": 30,
-      "Matches": 374,
-      "Score": "51%",
-      "AverageOpponentElo": 2207.0,
-      "Draws": "27%"
+      "Elo": 2125,
+      "Range": 27,
+      "Matches": 500,
+      "Score": "48%",
+      "AverageOpponentElo": 2140.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.1.1",
@@ -108,14 +191,14 @@
     },
     {
       "Version": "1.1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2125,
-      "Range": 27,
-      "Matches": 500,
-      "Score": "48%",
-      "AverageOpponentElo": 2140.0,
-      "Draws": "23%"
+      "Elo": 1828,
+      "Range": 28,
+      "Matches": 450,
+      "Score": "49%",
+      "AverageOpponentElo": 1837.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.1.1",
@@ -138,17 +221,6 @@
       "Score": "48%",
       "AverageOpponentElo": 1998.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "1.1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1828,
-      "Range": 28,
-      "Matches": 450,
-      "Score": "49%",
-      "AverageOpponentElo": 1837.0,
-      "Draws": "20%"
     }
   ],
   "TestConditions": {
