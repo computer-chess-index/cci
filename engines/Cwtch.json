@@ -3,8 +3,12 @@
     "Name": "Cwtch",
     "Author": "Colin Jenkins",
     "Home": "https://github.com/op12no2/cwtch",
-    "Generated": "2026-12-19 09:04:18",
+    "Generated": "2026-12-19 11:03:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cwtch+<version>&body=###%20Engine%20name%0ACwtch%0A%0A###%20Version%0A6",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -128,6 +132,17 @@
     {
       "Version": "6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3312,
+      "Range": 23,
+      "Matches": 493,
+      "Score": "51%",
+      "AverageOpponentElo": 3303.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3306,
       "Range": 26,
@@ -146,28 +161,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3374.0,
       "Draws": "63%"
-    },
-    {
-      "Version": "6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3312,
-      "Range": 23,
-      "Matches": 493,
-      "Score": "51%",
-      "AverageOpponentElo": 3303.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3299,
-      "Range": 28,
-      "Matches": 364,
-      "Score": "52%",
-      "AverageOpponentElo": 3286.0,
-      "Draws": "55%"
     },
     {
       "Version": "6",
@@ -193,14 +186,14 @@
     },
     {
       "Version": "6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3059,
-      "Range": 27,
-      "Matches": 428,
+      "Elo": 3299,
+      "Range": 28,
+      "Matches": 364,
       "Score": "52%",
-      "AverageOpponentElo": 3035.0,
-      "Draws": "44%"
+      "AverageOpponentElo": 3286.0,
+      "Draws": "55%"
     },
     {
       "Version": "6",
@@ -225,15 +218,15 @@
       "Draws": "49%"
     },
     {
-      "Version": "5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3204,
-      "Range": 32,
-      "Matches": 274,
-      "Score": "54%",
-      "AverageOpponentElo": 3163.0,
-      "Draws": "53%"
+      "Version": "6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3059,
+      "Range": 27,
+      "Matches": 428,
+      "Score": "52%",
+      "AverageOpponentElo": 3035.0,
+      "Draws": "44%"
     },
     {
       "Version": "5",
@@ -259,14 +252,14 @@
     },
     {
       "Version": "5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3108,
-      "Range": 37,
-      "Matches": 224,
-      "Score": "52%",
-      "AverageOpponentElo": 3085.0,
-      "Draws": "46%"
+      "Elo": 3204,
+      "Range": 32,
+      "Matches": 274,
+      "Score": "54%",
+      "AverageOpponentElo": 3163.0,
+      "Draws": "53%"
     },
     {
       "Version": "5",
@@ -289,6 +282,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3116.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3108,
+      "Range": 37,
+      "Matches": 224,
+      "Score": "52%",
+      "AverageOpponentElo": 3085.0,
+      "Draws": "46%"
     },
     {
       "Version": "5",
