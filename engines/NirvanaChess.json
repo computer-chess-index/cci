@@ -1,10 +1,14 @@
 {
   "Engine": {
     "Name": "NirvanaChess",
-    "Author": null,
+    "Author": "Thomas Kolarik",
     "Home": null,
-    "Generated": "2026-12-19 09:37:49",
+    "Generated": "2026-12-19 11:39:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NirvanaChess+<version>&body=###%20Engine%20name%0ANirvanaChess%0A%0A###%20Version%0A2.5",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -59,17 +63,6 @@
     {
       "Version": "2.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2986,
-      "Range": 29,
-      "Matches": 390,
-      "Score": "51%",
-      "AverageOpponentElo": 2959.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2962,
       "Range": 13,
@@ -88,6 +81,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2890.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2986,
+      "Range": 29,
+      "Matches": 390,
+      "Score": "51%",
+      "AverageOpponentElo": 2959.0,
+      "Draws": "36%"
     },
     {
       "Version": "2.5",
