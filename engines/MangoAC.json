@@ -3,7 +3,7 @@
     "Name": "MangoAC",
     "Author": "José Andrés Morales Linares",
     "Home": "https://github.com/mango-computer/mango-paola-xboard",
-    "Generated": "2026-12-19 11:31:26",
+    "Generated": "2026-12-19 23:16:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MangoAC+<version>&body=###%20Engine%20name%0AMangoAC%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
@@ -103,6 +103,17 @@
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2095,
+      "Range": 41,
+      "Matches": 208,
+      "Score": "50%",
+      "AverageOpponentElo": 2099.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2111,
       "Range": 33,
@@ -121,17 +132,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2020.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2095,
-      "Range": 41,
-      "Matches": 208,
-      "Score": "50%",
-      "AverageOpponentElo": 2099.0,
-      "Draws": "25%"
     },
     {
       "Version": "1.2.0",
