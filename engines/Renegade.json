@@ -3,8 +3,12 @@
     "Name": "Renegade",
     "Author": "Krisztián Peőcz",
     "Home": "https://github.com/pkrisz99/Renegade",
-    "Generated": "2026-12-19 09:47:48",
+    "Generated": "2026-12-19 11:49:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Renegade+<version>&body=###%20Engine%20name%0ARenegade%0A%0A###%20Version%0A1.3.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -145,6 +149,17 @@
     {
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3549,
+      "Range": 33,
+      "Matches": 206,
+      "Score": "50%",
+      "AverageOpponentElo": 3553.0,
+      "Draws": "88%"
+    },
+    {
+      "Version": "1.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3614,
       "Range": 37,
@@ -163,28 +178,6 @@
       "Score": "53%",
       "AverageOpponentElo": 3483.0,
       "Draws": "79%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3549,
-      "Range": 33,
-      "Matches": 206,
-      "Score": "50%",
-      "AverageOpponentElo": 3553.0,
-      "Draws": "88%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3499,
-      "Range": 26,
-      "Matches": 368,
-      "Score": "54%",
-      "AverageOpponentElo": 3437.0,
-      "Draws": "74%"
     },
     {
       "Version": "1.3.1",
@@ -210,14 +203,14 @@
     },
     {
       "Version": "1.3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3248,
-      "Range": 21,
-      "Matches": 618,
-      "Score": "47%",
-      "AverageOpponentElo": 3272.0,
-      "Draws": "64%"
+      "Elo": 3499,
+      "Range": 26,
+      "Matches": 368,
+      "Score": "54%",
+      "AverageOpponentElo": 3437.0,
+      "Draws": "74%"
     },
     {
       "Version": "1.3.1",
@@ -240,6 +233,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3403.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "1.3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3248,
+      "Range": 21,
+      "Matches": 618,
+      "Score": "47%",
+      "AverageOpponentElo": 3272.0,
+      "Draws": "64%"
     },
     {
       "Version": "1.3.0",
