@@ -3,7 +3,7 @@
     "Name": "Ankax",
     "Author": "Amrou Anka",
     "Home": "https://github.com/amrouanka/ankax-chess",
-    "Generated": "2026-12-19 10:44:43",
+    "Generated": "2026-12-19 22:19:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ankax+<version>&body=###%20Engine%20name%0AAnkax%0A%0A###%20Version%0A1.1.0",
     "description": null,
     "descriptionShort": null,
@@ -192,17 +192,6 @@
     {
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2113,
-      "Range": 34,
-      "Matches": 318,
-      "Score": "50%",
-      "AverageOpponentElo": 2147.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2210,
       "Range": 40,
@@ -210,6 +199,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2230.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2113,
+      "Range": 34,
+      "Matches": 318,
+      "Score": "50%",
+      "AverageOpponentElo": 2147.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0.6",
@@ -280,17 +280,6 @@
     {
       "Version": "1.0.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2407,
-      "Range": 41,
-      "Matches": 204,
-      "Score": "52%",
-      "AverageOpponentElo": 2394.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "1.0.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2384,
       "Range": 43,
@@ -301,13 +290,13 @@
     },
     {
       "Version": "1.0.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2294,
+      "Elo": 2407,
       "Range": 41,
       "Matches": 204,
-      "Score": "50%",
-      "AverageOpponentElo": 2282.0,
+      "Score": "52%",
+      "AverageOpponentElo": 2394.0,
       "Draws": "29%"
     },
     {
@@ -323,14 +312,14 @@
     },
     {
       "Version": "1.0.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2071,
-      "Range": 42,
-      "Matches": 208,
-      "Score": "56%",
-      "AverageOpponentElo": 1994.0,
-      "Draws": "22%"
+      "Elo": 2294,
+      "Range": 41,
+      "Matches": 204,
+      "Score": "50%",
+      "AverageOpponentElo": 2282.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.0.4",
@@ -342,6 +331,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2041.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "1.0.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2071,
+      "Range": 42,
+      "Matches": 208,
+      "Score": "56%",
+      "AverageOpponentElo": 1994.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
