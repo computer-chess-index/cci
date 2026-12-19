@@ -3,8 +3,12 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-19 09:49:53",
+    "Generated": "2026-12-19 11:51:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -241,6 +245,17 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3534,
+      "Range": 11,
+      "Matches": 1994,
+      "Score": "50%",
+      "AverageOpponentElo": 3530.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3613,
       "Range": 36,
@@ -259,28 +274,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3544.0,
       "Draws": "86%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3534,
-      "Range": 11,
-      "Matches": 1994,
-      "Score": "50%",
-      "AverageOpponentElo": 3530.0,
-      "Draws": "86%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3502,
-      "Range": 27,
-      "Matches": 328,
-      "Score": "50%",
-      "AverageOpponentElo": 3501.0,
-      "Draws": "79%"
     },
     {
       "Version": "20240817",
@@ -306,14 +299,14 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3270,
-      "Range": 22,
-      "Matches": 538,
-      "Score": "47%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "63%"
+      "Elo": 3502,
+      "Range": 27,
+      "Matches": 328,
+      "Score": "50%",
+      "AverageOpponentElo": 3501.0,
+      "Draws": "79%"
     },
     {
       "Version": "20240817",
@@ -336,6 +329,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3402.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3270,
+      "Range": 22,
+      "Matches": 538,
+      "Score": "47%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "63%"
     }
   ],
   "TestConditions": {
