@@ -3,7 +3,7 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-19 11:28:46",
+    "Generated": "2026-12-19 23:13:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
     "description": null,
     "descriptionShort": null,
@@ -92,17 +92,6 @@
     {
       "Version": "11.13",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2530,
-      "Range": 49,
-      "Matches": 136,
-      "Score": "50%",
-      "AverageOpponentElo": 2523.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "11.13",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2504,
       "Range": 34,
@@ -113,14 +102,14 @@
     },
     {
       "Version": "11.13",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2446,
-      "Range": 50,
-      "Matches": 138,
-      "Score": "53%",
-      "AverageOpponentElo": 2410.0,
-      "Draws": "27%"
+      "Elo": 2530,
+      "Range": 49,
+      "Matches": 136,
+      "Score": "50%",
+      "AverageOpponentElo": 2523.0,
+      "Draws": "29%"
     },
     {
       "Version": "11.13",
@@ -132,6 +121,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2364.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "11.13",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2446,
+      "Range": 50,
+      "Matches": 138,
+      "Score": "53%",
+      "AverageOpponentElo": 2410.0,
+      "Draws": "27%"
     },
     {
       "Version": "11.13",
