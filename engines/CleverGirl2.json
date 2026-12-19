@@ -3,9 +3,26 @@
     "Name": "CleverGirl2",
     "Author": "Seth Kasmann",
     "Home": "https://github.com/aglasscage/clever-girl2",
-    "Generated": "2026-12-19 05:54:10",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CleverGirl2+<version>&body=###%20Engine%20name%0ACleverGirl2%0A%0A###%20Version%0A2.1"
+    "Generated": "2026-12-19 09:01:56",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CleverGirl2+<version>&body=###%20Engine%20name%0ACleverGirl2%0A%0A###%20Version%0A2.1",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2.1",
+      "Published": "2026-12-05",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2026-11-30",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -45,17 +62,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3563,
-      "Range": 47,
-      "Matches": 126,
-      "Score": "59%",
-      "AverageOpponentElo": 3355.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3619,
       "Range": 53,
@@ -66,14 +72,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3532,
-      "Range": 33,
-      "Matches": 248,
-      "Score": "60%",
-      "AverageOpponentElo": 3380.0,
-      "Draws": "68%"
+      "Elo": 3563,
+      "Range": 47,
+      "Matches": 126,
+      "Score": "59%",
+      "AverageOpponentElo": 3355.0,
+      "Draws": "72%"
     },
     {
       "Version": "2.1",
@@ -85,6 +91,17 @@
       "Score": "59%",
       "AverageOpponentElo": 3468.0,
       "Draws": "76%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3532,
+      "Range": 33,
+      "Matches": 248,
+      "Score": "60%",
+      "AverageOpponentElo": 3380.0,
+      "Draws": "68%"
     },
     {
       "Version": "2.1",
