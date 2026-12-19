@@ -3,7 +3,7 @@
     "Name": "Chess3",
     "Author": "Paul Sonkoly",
     "Home": "https://github.com/paulsonkoly/chess-3",
-    "Generated": "2026-12-19 10:57:54",
+    "Generated": "2026-12-19 22:35:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess3+<version>&body=###%20Engine%20name%0AChess3%0A%0A###%20Version%0A4.0",
     "description": null,
     "descriptionShort": null,
@@ -241,6 +241,17 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2762,
+      "Range": 32,
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 2758.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2770,
       "Range": 41,
@@ -259,17 +270,6 @@
       "Score": "56%",
       "AverageOpponentElo": 2637.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2762,
-      "Range": 32,
-      "Matches": 320,
-      "Score": "50%",
-      "AverageOpponentElo": 2758.0,
-      "Draws": "35%"
     },
     {
       "Version": "3.0",
