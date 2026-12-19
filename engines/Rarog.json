@@ -3,7 +3,7 @@
     "Name": "Rarog",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/rarog",
-    "Generated": "2026-12-19 11:48:21",
+    "Generated": "2026-12-19 23:37:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rarog+<version>&body=###%20Engine%20name%0ARarog%0A%0A###%20Version%0A2.4.0",
     "description": null,
     "descriptionShort": null,
@@ -347,17 +347,6 @@
     {
       "Version": "2.7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3210,
-      "Range": 29,
-      "Matches": 330,
-      "Score": "49%",
-      "AverageOpponentElo": 3220.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "2.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3333,
       "Range": 29,
@@ -365,6 +354,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3341.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "2.7.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3210,
+      "Range": 29,
+      "Matches": 330,
+      "Score": "49%",
+      "AverageOpponentElo": 3220.0,
+      "Draws": "58%"
     },
     {
       "Version": "2.7.0",
@@ -589,6 +589,17 @@
     {
       "Version": "2.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2448,
+      "Range": 36,
+      "Matches": 252,
+      "Score": "41%",
+      "AverageOpponentElo": 2542.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "2.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2614,
       "Range": 36,
@@ -607,17 +618,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2635.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "2.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2448,
-      "Range": 36,
-      "Matches": 252,
-      "Score": "41%",
-      "AverageOpponentElo": 2542.0,
-      "Draws": "33%"
     }
   ],
   "TestConditions": {
