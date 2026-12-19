@@ -3,8 +3,12 @@
     "Name": "Crucible",
     "Author": "Rithik Banerjee",
     "Home": "https://github.com/rithikbanerjee314/crucible",
-    "Generated": "2026-12-19 09:03:53",
+    "Generated": "2026-12-19 11:02:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crucible+<version>&body=###%20Engine%20name%0ACrucible%0A%0A###%20Version%0A1.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,6 +70,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2182,
+      "Range": 29,
+      "Matches": 436,
+      "Score": "52%",
+      "AverageOpponentElo": 2167.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2291,
       "Range": 33,
@@ -87,14 +102,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2182,
-      "Range": 29,
-      "Matches": 436,
-      "Score": "52%",
-      "AverageOpponentElo": 2167.0,
-      "Draws": "22%"
+      "Elo": 2048,
+      "Range": 28,
+      "Matches": 482,
+      "Score": "46%",
+      "AverageOpponentElo": 2113.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.0.0",
@@ -117,17 +132,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2126.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2048,
-      "Range": 28,
-      "Matches": 482,
-      "Score": "46%",
-      "AverageOpponentElo": 2113.0,
-      "Draws": "20%"
     },
     {
       "Version": "1.0.0",
