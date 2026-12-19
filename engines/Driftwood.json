@@ -3,8 +3,12 @@
     "Name": "Driftwood",
     "Author": "Joshua Meyer",
     "Home": "https://github.com/jmeyer2030/Driftwood-Chess-Engine",
-    "Generated": "2026-12-19 09:08:00",
+    "Generated": "2026-12-19 11:07:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Driftwood+<version>&body=###%20Engine%20name%0ADriftwood%0A%0A###%20Version%0A6.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,6 +70,17 @@
     {
       "Version": "6.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2596,
+      "Range": 26,
+      "Matches": 478,
+      "Score": "50%",
+      "AverageOpponentElo": 2596.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "6.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2677,
       "Range": 32,
@@ -87,14 +102,14 @@
     },
     {
       "Version": "6.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2596,
+      "Elo": 2488,
       "Range": 26,
-      "Matches": 478,
+      "Matches": 500,
       "Score": "50%",
-      "AverageOpponentElo": 2596.0,
-      "Draws": "30%"
+      "AverageOpponentElo": 2483.0,
+      "Draws": "27%"
     },
     {
       "Version": "6.0.0",
@@ -117,17 +132,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2566.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "6.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2488,
-      "Range": 26,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 2483.0,
-      "Draws": "27%"
     },
     {
       "Version": "6.0.0",
