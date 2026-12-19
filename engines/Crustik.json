@@ -3,9 +3,36 @@
     "Name": "Crustik",
     "Author": "Dejon Eltahan",
     "Home": "https://github.com/Dejon51/Crustik",
-    "Generated": "2026-12-19 05:56:12",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crustik+<version>&body=###%20Engine%20name%0ACrustik%0A%0A###%20Version%0A0.3.0"
+    "Generated": "2026-12-19 09:03:57",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crustik+<version>&body=###%20Engine%20name%0ACrustik%0A%0A###%20Version%0A0.3.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "0.5.0",
+      "Published": "2026-11-16",
+      "Comment": null
+    },
+    {
+      "Version": "0.4.0",
+      "Published": "2026-10-05",
+      "Comment": null
+    },
+    {
+      "Version": "0.3.0",
+      "Published": "2026-08-27",
+      "Comment": null
+    },
+    {
+      "Version": "0.2.0",
+      "Published": "2026-06-26",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -114,17 +141,6 @@
     {
       "Version": "0.5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2990,
-      "Range": 28,
-      "Matches": 372,
-      "Score": "50%",
-      "AverageOpponentElo": 2990.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "0.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3128,
       "Range": 33,
@@ -134,15 +150,15 @@
       "Draws": "56%"
     },
     {
-      "Version": "0.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "0.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2950,
-      "Range": 26,
-      "Matches": 452,
-      "Score": "49%",
-      "AverageOpponentElo": 2958.0,
-      "Draws": "45%"
+      "Elo": 2990,
+      "Range": 28,
+      "Matches": 372,
+      "Score": "50%",
+      "AverageOpponentElo": 2990.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.3.0",
@@ -165,6 +181,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3011.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "0.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2950,
+      "Range": 26,
+      "Matches": 452,
+      "Score": "49%",
+      "AverageOpponentElo": 2958.0,
+      "Draws": "45%"
     },
     {
       "Version": "0.3.0",
