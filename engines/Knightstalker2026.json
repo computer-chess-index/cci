@@ -3,8 +3,12 @@
     "Name": "Knightstalker2026",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker-2026",
-    "Generated": "2026-12-19 09:25:48",
+    "Generated": "2026-12-19 11:26:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Knightstalker2026+<version>&body=###%20Engine%20name%0AKnightstalker2026%0A%0A###%20Version%0A2026.6",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -156,17 +160,6 @@
     {
       "Version": "2026.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2527,
-      "Range": 71,
-      "Matches": 64,
-      "Score": "51%",
-      "AverageOpponentElo": 2518.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2026.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2477,
       "Range": 40,
@@ -174,6 +167,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2477.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "2026.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2527,
+      "Range": 71,
+      "Matches": 64,
+      "Score": "51%",
+      "AverageOpponentElo": 2518.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
