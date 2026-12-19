@@ -3,7 +3,7 @@
     "Name": "MihanSolo",
     "Author": "Benaragama Mihan",
     "Home": "https://github.com/montypylons/mihansolo_bot",
-    "Generated": "2026-12-19 11:33:31",
+    "Generated": "2026-12-19 23:19:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MihanSolo+<version>&body=###%20Engine%20name%0AMihanSolo%0A%0A###%20Version%0A9.0.0",
     "description": null,
     "descriptionShort": null,
@@ -143,6 +143,17 @@
     {
       "Version": "9.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1395,
+      "Range": 26,
+      "Matches": 542,
+      "Score": "55%",
+      "AverageOpponentElo": 1349.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "9.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1362,
       "Range": 36,
@@ -164,13 +175,13 @@
     },
     {
       "Version": "9.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1395,
-      "Range": 26,
-      "Matches": 542,
-      "Score": "55%",
-      "AverageOpponentElo": 1349.0,
+      "Elo": 1224,
+      "Range": 24,
+      "Matches": 682,
+      "Score": "54%",
+      "AverageOpponentElo": 1169.0,
       "Draws": "29%"
     },
     {
@@ -194,17 +205,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1211.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "9.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1224,
-      "Range": 24,
-      "Matches": 682,
-      "Score": "54%",
-      "AverageOpponentElo": 1169.0,
-      "Draws": "29%"
     }
   ],
   "TestConditions": {
