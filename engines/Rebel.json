@@ -3,7 +3,7 @@
     "Name": "Rebel",
     "Author": "Ed Schroder",
     "Home": null,
-    "Generated": "2026-12-19 11:49:01",
+    "Generated": "2026-12-19 23:38:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rebel+<version>&body=###%20Engine%20name%0ARebel%0A%0A###%20Version%0A16.2",
     "description": null,
     "descriptionShort": null,
@@ -70,6 +70,17 @@
     {
       "Version": "16.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3470,
+      "Range": 11,
+      "Matches": 1990,
+      "Score": "50%",
+      "AverageOpponentElo": 3468.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3457,
       "Range": 29,
@@ -88,17 +99,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3502.0,
       "Draws": "76%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3470,
-      "Range": 11,
-      "Matches": 1990,
-      "Score": "50%",
-      "AverageOpponentElo": 3468.0,
-      "Draws": "83%"
     },
     {
       "Version": "16.2",
@@ -136,17 +136,6 @@
     {
       "Version": "16.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3120,
-      "Range": 22,
-      "Matches": 584,
-      "Score": "47%",
-      "AverageOpponentElo": 3140.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3255,
       "Range": 26,
@@ -165,6 +154,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3185.0,
       "Draws": "61%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3120,
+      "Range": 22,
+      "Matches": 584,
+      "Score": "47%",
+      "AverageOpponentElo": 3140.0,
+      "Draws": "57%"
     }
   ],
   "TestConditions": {
