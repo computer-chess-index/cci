@@ -3,8 +3,12 @@
     "Name": "Monolith",
     "Author": "Jonas Mayr",
     "Home": "https://github.com/cimarronOST/Monolith",
-    "Generated": "2026-12-19 09:34:01",
+    "Generated": "2026-12-19 11:35:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Monolith+<version>&body=###%20Engine%20name%0AMonolith%0A%0A###%20Version%0A3.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -76,17 +80,6 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3127,
-      "Range": 24,
-      "Matches": 486,
-      "Score": "49%",
-      "AverageOpponentElo": 3133.0,
-      "Draws": "50%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3163,
       "Range": 31,
@@ -105,6 +98,28 @@
       "Score": "47%",
       "AverageOpponentElo": 3104.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3127,
+      "Range": 24,
+      "Matches": 486,
+      "Score": "49%",
+      "AverageOpponentElo": 3133.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2979,
+      "Range": 24,
+      "Matches": 520,
+      "Score": "49%",
+      "AverageOpponentElo": 2993.0,
+      "Draws": "45%"
     },
     {
       "Version": "3.0",
@@ -130,28 +145,6 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2979,
-      "Range": 24,
-      "Matches": 520,
-      "Score": "49%",
-      "AverageOpponentElo": 2993.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2776,
-      "Range": 30,
-      "Matches": 344,
-      "Score": "51%",
-      "AverageOpponentElo": 2770.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2651,
@@ -171,6 +164,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2785.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2776,
+      "Range": 30,
+      "Matches": 344,
+      "Score": "51%",
+      "AverageOpponentElo": 2770.0,
+      "Draws": "37%"
     }
   ],
   "TestConditions": {
