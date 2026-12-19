@@ -3,7 +3,7 @@
     "Name": "Kreveta",
     "Author": "Daniel Michna",
     "Home": "https://github.com/ZlomenyMesic/Kreveta",
-    "Generated": "2026-12-19 11:26:55",
+    "Generated": "2026-12-19 23:11:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kreveta+<version>&body=###%20Engine%20name%0AKreveta%0A%0A###%20Version%0A2.3.1",
     "description": null,
     "descriptionShort": null,
@@ -325,6 +325,17 @@
     {
       "Version": "2.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2248,
+      "Range": 35,
+      "Matches": 272,
+      "Score": "51%",
+      "AverageOpponentElo": 2236.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2145,
       "Range": 51,
@@ -343,17 +354,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2165.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2248,
-      "Range": 35,
-      "Matches": 272,
-      "Score": "51%",
-      "AverageOpponentElo": 2236.0,
-      "Draws": "28%"
     },
     {
       "Version": "2.3.0",
@@ -391,6 +391,17 @@
     {
       "Version": "2.3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1778,
+      "Range": 51,
+      "Matches": 140,
+      "Score": "44%",
+      "AverageOpponentElo": 1836.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1678,
       "Range": 35,
@@ -409,17 +420,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1901.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1778,
-      "Range": 51,
-      "Matches": 140,
-      "Score": "44%",
-      "AverageOpponentElo": 1836.0,
-      "Draws": "24%"
     },
     {
       "Version": "2.2.5",
