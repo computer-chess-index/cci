@@ -3,9 +3,51 @@
     "Name": "Cwtch",
     "Author": "Colin Jenkins",
     "Home": "https://github.com/op12no2/cwtch",
-    "Generated": "2026-12-19 05:56:35",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cwtch+<version>&body=###%20Engine%20name%0ACwtch%0A%0A###%20Version%0A6"
+    "Generated": "2026-12-19 09:04:18",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cwtch+<version>&body=###%20Engine%20name%0ACwtch%0A%0A###%20Version%0A6",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "7.1",
+      "Published": "2026-11-01",
+      "Comment": null
+    },
+    {
+      "Version": "2to6",
+      "Published": "2026-07-09",
+      "Comment": null
+    },
+    {
+      "Version": "6",
+      "Published": "2026-07-06",
+      "Comment": null
+    },
+    {
+      "Version": "5",
+      "Published": "2026-04-06",
+      "Comment": null
+    },
+    {
+      "Version": "4",
+      "Published": "2025-12-05",
+      "Comment": null
+    },
+    {
+      "Version": "3",
+      "Published": "2025-09-27",
+      "Comment": null
+    },
+    {
+      "Version": "2",
+      "Published": "2025-09-19",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -119,17 +161,6 @@
     {
       "Version": "6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3237,
-      "Range": 25,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 3245.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3299,
       "Range": 28,
@@ -151,14 +182,14 @@
     },
     {
       "Version": "6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3027,
-      "Range": 24,
-      "Matches": 488,
-      "Score": "48%",
-      "AverageOpponentElo": 3039.0,
-      "Draws": "49%"
+      "Elo": 3237,
+      "Range": 25,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 3245.0,
+      "Draws": "61%"
     },
     {
       "Version": "6",
@@ -181,6 +212,28 @@
       "Score": "49%",
       "AverageOpponentElo": 2965.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3027,
+      "Range": 24,
+      "Matches": 488,
+      "Score": "48%",
+      "AverageOpponentElo": 3039.0,
+      "Draws": "49%"
+    },
+    {
+      "Version": "5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3204,
+      "Range": 32,
+      "Matches": 274,
+      "Score": "54%",
+      "AverageOpponentElo": 3163.0,
+      "Draws": "53%"
     },
     {
       "Version": "5",
@@ -206,14 +259,14 @@
     },
     {
       "Version": "5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3204,
-      "Range": 32,
-      "Matches": 274,
-      "Score": "54%",
-      "AverageOpponentElo": 3163.0,
-      "Draws": "53%"
+      "Elo": 3108,
+      "Range": 37,
+      "Matches": 224,
+      "Score": "52%",
+      "AverageOpponentElo": 3085.0,
+      "Draws": "46%"
     },
     {
       "Version": "5",
@@ -236,17 +289,6 @@
       "Score": "53%",
       "AverageOpponentElo": 3116.0,
       "Draws": "51%"
-    },
-    {
-      "Version": "5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3108,
-      "Range": 37,
-      "Matches": 224,
-      "Score": "52%",
-      "AverageOpponentElo": 3085.0,
-      "Draws": "46%"
     },
     {
       "Version": "5",
