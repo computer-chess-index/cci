@@ -3,8 +3,12 @@
     "Name": "Cyrus",
     "Author": "Steve Maughan",
     "Home": "https://github.com/stevemaughan/Cyrus-IS-Chess",
-    "Generated": "2026-12-19 09:04:30",
+    "Generated": "2026-12-19 11:03:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cyrus+<version>&body=###%20Engine%20name%0ACyrus%0A%0A###%20Version%0A1.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -57,6 +61,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1705,
+      "Range": 29,
+      "Matches": 418,
+      "Score": "45%",
+      "AverageOpponentElo": 1767.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1796,
       "Range": 43,
@@ -67,13 +82,13 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1705,
-      "Range": 29,
-      "Matches": 418,
-      "Score": "45%",
-      "AverageOpponentElo": 1767.0,
+      "Elo": 1636,
+      "Range": 30,
+      "Matches": 388,
+      "Score": "52%",
+      "AverageOpponentElo": 1615.0,
       "Draws": "28%"
     },
     {
@@ -86,17 +101,6 @@
       "Score": "50%",
       "AverageOpponentElo": 1694.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1636,
-      "Range": 30,
-      "Matches": 388,
-      "Score": "52%",
-      "AverageOpponentElo": 1615.0,
-      "Draws": "28%"
     },
     {
       "Version": "1.0.0",
