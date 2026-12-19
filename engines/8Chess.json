@@ -3,9 +3,36 @@
     "Name": "8Chess",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/EightChess-Team/8chess",
-    "Generated": "2026-12-19 05:35:30",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+8Chess+<version>&body=###%20Engine%20name%0A8Chess%0A%0A###%20Version%0A2"
+    "Generated": "2026-12-19 08:42:36",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+8Chess+<version>&body=###%20Engine%20name%0A8Chess%0A%0A###%20Version%0A2",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "2",
+      "Published": "2026-11-17",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.10",
+      "Published": "2026-10-24",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.8",
+      "Published": "2026-10-24",
+      "Comment": null
+    },
+    {
+      "Version": "networks",
+      "Published": "2026-10-21",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -105,17 +132,6 @@
     {
       "Version": "2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3413,
-      "Range": 31,
-      "Matches": 286,
-      "Score": "51%",
-      "AverageOpponentElo": 3355.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3540,
       "Range": 47,
@@ -123,6 +139,17 @@
       "Score": "62%",
       "AverageOpponentElo": 3332.0,
       "Draws": "63%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3413,
+      "Range": 31,
+      "Matches": 286,
+      "Score": "51%",
+      "AverageOpponentElo": 3355.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0.10",
