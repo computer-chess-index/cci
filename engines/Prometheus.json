@@ -3,7 +3,7 @@
     "Name": "Prometheus",
     "Author": "Gisi Alex",
     "Home": "https://github.com/AlexGisi/prometheus-chess",
-    "Generated": "2026-12-19 11:45:54",
+    "Generated": "2026-12-19 23:34:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prometheus+<version>&body=###%20Engine%20name%0APrometheus%0A%0A###%20Version%0A0.2.1",
     "description": null,
     "descriptionShort": null,
@@ -80,17 +80,6 @@
     {
       "Version": "0.2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1551,
-      "Range": 25,
-      "Matches": 608,
-      "Score": "43%",
-      "AverageOpponentElo": 1655.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "0.2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1613,
       "Range": 42,
@@ -112,14 +101,14 @@
     },
     {
       "Version": "0.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1511,
-      "Range": 38,
-      "Matches": 242,
-      "Score": "47%",
-      "AverageOpponentElo": 1539.0,
-      "Draws": "21%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1551,
+      "Range": 25,
+      "Matches": 608,
+      "Score": "43%",
+      "AverageOpponentElo": 1655.0,
+      "Draws": "19%"
     },
     {
       "Version": "0.2.1",
@@ -145,14 +134,14 @@
     },
     {
       "Version": "0.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1381,
+      "Elo": 1511,
       "Range": 38,
-      "Matches": 274,
-      "Score": "53%",
-      "AverageOpponentElo": 1347.0,
-      "Draws": "16%"
+      "Matches": 242,
+      "Score": "47%",
+      "AverageOpponentElo": 1539.0,
+      "Draws": "21%"
     },
     {
       "Version": "0.2.1",
@@ -175,6 +164,17 @@
       "Score": "51%",
       "AverageOpponentElo": 1382.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "0.2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1381,
+      "Range": 38,
+      "Matches": 274,
+      "Score": "53%",
+      "AverageOpponentElo": 1347.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
