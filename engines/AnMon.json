@@ -3,9 +3,21 @@
     "Name": "AnMon",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-19 05:39:20",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AnMon+<version>&body=###%20Engine%20name%0AAnMon%0A%0A###%20Version%0A5.75"
+    "Generated": "2026-12-19 08:46:34",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AnMon+<version>&body=###%20Engine%20name%0AAnMon%0A%0A###%20Version%0A5.75",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "5.75",
+      "Published": "2009-07-01",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -58,17 +70,6 @@
     {
       "Version": "5.75",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2109,
-      "Range": 13,
-      "Matches": 2126,
-      "Score": "51%",
-      "AverageOpponentElo": 2097.0,
-      "Draws": "18%"
-    },
-    {
-      "Version": "5.75",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2001,
       "Range": 35,
@@ -87,6 +88,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2002.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "5.75",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2109,
+      "Range": 13,
+      "Matches": 2126,
+      "Score": "51%",
+      "AverageOpponentElo": 2097.0,
+      "Draws": "18%"
     }
   ],
   "TestConditions": {
