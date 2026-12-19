@@ -3,8 +3,12 @@
     "Name": "Fairy-Stockfish",
     "Author": null,
     "Home": "https://github.com/fairy-stockfish/Fairy-Stockfish",
-    "Generated": "2026-12-19 09:11:43",
+    "Generated": "2026-12-19 11:11:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fairy-Stockfish+<version>&body=###%20Engine%20name%0AFairy-Stockfish%0A%0A###%20Version%0A14",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -116,17 +120,6 @@
     {
       "Version": "14",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3325,
-      "Range": 11,
-      "Matches": 2040,
-      "Score": "51%",
-      "AverageOpponentElo": 3320.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "14",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3313,
       "Range": 24,
@@ -145,6 +138,28 @@
       "Score": "50%",
       "AverageOpponentElo": 3340.0,
       "Draws": "60%"
+    },
+    {
+      "Version": "14",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3325,
+      "Range": 11,
+      "Matches": 2040,
+      "Score": "51%",
+      "AverageOpponentElo": 3320.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "14",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3167,
+      "Range": 23,
+      "Matches": 542,
+      "Score": "51%",
+      "AverageOpponentElo": 3150.0,
+      "Draws": "46%"
     },
     {
       "Version": "14",
@@ -170,14 +185,14 @@
     },
     {
       "Version": "14",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3167,
-      "Range": 23,
-      "Matches": 542,
-      "Score": "51%",
-      "AverageOpponentElo": 3150.0,
-      "Draws": "46%"
+      "Elo": 2766,
+      "Range": 22,
+      "Matches": 636,
+      "Score": "49%",
+      "AverageOpponentElo": 2776.0,
+      "Draws": "36%"
     },
     {
       "Version": "14",
@@ -200,17 +215,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2939.0,
       "Draws": "39%"
-    },
-    {
-      "Version": "14",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2766,
-      "Range": 22,
-      "Matches": 636,
-      "Score": "49%",
-      "AverageOpponentElo": 2776.0,
-      "Draws": "36%"
     }
   ],
   "TestConditions": {
