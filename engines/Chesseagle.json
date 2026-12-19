@@ -3,7 +3,7 @@
     "Name": "Chesseagle",
     "Author": "Khalid Almehairbi",
     "Home": "https://github.com/KMA-DB/ChessEagle",
-    "Generated": "2026-12-19 10:58:28",
+    "Generated": "2026-12-19 22:36:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesseagle+<version>&body=###%20Engine%20name%0AChesseagle%0A%0A###%20Version%0A1.2",
     "description": null,
     "descriptionShort": null,
@@ -66,17 +66,6 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3313,
-      "Range": 28,
-      "Matches": 368,
-      "Score": "56%",
-      "AverageOpponentElo": 3240.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3397,
       "Range": 36,
@@ -87,14 +76,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3218,
-      "Range": 25,
-      "Matches": 472,
-      "Score": "48%",
-      "AverageOpponentElo": 3210.0,
-      "Draws": "53%"
+      "Elo": 3313,
+      "Range": 28,
+      "Matches": 368,
+      "Score": "56%",
+      "AverageOpponentElo": 3240.0,
+      "Draws": "57%"
     },
     {
       "Version": "1.2",
@@ -106,6 +95,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3282.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3218,
+      "Range": 25,
+      "Matches": 472,
+      "Score": "48%",
+      "AverageOpponentElo": 3210.0,
+      "Draws": "53%"
     },
     {
       "Version": "1.2",
