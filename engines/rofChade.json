@@ -3,8 +3,12 @@
     "Name": "rofChade",
     "Author": "Ronald Friederich",
     "Home": "https://rofchade.nl/",
-    "Generated": "2026-12-19 09:49:28",
+    "Generated": "2026-12-19 11:51:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+rofChade+<version>&body=###%20Engine%20name%0ArofChade%0A%0A###%20Version%0A3.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,6 +70,17 @@
     {
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3505,
+      "Range": 35,
+      "Matches": 204,
+      "Score": "50%",
+      "AverageOpponentElo": 3503.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3474,
       "Range": 11,
@@ -84,28 +99,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3483.0,
       "Draws": "76%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3505,
-      "Range": 35,
-      "Matches": 204,
-      "Score": "50%",
-      "AverageOpponentElo": 3503.0,
-      "Draws": "76%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3432,
-      "Range": 11,
-      "Matches": 1960,
-      "Score": "50%",
-      "AverageOpponentElo": 3429.0,
-      "Draws": "77%"
     },
     {
       "Version": "3.1",
@@ -131,14 +124,14 @@
     },
     {
       "Version": "3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3229,
+      "Elo": 3432,
       "Range": 11,
-      "Matches": 2124,
+      "Matches": 1960,
       "Score": "50%",
-      "AverageOpponentElo": 3225.0,
-      "Draws": "64%"
+      "AverageOpponentElo": 3429.0,
+      "Draws": "77%"
     },
     {
       "Version": "3.1",
@@ -161,6 +154,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3244.0,
       "Draws": "57%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3229,
+      "Range": 11,
+      "Matches": 2124,
+      "Score": "50%",
+      "AverageOpponentElo": 3225.0,
+      "Draws": "64%"
     }
   ],
   "TestConditions": {
