@@ -3,8 +3,12 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-19 09:19:04",
+    "Generated": "2026-12-19 11:18:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -99,17 +103,6 @@
     {
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3378,
-      "Range": 24,
-      "Matches": 448,
-      "Score": "51%",
-      "AverageOpponentElo": 3366.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3432,
       "Range": 30,
@@ -131,14 +124,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3129,
-      "Range": 21,
-      "Matches": 654,
+      "Elo": 3378,
+      "Range": 24,
+      "Matches": 448,
       "Score": "51%",
-      "AverageOpponentElo": 3120.0,
-      "Draws": "56%"
+      "AverageOpponentElo": 3366.0,
+      "Draws": "70%"
     },
     {
       "Version": "1.4.2",
@@ -161,6 +154,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3071.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3129,
+      "Range": 21,
+      "Matches": 654,
+      "Score": "51%",
+      "AverageOpponentElo": 3120.0,
+      "Draws": "56%"
     }
   ],
   "TestConditions": {
