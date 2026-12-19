@@ -3,7 +3,7 @@
     "Name": "Chelo",
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-18 05:50:56",
+    "Generated": "2026-12-19 05:50:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0"
   },
   "Ratings": {
@@ -47,10 +47,10 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 729,
-      "Range": 127,
+      "Range": 126,
       "Matches": 40,
       "Score": "15%",
-      "AverageOpponentElo": 1307.0,
+      "AverageOpponentElo": 1305.0,
       "Draws": "20%"
     },
     {
@@ -61,19 +61,8 @@
       "Range": 44,
       "Matches": 250,
       "Score": "32%",
-      "AverageOpponentElo": 941.0,
+      "AverageOpponentElo": 942.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 470,
-      "Range": 73,
-      "Matches": 76,
-      "Score": "33%",
-      "AverageOpponentElo": 802.0,
-      "Draws": "26%"
     },
     {
       "Version": "1.0",
@@ -88,14 +77,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 397,
-      "Range": 63,
-      "Matches": 96,
-      "Score": "30%",
-      "AverageOpponentElo": 729.0,
-      "Draws": "36%"
+      "Elo": 470,
+      "Range": 73,
+      "Matches": 76,
+      "Score": "33%",
+      "AverageOpponentElo": 802.0,
+      "Draws": "26%"
     },
     {
       "Version": "1.0",
@@ -107,6 +96,17 @@
       "Score": "32%",
       "AverageOpponentElo": 795.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 397,
+      "Range": 63,
+      "Matches": 96,
+      "Score": "30%",
+      "AverageOpponentElo": 729.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
