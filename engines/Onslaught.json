@@ -3,8 +3,12 @@
     "Name": "Onslaught",
     "Author": "Kai Chung",
     "Home": "https://github.com/kachhy/Onslaught",
-    "Generated": "2026-12-19 09:39:18",
+    "Generated": "2026-12-19 11:40:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onslaught+<version>&body=###%20Engine%20name%0AOnslaught%0A%0A###%20Version%0A2.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -100,17 +104,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3413,
-      "Range": 31,
-      "Matches": 266,
-      "Score": "50%",
-      "AverageOpponentElo": 3416.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3312,
       "Range": 24,
@@ -118,6 +111,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3312.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3413,
+      "Range": 31,
+      "Matches": 266,
+      "Score": "50%",
+      "AverageOpponentElo": 3416.0,
+      "Draws": "69%"
     },
     {
       "Version": "2.1",
@@ -144,17 +148,6 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2905,
-      "Range": 24,
-      "Matches": 524,
-      "Score": "53%",
-      "AverageOpponentElo": 2881.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3052,
       "Range": 28,
@@ -162,6 +155,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3066.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2905,
+      "Range": 24,
+      "Matches": 524,
+      "Score": "53%",
+      "AverageOpponentElo": 2881.0,
+      "Draws": "43%"
     },
     {
       "Version": "2.0",
