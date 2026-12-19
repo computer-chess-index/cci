@@ -3,9 +3,96 @@
     "Name": "Lizard",
     "Author": "Liam McGuire",
     "Home": "https://github.com/liamt19/Lizard",
-    "Generated": "2026-12-19 06:21:14",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2"
+    "Generated": "2026-12-19 09:28:36",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "11.2",
+      "Published": "2025-01-08",
+      "Comment": null
+    },
+    {
+      "Version": "11.1.5",
+      "Published": "2024-12-30",
+      "Comment": null
+    },
+    {
+      "Version": "11.1",
+      "Published": "2024-11-11",
+      "Comment": null
+    },
+    {
+      "Version": "11.0",
+      "Published": "2024-09-26",
+      "Comment": null
+    },
+    {
+      "Version": "10.5",
+      "Published": "2024-07-13",
+      "Comment": null
+    },
+    {
+      "Version": "10.4",
+      "Published": "2024-06-03",
+      "Comment": null
+    },
+    {
+      "Version": "10.3",
+      "Published": "2024-03-09",
+      "Comment": null
+    },
+    {
+      "Version": "10.2",
+      "Published": "2024-02-10",
+      "Comment": null
+    },
+    {
+      "Version": "10.1",
+      "Published": "2024-01-13",
+      "Comment": null
+    },
+    {
+      "Version": "10.0",
+      "Published": "2024-01-05",
+      "Comment": null
+    },
+    {
+      "Version": "9.3.1",
+      "Published": "2023-12-30",
+      "Comment": null
+    },
+    {
+      "Version": "9.3",
+      "Published": "2023-12-23",
+      "Comment": null
+    },
+    {
+      "Version": "9.2",
+      "Published": "2023-11-06",
+      "Comment": null
+    },
+    {
+      "Version": "9.1",
+      "Published": "2023-10-10",
+      "Comment": null
+    },
+    {
+      "Version": "8.4",
+      "Published": "2023-09-18",
+      "Comment": null
+    },
+    {
+      "Version": "6.2",
+      "Published": "2023-07-13",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -94,6 +181,17 @@
     {
       "Version": "11.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3529,
+      "Range": 12,
+      "Matches": 1692,
+      "Score": "50%",
+      "AverageOpponentElo": 3530.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "11.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3609,
       "Range": 36,
@@ -111,17 +209,6 @@
       "Matches": 276,
       "Score": "51%",
       "AverageOpponentElo": 3534.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "11.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3529,
-      "Range": 12,
-      "Matches": 1692,
-      "Score": "50%",
-      "AverageOpponentElo": 3530.0,
       "Draws": "87%"
     },
     {
@@ -226,6 +313,17 @@
     {
       "Version": "11.1.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3460,
+      "Range": 33,
+      "Matches": 244,
+      "Score": "57%",
+      "AverageOpponentElo": 3386.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "11.1.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3474,
       "Range": 21,
@@ -247,14 +345,14 @@
     },
     {
       "Version": "11.1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3460,
+      "Elo": 3178,
       "Range": 33,
-      "Matches": 244,
-      "Score": "57%",
-      "AverageOpponentElo": 3386.0,
-      "Draws": "71%"
+      "Matches": 254,
+      "Score": "52%",
+      "AverageOpponentElo": 3151.0,
+      "Draws": "58%"
     },
     {
       "Version": "11.1.5",
@@ -277,17 +375,6 @@
       "Score": "56%",
       "AverageOpponentElo": 3305.0,
       "Draws": "72%"
-    },
-    {
-      "Version": "11.1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3178,
-      "Range": 33,
-      "Matches": 254,
-      "Score": "52%",
-      "AverageOpponentElo": 3151.0,
-      "Draws": "58%"
     },
     {
       "Version": "11.0",
