@@ -3,8 +3,12 @@
     "Name": "Lynx",
     "Author": "Eduardo Caceres",
     "Home": "https://github.com/lynx-chess/Lynx",
-    "Generated": "2026-12-19 09:29:44",
+    "Generated": "2026-12-19 11:30:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lynx+<version>&body=###%20Engine%20name%0ALynx%0A%0A###%20Version%0A1.11.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -314,17 +318,6 @@
     {
       "Version": "1.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3150,
-      "Range": 22,
-      "Matches": 574,
-      "Score": "52%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "1.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3198,
       "Range": 29,
@@ -346,14 +339,14 @@
     },
     {
       "Version": "1.11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2836,
-      "Range": 19,
-      "Matches": 828,
-      "Score": "50%",
-      "AverageOpponentElo": 2832.0,
-      "Draws": "40%"
+      "Elo": 3150,
+      "Range": 22,
+      "Matches": 574,
+      "Score": "52%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "55%"
     },
     {
       "Version": "1.11.0",
@@ -376,6 +369,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2705.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "1.11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2836,
+      "Range": 19,
+      "Matches": 828,
+      "Score": "50%",
+      "AverageOpponentElo": 2832.0,
+      "Draws": "40%"
     }
   ],
   "TestConditions": {
