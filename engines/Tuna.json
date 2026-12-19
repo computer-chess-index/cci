@@ -3,8 +3,12 @@
     "Name": "Tuna",
     "Author": "Bill Chow",
     "Home": "https://github.com/billchow98/chess",
-    "Generated": "2026-12-19 10:03:11",
+    "Generated": "2026-12-19 12:04:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tuna+<version>&body=###%20Engine%20name%0ATuna%0A%0A###%20Version%0A1.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,6 +70,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2462,
+      "Range": 29,
+      "Matches": 440,
+      "Score": "46%",
+      "AverageOpponentElo": 2516.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2512,
       "Range": 27,
@@ -87,13 +102,13 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2462,
+      "Elo": 2375,
       "Range": 29,
-      "Matches": 440,
-      "Score": "46%",
-      "AverageOpponentElo": 2516.0,
+      "Matches": 426,
+      "Score": "49%",
+      "AverageOpponentElo": 2368.0,
       "Draws": "26%"
     },
     {
@@ -117,17 +132,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2407.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2375,
-      "Range": 29,
-      "Matches": 426,
-      "Score": "49%",
-      "AverageOpponentElo": 2368.0,
-      "Draws": "26%"
     },
     {
       "Version": "1.0.0",
