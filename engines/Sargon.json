@@ -3,9 +3,41 @@
     "Name": "Sargon",
     "Author": "D. Spracklen, K. Spracklen, B. Forster",
     "Home": "https://github.com/billforsternz/retro-sargon",
-    "Generated": "2026-12-19 06:44:12",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c"
+    "Generated": "2026-12-19 09:51:22",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "1.01c",
+      "Published": "2026-12-02",
+      "Comment": null
+    },
+    {
+      "Version": "1.01b-static-link",
+      "Published": "2023-07-06",
+      "Comment": null
+    },
+    {
+      "Version": "1.01b",
+      "Published": "2023-05-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.01",
+      "Published": "2021-02-05",
+      "Comment": null
+    },
+    {
+      "Version": "1.00",
+      "Published": "2020-05-18",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -45,17 +77,6 @@
     {
       "Version": "1.01c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1292,
-      "Range": 58,
-      "Matches": 116,
-      "Score": "39%",
-      "AverageOpponentElo": 1430.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "1.01c",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1149,
       "Range": 124,
@@ -66,14 +87,14 @@
     },
     {
       "Version": "1.01c",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1146,
-      "Range": 62,
-      "Matches": 110,
-      "Score": "38%",
-      "AverageOpponentElo": 1359.0,
-      "Draws": "19%"
+      "Elo": 1292,
+      "Range": 58,
+      "Matches": 116,
+      "Score": "39%",
+      "AverageOpponentElo": 1430.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.01c",
@@ -85,6 +106,17 @@
       "Score": "6%",
       "AverageOpponentElo": 1868.0,
       "Draws": "0%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1146,
+      "Range": 62,
+      "Matches": 110,
+      "Score": "38%",
+      "AverageOpponentElo": 1359.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.01c",
