@@ -3,8 +3,12 @@
     "Name": "Paradox",
     "Author": null,
     "Home": "https://github.com/AdrianGHUB15/Simple-Engine-Paradox",
-    "Generated": "2026-12-19 09:40:13",
+    "Generated": "2026-12-19 11:41:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Paradox+<version>&body=###%20Engine%20name%0AParadox%0A%0A###%20Version%0A2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -99,17 +103,6 @@
     {
       "Version": "2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1513,
-      "Range": 30,
-      "Matches": 370,
-      "Score": "47%",
-      "AverageOpponentElo": 1557.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1467,
       "Range": 35,
@@ -131,14 +124,14 @@
     },
     {
       "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1000,
-      "Range": 33,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 1006.0,
-      "Draws": "27%"
+      "Elo": 1513,
+      "Range": 30,
+      "Matches": 370,
+      "Score": "47%",
+      "AverageOpponentElo": 1557.0,
+      "Draws": "31%"
     },
     {
       "Version": "2",
@@ -161,6 +154,17 @@
       "Score": "48%",
       "AverageOpponentElo": 961.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1000,
+      "Range": 33,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 1006.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
