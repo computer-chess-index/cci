@@ -3,9 +3,26 @@
     "Name": "Ruthorin",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/Ruthorin-Chess",
-    "Generated": "2026-12-19 06:43:29",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6"
+    "Generated": "2026-12-19 09:50:39",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.6",
+      "Published": "2026-12-08",
+      "Comment": null
+    },
+    {
+      "Version": "1.9.9",
+      "Published": "2026-07-16",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -67,17 +84,6 @@
     {
       "Version": "3.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3533,
-      "Range": 33,
-      "Matches": 244,
-      "Score": "58%",
-      "AverageOpponentElo": 3403.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "3.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3534,
       "Range": 94,
@@ -88,14 +94,14 @@
     },
     {
       "Version": "3.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3298,
-      "Range": 26,
-      "Matches": 388,
-      "Score": "55%",
-      "AverageOpponentElo": 3233.0,
-      "Draws": "66%"
+      "Elo": 3533,
+      "Range": 33,
+      "Matches": 244,
+      "Score": "58%",
+      "AverageOpponentElo": 3403.0,
+      "Draws": "71%"
     },
     {
       "Version": "3.6",
@@ -107,6 +113,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3355.0,
       "Draws": "71%"
+    },
+    {
+      "Version": "3.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3298,
+      "Range": 26,
+      "Matches": 388,
+      "Score": "55%",
+      "AverageOpponentElo": 3233.0,
+      "Draws": "66%"
     }
   ],
   "TestConditions": {
