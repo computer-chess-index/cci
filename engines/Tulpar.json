@@ -3,8 +3,12 @@
     "Name": "Tulpar",
     "Author": "Şeref Gül",
     "Home": "https://github.com/Resfiu/tulpar-engine",
-    "Generated": "2026-12-19 10:03:07",
+    "Generated": "2026-12-19 12:04:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tulpar+<version>&body=###%20Engine%20name%0ATulpar%0A%0A###%20Version%0A1.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -84,17 +88,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3293,
-      "Range": 33,
-      "Matches": 252,
-      "Score": "53%",
-      "AverageOpponentElo": 3243.0,
-      "Draws": "59%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3422,
       "Range": 39,
@@ -105,14 +98,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2957,
-      "Range": 35,
-      "Matches": 248,
-      "Score": "56%",
-      "AverageOpponentElo": 2889.0,
-      "Draws": "44%"
+      "Elo": 3293,
+      "Range": 33,
+      "Matches": 252,
+      "Score": "53%",
+      "AverageOpponentElo": 3243.0,
+      "Draws": "59%"
     },
     {
       "Version": "1.0",
@@ -124,6 +117,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3051.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2957,
+      "Range": 35,
+      "Matches": 248,
+      "Score": "56%",
+      "AverageOpponentElo": 2889.0,
+      "Draws": "44%"
     }
   ],
   "TestConditions": {
