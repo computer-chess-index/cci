@@ -3,8 +3,12 @@
     "Name": "Natto",
     "Author": null,
     "Home": "https://github.com/rglenister/natto",
-    "Generated": "2026-12-19 09:36:13",
+    "Generated": "2026-12-19 11:37:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Natto+<version>&body=###%20Engine%20name%0ANatto%0A%0A###%20Version%0A0.1.9",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -129,17 +133,6 @@
     {
       "Version": "0.1.9",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1847,
-      "Range": 24,
-      "Matches": 618,
-      "Score": "50%",
-      "AverageOpponentElo": 1863.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "0.1.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1824,
       "Range": 33,
@@ -161,14 +154,14 @@
     },
     {
       "Version": "0.1.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1601,
-      "Range": 23,
-      "Matches": 652,
-      "Score": "46%",
-      "AverageOpponentElo": 1648.0,
-      "Draws": "27%"
+      "Elo": 1847,
+      "Range": 24,
+      "Matches": 618,
+      "Score": "50%",
+      "AverageOpponentElo": 1863.0,
+      "Draws": "28%"
     },
     {
       "Version": "0.1.9",
@@ -191,6 +184,17 @@
       "Score": "48%",
       "AverageOpponentElo": 1581.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "0.1.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1601,
+      "Range": 23,
+      "Matches": 652,
+      "Score": "46%",
+      "AverageOpponentElo": 1648.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
