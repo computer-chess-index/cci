@@ -3,7 +3,7 @@
     "Name": "Gambit",
     "Author": "Taeyang Han",
     "Home": "https://github.com/TaeyangHan09/ChessEngine-Gambit",
-    "Generated": "2026-12-18 06:07:52",
+    "Generated": "2026-12-19 06:07:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit+<version>&body=###%20Engine%20name%0AGambit%0A%0A###%20Version%0A1.1"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "1.1",
           "Published": "2026-11-25",
           "STC": 2445,
-          "LTC": 3042,
-          "VLTC": 3136,
+          "LTC": 3044,
+          "VLTC": 3139,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.1",
           "Published": "2026-11-25",
-          "STC": 2738,
+          "STC": 2736,
           "LTC": 3133,
-          "VLTC": 3251,
+          "VLTC": 3254,
           "Comment": null
         }
       ]
@@ -46,22 +46,22 @@
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3251,
+      "Elo": 3254,
       "Range": 47,
-      "Matches": 124,
+      "Matches": 128,
       "Score": "54%",
-      "AverageOpponentElo": 3186.0,
-      "Draws": "59%"
+      "AverageOpponentElo": 3187.0,
+      "Draws": "58%"
     },
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3136,
+      "Elo": 3139,
       "Range": 28,
-      "Matches": 368,
+      "Matches": 376,
       "Score": "51%",
-      "AverageOpponentElo": 3102.0,
+      "AverageOpponentElo": 3105.0,
       "Draws": "52%"
     },
     {
@@ -79,22 +79,22 @@
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3042,
+      "Elo": 3044,
       "Range": 29,
       "Matches": 348,
       "Score": "53%",
-      "AverageOpponentElo": 3009.0,
+      "AverageOpponentElo": 3011.0,
       "Draws": "51%"
     },
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2738,
+      "Elo": 2736,
       "Range": 39,
       "Matches": 220,
       "Score": "50%",
-      "AverageOpponentElo": 2735.0,
+      "AverageOpponentElo": 2734.0,
       "Draws": "30%"
     },
     {
