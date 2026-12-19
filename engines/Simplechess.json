@@ -3,8 +3,12 @@
     "Name": "Simplechess",
     "Author": "Sam Moore",
     "Home": "https://github.com/LinkLikesLattes/SimpleChess",
-    "Generated": "2026-12-19 09:54:28",
+    "Generated": "2026-12-19 11:56:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Simplechess+<version>&body=###%20Engine%20name%0ASimplechess%0A%0A###%20Version%0A3.7.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -145,17 +149,6 @@
     {
       "Version": "3.7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3416,
-      "Range": 26,
-      "Matches": 392,
-      "Score": "50%",
-      "AverageOpponentElo": 3416.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "3.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3474,
       "Range": 29,
@@ -166,14 +159,14 @@
     },
     {
       "Version": "3.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3155,
-      "Range": 24,
-      "Matches": 468,
-      "Score": "51%",
-      "AverageOpponentElo": 3147.0,
-      "Draws": "56%"
+      "Elo": 3416,
+      "Range": 26,
+      "Matches": 392,
+      "Score": "50%",
+      "AverageOpponentElo": 3416.0,
+      "Draws": "67%"
     },
     {
       "Version": "3.7.0",
@@ -185,6 +178,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3301.0,
       "Draws": "64%"
+    },
+    {
+      "Version": "3.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3155,
+      "Range": 24,
+      "Matches": 468,
+      "Score": "51%",
+      "AverageOpponentElo": 3147.0,
+      "Draws": "56%"
     },
     {
       "Version": "3.6.0",
