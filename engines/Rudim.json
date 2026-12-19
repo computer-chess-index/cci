@@ -3,9 +3,116 @@
     "Name": "Rudim",
     "Author": "Vishnu Bhagyanath",
     "Home": "https://github.com/znxftw/rudim",
-    "Generated": "2026-12-19 06:42:52",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rudim+<version>&body=###%20Engine%20name%0ARudim%0A%0A###%20Version%0A3.0.5"
+    "Generated": "2026-12-19 09:50:02",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rudim+<version>&body=###%20Engine%20name%0ARudim%0A%0A###%20Version%0A3.0.5",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.0.5",
+      "Published": "2026-07-06",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.4",
+      "Published": "2026-06-20",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.3",
+      "Published": "2026-06-18",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.2",
+      "Published": "2026-06-13",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.1",
+      "Published": "2026-06-09",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.0",
+      "Published": "2026-06-06",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.2",
+      "Published": "2026-05-29",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.1",
+      "Published": "2026-05-27",
+      "Comment": null
+    },
+    {
+      "Version": "2.2.0",
+      "Published": "2026-05-26",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.3",
+      "Published": "2026-05-23",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.2",
+      "Published": "2026-05-20",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.1",
+      "Published": "2026-05-16",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.0",
+      "Published": "2026-05-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.0",
+      "Published": "2026-05-03",
+      "Comment": null
+    },
+    {
+      "Version": "1.5",
+      "Published": "2026-04-28",
+      "Comment": null
+    },
+    {
+      "Version": "1.4.1",
+      "Published": "2024-12-18",
+      "Comment": null
+    },
+    {
+      "Version": "1.3",
+      "Published": "2024-12-05",
+      "Comment": null
+    },
+    {
+      "Version": "1.2",
+      "Published": "2022-02-24",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2022-02-07",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2022-02-06",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -150,6 +257,17 @@
     {
       "Version": "3.0.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3031,
+      "Range": 29,
+      "Matches": 336,
+      "Score": "49%",
+      "AverageOpponentElo": 3036.0,
+      "Draws": "49%"
+    },
+    {
+      "Version": "3.0.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2934,
       "Range": 23,
@@ -168,17 +286,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3020.0,
       "Draws": "46%"
-    },
-    {
-      "Version": "3.0.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3031,
-      "Range": 29,
-      "Matches": 336,
-      "Score": "49%",
-      "AverageOpponentElo": 3036.0,
-      "Draws": "49%"
     },
     {
       "Version": "3.0.5",
@@ -216,6 +323,17 @@
     {
       "Version": "3.0.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2552,
+      "Range": 26,
+      "Matches": 484,
+      "Score": "48%",
+      "AverageOpponentElo": 2573.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "3.0.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2645,
       "Range": 29,
@@ -234,17 +352,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2685.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "3.0.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2552,
-      "Range": 26,
-      "Matches": 484,
-      "Score": "48%",
-      "AverageOpponentElo": 2573.0,
-      "Draws": "29%"
     },
     {
       "Version": "3.0.4",
