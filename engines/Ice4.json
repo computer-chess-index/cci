@@ -3,8 +3,12 @@
     "Name": "Ice4",
     "Author": "Carlson Mark",
     "Home": "https://github.com/MinusKelvin/ice4",
-    "Generated": "2026-12-19 09:20:48",
+    "Generated": "2026-12-19 11:20:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ice4+<version>&body=###%20Engine%20name%0AIce4%0A%0A###%20Version%0A6.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -101,6 +105,17 @@
     {
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2946,
+      "Range": 24,
+      "Matches": 532,
+      "Score": "52%",
+      "AverageOpponentElo": 2913.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3023,
       "Range": 23,
@@ -122,14 +137,14 @@
     },
     {
       "Version": "6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2946,
-      "Range": 24,
-      "Matches": 532,
-      "Score": "52%",
-      "AverageOpponentElo": 2913.0,
-      "Draws": "45%"
+      "Elo": 2849,
+      "Range": 25,
+      "Matches": 526,
+      "Score": "54%",
+      "AverageOpponentElo": 2788.0,
+      "Draws": "41%"
     },
     {
       "Version": "6.1",
@@ -152,17 +167,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2946.0,
       "Draws": "39%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2849,
-      "Range": 25,
-      "Matches": 526,
-      "Score": "54%",
-      "AverageOpponentElo": 2788.0,
-      "Draws": "41%"
     },
     {
       "Version": "6.1",
