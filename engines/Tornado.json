@@ -3,8 +3,12 @@
     "Name": "Tornado",
     "Author": "Engin Ustun",
     "Home": null,
-    "Generated": "2026-12-19 10:02:11",
+    "Generated": "2026-12-19 12:03:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,17 +70,6 @@
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3114,
-      "Range": 12,
-      "Matches": 1946,
-      "Score": "49%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3027,
       "Range": 25,
@@ -95,6 +88,28 @@
       "Score": "55%",
       "AverageOpponentElo": 3105.0,
       "Draws": "54%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3114,
+      "Range": 12,
+      "Matches": 1946,
+      "Score": "49%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2919,
+      "Range": 23,
+      "Matches": 564,
+      "Score": "53%",
+      "AverageOpponentElo": 2886.0,
+      "Draws": "43%"
     },
     {
       "Version": "9.0",
@@ -117,17 +132,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2961.0,
       "Draws": "47%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2919,
-      "Range": 23,
-      "Matches": 564,
-      "Score": "53%",
-      "AverageOpponentElo": 2886.0,
-      "Draws": "43%"
     },
     {
       "Version": "9.0",
