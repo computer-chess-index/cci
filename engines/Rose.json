@@ -3,8 +3,12 @@
     "Name": "Rose",
     "Author": null,
     "Home": "https://github.com/87flowers/Rose",
-    "Generated": "2026-12-19 09:49:42",
+    "Generated": "2026-12-19 11:51:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rose+<version>&body=###%20Engine%20name%0ARose%0A%0A###%20Version%0A1.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -158,6 +162,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3364,
+      "Range": 23,
+      "Matches": 462,
+      "Score": "49%",
+      "AverageOpponentElo": 3370.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3406,
       "Range": 25,
@@ -179,14 +194,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3364,
+      "Elo": 3285,
       "Range": 23,
-      "Matches": 462,
-      "Score": "49%",
-      "AverageOpponentElo": 3370.0,
-      "Draws": "70%"
+      "Matches": 510,
+      "Score": "48%",
+      "AverageOpponentElo": 3298.0,
+      "Draws": "65%"
     },
     {
       "Version": "1.0.0",
@@ -209,17 +224,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3379.0,
       "Draws": "67%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3285,
-      "Range": 23,
-      "Matches": 510,
-      "Score": "48%",
-      "AverageOpponentElo": 3298.0,
-      "Draws": "65%"
     },
     {
       "Version": "1.0.0",
