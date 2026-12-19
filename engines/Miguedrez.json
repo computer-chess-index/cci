@@ -3,8 +3,12 @@
     "Name": "Miguedrez",
     "Author": "Manuel Felipe Gamallo Rivero",
     "Home": "https://github.com/arturoiochoam/Miguedrez-UCI",
-    "Generated": "2026-12-19 09:32:31",
+    "Generated": "2026-12-19 11:33:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,6 +70,17 @@
     {
       "Version": "0.95.11.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1080,
+      "Range": 29,
+      "Matches": 386,
+      "Score": "48%",
+      "AverageOpponentElo": 1103.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "0.95.11.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1123,
       "Range": 32,
@@ -87,14 +102,14 @@
     },
     {
       "Version": "0.95.11.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1080,
-      "Range": 29,
-      "Matches": 386,
-      "Score": "48%",
-      "AverageOpponentElo": 1103.0,
-      "Draws": "31%"
+      "Elo": 999,
+      "Range": 33,
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 1075.0,
+      "Draws": "32%"
     },
     {
       "Version": "0.95.11.5",
@@ -117,17 +132,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1110.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "0.95.11.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 999,
-      "Range": 33,
-      "Matches": 320,
-      "Score": "50%",
-      "AverageOpponentElo": 1075.0,
-      "Draws": "32%"
     },
     {
       "Version": "0.95.11.5",
