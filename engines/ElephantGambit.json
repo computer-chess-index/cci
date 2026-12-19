@@ -3,7 +3,7 @@
     "Name": "ElephantGambit",
     "Author": "Ek Alexander Loodin",
     "Home": "https://github.com/looak/elephant",
-    "Generated": "2026-12-19 11:08:45",
+    "Generated": "2026-12-19 22:49:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ElephantGambit+<version>&body=###%20Engine%20name%0AElephantGambit%0A%0A###%20Version%0A1.6.0",
     "description": null,
     "descriptionShort": null,
@@ -172,17 +172,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2830,
-      "Range": 33,
-      "Matches": 288,
-      "Score": "51%",
-      "AverageOpponentElo": 2824.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2935,
       "Range": 35,
@@ -193,14 +182,14 @@
     },
     {
       "Version": "1.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2747,
-      "Range": 27,
-      "Matches": 428,
-      "Score": "50%",
-      "AverageOpponentElo": 2747.0,
-      "Draws": "40%"
+      "Elo": 2830,
+      "Range": 33,
+      "Matches": 288,
+      "Score": "51%",
+      "AverageOpponentElo": 2824.0,
+      "Draws": "39%"
     },
     {
       "Version": "1.6.0",
@@ -212,6 +201,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2834.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2747,
+      "Range": 27,
+      "Matches": 428,
+      "Score": "50%",
+      "AverageOpponentElo": 2747.0,
+      "Draws": "40%"
     },
     {
       "Version": "1.6.0",
@@ -304,17 +304,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2603,
-      "Range": 39,
-      "Matches": 232,
-      "Score": "50%",
-      "AverageOpponentElo": 2610.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2682,
       "Range": 40,
@@ -322,6 +311,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2673.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2603,
+      "Range": 39,
+      "Matches": 232,
+      "Score": "50%",
+      "AverageOpponentElo": 2610.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0.0",
