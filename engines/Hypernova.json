@@ -3,7 +3,7 @@
     "Name": "Hypernova",
     "Author": null,
     "Home": "https://github.com/samarthkalani0-lab/hypernova",
-    "Generated": "2026-12-19 11:20:18",
+    "Generated": "2026-12-19 23:03:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hypernova+<version>&body=###%20Engine%20name%0AHypernova%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -88,17 +88,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2881,
-      "Range": 34,
-      "Matches": 268,
-      "Score": "51%",
-      "AverageOpponentElo": 2835.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2815,
       "Range": 30,
@@ -109,14 +98,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2639,
-      "Range": 39,
-      "Matches": 220,
+      "Elo": 2881,
+      "Range": 34,
+      "Matches": 268,
       "Score": "51%",
-      "AverageOpponentElo": 2627.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2835.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.0",
@@ -128,6 +117,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2496.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2639,
+      "Range": 39,
+      "Matches": 220,
+      "Score": "51%",
+      "AverageOpponentElo": 2627.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
