@@ -3,9 +3,196 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-19 06:42:45",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817"
+    "Generated": "2026-12-19 09:49:53",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "20240817",
+      "Published": "2024-08-17",
+      "Comment": null
+    },
+    {
+      "Version": "20240112",
+      "Published": "2024-01-12",
+      "Comment": null
+    },
+    {
+      "Version": "20230918",
+      "Published": "2023-09-18",
+      "Comment": null
+    },
+    {
+      "Version": "20230410",
+      "Published": "2023-04-11",
+      "Comment": null
+    },
+    {
+      "Version": "20221203",
+      "Published": "2022-12-03",
+      "Comment": null
+    },
+    {
+      "Version": "20221120",
+      "Published": "2022-11-20",
+      "Comment": null
+    },
+    {
+      "Version": "20220813",
+      "Published": "2022-08-13",
+      "Comment": null
+    },
+    {
+      "Version": "20220223",
+      "Published": "2022-02-23",
+      "Comment": null
+    },
+    {
+      "Version": "2021",
+      "Published": "2021-12-31",
+      "Comment": null
+    },
+    {
+      "Version": "2.2",
+      "Published": "2021-07-07",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2021-04-14",
+      "Comment": null
+    },
+    {
+      "Version": "2.0.1",
+      "Published": "2021-02-03",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2021-01-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.9",
+      "Published": "2020-11-25",
+      "Comment": null
+    },
+    {
+      "Version": "1.8",
+      "Published": "2020-08-15",
+      "Comment": null
+    },
+    {
+      "Version": "TCEC-S18",
+      "Published": "2020-06-03",
+      "Comment": null
+    },
+    {
+      "Version": "1.7.2",
+      "Published": "2020-04-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.7.1",
+      "Published": "2020-04-20",
+      "Comment": null
+    },
+    {
+      "Version": "1.6.1.1",
+      "Published": "2020-01-13",
+      "Comment": null
+    },
+    {
+      "Version": "1.6.1",
+      "Published": "2020-01-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.6",
+      "Published": "2019-10-15",
+      "Comment": null
+    },
+    {
+      "Version": "1.5",
+      "Published": "2019-06-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.4",
+      "Published": "2019-04-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.3.1",
+      "Published": "2019-02-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.3",
+      "Published": "2019-02-11",
+      "Comment": null
+    },
+    {
+      "Version": "1.2.1",
+      "Published": "2018-12-14",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2018-10-01",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2018-08-04",
+      "Comment": null
+    },
+    {
+      "Version": "0.9",
+      "Published": "2018-05-28",
+      "Comment": null
+    },
+    {
+      "Version": "0.8.1",
+      "Published": "2018-03-24",
+      "Comment": null
+    },
+    {
+      "Version": "0.8",
+      "Published": "2018-03-14",
+      "Comment": null
+    },
+    {
+      "Version": "0.7",
+      "Published": "2018-01-19",
+      "Comment": null
+    },
+    {
+      "Version": "0.7-graham",
+      "Published": "2018-01-06",
+      "Comment": null
+    },
+    {
+      "Version": "0.6",
+      "Published": "2017-11-26",
+      "Comment": null
+    },
+    {
+      "Version": "0.5",
+      "Published": "2017-09-29",
+      "Comment": null
+    },
+    {
+      "Version": "0.4",
+      "Published": "2017-08-04",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +241,6 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3534,
-      "Range": 11,
-      "Matches": 1994,
-      "Score": "50%",
-      "AverageOpponentElo": 3530.0,
-      "Draws": "86%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3613,
       "Range": 36,
@@ -83,6 +259,28 @@
       "Score": "50%",
       "AverageOpponentElo": 3544.0,
       "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3534,
+      "Range": 11,
+      "Matches": 1994,
+      "Score": "50%",
+      "AverageOpponentElo": 3530.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3502,
+      "Range": 27,
+      "Matches": 328,
+      "Score": "50%",
+      "AverageOpponentElo": 3501.0,
+      "Draws": "79%"
     },
     {
       "Version": "20240817",
@@ -108,14 +306,14 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3502,
-      "Range": 27,
-      "Matches": 328,
-      "Score": "50%",
-      "AverageOpponentElo": 3501.0,
-      "Draws": "79%"
+      "Elo": 3270,
+      "Range": 22,
+      "Matches": 538,
+      "Score": "47%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "63%"
     },
     {
       "Version": "20240817",
@@ -138,17 +336,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3402.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3270,
-      "Range": 22,
-      "Matches": 538,
-      "Score": "47%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "63%"
     }
   ],
   "TestConditions": {
