@@ -3,8 +3,12 @@
     "Name": "Thrawn",
     "Author": "Feiyu Lin",
     "Home": "https://github.com/feftywacky/Thrawn",
-    "Generated": "2026-12-19 10:00:53",
+    "Generated": "2026-12-19 12:02:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Thrawn+<version>&body=###%20Engine%20name%0AThrawn%0A%0A###%20Version%0A3.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -166,17 +170,6 @@
     {
       "Version": "3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3407,
-      "Range": 33,
-      "Matches": 222,
-      "Score": "50%",
-      "AverageOpponentElo": 3403.0,
-      "Draws": "80%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3460,
       "Range": 30,
@@ -194,6 +187,28 @@
       "Matches": 476,
       "Score": "48%",
       "AverageOpponentElo": 3379.0,
+      "Draws": "72%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3407,
+      "Range": 33,
+      "Matches": 222,
+      "Score": "50%",
+      "AverageOpponentElo": 3403.0,
+      "Draws": "80%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3309,
+      "Range": 21,
+      "Matches": 578,
+      "Score": "50%",
+      "AverageOpponentElo": 3310.0,
       "Draws": "72%"
     },
     {
@@ -220,28 +235,6 @@
     },
     {
       "Version": "3.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3309,
-      "Range": 21,
-      "Matches": 578,
-      "Score": "50%",
-      "AverageOpponentElo": 3310.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3132,
-      "Range": 27,
-      "Matches": 384,
-      "Score": "52%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "49%"
-    },
-    {
-      "Version": "3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2930,
@@ -263,15 +256,15 @@
       "Draws": "47%"
     },
     {
-      "Version": "3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3240,
-      "Range": 34,
-      "Matches": 234,
-      "Score": "47%",
-      "AverageOpponentElo": 3256.0,
-      "Draws": "62%"
+      "Version": "3.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3132,
+      "Range": 27,
+      "Matches": 384,
+      "Score": "52%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "49%"
     },
     {
       "Version": "3.1",
@@ -293,6 +286,17 @@
       "Matches": 128,
       "Score": "54%",
       "AverageOpponentElo": 3286.0,
+      "Draws": "62%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3240,
+      "Range": 34,
+      "Matches": 234,
+      "Score": "47%",
+      "AverageOpponentElo": 3256.0,
       "Draws": "62%"
     },
     {
