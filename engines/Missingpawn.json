@@ -3,7 +3,7 @@
     "Name": "Missingpawn",
     "Author": "Kacper Wieczorek",
     "Home": "https://github.com/MissingHacker20/MissingPawn",
-    "Generated": "2026-12-19 11:34:22",
+    "Generated": "2026-12-19 23:20:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Missingpawn+<version>&body=###%20Engine%20name%0AMissingpawn%0A%0A###%20Version%0A2",
     "description": null,
     "descriptionShort": null,
@@ -80,17 +80,6 @@
     {
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1218,
-      "Range": 41,
-      "Matches": 214,
-      "Score": "49%",
-      "AverageOpponentElo": 1262.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1265,
       "Range": 40,
@@ -109,6 +98,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1270.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1218,
+      "Range": 41,
+      "Matches": 214,
+      "Score": "49%",
+      "AverageOpponentElo": 1262.0,
+      "Draws": "30%"
     },
     {
       "Version": "2",
