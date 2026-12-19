@@ -3,7 +3,7 @@
     "Name": "PurplePanda",
     "Author": "Jakob Steininger",
     "Home": "https://github.com/Jakob256/PurplePanda",
-    "Generated": "2026-12-19 11:46:53",
+    "Generated": "2026-12-19 23:35:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PurplePanda+<version>&body=###%20Engine%20name%0APurplePanda%0A%0A###%20Version%0A21",
     "description": null,
     "descriptionShort": null,
@@ -271,6 +271,17 @@
     {
       "Version": "20",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1917,
+      "Range": 25,
+      "Matches": 580,
+      "Score": "50%",
+      "AverageOpponentElo": 1922.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "20",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1918,
       "Range": 52,
@@ -289,17 +300,6 @@
       "Score": "46%",
       "AverageOpponentElo": 1939.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "20",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1917,
-      "Range": 25,
-      "Matches": 580,
-      "Score": "50%",
-      "AverageOpponentElo": 1922.0,
-      "Draws": "17%"
     },
     {
       "Version": "20",
