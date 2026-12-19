@@ -3,8 +3,12 @@
     "Name": "Winter",
     "Author": "Jonathan Rosenthal",
     "Home": "https://github.com/rosenthj/Winter",
-    "Generated": "2026-12-19 10:06:42",
+    "Generated": "2026-12-19 12:08:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Winter+<version>&body=###%20Engine%20name%0AWinter%0A%0A###%20Version%0A5.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -126,17 +130,6 @@
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3348,
-      "Range": 24,
-      "Matches": 444,
-      "Score": "54%",
-      "AverageOpponentElo": 3293.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3394,
       "Range": 29,
@@ -155,6 +148,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3379.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3348,
+      "Range": 24,
+      "Matches": 444,
+      "Score": "54%",
+      "AverageOpponentElo": 3293.0,
+      "Draws": "66%"
     },
     {
       "Version": "5.0",
