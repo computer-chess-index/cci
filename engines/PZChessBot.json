@@ -3,7 +3,7 @@
     "Name": "PZChessBot",
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/PZChessBot",
-    "Generated": "2026-12-19 11:47:15",
+    "Generated": "2026-12-19 23:35:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PZChessBot+<version>&body=###%20Engine%20name%0APZChessBot%0A%0A###%20Version%0A7.1",
     "description": null,
     "descriptionShort": null,
@@ -204,17 +204,6 @@
     {
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3654,
-      "Range": 95,
-      "Matches": 24,
-      "Score": "50%",
-      "AverageOpponentElo": 3654.0,
-      "Draws": "92%"
-    },
-    {
-      "Version": "8.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3582,
       "Range": 30,
@@ -222,6 +211,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3573.0,
       "Draws": "84%"
+    },
+    {
+      "Version": "8.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3654,
+      "Range": 95,
+      "Matches": 24,
+      "Score": "50%",
+      "AverageOpponentElo": 3654.0,
+      "Draws": "92%"
     },
     {
       "Version": "8.0",
@@ -435,6 +435,17 @@
     {
       "Version": "7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3306,
+      "Range": 28,
+      "Matches": 340,
+      "Score": "50%",
+      "AverageOpponentElo": 3308.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3310,
       "Range": 78,
@@ -453,17 +464,6 @@
       "Score": "46%",
       "AverageOpponentElo": 3144.0,
       "Draws": "56%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3306,
-      "Range": 28,
-      "Matches": 340,
-      "Score": "50%",
-      "AverageOpponentElo": 3308.0,
-      "Draws": "66%"
     },
     {
       "Version": "6.1",
