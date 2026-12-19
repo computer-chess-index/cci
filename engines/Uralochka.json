@@ -3,9 +3,26 @@
     "Name": "Uralochka",
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-19 06:56:37",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a"
+    "Generated": "2026-12-19 10:04:02",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.42a",
+      "Published": "2025-09-06",
+      "Comment": "illegal move a1a1"
+    },
+    {
+      "Version": "3.41a",
+      "Published": "2024-05-04",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,6 +71,17 @@
     {
       "Version": "3.41a",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3556,
+      "Range": 34,
+      "Matches": 198,
+      "Score": "50%",
+      "AverageOpponentElo": 3557.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3490,
       "Range": 28,
@@ -71,17 +99,6 @@
       "Matches": 2076,
       "Score": "49%",
       "AverageOpponentElo": 3501.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3556,
-      "Range": 34,
-      "Matches": 198,
-      "Score": "50%",
-      "AverageOpponentElo": 3557.0,
       "Draws": "83%"
     },
     {
