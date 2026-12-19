@@ -3,7 +3,7 @@
     "Name": "Crustik",
     "Author": "Dejon Eltahan",
     "Home": "https://github.com/Dejon51/Crustik",
-    "Generated": "2026-12-19 11:03:01",
+    "Generated": "2026-12-19 22:42:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crustik+<version>&body=###%20Engine%20name%0ACrustik%0A%0A###%20Version%0A0.3.0",
     "description": null,
     "descriptionShort": null,
@@ -167,6 +167,17 @@
     {
       "Version": "0.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3004,
+      "Range": 33,
+      "Matches": 282,
+      "Score": "51%",
+      "AverageOpponentElo": 3000.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "0.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3021,
       "Range": 33,
@@ -188,14 +199,14 @@
     },
     {
       "Version": "0.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3004,
+      "Elo": 2928,
       "Range": 33,
-      "Matches": 282,
+      "Matches": 270,
       "Score": "51%",
-      "AverageOpponentElo": 3000.0,
-      "Draws": "43%"
+      "AverageOpponentElo": 2916.0,
+      "Draws": "46%"
     },
     {
       "Version": "0.3.0",
@@ -221,14 +232,14 @@
     },
     {
       "Version": "0.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2928,
-      "Range": 33,
-      "Matches": 270,
-      "Score": "51%",
-      "AverageOpponentElo": 2916.0,
-      "Draws": "46%"
+      "Elo": 2655,
+      "Range": 34,
+      "Matches": 272,
+      "Score": "50%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.3.0",
@@ -251,17 +262,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2585.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "0.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2655,
-      "Range": 34,
-      "Matches": 272,
-      "Score": "50%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "38%"
     }
   ],
   "TestConditions": {
