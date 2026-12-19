@@ -3,9 +3,111 @@
     "Name": "Beast",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/beast",
-    "Generated": "2026-12-19 05:43:13",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3"
+    "Generated": "2026-12-19 08:50:43",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.3.3",
+      "Published": "2026-04-29",
+      "Comment": null
+    },
+    {
+      "Version": "3.3.2",
+      "Published": "2026-04-28",
+      "Comment": null
+    },
+    {
+      "Version": "3.3.1",
+      "Published": "2026-03-26",
+      "Comment": null
+    },
+    {
+      "Version": "3.3.0",
+      "Published": "2026-03-25",
+      "Comment": null
+    },
+    {
+      "Version": "3.2.4",
+      "Published": "2026-03-05",
+      "Comment": null
+    },
+    {
+      "Version": "3.2.3",
+      "Published": "2025-06-10",
+      "Comment": null
+    },
+    {
+      "Version": "3.2.2",
+      "Published": "2025-06-08",
+      "Comment": null
+    },
+    {
+      "Version": "3.2.0",
+      "Published": "2025-05-21",
+      "Comment": null
+    },
+    {
+      "Version": "3.1.0",
+      "Published": "2025-05-11",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.2",
+      "Published": "2025-05-11",
+      "Comment": null
+    },
+    {
+      "Version": "3.0.1",
+      "Published": "2025-05-11",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2025-04-21",
+      "Comment": null
+    },
+    {
+      "Version": "2.0NN",
+      "Published": "2023-08-12",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2023-08-12",
+      "Comment": null
+    },
+    {
+      "Version": "1.5",
+      "Published": "2023-07-15",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "2022-03-16",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "2020-11-15",
+      "Comment": null
+    },
+    {
+      "Version": "0.06",
+      "Published": "2018-11-30",
+      "Comment": null
+    },
+    {
+      "Version": "0.05",
+      "Published": "2018-11-10",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,6 +156,17 @@
     {
       "Version": "3.3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 914,
+      "Range": 36,
+      "Matches": 320,
+      "Score": "45%",
+      "AverageOpponentElo": 1091.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 963,
       "Range": 32,
@@ -72,17 +185,6 @@
       "Score": "50%",
       "AverageOpponentElo": 1030.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "3.3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 914,
-      "Range": 36,
-      "Matches": 320,
-      "Score": "45%",
-      "AverageOpponentElo": 1091.0,
-      "Draws": "21%"
     },
     {
       "Version": "3.3.3",
