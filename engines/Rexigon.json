@@ -3,9 +3,21 @@
     "Name": "Rexigon",
     "Author": null,
     "Home": "https://github.com/silentshark-uk/rexigon",
-    "Generated": "2026-12-19 06:41:12",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rexigon+<version>&body=###%20Engine%20name%0ARexigon%0A%0A###%20Version%0A1.0"
+    "Generated": "2026-12-19 09:48:18",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rexigon+<version>&body=###%20Engine%20name%0ARexigon%0A%0A###%20Version%0A1.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "1.0",
+      "Published": "2025-11-30",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -87,6 +99,17 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2321,
+      "Range": 25,
+      "Matches": 572,
+      "Score": "50%",
+      "AverageOpponentElo": 2321.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2260,
       "Range": 35,
@@ -108,14 +131,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2321,
-      "Range": 25,
-      "Matches": 572,
-      "Score": "50%",
-      "AverageOpponentElo": 2321.0,
-      "Draws": "17%"
+      "Elo": 2059,
+      "Range": 23,
+      "Matches": 752,
+      "Score": "51%",
+      "AverageOpponentElo": 2041.0,
+      "Draws": "12%"
     },
     {
       "Version": "1.0",
@@ -138,17 +161,6 @@
       "Score": "48%",
       "AverageOpponentElo": 1929.0,
       "Draws": "13%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2059,
-      "Range": 23,
-      "Matches": 752,
-      "Score": "51%",
-      "AverageOpponentElo": 2041.0,
-      "Draws": "12%"
     }
   ],
   "TestConditions": {
