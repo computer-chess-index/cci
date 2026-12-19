@@ -3,7 +3,7 @@
     "Name": "RustyPigeon",
     "Author": "Scarinci Daniele",
     "Home": "https://github.com/TrinTragula/rusty-pigeon",
-    "Generated": "2026-12-19 11:51:57",
+    "Generated": "2026-12-19 23:42:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RustyPigeon+<version>&body=###%20Engine%20name%0ARustyPigeon%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
@@ -93,17 +93,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1666,
-      "Range": 60,
-      "Matches": 108,
-      "Score": "41%",
-      "AverageOpponentElo": 1779.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 1608,
       "Range": 47,
@@ -114,14 +103,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1453,
-      "Range": 57,
-      "Matches": 130,
-      "Score": "43%",
-      "AverageOpponentElo": 1557.0,
-      "Draws": "12%"
+      "Elo": 1666,
+      "Range": 60,
+      "Matches": 108,
+      "Score": "41%",
+      "AverageOpponentElo": 1779.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.2.0",
@@ -133,6 +122,17 @@
       "Score": "44%",
       "AverageOpponentElo": 1531.0,
       "Draws": "14%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1453,
+      "Range": 57,
+      "Matches": 130,
+      "Score": "43%",
+      "AverageOpponentElo": 1557.0,
+      "Draws": "12%"
     }
   ],
   "TestConditions": {
