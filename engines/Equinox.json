@@ -1,10 +1,14 @@
 {
   "Engine": {
     "Name": "Equinox",
-    "Author": null,
+    "Author": "Claudio del la Corte, Stefano Rocchi",
     "Home": null,
-    "Generated": "2026-12-19 09:10:23",
+    "Generated": "2026-12-19 11:09:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Equinox+<version>&body=###%20Engine%20name%0AEquinox%0A%0A###%20Version%0A3.30",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -59,17 +63,6 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2977,
-      "Range": 13,
-      "Matches": 1858,
-      "Score": "50%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "3.30",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2935,
       "Range": 24,
@@ -91,14 +84,14 @@
     },
     {
       "Version": "3.30",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2718,
+      "Elo": 2977,
       "Range": 13,
-      "Matches": 2034,
-      "Score": "52%",
-      "AverageOpponentElo": 2701.0,
-      "Draws": "30%"
+      "Matches": 1858,
+      "Score": "50%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "40%"
     },
     {
       "Version": "3.30",
@@ -121,6 +114,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2732.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "3.30",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2718,
+      "Range": 13,
+      "Matches": 2034,
+      "Score": "52%",
+      "AverageOpponentElo": 2701.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
