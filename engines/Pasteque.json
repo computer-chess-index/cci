@@ -3,8 +3,12 @@
     "Name": "Pasteque",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/pasteque",
-    "Generated": "2026-12-19 09:40:23",
+    "Generated": "2026-12-19 11:41:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pasteque+<version>&body=###%20Engine%20name%0APasteque%0A%0A###%20Version%0A0.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -66,17 +70,6 @@
     {
       "Version": "0.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 243,
-      "Range": 73,
-      "Matches": 50,
-      "Score": "50%",
-      "AverageOpponentElo": 289.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 281,
       "Range": 29,
@@ -95,6 +88,17 @@
       "Score": "24%",
       "AverageOpponentElo": 1138.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 243,
+      "Range": 73,
+      "Matches": 50,
+      "Score": "50%",
+      "AverageOpponentElo": 289.0,
+      "Draws": "68%"
     },
     {
       "Version": "0.0.0",
@@ -132,17 +136,6 @@
     {
       "Version": "0.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 251,
-      "Range": 36,
-      "Matches": 232,
-      "Score": "43%",
-      "AverageOpponentElo": 424.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 290,
       "Range": 55,
@@ -161,6 +154,17 @@
       "Score": "56%",
       "AverageOpponentElo": 215.0,
       "Draws": "74%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 251,
+      "Range": 36,
+      "Matches": 232,
+      "Score": "43%",
+      "AverageOpponentElo": 424.0,
+      "Draws": "61%"
     }
   ],
   "TestConditions": {
