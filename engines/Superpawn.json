@@ -3,8 +3,12 @@
     "Name": "Superpawn",
     "Author": "John Byrd",
     "Home": "https://github.com/johnwbyrd/superpawn",
-    "Generated": "2026-12-19 09:58:47",
+    "Generated": "2026-12-19 12:00:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Superpawn+<version>&body=###%20Engine%20name%0ASuperpawn%0A%0A###%20Version%0A1.9.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -126,17 +130,6 @@
     {
       "Version": "1.9.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3421,
-      "Range": 32,
-      "Matches": 232,
-      "Score": "51%",
-      "AverageOpponentElo": 3416.0,
-      "Draws": "75%"
-    },
-    {
-      "Version": "1.9.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3372,
       "Range": 23,
@@ -147,14 +140,14 @@
     },
     {
       "Version": "1.9.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3229,
-      "Range": 27,
-      "Matches": 378,
-      "Score": "49%",
-      "AverageOpponentElo": 3232.0,
-      "Draws": "59%"
+      "Elo": 3421,
+      "Range": 32,
+      "Matches": 232,
+      "Score": "51%",
+      "AverageOpponentElo": 3416.0,
+      "Draws": "75%"
     },
     {
       "Version": "1.9.2",
@@ -166,6 +159,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3129.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "1.9.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3229,
+      "Range": 27,
+      "Matches": 378,
+      "Score": "49%",
+      "AverageOpponentElo": 3232.0,
+      "Draws": "59%"
     },
     {
       "Version": "1.9.1",
@@ -192,17 +196,6 @@
     {
       "Version": "1.9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3255,
-      "Range": 29,
-      "Matches": 338,
-      "Score": "52%",
-      "AverageOpponentElo": 3241.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "1.9.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3333,
       "Range": 31,
@@ -213,14 +206,14 @@
     },
     {
       "Version": "1.9.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2957,
-      "Range": 27,
-      "Matches": 436,
-      "Score": "53%",
-      "AverageOpponentElo": 2930.0,
-      "Draws": "39%"
+      "Elo": 3255,
+      "Range": 29,
+      "Matches": 338,
+      "Score": "52%",
+      "AverageOpponentElo": 3241.0,
+      "Draws": "56%"
     },
     {
       "Version": "1.9.1",
@@ -234,14 +227,14 @@
       "Draws": "45%"
     },
     {
-      "Version": "1.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3256,
-      "Range": 43,
-      "Matches": 194,
-      "Score": "60%",
-      "AverageOpponentElo": 3021.0,
+      "Version": "1.9.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2957,
+      "Range": 27,
+      "Matches": 436,
+      "Score": "53%",
+      "AverageOpponentElo": 2930.0,
       "Draws": "39%"
     },
     {
@@ -257,14 +250,14 @@
     },
     {
       "Version": "1.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3190,
-      "Range": 50,
-      "Matches": 150,
-      "Score": "62%",
-      "AverageOpponentElo": 2874.0,
-      "Draws": "32%"
+      "Elo": 3256,
+      "Range": 43,
+      "Matches": 194,
+      "Score": "60%",
+      "AverageOpponentElo": 3021.0,
+      "Draws": "39%"
     },
     {
       "Version": "1.9.0",
@@ -276,6 +269,17 @@
       "Score": "62%",
       "AverageOpponentElo": 2778.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "1.9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3190,
+      "Range": 50,
+      "Matches": 150,
+      "Score": "62%",
+      "AverageOpponentElo": 2874.0,
+      "Draws": "32%"
     },
     {
       "Version": "1.9.0",
