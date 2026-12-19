@@ -3,7 +3,7 @@
     "Name": "Echo",
     "Author": "Ali Moumneh",
     "Home": "https://github.com/AM-ML/Echo",
-    "Generated": "2026-12-18 06:02:00",
+    "Generated": "2026-12-19 06:01:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Echo+<version>&body=###%20Engine%20name%0AEcho%0A%0A###%20Version%0A1.0.1"
   },
   "Ratings": {
@@ -15,8 +15,8 @@
           "Version": "1.0.1",
           "Published": "2026-07-04",
           "STC": 1864,
-          "LTC": 2110,
-          "VLTC": 2186,
+          "LTC": 2107,
+          "VLTC": 2190,
           "Comment": null
         }
       ]
@@ -28,9 +28,9 @@
         {
           "Version": "1.0.1",
           "Published": "2026-07-04",
-          "STC": 1971,
-          "LTC": 2198,
-          "VLTC": 2249,
+          "STC": 1970,
+          "LTC": 2194,
+          "VLTC": 2246,
           "Comment": null
         }
       ]
@@ -54,6 +54,17 @@
     {
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2190,
+      "Range": 30,
+      "Matches": 398,
+      "Score": "51%",
+      "AverageOpponentElo": 2171.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2288,
       "Range": 33,
@@ -66,23 +77,12 @@
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2249,
+      "Elo": 2246,
       "Range": 37,
-      "Matches": 244,
+      "Matches": 248,
       "Score": "49%",
-      "AverageOpponentElo": 2261.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2186,
-      "Range": 30,
-      "Matches": 390,
-      "Score": "51%",
-      "AverageOpponentElo": 2169.0,
-      "Draws": "27%"
+      "AverageOpponentElo": 2259.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0.1",
@@ -99,21 +99,21 @@
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2198,
-      "Range": 35,
-      "Matches": 298,
+      "Elo": 2194,
+      "Range": 34,
+      "Matches": 302,
       "Score": "46%",
-      "AverageOpponentElo": 2241.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2238.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2110,
+      "Elo": 2107,
       "Range": 29,
-      "Matches": 406,
-      "Score": "50%",
+      "Matches": 410,
+      "Score": "49%",
       "AverageOpponentElo": 2117.0,
       "Draws": "24%"
     },
@@ -132,11 +132,11 @@
       "Version": "1.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1971,
+      "Elo": 1970,
       "Range": 34,
-      "Matches": 310,
+      "Matches": 314,
       "Score": "51%",
-      "AverageOpponentElo": 1966.0,
+      "AverageOpponentElo": 1964.0,
       "Draws": "22%"
     },
     {
@@ -147,7 +147,7 @@
       "Range": 31,
       "Matches": 372,
       "Score": "50%",
-      "AverageOpponentElo": 1868.0,
+      "AverageOpponentElo": 1870.0,
       "Draws": "23%"
     }
   ],
