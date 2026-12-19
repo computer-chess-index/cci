@@ -3,7 +3,7 @@
     "Name": "Ironrook",
     "Author": "Alex Hutlet",
     "Home": "https://github.com/ahutlet/ironrook",
-    "Generated": "2026-12-18 06:15:11",
+    "Generated": "2026-12-19 06:14:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironrook+<version>&body=###%20Engine%20name%0AIronrook%0A%0A###%20Version%0A1.2.0"
   },
   "Ratings": {
@@ -15,7 +15,7 @@
           "Version": "1.2.0",
           "Published": "2026-12-13",
           "STC": 3229,
-          "LTC": 3455,
+          "LTC": 3456,
           "VLTC": 3518,
           "Comment": null
         }
@@ -28,9 +28,9 @@
         {
           "Version": "1.2.0",
           "Published": "2026-12-13",
-          "STC": 3374,
-          "LTC": 3551,
-          "VLTC": 3568,
+          "STC": 3375,
+          "LTC": 3546,
+          "VLTC": 3567,
           "Comment": null
         }
       ]
@@ -46,11 +46,11 @@
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3568,
+      "Elo": 3567,
       "Range": 69,
       "Matches": 60,
       "Score": "63%",
-      "AverageOpponentElo": 3390.0,
+      "AverageOpponentElo": 3389.0,
       "Draws": "62%"
     },
     {
@@ -68,31 +68,31 @@
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3551,
-      "Range": 53,
-      "Matches": 96,
+      "Elo": 3546,
+      "Range": 51,
+      "Matches": 100,
       "Score": "57%",
-      "AverageOpponentElo": 3445.0,
+      "AverageOpponentElo": 3448.0,
       "Draws": "69%"
     },
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3455,
+      "Elo": 3456,
       "Range": 34,
-      "Matches": 250,
+      "Matches": 254,
       "Score": "60%",
-      "AverageOpponentElo": 3302.0,
+      "AverageOpponentElo": 3305.0,
       "Draws": "62%"
     },
     {
       "Version": "1.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3374,
-      "Range": 45,
-      "Matches": 132,
+      "Elo": 3375,
+      "Range": 44,
+      "Matches": 136,
       "Score": "53%",
       "AverageOpponentElo": 3326.0,
       "Draws": "67%"
@@ -103,10 +103,10 @@
       "Variant": "E1",
       "Elo": 3229,
       "Range": 30,
-      "Matches": 304,
+      "Matches": 308,
       "Score": "57%",
-      "AverageOpponentElo": 3137.0,
-      "Draws": "60%"
+      "AverageOpponentElo": 3140.0,
+      "Draws": "59%"
     }
   ],
   "TestConditions": {
