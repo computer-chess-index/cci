@@ -3,7 +3,7 @@
     "Name": "Tarnished",
     "Author": "Anik Patel",
     "Home": "https://github.com/Bobingstern/Tarnished",
-    "Generated": "2026-12-18 06:56:11",
+    "Generated": "2026-12-19 06:52:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tarnished+<version>&body=###%20Engine%20name%0ATarnished%0A%0A###%20Version%0A6.0"
   },
   "Ratings": {
@@ -15,16 +15,16 @@
           "Version": "6.0",
           "Published": "2026-06-10",
           "STC": 3252,
-          "LTC": 3538,
+          "LTC": 3540,
           "VLTC": 3576,
           "Comment": null
         },
         {
           "Version": "5.0",
           "Published": "2026-02-07",
-          "STC": 3282,
-          "LTC": 3569,
-          "VLTC": 3596,
+          "STC": 3283,
+          "LTC": 3571,
+          "VLTC": 3598,
           "Comment": null
         }
       ]
@@ -37,16 +37,16 @@
           "Version": "6.0",
           "Published": "2026-06-10",
           "STC": 3413,
-          "LTC": 3591,
-          "VLTC": 3648,
+          "LTC": 3590,
+          "VLTC": 3646,
           "Comment": null
         },
         {
           "Version": "5.0",
           "Published": "2026-02-07",
-          "STC": 3413,
-          "LTC": 3573,
-          "VLTC": 3641,
+          "STC": 3411,
+          "LTC": 3569,
+          "VLTC": 3640,
           "Comment": null
         }
       ]
@@ -86,6 +86,17 @@
     {
       "Version": "6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3576,
+      "Range": 29,
+      "Matches": 310,
+      "Score": "56%",
+      "AverageOpponentElo": 3488.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3571,
       "Range": 25,
@@ -98,23 +109,12 @@
       "Version": "6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3648,
+      "Elo": 3646,
       "Range": 35,
       "Matches": 214,
       "Score": "60%",
-      "AverageOpponentElo": 3495.0,
+      "AverageOpponentElo": 3494.0,
       "Draws": "72%"
-    },
-    {
-      "Version": "6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3576,
-      "Range": 29,
-      "Matches": 310,
-      "Score": "56%",
-      "AverageOpponentElo": 3487.0,
-      "Draws": "77%"
     },
     {
       "Version": "6.0",
@@ -131,22 +131,22 @@
       "Version": "6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3591,
+      "Elo": 3590,
       "Range": 32,
       "Matches": 240,
       "Score": "56%",
-      "AverageOpponentElo": 3497.0,
+      "AverageOpponentElo": 3495.0,
       "Draws": "78%"
     },
     {
       "Version": "6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3538,
+      "Elo": 3540,
       "Range": 28,
       "Matches": 320,
       "Score": "55%",
-      "AverageOpponentElo": 3437.0,
+      "AverageOpponentElo": 3438.0,
       "Draws": "75%"
     },
     {
@@ -168,7 +168,7 @@
       "Range": 26,
       "Matches": 372,
       "Score": "49%",
-      "AverageOpponentElo": 3420.0,
+      "AverageOpponentElo": 3418.0,
       "Draws": "74%"
     },
     {
@@ -177,9 +177,9 @@
       "Variant": "E1",
       "Elo": 3252,
       "Range": 22,
-      "Matches": 552,
+      "Matches": 560,
       "Score": "46%",
-      "AverageOpponentElo": 3282.0,
+      "AverageOpponentElo": 3283.0,
       "Draws": "63%"
     },
     {
@@ -197,18 +197,18 @@
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3641,
+      "Elo": 3640,
       "Range": 104,
       "Matches": 32,
       "Score": "73%",
-      "AverageOpponentElo": 3329.0,
+      "AverageOpponentElo": 3328.0,
       "Draws": "47%"
     },
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3596,
+      "Elo": 3598,
       "Range": 50,
       "Matches": 96,
       "Score": "52%",
@@ -230,23 +230,23 @@
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3573,
-      "Range": 52,
-      "Matches": 96,
+      "Elo": 3569,
+      "Range": 51,
+      "Matches": 100,
       "Score": "61%",
-      "AverageOpponentElo": 3444.0,
+      "AverageOpponentElo": 3448.0,
       "Draws": "73%"
     },
     {
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3569,
-      "Range": 46,
-      "Matches": 120,
+      "Elo": 3571,
+      "Range": 45,
+      "Matches": 124,
       "Score": "54%",
-      "AverageOpponentElo": 3514.0,
-      "Draws": "71%"
+      "AverageOpponentElo": 3517.0,
+      "Draws": "72%"
     },
     {
       "Version": "5.0",
@@ -263,7 +263,7 @@
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3413,
+      "Elo": 3411,
       "Range": 50,
       "Matches": 112,
       "Score": "57%",
@@ -274,11 +274,11 @@
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3282,
+      "Elo": 3283,
       "Range": 31,
       "Matches": 300,
       "Score": "54%",
-      "AverageOpponentElo": 3208.0,
+      "AverageOpponentElo": 3209.0,
       "Draws": "57%"
     },
     {
@@ -348,30 +348,30 @@
       ],
       "E1": {
         "STC": [
-          3282,
+          3283,
           3252
         ],
         "LTC": [
-          3569,
-          3538
+          3571,
+          3540
         ],
         "VLTC": [
-          3596,
+          3598,
           3576
         ]
       },
       "P1": {
         "STC": [
-          3413,
+          3411,
           3413
         ],
         "LTC": [
-          3573,
-          3591
+          3569,
+          3590
         ],
         "VLTC": [
-          3641,
-          3648
+          3640,
+          3646
         ]
       }
     },
