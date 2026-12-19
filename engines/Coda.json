@@ -3,7 +3,7 @@
     "Name": "Coda",
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/coda",
-    "Generated": "2026-12-19 11:01:34",
+    "Generated": "2026-12-19 22:40:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coda+<version>&body=###%20Engine%20name%0ACoda%0A%0A###%20Version%0A0.9.4",
     "description": null,
     "descriptionShort": null,
@@ -174,6 +174,17 @@
     {
       "Version": "0.9.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3576,
+      "Range": 31,
+      "Matches": 236,
+      "Score": "47%",
+      "AverageOpponentElo": 3594.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "0.9.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3455,
       "Range": 26,
@@ -183,15 +194,15 @@
       "Draws": "78%"
     },
     {
-      "Version": "0.9.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3576,
-      "Range": 31,
-      "Matches": 236,
-      "Score": "47%",
-      "AverageOpponentElo": 3594.0,
-      "Draws": "83%"
+      "Version": "0.9.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3633,
+      "Range": 30,
+      "Matches": 252,
+      "Score": "53%",
+      "AverageOpponentElo": 3615.0,
+      "Draws": "91%"
     },
     {
       "Version": "0.9.4",
@@ -217,14 +228,14 @@
     },
     {
       "Version": "0.9.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3633,
-      "Range": 30,
-      "Matches": 252,
-      "Score": "53%",
-      "AverageOpponentElo": 3615.0,
-      "Draws": "91%"
+      "Elo": 3600,
+      "Range": 32,
+      "Matches": 220,
+      "Score": "51%",
+      "AverageOpponentElo": 3592.0,
+      "Draws": "85%"
     },
     {
       "Version": "0.9.4",
@@ -247,17 +258,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3652.0,
       "Draws": "91%"
-    },
-    {
-      "Version": "0.9.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3600,
-      "Range": 32,
-      "Matches": 220,
-      "Score": "51%",
-      "AverageOpponentElo": 3592.0,
-      "Draws": "85%"
     },
     {
       "Version": "0.9.4",
