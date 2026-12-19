@@ -3,8 +3,12 @@
     "Name": "Sirius",
     "Author": "mcthouacbb",
     "Home": "https://github.com/mcthouacbb/Sirius",
-    "Generated": "2026-12-19 09:54:40",
+    "Generated": "2026-12-19 11:56:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sirius+<version>&body=###%20Engine%20name%0ASirius%0A%0A###%20Version%0A9.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -119,17 +123,6 @@
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3333,
-      "Range": 31,
-      "Matches": 272,
-      "Score": "50%",
-      "AverageOpponentElo": 3335.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3371,
       "Range": 25,
@@ -151,14 +144,14 @@
     },
     {
       "Version": "9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3097,
-      "Range": 25,
-      "Matches": 436,
-      "Score": "48%",
-      "AverageOpponentElo": 3113.0,
-      "Draws": "53%"
+      "Elo": 3333,
+      "Range": 31,
+      "Matches": 272,
+      "Score": "50%",
+      "AverageOpponentElo": 3335.0,
+      "Draws": "63%"
     },
     {
       "Version": "9.0",
@@ -181,6 +174,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3017.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3097,
+      "Range": 25,
+      "Matches": 436,
+      "Score": "48%",
+      "AverageOpponentElo": 3113.0,
+      "Draws": "53%"
     }
   ],
   "TestConditions": {
