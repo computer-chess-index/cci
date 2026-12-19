@@ -3,8 +3,12 @@
     "Name": "PlentyChess",
     "Author": "Patrick Leonhardt",
     "Home": "https://github.com/Yoshie2000/PlentyChess",
-    "Generated": "2026-12-19 09:42:36",
+    "Generated": "2026-12-19 11:43:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PlentyChess+<version>&body=###%20Engine%20name%0APlentyChess%0A%0A###%20Version%0A8.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -205,17 +209,6 @@
     {
       "Version": "8.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3632,
-      "Range": 18,
-      "Matches": 680,
-      "Score": "50%",
-      "AverageOpponentElo": 3632.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "8.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3599,
       "Range": 38,
@@ -234,6 +227,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3688.0,
       "Draws": "92%"
+    },
+    {
+      "Version": "8.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3632,
+      "Range": 18,
+      "Matches": 680,
+      "Score": "50%",
+      "AverageOpponentElo": 3632.0,
+      "Draws": "90%"
     },
     {
       "Version": "8.0.0",
@@ -304,17 +308,6 @@
     {
       "Version": "7.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3621,
-      "Range": 46,
-      "Matches": 114,
-      "Score": "58%",
-      "AverageOpponentElo": 3528.0,
-      "Draws": "81%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3575,
       "Range": 24,
@@ -333,6 +326,17 @@
       "Score": "61%",
       "AverageOpponentElo": 3513.0,
       "Draws": "79%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3621,
+      "Range": 46,
+      "Matches": 114,
+      "Score": "58%",
+      "AverageOpponentElo": 3528.0,
+      "Draws": "81%"
     },
     {
       "Version": "7.0.0",
