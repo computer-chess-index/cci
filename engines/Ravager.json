@@ -3,9 +3,46 @@
     "Name": "Ravager",
     "Author": "Abhinav Tiwari",
     "Home": "https://github.com/erensh27/Ravager",
-    "Generated": "2026-12-19 06:40:04",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ravager+<version>&body=###%20Engine%20name%0ARavager%0A%0A###%20Version%0A2.0"
+    "Generated": "2026-12-19 09:47:07",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ravager+<version>&body=###%20Engine%20name%0ARavager%0A%0A###%20Version%0A2.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "4",
+      "Published": "2026-12-18",
+      "Comment": null
+    },
+    {
+      "Version": "3",
+      "Published": "2026-10-22",
+      "Comment": null
+    },
+    {
+      "Version": "3.3.0",
+      "Published": "2026-10-09",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "2026-10-05",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "2026-08-23",
+      "Comment": null
+    },
+    {
+      "Version": "1",
+      "Published": "2026-08-22",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -174,17 +211,6 @@
     {
       "Version": "3.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3254,
-      "Range": 26,
-      "Matches": 396,
-      "Score": "54%",
-      "AverageOpponentElo": 3218.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "3.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3366,
       "Range": 25,
@@ -192,6 +218,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3326.0,
       "Draws": "69%"
+    },
+    {
+      "Version": "3.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3254,
+      "Range": 26,
+      "Matches": 396,
+      "Score": "54%",
+      "AverageOpponentElo": 3218.0,
+      "Draws": "67%"
     },
     {
       "Version": "3.3.0",
