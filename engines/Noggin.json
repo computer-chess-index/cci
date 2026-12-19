@@ -3,8 +3,12 @@
     "Name": "Noggin",
     "Author": "Jeremy Lim",
     "Home": "https://github.com/jeremyylimmm/noggin",
-    "Generated": "2026-12-19 09:38:00",
+    "Generated": "2026-12-19 11:39:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noggin+<version>&body=###%20Engine%20name%0ANoggin%0A%0A###%20Version%0A2.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -166,17 +170,6 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2642,
-      "Range": 39,
-      "Matches": 220,
-      "Score": "48%",
-      "AverageOpponentElo": 2658.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2649,
       "Range": 37,
@@ -195,6 +188,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2522.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2642,
+      "Range": 39,
+      "Matches": 220,
+      "Score": "48%",
+      "AverageOpponentElo": 2658.0,
+      "Draws": "30%"
     },
     {
       "Version": "2.0",
@@ -232,17 +236,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2769,
-      "Range": 47,
-      "Matches": 142,
-      "Score": "49%",
-      "AverageOpponentElo": 2773.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2838,
       "Range": 56,
@@ -264,14 +257,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2468,
-      "Range": 57,
-      "Matches": 112,
-      "Score": "45%",
-      "AverageOpponentElo": 2553.0,
-      "Draws": "26%"
+      "Elo": 2769,
+      "Range": 47,
+      "Matches": 142,
+      "Score": "49%",
+      "AverageOpponentElo": 2773.0,
+      "Draws": "37%"
     },
     {
       "Version": "2.0",
@@ -294,6 +287,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2553.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2468,
+      "Range": 57,
+      "Matches": 112,
+      "Score": "45%",
+      "AverageOpponentElo": 2553.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
