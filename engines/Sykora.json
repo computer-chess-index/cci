@@ -3,7 +3,7 @@
     "Name": "Sykora",
     "Author": "Sullivan Bognar",
     "Home": "https://github.com/sb2bg/sykora",
-    "Generated": "2026-12-19 12:00:58",
+    "Generated": "2026-12-19 23:53:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sykora+<version>&body=###%20Engine%20name%0ASykora%0A%0A###%20Version%0A4.0",
     "description": null,
     "descriptionShort": null,
@@ -169,17 +169,6 @@
     {
       "Version": "4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3484,
-      "Range": 67,
-      "Matches": 52,
-      "Score": "51%",
-      "AverageOpponentElo": 3472.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3542,
       "Range": 68,
@@ -187,6 +176,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3510.0,
       "Draws": "84%"
+    },
+    {
+      "Version": "4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3484,
+      "Range": 67,
+      "Matches": 52,
+      "Score": "51%",
+      "AverageOpponentElo": 3472.0,
+      "Draws": "83%"
     },
     {
       "Version": "4.2",
