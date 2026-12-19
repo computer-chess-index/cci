@@ -3,8 +3,12 @@
     "Name": "Tacturn",
     "Author": "Mohammad Umar Khan",
     "Home": "https://github.com/umarzo/tacturn",
-    "Generated": "2026-12-19 09:59:21",
+    "Generated": "2026-12-19 12:01:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tacturn+<version>&body=###%20Engine%20name%0ATacturn%0A%0A###%20Version%0A1.2",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -89,17 +93,6 @@
     {
       "Version": "1.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2693,
-      "Range": 31,
-      "Matches": 378,
-      "Score": "58%",
-      "AverageOpponentElo": 2519.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2593,
       "Range": 29,
@@ -110,14 +103,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2294,
-      "Range": 42,
-      "Matches": 224,
-      "Score": "56%",
-      "AverageOpponentElo": 2128.0,
-      "Draws": "23%"
+      "Elo": 2693,
+      "Range": 31,
+      "Matches": 378,
+      "Score": "58%",
+      "AverageOpponentElo": 2519.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.2",
@@ -129,6 +122,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2106.0,
       "Draws": "15%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2294,
+      "Range": 42,
+      "Matches": 224,
+      "Score": "56%",
+      "AverageOpponentElo": 2128.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
