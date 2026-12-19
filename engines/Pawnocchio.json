@@ -3,8 +3,12 @@
     "Name": "Pawnocchio",
     "Author": "Jonathan Hallström",
     "Home": "https://github.com/JonathanHallstrom/pawnocchio",
-    "Generated": "2026-12-19 09:40:40",
+    "Generated": "2026-12-19 11:41:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pawnocchio+<version>&body=###%20Engine%20name%0APawnocchio%0A%0A###%20Version%0A2.0.1",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -201,17 +205,6 @@
     {
       "Version": "2.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3619,
-      "Range": 19,
-      "Matches": 596,
-      "Score": "49%",
-      "AverageOpponentElo": 3626.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3600,
       "Range": 27,
@@ -233,14 +226,14 @@
     },
     {
       "Version": "2.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3594,
-      "Range": 27,
-      "Matches": 304,
-      "Score": "50%",
-      "AverageOpponentElo": 3594.0,
-      "Draws": "91%"
+      "Elo": 3619,
+      "Range": 19,
+      "Matches": 596,
+      "Score": "49%",
+      "AverageOpponentElo": 3626.0,
+      "Draws": "90%"
     },
     {
       "Version": "2.0.1",
@@ -266,14 +259,14 @@
     },
     {
       "Version": "2.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3424,
-      "Range": 23,
-      "Matches": 456,
-      "Score": "47%",
-      "AverageOpponentElo": 3445.0,
-      "Draws": "79%"
+      "Elo": 3594,
+      "Range": 27,
+      "Matches": 304,
+      "Score": "50%",
+      "AverageOpponentElo": 3594.0,
+      "Draws": "91%"
     },
     {
       "Version": "2.0.1",
@@ -296,6 +289,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3526.0,
       "Draws": "85%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3424,
+      "Range": 23,
+      "Matches": 456,
+      "Score": "47%",
+      "AverageOpponentElo": 3445.0,
+      "Draws": "79%"
     },
     {
       "Version": "1.9.2",
