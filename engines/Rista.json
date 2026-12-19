@@ -3,7 +3,7 @@
     "Name": "Rista",
     "Author": "Phan Khoi Nguyen",
     "Home": "https://github.com/Nguyen-dev1506/Rista",
-    "Generated": "2026-12-19 11:50:09",
+    "Generated": "2026-12-19 23:39:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rista+<version>&body=###%20Engine%20name%0ARista%0A%0A###%20Version%0A5.1",
     "description": null,
     "descriptionShort": null,
@@ -16,6 +16,11 @@
     "Variants": "?"
   },
   "Versions": [
+    {
+      "Version": "6.0",
+      "Published": "2026-12-19",
+      "Comment": null
+    },
     {
       "Version": "5.2",
       "Published": "2026-12-18",
@@ -206,17 +211,6 @@
     {
       "Version": "4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3348,
-      "Range": 35,
-      "Matches": 212,
-      "Score": "49%",
-      "AverageOpponentElo": 3355.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3285,
       "Range": 30,
@@ -224,6 +218,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3290.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3348,
+      "Range": 35,
+      "Matches": 212,
+      "Score": "49%",
+      "AverageOpponentElo": 3355.0,
+      "Draws": "66%"
     },
     {
       "Version": "4.0",
