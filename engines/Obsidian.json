@@ -3,9 +3,81 @@
     "Name": "Obsidian",
     "Author": "Gabriele Lombardo",
     "Home": "https://github.com/gab8192/Obsidian",
-    "Generated": "2026-12-19 06:31:34",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Obsidian+<version>&body=###%20Engine%20name%0AObsidian%0A%0A###%20Version%0A16.0"
+    "Generated": "2026-12-19 09:38:46",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Obsidian+<version>&body=###%20Engine%20name%0AObsidian%0A%0A###%20Version%0A16.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "16.0",
+      "Published": "2025-05-21",
+      "Comment": null
+    },
+    {
+      "Version": "15.0",
+      "Published": "2025-01-31",
+      "Comment": null
+    },
+    {
+      "Version": "14.0",
+      "Published": "2024-10-22",
+      "Comment": null
+    },
+    {
+      "Version": "13.0",
+      "Published": "2024-07-01",
+      "Comment": null
+    },
+    {
+      "Version": "12.0",
+      "Published": "2024-04-11",
+      "Comment": null
+    },
+    {
+      "Version": "11.0",
+      "Published": "2024-03-02",
+      "Comment": null
+    },
+    {
+      "Version": "10.0",
+      "Published": "2024-01-16",
+      "Comment": null
+    },
+    {
+      "Version": "9.0",
+      "Published": "2023-12-17",
+      "Comment": null
+    },
+    {
+      "Version": "8.0",
+      "Published": "2023-11-30",
+      "Comment": null
+    },
+    {
+      "Version": "7.0",
+      "Published": "2023-11-07",
+      "Comment": null
+    },
+    {
+      "Version": "6.0",
+      "Published": "2023-10-21",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "2023-10-01",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "2023-09-23",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -237,17 +309,6 @@
     {
       "Version": "15.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3549,
-      "Range": 42,
-      "Matches": 144,
-      "Score": "60%",
-      "AverageOpponentElo": 3459.0,
-      "Draws": "74%"
-    },
-    {
-      "Version": "15.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3545,
       "Range": 29,
@@ -255,6 +316,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3544.0,
       "Draws": "84%"
+    },
+    {
+      "Version": "15.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3549,
+      "Range": 42,
+      "Matches": 144,
+      "Score": "60%",
+      "AverageOpponentElo": 3459.0,
+      "Draws": "74%"
     },
     {
       "Version": "15.0",
@@ -270,17 +342,6 @@
     {
       "Version": "15.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3379,
-      "Range": 33,
-      "Matches": 224,
-      "Score": "49%",
-      "AverageOpponentElo": 3379.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "15.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3421,
       "Range": 27,
@@ -288,6 +349,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3411.0,
       "Draws": "79%"
+    },
+    {
+      "Version": "15.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3379,
+      "Range": 33,
+      "Matches": 224,
+      "Score": "49%",
+      "AverageOpponentElo": 3379.0,
+      "Draws": "73%"
     },
     {
       "Version": "14.0",
