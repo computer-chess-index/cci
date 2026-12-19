@@ -3,9 +3,101 @@
     "Name": "JackyChess",
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-19 06:14:45",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12"
+    "Generated": "2026-12-19 09:22:25",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "25.12",
+      "Published": "2025-12-03",
+      "Comment": null
+    },
+    {
+      "Version": "25.04",
+      "Published": "2025-05-06",
+      "Comment": null
+    },
+    {
+      "Version": "24.06",
+      "Published": "2024-09-11",
+      "Comment": null
+    },
+    {
+      "Version": "24.04",
+      "Published": "2024-05-07",
+      "Comment": null
+    },
+    {
+      "Version": "23.12",
+      "Published": "2023-12-22",
+      "Comment": null
+    },
+    {
+      "Version": "23.06",
+      "Published": "2023-06-02",
+      "Comment": null
+    },
+    {
+      "Version": "0.14.3",
+      "Published": "2023-02-01",
+      "Comment": null
+    },
+    {
+      "Version": "0.13.4",
+      "Published": "2022-11-08",
+      "Comment": null
+    },
+    {
+      "Version": "0.13.1",
+      "Published": "2022-10-12",
+      "Comment": null
+    },
+    {
+      "Version": "0.13.0",
+      "Published": "2022-10-07",
+      "Comment": null
+    },
+    {
+      "Version": "0.12.0",
+      "Published": "2022-06-18",
+      "Comment": null
+    },
+    {
+      "Version": "0.10.0",
+      "Published": "2022-02-21",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.14",
+      "Published": "2021-09-06",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.13",
+      "Published": "2021-09-01",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.12",
+      "Published": "2021-08-28",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.11",
+      "Published": "2021-08-28",
+      "Comment": null
+    },
+    {
+      "Version": "0.9.10.1",
+      "Published": "2021-08-24",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +146,6 @@
     {
       "Version": "25.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2742,
-      "Range": 25,
-      "Matches": 554,
-      "Score": "53%",
-      "AverageOpponentElo": 2700.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "25.12",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2772,
       "Range": 25,
@@ -86,14 +167,14 @@
     },
     {
       "Version": "25.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2592,
-      "Range": 29,
-      "Matches": 414,
-      "Score": "50%",
-      "AverageOpponentElo": 2600.0,
-      "Draws": "28%"
+      "Elo": 2742,
+      "Range": 25,
+      "Matches": 554,
+      "Score": "53%",
+      "AverageOpponentElo": 2700.0,
+      "Draws": "30%"
     },
     {
       "Version": "25.12",
@@ -116,6 +197,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2622.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "25.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2592,
+      "Range": 29,
+      "Matches": 414,
+      "Score": "50%",
+      "AverageOpponentElo": 2600.0,
+      "Draws": "28%"
     },
     {
       "Version": "25.12",
