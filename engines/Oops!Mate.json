@@ -3,8 +3,12 @@
     "Name": "Oops!Mate",
     "Author": "Swoyam Pokharel",
     "Home": "https://github.com/PS-Wizard/OopsMate",
-    "Generated": "2026-12-19 09:39:26",
+    "Generated": "2026-12-19 11:40:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oops!Mate+<version>&body=###%20Engine%20name%0AOops!Mate%0A%0A###%20Version%0A2.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -261,17 +265,6 @@
     {
       "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1278,
-      "Range": 26,
-      "Matches": 576,
-      "Score": "56%",
-      "AverageOpponentElo": 1170.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1242,
       "Range": 35,
@@ -290,6 +283,17 @@
       "Score": "53%",
       "AverageOpponentElo": 1204.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1278,
+      "Range": 26,
+      "Matches": 576,
+      "Score": "56%",
+      "AverageOpponentElo": 1170.0,
+      "Draws": "28%"
     },
     {
       "Version": "0.0.4",
@@ -327,17 +331,6 @@
     {
       "Version": "0.0.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1338,
-      "Range": 44,
-      "Matches": 190,
-      "Score": "40%",
-      "AverageOpponentElo": 1526.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "0.0.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 1366,
       "Range": 41,
@@ -359,14 +352,14 @@
     },
     {
       "Version": "0.0.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1142,
-      "Range": 37,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 1210.0,
-      "Draws": "35%"
+      "Elo": 1338,
+      "Range": 44,
+      "Matches": 190,
+      "Score": "40%",
+      "AverageOpponentElo": 1526.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.0.4",
@@ -389,6 +382,17 @@
       "Score": "39%",
       "AverageOpponentElo": 1384.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "0.0.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1142,
+      "Range": 37,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 1210.0,
+      "Draws": "35%"
     }
   ],
   "TestConditions": {
