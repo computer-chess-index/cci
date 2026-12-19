@@ -3,7 +3,7 @@
     "Name": "Gambit",
     "Author": "Taeyang Han",
     "Home": "https://github.com/TaeyangHan09/ChessEngine-Gambit",
-    "Generated": "2026-12-19 11:14:17",
+    "Generated": "2026-12-19 22:56:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit+<version>&body=###%20Engine%20name%0AGambit%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -88,17 +88,6 @@
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3044,
-      "Range": 29,
-      "Matches": 348,
-      "Score": "53%",
-      "AverageOpponentElo": 3011.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3133,
       "Range": 34,
@@ -109,14 +98,14 @@
     },
     {
       "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2445,
-      "Range": 32,
-      "Matches": 330,
-      "Score": "54%",
-      "AverageOpponentElo": 2408.0,
-      "Draws": "25%"
+      "Elo": 3044,
+      "Range": 29,
+      "Matches": 348,
+      "Score": "53%",
+      "AverageOpponentElo": 3011.0,
+      "Draws": "51%"
     },
     {
       "Version": "1.1",
@@ -128,6 +117,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2734.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2445,
+      "Range": 32,
+      "Matches": 330,
+      "Score": "54%",
+      "AverageOpponentElo": 2408.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
