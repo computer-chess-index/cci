@@ -3,7 +3,7 @@
     "Name": "Raphael",
     "Author": "Rei Meguro",
     "Home": "https://github.com/Orbital-Web/Raphael",
-    "Generated": "2026-12-19 11:48:17",
+    "Generated": "2026-12-19 23:37:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Raphael+<version>&body=###%20Engine%20name%0ARaphael%0A%0A###%20Version%0A4.2.0",
     "description": null,
     "descriptionShort": null,
@@ -276,6 +276,17 @@
     {
       "Version": "4.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3644,
+      "Range": 36,
+      "Matches": 178,
+      "Score": "50%",
+      "AverageOpponentElo": 3644.0,
+      "Draws": "90%"
+    },
+    {
+      "Version": "4.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3595,
       "Range": 26,
@@ -294,17 +305,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3569.0,
       "Draws": "88%"
-    },
-    {
-      "Version": "4.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3644,
-      "Range": 36,
-      "Matches": 178,
-      "Score": "50%",
-      "AverageOpponentElo": 3644.0,
-      "Draws": "90%"
     },
     {
       "Version": "4.2.0",
@@ -342,6 +342,17 @@
     {
       "Version": "4.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3326,
+      "Range": 21,
+      "Matches": 590,
+      "Score": "48%",
+      "AverageOpponentElo": 3344.0,
+      "Draws": "65%"
+    },
+    {
+      "Version": "4.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3405,
       "Range": 26,
@@ -360,17 +371,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3416.0,
       "Draws": "70%"
-    },
-    {
-      "Version": "4.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3326,
-      "Range": 21,
-      "Matches": 590,
-      "Score": "48%",
-      "AverageOpponentElo": 3344.0,
-      "Draws": "65%"
     },
     {
       "Version": "4.1.0",
