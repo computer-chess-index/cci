@@ -3,7 +3,7 @@
     "Name": "Ironrook",
     "Author": "Alex Hutlet",
     "Home": "https://github.com/ahutlet/ironrook",
-    "Generated": "2026-12-19 11:21:50",
+    "Generated": "2026-12-19 23:05:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironrook+<version>&body=###%20Engine%20name%0AIronrook%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
@@ -120,17 +120,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3229,
-      "Range": 30,
-      "Matches": 308,
-      "Score": "57%",
-      "AverageOpponentElo": 3140.0,
-      "Draws": "59%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3375,
       "Range": 44,
@@ -138,6 +127,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3326.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3229,
+      "Range": 30,
+      "Matches": 308,
+      "Score": "57%",
+      "AverageOpponentElo": 3140.0,
+      "Draws": "59%"
     }
   ],
   "TestConditions": {
