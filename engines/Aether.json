@@ -3,7 +3,7 @@
     "Name": "Aether",
     "Author": "Mohamed",
     "Home": "https://github.com/ma787/aether",
-    "Generated": "2026-12-19 10:41:47",
+    "Generated": "2026-12-19 22:16:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aether+<version>&body=###%20Engine%20name%0AAether%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -70,17 +70,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1924,
-      "Range": 32,
-      "Matches": 364,
-      "Score": "48%",
-      "AverageOpponentElo": 1962.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2053,
       "Range": 32,
@@ -102,14 +91,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1868,
-      "Range": 30,
-      "Matches": 386,
-      "Score": "50%",
-      "AverageOpponentElo": 1870.0,
-      "Draws": "25%"
+      "Elo": 1924,
+      "Range": 32,
+      "Matches": 364,
+      "Score": "48%",
+      "AverageOpponentElo": 1962.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.0",
@@ -132,6 +121,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1940.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1868,
+      "Range": 30,
+      "Matches": 386,
+      "Score": "50%",
+      "AverageOpponentElo": 1870.0,
+      "Draws": "25%"
     },
     {
       "Version": "1.0",
