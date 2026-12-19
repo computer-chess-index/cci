@@ -3,7 +3,7 @@
     "Name": "Laser",
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-19 11:27:36",
+    "Generated": "2026-12-19 23:12:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
     "description": null,
     "descriptionShort": null,
@@ -120,6 +120,17 @@
     {
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3062,
+      "Range": 25,
+      "Matches": 492,
+      "Score": "52%",
+      "AverageOpponentElo": 3039.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3132,
       "Range": 12,
@@ -138,28 +149,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3140.0,
       "Draws": "45%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3062,
-      "Range": 25,
-      "Matches": 492,
-      "Score": "52%",
-      "AverageOpponentElo": 3039.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3092,
-      "Range": 28,
-      "Matches": 388,
-      "Score": "53%",
-      "AverageOpponentElo": 3051.0,
-      "Draws": "42%"
     },
     {
       "Version": "1.7",
@@ -185,14 +174,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2805,
-      "Range": 32,
-      "Matches": 300,
-      "Score": "48%",
-      "AverageOpponentElo": 2830.0,
-      "Draws": "38%"
+      "Elo": 3092,
+      "Range": 28,
+      "Matches": 388,
+      "Score": "53%",
+      "AverageOpponentElo": 3051.0,
+      "Draws": "42%"
     },
     {
       "Version": "1.7",
@@ -215,6 +204,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2800.0,
       "Draws": "35%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2805,
+      "Range": 32,
+      "Matches": 300,
+      "Score": "48%",
+      "AverageOpponentElo": 2830.0,
+      "Draws": "38%"
     }
   ],
   "TestConditions": {
