@@ -3,7 +3,7 @@
     "Name": "tomitankChess",
     "Author": "Tamas Kuzmics",
     "Home": "https://github.com/tomitank/tomitankChess",
-    "Generated": "2026-12-19 12:03:39",
+    "Generated": "2026-12-19 23:56:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+tomitankChess+<version>&body=###%20Engine%20name%0AtomitankChess%0A%0A###%20Version%0A7.0",
     "description": null,
     "descriptionShort": null,
@@ -284,6 +284,17 @@
     {
       "Version": "6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2803,
+      "Range": 41,
+      "Matches": 198,
+      "Score": "51%",
+      "AverageOpponentElo": 2796.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2766,
       "Range": 37,
@@ -302,17 +313,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2819.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2803,
-      "Range": 41,
-      "Matches": 198,
-      "Score": "51%",
-      "AverageOpponentElo": 2796.0,
-      "Draws": "33%"
     },
     {
       "Version": "6.0",
