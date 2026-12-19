@@ -3,9 +3,21 @@
     "Name": "Miguedrez",
     "Author": "Manuel Felipe Gamallo Rivero",
     "Home": "https://github.com/arturoiochoam/Miguedrez-UCI",
-    "Generated": "2026-12-19 06:25:18",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5"
+    "Generated": "2026-12-19 09:32:31",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "0.95.11.5",
+      "Published": "2026-08-16",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -87,6 +99,17 @@
     {
       "Version": "0.95.11.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 986,
+      "Range": 34,
+      "Matches": 312,
+      "Score": "48%",
+      "AverageOpponentElo": 1014.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "0.95.11.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1068,
       "Range": 35,
@@ -108,14 +131,14 @@
     },
     {
       "Version": "0.95.11.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 986,
-      "Range": 34,
-      "Matches": 312,
-      "Score": "48%",
-      "AverageOpponentElo": 1014.0,
-      "Draws": "29%"
+      "Elo": 814,
+      "Range": 38,
+      "Matches": 264,
+      "Score": "50%",
+      "AverageOpponentElo": 818.0,
+      "Draws": "30%"
     },
     {
       "Version": "0.95.11.5",
@@ -138,17 +161,6 @@
       "Score": "51%",
       "AverageOpponentElo": 805.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "0.95.11.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 814,
-      "Range": 38,
-      "Matches": 264,
-      "Score": "50%",
-      "AverageOpponentElo": 818.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
