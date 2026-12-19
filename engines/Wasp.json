@@ -3,8 +3,12 @@
     "Name": "Wasp",
     "Author": "John Stanback",
     "Home": null,
-    "Generated": "2026-12-19 10:05:47",
+    "Generated": "2026-12-19 12:07:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasp+<version>&body=###%20Engine%20name%0AWasp%0A%0A###%20Version%0A6.5.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -71,6 +75,17 @@
     {
       "Version": "6.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3359,
+      "Range": 27,
+      "Matches": 360,
+      "Score": "52%",
+      "AverageOpponentElo": 3345.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3336,
       "Range": 12,
@@ -89,17 +104,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3321.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3359,
-      "Range": 27,
-      "Matches": 360,
-      "Score": "52%",
-      "AverageOpponentElo": 3345.0,
-      "Draws": "66%"
     },
     {
       "Version": "6.5.0",
@@ -137,17 +141,6 @@
     {
       "Version": "6.5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3065,
-      "Range": 12,
-      "Matches": 2060,
-      "Score": "50%",
-      "AverageOpponentElo": 3067.0,
-      "Draws": "53%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2959,
       "Range": 22,
@@ -166,6 +159,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3089.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3065,
+      "Range": 12,
+      "Matches": 2060,
+      "Score": "50%",
+      "AverageOpponentElo": 3067.0,
+      "Draws": "53%"
     }
   ],
   "TestConditions": {
