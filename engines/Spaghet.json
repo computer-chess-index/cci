@@ -3,7 +3,7 @@
     "Name": "Spaghet",
     "Author": "Li Ying",
     "Home": "https://github.com/yl25946/spaghet",
-    "Generated": "2026-12-19 11:58:22",
+    "Generated": "2026-12-19 23:50:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spaghet+<version>&body=###%20Engine%20name%0ASpaghet%0A%0A###%20Version%0A3.1.0",
     "description": null,
     "descriptionShort": null,
@@ -113,6 +113,17 @@
     {
       "Version": "3.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3433,
+      "Range": 16,
+      "Matches": 954,
+      "Score": "49%",
+      "AverageOpponentElo": 3437.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "3.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3487,
       "Range": 29,
@@ -134,14 +145,14 @@
     },
     {
       "Version": "3.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3433,
-      "Range": 16,
-      "Matches": 954,
-      "Score": "49%",
-      "AverageOpponentElo": 3437.0,
-      "Draws": "78%"
+      "Elo": 3222,
+      "Range": 15,
+      "Matches": 1148,
+      "Score": "50%",
+      "AverageOpponentElo": 3217.0,
+      "Draws": "63%"
     },
     {
       "Version": "3.1.0",
@@ -164,17 +175,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3147.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "3.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3222,
-      "Range": 15,
-      "Matches": 1148,
-      "Score": "50%",
-      "AverageOpponentElo": 3217.0,
-      "Draws": "63%"
     }
   ],
   "TestConditions": {
