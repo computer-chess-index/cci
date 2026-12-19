@@ -3,8 +3,12 @@
     "Name": "Belette",
     "Author": "Vincent Bab",
     "Home": "https://github.com/vincentbab/Belette",
-    "Generated": "2026-12-19 08:50:50",
+    "Generated": "2026-12-19 10:49:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Belette+<version>&body=###%20Engine%20name%0ABelette%0A%0A###%20Version%0A4.0.0",
+    "description": null,
+    "descriptionShort": null,
+    "AIUsage": null,
+    "Origins": null,
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
@@ -72,17 +76,6 @@
     {
       "Version": "4.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3291,
-      "Range": 32,
-      "Matches": 264,
-      "Score": "51%",
-      "AverageOpponentElo": 3283.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3193,
       "Range": 26,
@@ -93,14 +86,14 @@
     },
     {
       "Version": "4.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3225,
-      "Range": 33,
-      "Matches": 262,
-      "Score": "55%",
-      "AverageOpponentElo": 3156.0,
-      "Draws": "53%"
+      "Elo": 3291,
+      "Range": 32,
+      "Matches": 264,
+      "Score": "51%",
+      "AverageOpponentElo": 3283.0,
+      "Draws": "61%"
     },
     {
       "Version": "4.0.0",
@@ -112,6 +105,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2992.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3225,
+      "Range": 33,
+      "Matches": 262,
+      "Score": "55%",
+      "AverageOpponentElo": 3156.0,
+      "Draws": "53%"
     },
     {
       "Version": "4.0.0",
