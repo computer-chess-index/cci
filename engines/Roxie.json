@@ -3,7 +3,7 @@
     "Name": "Roxie",
     "Author": "Sham Sujith",
     "Home": "https://github.com/sham-404/roxie",
-    "Generated": "2026-12-19 11:51:25",
+    "Generated": "2026-12-19 23:41:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roxie+<version>&body=###%20Engine%20name%0ARoxie%0A%0A###%20Version%0A0.6.3",
     "description": null,
     "descriptionShort": null,
@@ -167,17 +167,6 @@
     {
       "Version": "0.6.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2395,
-      "Range": 29,
-      "Matches": 420,
-      "Score": "46%",
-      "AverageOpponentElo": 2434.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "0.6.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2518,
       "Range": 31,
@@ -199,14 +188,14 @@
     },
     {
       "Version": "0.6.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2286,
+      "Elo": 2395,
       "Range": 29,
-      "Matches": 412,
-      "Score": "48%",
-      "AverageOpponentElo": 2315.0,
-      "Draws": "25%"
+      "Matches": 420,
+      "Score": "46%",
+      "AverageOpponentElo": 2434.0,
+      "Draws": "28%"
     },
     {
       "Version": "0.6.3",
@@ -229,6 +218,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2379.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "0.6.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2286,
+      "Range": 29,
+      "Matches": 412,
+      "Score": "48%",
+      "AverageOpponentElo": 2315.0,
+      "Draws": "25%"
     },
     {
       "Version": "0.6.3",
