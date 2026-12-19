@@ -3,9 +3,31 @@
     "Name": "Spaghet",
     "Author": "Li Ying",
     "Home": "https://github.com/yl25946/spaghet",
-    "Generated": "2026-12-19 06:49:33",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spaghet+<version>&body=###%20Engine%20name%0ASpaghet%0A%0A###%20Version%0A3.1.0"
+    "Generated": "2026-12-19 09:56:44",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spaghet+<version>&body=###%20Engine%20name%0ASpaghet%0A%0A###%20Version%0A3.1.0",
+    "OpenSource": "?",
+    "ProgrammingLanguages": "?",
+    "LicenseType": "?",
+    "Platforms": "?",
+    "Variants": "?"
   },
+  "Versions": [
+    {
+      "Version": "3.1.0",
+      "Published": "2024-08-12",
+      "Comment": null
+    },
+    {
+      "Version": "2.1.0",
+      "Published": "2024-06-30",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2024-06-10",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
@@ -54,17 +76,6 @@
     {
       "Version": "3.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3476,
-      "Range": 16,
-      "Matches": 954,
-      "Score": "50%",
-      "AverageOpponentElo": 3474.0,
-      "Draws": "81%"
-    },
-    {
-      "Version": "3.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3528,
       "Range": 35,
@@ -83,6 +94,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3433.0,
       "Draws": "74%"
+    },
+    {
+      "Version": "3.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3476,
+      "Range": 16,
+      "Matches": 954,
+      "Score": "50%",
+      "AverageOpponentElo": 3474.0,
+      "Draws": "81%"
     },
     {
       "Version": "3.1.0",
@@ -120,17 +142,6 @@
     {
       "Version": "3.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3293,
-      "Range": 27,
-      "Matches": 354,
-      "Score": "49%",
-      "AverageOpponentElo": 3299.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "3.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3133,
       "Range": 21,
@@ -149,6 +160,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3217.0,
       "Draws": "63%"
+    },
+    {
+      "Version": "3.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3293,
+      "Range": 27,
+      "Matches": 354,
+      "Score": "49%",
+      "AverageOpponentElo": 3299.0,
+      "Draws": "61%"
     }
   ],
   "TestConditions": {
