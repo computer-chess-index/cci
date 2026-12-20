@@ -3,7 +3,7 @@
     "Name": "FoxChess",
     "Author": "Nathan Faltermeier",
     "Home": "https://github.com/nfaltermeier/fox-chess",
-    "Generated": "2026-12-20 08:17:57",
+    "Generated": "2026-12-20 22:30:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FoxChess+<version>&body=###%20Engine%20name%0AFoxChess%0A%0A###%20Version%0A1.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -199,6 +202,17 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2873,
+      "Range": 26,
+      "Matches": 458,
+      "Score": "49%",
+      "AverageOpponentElo": 2877.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2950,
       "Range": 30,
@@ -217,17 +231,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2919.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2873,
-      "Range": 26,
-      "Matches": 458,
-      "Score": "49%",
-      "AverageOpponentElo": 2877.0,
-      "Draws": "40%"
     },
     {
       "Version": "1.2",
@@ -265,6 +268,17 @@
     {
       "Version": "1.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2542,
+      "Range": 30,
+      "Matches": 364,
+      "Score": "51%",
+      "AverageOpponentElo": 2537.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2502,
       "Range": 34,
@@ -283,28 +297,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2417.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2542,
-      "Range": 30,
-      "Matches": 364,
-      "Score": "51%",
-      "AverageOpponentElo": 2537.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2704,
-      "Range": 41,
-      "Matches": 190,
-      "Score": "48%",
-      "AverageOpponentElo": 2720.0,
-      "Draws": "41%"
     },
     {
       "Version": "1.1",
@@ -327,6 +319,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2786.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2704,
+      "Range": 41,
+      "Matches": 190,
+      "Score": "48%",
+      "AverageOpponentElo": 2720.0,
+      "Draws": "41%"
     },
     {
       "Version": "1.1",
