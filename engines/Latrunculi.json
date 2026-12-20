@@ -3,7 +3,7 @@
     "Name": "Latrunculi",
     "Author": null,
     "Home": "https://github.com/zm-bm/latrunculi",
-    "Generated": "2026-12-20 08:37:07",
+    "Generated": "2026-12-20 22:50:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Latrunculi+<version>&body=###%20Engine%20name%0ALatrunculi%0A%0A###%20Version%0A2.0.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -130,17 +133,6 @@
     {
       "Version": "2.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2745,
-      "Range": 31,
-      "Matches": 316,
-      "Score": "55%",
-      "AverageOpponentElo": 2703.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2901,
       "Range": 41,
@@ -148,6 +140,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2877.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2745,
+      "Range": 31,
+      "Matches": 316,
+      "Score": "55%",
+      "AverageOpponentElo": 2703.0,
+      "Draws": "41%"
     }
   ],
   "TestConditions": {
