@@ -3,7 +3,7 @@
     "Name": "KnightStalker",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker",
-    "Generated": "2026-12-20 08:35:07",
+    "Generated": "2026-12-20 22:48:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+KnightStalker+<version>&body=###%20Engine%20name%0AKnightStalker%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "Android, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -267,17 +270,6 @@
     {
       "Version": "1.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1696,
-      "Range": 46,
-      "Matches": 180,
-      "Score": "48%",
-      "AverageOpponentElo": 1743.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1709,
       "Range": 48,
@@ -288,14 +280,14 @@
     },
     {
       "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1409,
-      "Range": 44,
-      "Matches": 196,
-      "Score": "46%",
-      "AverageOpponentElo": 1480.0,
-      "Draws": "20%"
+      "Elo": 1696,
+      "Range": 46,
+      "Matches": 180,
+      "Score": "48%",
+      "AverageOpponentElo": 1743.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.1.0",
@@ -307,6 +299,17 @@
       "Score": "43%",
       "AverageOpponentElo": 1636.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1409,
+      "Range": 44,
+      "Matches": 196,
+      "Score": "46%",
+      "AverageOpponentElo": 1480.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
