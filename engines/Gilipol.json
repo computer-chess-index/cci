@@ -3,7 +3,7 @@
     "Name": "Gilipol",
     "Author": "José Carlos Martínez Galán",
     "Home": "https://github.com/Lacovipo/Gilipol",
-    "Generated": "2026-12-20 08:21:16",
+    "Generated": "2026-12-20 22:34:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gilipol+<version>&body=###%20Engine%20name%0AGilipol%0A%0A###%20Version%0A2.00",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -199,6 +202,17 @@
     {
       "Version": "2.00",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3117,
+      "Range": 24,
+      "Matches": 488,
+      "Score": "53%",
+      "AverageOpponentElo": 3092.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "2.00",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3092,
       "Range": 31,
@@ -220,14 +234,14 @@
     },
     {
       "Version": "2.00",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3117,
-      "Range": 24,
-      "Matches": 488,
-      "Score": "53%",
-      "AverageOpponentElo": 3092.0,
-      "Draws": "54%"
+      "Elo": 3006,
+      "Range": 26,
+      "Matches": 432,
+      "Score": "52%",
+      "AverageOpponentElo": 2985.0,
+      "Draws": "46%"
     },
     {
       "Version": "2.00",
@@ -253,14 +267,14 @@
     },
     {
       "Version": "2.00",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3006,
-      "Range": 26,
-      "Matches": 432,
-      "Score": "52%",
-      "AverageOpponentElo": 2985.0,
-      "Draws": "46%"
+      "Elo": 2666,
+      "Range": 27,
+      "Matches": 436,
+      "Score": "51%",
+      "AverageOpponentElo": 2655.0,
+      "Draws": "33%"
     },
     {
       "Version": "2.00",
@@ -283,17 +297,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2562.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "2.00",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2666,
-      "Range": 27,
-      "Matches": 436,
-      "Score": "51%",
-      "AverageOpponentElo": 2655.0,
-      "Draws": "33%"
     },
     {
       "Version": "1.00netbin",
