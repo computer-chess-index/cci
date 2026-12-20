@@ -3,7 +3,7 @@
     "Name": "Benbot",
     "Author": "Ben Vining",
     "Home": "https://github.com/benthevining/BenBot",
-    "Generated": "2026-12-20 07:48:47",
+    "Generated": "2026-12-20 22:00:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Benbot+<version>&body=###%20Engine%20name%0ABenbot%0A%0A###%20Version%0A1.7.5",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "LGPL-2.1",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -345,17 +348,6 @@
     {
       "Version": "1.7.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1319,
-      "Range": 27,
-      "Matches": 534,
-      "Score": "54%",
-      "AverageOpponentElo": 1251.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "1.7.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1339,
       "Range": 38,
@@ -377,14 +369,14 @@
     },
     {
       "Version": "1.7.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1165,
-      "Range": 26,
-      "Matches": 632,
-      "Score": "51%",
-      "AverageOpponentElo": 1157.0,
-      "Draws": "21%"
+      "Elo": 1319,
+      "Range": 27,
+      "Matches": 534,
+      "Score": "54%",
+      "AverageOpponentElo": 1251.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.7.5",
@@ -407,6 +399,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1161.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "1.7.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1165,
+      "Range": 26,
+      "Matches": 632,
+      "Score": "51%",
+      "AverageOpponentElo": 1157.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
