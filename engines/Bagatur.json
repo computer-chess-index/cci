@@ -3,7 +3,7 @@
     "Name": "Bagatur",
     "Author": "Krasimir Topchiyski",
     "Home": "https://github.com/bagaturchess/Bagatur",
-    "Generated": "2026-12-20 07:47:19",
+    "Generated": "2026-12-20 21:58:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur+<version>&body=###%20Engine%20name%0ABagatur%0A%0A###%20Version%0A5.5c",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "EPL-2.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -413,17 +416,6 @@
     {
       "Version": "5.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3344,
-      "Range": 26,
-      "Matches": 402,
-      "Score": "49%",
-      "AverageOpponentElo": 3353.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "5.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3391,
       "Range": 51,
@@ -442,6 +434,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3254.0,
       "Draws": "60%"
+    },
+    {
+      "Version": "5.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3344,
+      "Range": 26,
+      "Matches": 402,
+      "Score": "49%",
+      "AverageOpponentElo": 3353.0,
+      "Draws": "65%"
     },
     {
       "Version": "5.5",
@@ -479,17 +482,6 @@
     {
       "Version": "5.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2299,
-      "Range": 53,
-      "Matches": 142,
-      "Score": "46%",
-      "AverageOpponentElo": 2342.0,
-      "Draws": "13%"
-    },
-    {
-      "Version": "5.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1732,
       "Range": 45,
@@ -508,6 +500,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2944.0,
       "Draws": "39%"
+    },
+    {
+      "Version": "5.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2299,
+      "Range": 53,
+      "Matches": 142,
+      "Score": "46%",
+      "AverageOpponentElo": 2342.0,
+      "Draws": "13%"
     }
   ],
   "TestConditions": {
