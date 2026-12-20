@@ -3,7 +3,7 @@
     "Name": "Crystal",
     "Author": "Joseph Ellis",
     "Home": "https://github.com/jhellis3/Stockfish",
-    "Generated": "2026-12-20 08:05:48",
+    "Generated": "2026-12-20 22:17:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crystal+<version>&body=###%20Engine%20name%0ACrystal%0A%0A###%20Version%0A9",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -164,17 +167,6 @@
     {
       "Version": "9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3613,
-      "Range": 26,
-      "Matches": 342,
-      "Score": "50%",
-      "AverageOpponentElo": 3614.0,
-      "Draws": "91%"
-    },
-    {
-      "Version": "9",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3679,
       "Range": 35,
@@ -193,6 +185,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3584.0,
       "Draws": "89%"
+    },
+    {
+      "Version": "9",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3613,
+      "Range": 26,
+      "Matches": 342,
+      "Score": "50%",
+      "AverageOpponentElo": 3614.0,
+      "Draws": "91%"
     },
     {
       "Version": "9",
@@ -296,17 +299,6 @@
     {
       "Version": "5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3641,
-      "Range": 88,
-      "Matches": 36,
-      "Score": "65%",
-      "AverageOpponentElo": 3488.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3533,
       "Range": 12,
@@ -325,6 +317,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3487.0,
       "Draws": "82%"
+    },
+    {
+      "Version": "5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3641,
+      "Range": 88,
+      "Matches": 36,
+      "Score": "65%",
+      "AverageOpponentElo": 3488.0,
+      "Draws": "64%"
     },
     {
       "Version": "5",
