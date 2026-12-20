@@ -3,7 +3,7 @@
     "Name": "Zevra",
     "Author": "Oleg Smirnov",
     "Home": "https://github.com/sovaz1997/Zevra2",
-    "Generated": "2026-12-19 12:10:41",
+    "Generated": "2026-12-20 00:05:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zevra+<version>&body=###%20Engine%20name%0AZevra%0A%0A###%20Version%0A2.7",
     "description": null,
     "descriptionShort": null,
@@ -129,6 +129,17 @@
     {
       "Version": "2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3092,
+      "Range": 30,
+      "Matches": 320,
+      "Score": "51%",
+      "AverageOpponentElo": 3090.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3042,
       "Range": 30,
@@ -150,14 +161,14 @@
     },
     {
       "Version": "2.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3092,
-      "Range": 30,
-      "Matches": 320,
-      "Score": "51%",
-      "AverageOpponentElo": 3090.0,
-      "Draws": "50%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2866,
+      "Range": 23,
+      "Matches": 538,
+      "Score": "48%",
+      "AverageOpponentElo": 2889.0,
+      "Draws": "46%"
     },
     {
       "Version": "2.7",
@@ -183,14 +194,14 @@
     },
     {
       "Version": "2.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2866,
-      "Range": 23,
-      "Matches": 538,
-      "Score": "48%",
-      "AverageOpponentElo": 2889.0,
-      "Draws": "46%"
+      "Elo": 2522,
+      "Range": 26,
+      "Matches": 516,
+      "Score": "50%",
+      "AverageOpponentElo": 2520.0,
+      "Draws": "29%"
     },
     {
       "Version": "2.7",
@@ -215,15 +226,15 @@
       "Draws": "30%"
     },
     {
-      "Version": "2.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2522,
-      "Range": 26,
-      "Matches": 516,
-      "Score": "50%",
-      "AverageOpponentElo": 2520.0,
-      "Draws": "29%"
+      "Version": "2.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2608,
+      "Range": 51,
+      "Matches": 144,
+      "Score": "52%",
+      "AverageOpponentElo": 2568.0,
+      "Draws": "23%"
     },
     {
       "Version": "2.5",
@@ -249,14 +260,14 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2608,
-      "Range": 51,
-      "Matches": 144,
-      "Score": "52%",
-      "AverageOpponentElo": 2568.0,
-      "Draws": "23%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2400,
+      "Range": 39,
+      "Matches": 244,
+      "Score": "57%",
+      "AverageOpponentElo": 2326.0,
+      "Draws": "22%"
     },
     {
       "Version": "2.5",
@@ -282,13 +293,13 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2400,
-      "Range": 39,
-      "Matches": 244,
-      "Score": "57%",
-      "AverageOpponentElo": 2326.0,
+      "Elo": 2134,
+      "Range": 45,
+      "Matches": 184,
+      "Score": "48%",
+      "AverageOpponentElo": 2174.0,
       "Draws": "22%"
     },
     {
@@ -312,17 +323,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2214.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2134,
-      "Range": 45,
-      "Matches": 184,
-      "Score": "48%",
-      "AverageOpponentElo": 2174.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
