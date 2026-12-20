@@ -3,7 +3,7 @@
     "Name": "Weak",
     "Author": "Ethan Pan",
     "Home": "https://github.com/Dragjon/weak-chess-engine",
-    "Generated": "2026-12-20 07:22:18",
+    "Generated": "2026-12-20 09:27:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Weak+<version>&body=###%20Engine%20name%0AWeak%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -70,6 +70,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2912,
+      "Range": 23,
+      "Matches": 604,
+      "Score": "47%",
+      "AverageOpponentElo": 2946.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2931,
       "Range": 25,
@@ -88,28 +99,6 @@
       "Score": "46%",
       "AverageOpponentElo": 3021.0,
       "Draws": "42%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2912,
-      "Range": 23,
-      "Matches": 604,
-      "Score": "47%",
-      "AverageOpponentElo": 2946.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2876,
-      "Range": 30,
-      "Matches": 352,
-      "Score": "53%",
-      "AverageOpponentElo": 2816.0,
-      "Draws": "38%"
     },
     {
       "Version": "1.0.0",
@@ -135,14 +124,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2557,
-      "Range": 35,
-      "Matches": 290,
-      "Score": "52%",
-      "AverageOpponentElo": 2518.0,
-      "Draws": "26%"
+      "Elo": 2876,
+      "Range": 30,
+      "Matches": 352,
+      "Score": "53%",
+      "AverageOpponentElo": 2816.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.0.0",
@@ -165,6 +154,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2518.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2557,
+      "Range": 35,
+      "Matches": 290,
+      "Score": "52%",
+      "AverageOpponentElo": 2518.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
