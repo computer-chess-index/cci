@@ -3,7 +3,7 @@
     "Name": "Gyatso",
     "Author": "Gyatso Neesham",
     "Home": "https://github.com/GyatsoYT/GyatsoChess",
-    "Generated": "2026-12-20 08:24:12",
+    "Generated": "2026-12-20 22:37:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gyatso+<version>&body=###%20Engine%20name%0AGyatso%0A%0A###%20Version%0A1.6.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Nim",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -214,6 +217,17 @@
     {
       "Version": "1.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3197,
+      "Range": 30,
+      "Matches": 304,
+      "Score": "48%",
+      "AverageOpponentElo": 3201.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3206,
       "Range": 30,
@@ -232,17 +246,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3097.0,
       "Draws": "51%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3197,
-      "Range": 30,
-      "Matches": 304,
-      "Score": "48%",
-      "AverageOpponentElo": 3201.0,
-      "Draws": "57%"
     },
     {
       "Version": "1.4.0",
@@ -280,6 +283,17 @@
     {
       "Version": "1.4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3040,
+      "Range": 27,
+      "Matches": 404,
+      "Score": "51%",
+      "AverageOpponentElo": 3033.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "1.4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3052,
       "Range": 31,
@@ -301,14 +315,14 @@
     },
     {
       "Version": "1.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3040,
+      "Elo": 2684,
       "Range": 27,
-      "Matches": 404,
-      "Score": "51%",
-      "AverageOpponentElo": 3033.0,
-      "Draws": "45%"
+      "Matches": 448,
+      "Score": "48%",
+      "AverageOpponentElo": 2704.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.4.0",
@@ -330,17 +344,6 @@
       "Matches": 366,
       "Score": "48%",
       "AverageOpponentElo": 2593.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "1.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2684,
-      "Range": 27,
-      "Matches": 448,
-      "Score": "48%",
-      "AverageOpponentElo": 2704.0,
       "Draws": "31%"
     },
     {
