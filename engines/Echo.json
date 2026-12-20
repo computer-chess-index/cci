@@ -3,7 +3,7 @@
     "Name": "Echo",
     "Author": "Ali Moumneh",
     "Home": "https://github.com/AM-ML/Echo",
-    "Generated": "2026-12-20 08:12:07",
+    "Generated": "2026-12-20 22:24:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Echo+<version>&body=###%20Engine%20name%0AEcho%0A%0A###%20Version%0A1.0.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -146,6 +149,17 @@
     {
       "Version": "1.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1995,
+      "Range": 33,
+      "Matches": 330,
+      "Score": "52%",
+      "AverageOpponentElo": 1970.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1968,
       "Range": 34,
@@ -164,17 +178,6 @@
       "Score": "50%",
       "AverageOpponentElo": 1868.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1995,
-      "Range": 33,
-      "Matches": 330,
-      "Score": "52%",
-      "AverageOpponentElo": 1970.0,
-      "Draws": "20%"
     }
   ],
   "TestConditions": {
