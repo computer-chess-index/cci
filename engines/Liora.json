@@ -3,16 +3,16 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-20 06:33:52",
+    "Generated": "2026-12-20 08:38:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C",
+    "LicenseType": "MIT",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -180,6 +180,17 @@
     {
       "Version": "11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2358,
+      "Range": 32,
+      "Matches": 368,
+      "Score": "48%",
+      "AverageOpponentElo": 2380.0,
+      "Draws": "15%"
+    },
+    {
+      "Version": "11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2372,
       "Range": 48,
@@ -190,13 +201,13 @@
     },
     {
       "Version": "11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2358,
-      "Range": 32,
-      "Matches": 368,
-      "Score": "48%",
-      "AverageOpponentElo": 2380.0,
+      "Elo": 2063,
+      "Range": 30,
+      "Matches": 418,
+      "Score": "54%",
+      "AverageOpponentElo": 2016.0,
       "Draws": "15%"
     },
     {
@@ -208,17 +219,6 @@
       "Matches": 156,
       "Score": "50%",
       "AverageOpponentElo": 2159.0,
-      "Draws": "15%"
-    },
-    {
-      "Version": "11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2063,
-      "Range": 30,
-      "Matches": 418,
-      "Score": "54%",
-      "AverageOpponentElo": 2016.0,
       "Draws": "15%"
     }
   ],
