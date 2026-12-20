@@ -3,7 +3,7 @@
     "Name": "ByteKnight",
     "Author": "Paul T",
     "Home": "https://github.com/DeveloperPaul123/byte-knight",
-    "Generated": "2026-12-20 07:53:13",
+    "Generated": "2026-12-20 22:05:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ByteKnight+<version>&body=###%20Engine%20name%0AByteKnight%0A%0A###%20Version%0A4.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -118,17 +121,6 @@
     {
       "Version": "4.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2673,
-      "Range": 25,
-      "Matches": 516,
-      "Score": "51%",
-      "AverageOpponentElo": 2665.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2720,
       "Range": 31,
@@ -150,14 +142,14 @@
     },
     {
       "Version": "4.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2414,
+      "Elo": 2673,
       "Range": 25,
-      "Matches": 556,
-      "Score": "52%",
-      "AverageOpponentElo": 2396.0,
-      "Draws": "29%"
+      "Matches": 516,
+      "Score": "51%",
+      "AverageOpponentElo": 2665.0,
+      "Draws": "36%"
     },
     {
       "Version": "4.0.0",
@@ -180,6 +172,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2302.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2414,
+      "Range": 25,
+      "Matches": 556,
+      "Score": "52%",
+      "AverageOpponentElo": 2396.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
