@@ -3,16 +3,16 @@
     "Name": "Chesseagle",
     "Author": "Khalid Almehairbi",
     "Home": "https://github.com/KMA-DB/ChessEagle",
-    "Generated": "2026-12-20 05:56:34",
+    "Generated": "2026-12-20 07:59:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesseagle+<version>&body=###%20Engine%20name%0AChesseagle%0A%0A###%20Version%0A1.2",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "ProgrammingLanguages": null,
+    "LicenseType": null,
+    "Platforms": "Android",
     "Variants": "?"
   },
   "Versions": [
@@ -66,17 +66,6 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3312,
-      "Range": 27,
-      "Matches": 392,
-      "Score": "56%",
-      "AverageOpponentElo": 3244.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3394,
       "Range": 36,
@@ -87,14 +76,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3216,
-      "Range": 24,
-      "Matches": 480,
-      "Score": "48%",
-      "AverageOpponentElo": 3209.0,
-      "Draws": "53%"
+      "Elo": 3312,
+      "Range": 27,
+      "Matches": 392,
+      "Score": "56%",
+      "AverageOpponentElo": 3244.0,
+      "Draws": "58%"
     },
     {
       "Version": "1.2",
@@ -106,6 +95,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3281.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3216,
+      "Range": 24,
+      "Matches": 480,
+      "Score": "48%",
+      "AverageOpponentElo": 3209.0,
+      "Draws": "53%"
     },
     {
       "Version": "1.2",
