@@ -3,7 +3,7 @@
     "Name": "RuthIron",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/RuthIron",
-    "Generated": "2026-12-20 09:08:05",
+    "Generated": "2026-12-20 23:23:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RuthIron+<version>&body=###%20Engine%20name%0ARuthIron%0A%0A###%20Version%0A21.9.6.7",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -172,6 +175,17 @@
     {
       "Version": "21.9.6.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2429,
+      "Range": 31,
+      "Matches": 334,
+      "Score": "47%",
+      "AverageOpponentElo": 2465.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "21.9.6.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2303,
       "Range": 27,
@@ -190,17 +204,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2433.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "21.9.6.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2429,
-      "Range": 31,
-      "Matches": 334,
-      "Score": "47%",
-      "AverageOpponentElo": 2465.0,
-      "Draws": "33%"
     },
     {
       "Version": "18.9.9",
