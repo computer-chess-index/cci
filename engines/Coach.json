@@ -3,7 +3,7 @@
     "Name": "Coach",
     "Author": "Craig Ruddell",
     "Home": "https://github.com/sirslice71/Coach-Chess-Engine",
-    "Generated": "2026-12-20 08:03:30",
+    "Generated": "2026-12-20 22:15:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coach+<version>&body=###%20Engine%20name%0ACoach%0A%0A###%20Version%0A2.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -179,17 +182,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1656,
-      "Range": 43,
-      "Matches": 184,
-      "Score": "50%",
-      "AverageOpponentElo": 1662.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1737,
       "Range": 63,
@@ -200,14 +192,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1528,
-      "Range": 35,
-      "Matches": 292,
-      "Score": "53%",
-      "AverageOpponentElo": 1499.0,
-      "Draws": "22%"
+      "Elo": 1656,
+      "Range": 43,
+      "Matches": 184,
+      "Score": "50%",
+      "AverageOpponentElo": 1662.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0.1",
@@ -219,6 +211,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1601.0,
       "Draws": "17%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1528,
+      "Range": 35,
+      "Matches": 292,
+      "Score": "53%",
+      "AverageOpponentElo": 1499.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0.1",
