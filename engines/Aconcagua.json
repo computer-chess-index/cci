@@ -3,7 +3,7 @@
     "Name": "Aconcagua",
     "Author": "Tarifa Gabriel",
     "Home": "https://github.com/gabtar/aconcagua",
-    "Generated": "2026-12-20 07:39:25",
+    "Generated": "2026-12-20 21:50:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aconcagua+<version>&body=###%20Engine%20name%0AAconcagua%0A%0A###%20Version%0A5.2.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -270,17 +273,6 @@
     {
       "Version": "5.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2741,
-      "Range": 29,
-      "Matches": 374,
-      "Score": "53%",
-      "AverageOpponentElo": 2716.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "5.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2677,
       "Range": 26,
@@ -299,6 +291,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2692.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "5.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2741,
+      "Range": 29,
+      "Matches": 374,
+      "Score": "53%",
+      "AverageOpponentElo": 2716.0,
+      "Draws": "38%"
     },
     {
       "Version": "5.2.0",
@@ -336,17 +339,6 @@
     {
       "Version": "5.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2218,
-      "Range": 29,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 2229.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "5.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2340,
       "Range": 29,
@@ -365,6 +357,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2310.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "5.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2218,
+      "Range": 29,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 2229.0,
+      "Draws": "25%"
     },
     {
       "Version": "5.1.0",
