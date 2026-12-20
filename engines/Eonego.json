@@ -3,7 +3,7 @@
     "Name": "Eonego",
     "Author": null,
     "Home": "https://github.com/Houijasu/Eonego",
-    "Generated": "2026-12-20 08:13:56",
+    "Generated": "2026-12-20 22:26:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eonego+<version>&body=###%20Engine%20name%0AEonego%0A%0A###%20Version%0A0.1.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -113,6 +116,17 @@
     {
       "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3375,
+      "Range": 26,
+      "Matches": 412,
+      "Score": "54%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3433,
       "Range": 27,
@@ -134,14 +148,14 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3375,
+      "Elo": 3119,
       "Range": 26,
-      "Matches": 412,
-      "Score": "54%",
-      "AverageOpponentElo": 3317.0,
-      "Draws": "63%"
+      "Matches": 428,
+      "Score": "53%",
+      "AverageOpponentElo": 3069.0,
+      "Draws": "54%"
     },
     {
       "Version": "0.1.0",
@@ -164,17 +178,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3023.0,
       "Draws": "48%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3119,
-      "Range": 26,
-      "Matches": 428,
-      "Score": "53%",
-      "AverageOpponentElo": 3069.0,
-      "Draws": "54%"
     }
   ],
   "TestConditions": {
