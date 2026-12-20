@@ -3,16 +3,16 @@
     "Name": "Zeppelin",
     "Author": "Jakub Szczerbinski",
     "Home": "https://github.com/jszczerbinsky/zeppelin",
-    "Generated": "2026-12-20 00:04:56",
+    "Generated": "2026-12-20 07:25:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeppelin+<version>&body=###%20Engine%20name%0AZeppelin%0A%0A###%20Version%0A1.5.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C",
+    "LicenseType": "GPL-3.0",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -89,7 +89,7 @@
           "Version": "1.4.2",
           "Published": "2026-03-22",
           "STC": 1554,
-          "LTC": 1914,
+          "LTC": 1913,
           "VLTC": 1916,
           "Comment": null
         }
@@ -102,17 +102,17 @@
         {
           "Version": "1.5.0",
           "Published": "2026-03-27",
-          "STC": 1931,
-          "LTC": 2074,
-          "VLTC": 2174,
+          "STC": 1926,
+          "LTC": 2072,
+          "VLTC": 2172,
           "Comment": null
         },
         {
           "Version": "1.4.2",
           "Published": "2026-03-22",
           "STC": 1747,
-          "LTC": 2013,
-          "VLTC": 2021,
+          "LTC": 2012,
+          "VLTC": 2020,
           "Comment": null
         }
       ]
@@ -212,11 +212,11 @@
       "Version": "1.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2174,
+      "Elo": 2172,
       "Range": 33,
       "Matches": 336,
       "Score": "47%",
-      "AverageOpponentElo": 2194.0,
+      "AverageOpponentElo": 2191.0,
       "Draws": "22%"
     },
     {
@@ -245,11 +245,11 @@
       "Version": "1.5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2074,
+      "Elo": 2072,
       "Range": 37,
       "Matches": 280,
       "Score": "48%",
-      "AverageOpponentElo": 2110.0,
+      "AverageOpponentElo": 2109.0,
       "Draws": "16%"
     },
     {
@@ -278,11 +278,11 @@
       "Version": "1.5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1931,
+      "Elo": 1926,
       "Range": 37,
-      "Matches": 264,
-      "Score": "51%",
-      "AverageOpponentElo": 1949.0,
+      "Matches": 268,
+      "Score": "50%",
+      "AverageOpponentElo": 1947.0,
       "Draws": "21%"
     },
     {
@@ -293,7 +293,7 @@
       "Range": 27,
       "Matches": 512,
       "Score": "45%",
-      "AverageOpponentElo": 1777.0,
+      "AverageOpponentElo": 1775.0,
       "Draws": "22%"
     },
     {
@@ -311,11 +311,11 @@
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2021,
+      "Elo": 2020,
       "Range": 55,
       "Matches": 138,
       "Score": "57%",
-      "AverageOpponentElo": 1953.0,
+      "AverageOpponentElo": 1952.0,
       "Draws": "12%"
     },
     {
@@ -344,18 +344,18 @@
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2013,
-      "Range": 51,
-      "Matches": 142,
+      "Elo": 2012,
+      "Range": 49,
+      "Matches": 150,
       "Score": "49%",
-      "AverageOpponentElo": 2028.0,
-      "Draws": "21%"
+      "AverageOpponentElo": 2025.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1914,
+      "Elo": 1913,
       "Range": 37,
       "Matches": 278,
       "Score": "42%",
@@ -664,7 +664,7 @@
           1717
         ],
         "LTC": [
-          1914,
+          1913,
           1924
         ],
         "VLTC": [
@@ -675,15 +675,15 @@
       "P1": {
         "STC": [
           1747,
-          1931
+          1926
         ],
         "LTC": [
-          2013,
-          2074
+          2012,
+          2072
         ],
         "VLTC": [
-          2021,
-          2174
+          2020,
+          2172
         ]
       }
     },
