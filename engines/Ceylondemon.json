@@ -3,7 +3,7 @@
     "Name": "Ceylondemon",
     "Author": "Madushan B. Dissanayake",
     "Home": "https://github.com/Madushan996/CeylonDemon2.0",
-    "Generated": "2026-12-20 07:56:10",
+    "Generated": "2026-12-20 22:08:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ceylondemon+<version>&body=###%20Engine%20name%0ACeylondemon%0A%0A###%20Version%0A3.3",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -231,17 +234,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3052,
-      "Range": 31,
-      "Matches": 312,
-      "Score": "52%",
-      "AverageOpponentElo": 3025.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3052,
       "Range": 30,
@@ -263,14 +255,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2637,
+      "Elo": 3052,
       "Range": 31,
-      "Matches": 348,
-      "Score": "48%",
-      "AverageOpponentElo": 2650.0,
-      "Draws": "28%"
+      "Matches": 312,
+      "Score": "52%",
+      "AverageOpponentElo": 3025.0,
+      "Draws": "48%"
     },
     {
       "Version": "2.0",
@@ -293,6 +285,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2557.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2637,
+      "Range": 31,
+      "Matches": 348,
+      "Score": "48%",
+      "AverageOpponentElo": 2650.0,
+      "Draws": "28%"
     }
   ],
   "TestConditions": {
