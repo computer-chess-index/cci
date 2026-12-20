@@ -3,7 +3,7 @@
     "Name": "Amira",
     "Author": "Fauzi Dabat Akram",
     "Home": "https://github.com/FauziAkram/amira",
-    "Generated": "2026-12-20 07:42:11",
+    "Generated": "2026-12-20 21:53:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Amira+<version>&body=###%20Engine%20name%0AAmira%0A%0A###%20Version%0A1.82",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -246,17 +249,6 @@
     {
       "Version": "1.71",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2434,
-      "Range": 39,
-      "Matches": 248,
-      "Score": "52%",
-      "AverageOpponentElo": 2425.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.71",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2373,
       "Range": 54,
@@ -278,14 +270,14 @@
     },
     {
       "Version": "1.71",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2194,
-      "Range": 43,
-      "Matches": 206,
-      "Score": "51%",
-      "AverageOpponentElo": 2184.0,
-      "Draws": "12%"
+      "Elo": 2434,
+      "Range": 39,
+      "Matches": 248,
+      "Score": "52%",
+      "AverageOpponentElo": 2425.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.71",
@@ -308,6 +300,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2120.0,
       "Draws": "15%"
+    },
+    {
+      "Version": "1.71",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2194,
+      "Range": 43,
+      "Matches": 206,
+      "Score": "51%",
+      "AverageOpponentElo": 2184.0,
+      "Draws": "12%"
     }
   ],
   "TestConditions": {
