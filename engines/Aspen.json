@@ -3,7 +3,7 @@
     "Name": "Aspen",
     "Author": "A. Theofanis",
     "Home": "https://github.com/ATheofanis/aspen-chess",
-    "Generated": "2026-12-20 07:45:34",
+    "Generated": "2026-12-20 21:57:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aspen+<version>&body=###%20Engine%20name%0AAspen%0A%0A###%20Version%0A2.2.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -170,17 +173,6 @@
     {
       "Version": "2.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3028,
-      "Range": 25,
-      "Matches": 472,
-      "Score": "51%",
-      "AverageOpponentElo": 3002.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "2.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3124,
       "Range": 31,
@@ -202,14 +194,14 @@
     },
     {
       "Version": "2.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2962,
-      "Range": 22,
-      "Matches": 622,
-      "Score": "54%",
-      "AverageOpponentElo": 2920.0,
-      "Draws": "46%"
+      "Elo": 3028,
+      "Range": 25,
+      "Matches": 472,
+      "Score": "51%",
+      "AverageOpponentElo": 3002.0,
+      "Draws": "45%"
     },
     {
       "Version": "2.2.0",
@@ -232,6 +224,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3098.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "2.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2962,
+      "Range": 22,
+      "Matches": 622,
+      "Score": "54%",
+      "AverageOpponentElo": 2920.0,
+      "Draws": "46%"
     },
     {
       "Version": "2.2.0",
