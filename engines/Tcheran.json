@@ -3,7 +3,7 @@
     "Name": "Tcheran",
     "Author": "Jonathan Gilchrist",
     "Home": "https://github.com/tcheran-chess/tcheran",
-    "Generated": "2026-12-20 09:20:20",
+    "Generated": "2026-12-20 23:36:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tcheran+<version>&body=###%20Engine%20name%0ATcheran%0A%0A###%20Version%0A13.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -305,6 +308,17 @@
     {
       "Version": "13.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3521,
+      "Range": 28,
+      "Matches": 290,
+      "Score": "48%",
+      "AverageOpponentElo": 3534.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "13.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3534,
       "Range": 23,
@@ -326,14 +340,14 @@
     },
     {
       "Version": "13.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3521,
-      "Range": 28,
-      "Matches": 290,
-      "Score": "48%",
-      "AverageOpponentElo": 3534.0,
-      "Draws": "83%"
+      "Elo": 3470,
+      "Range": 30,
+      "Matches": 272,
+      "Score": "47%",
+      "AverageOpponentElo": 3487.0,
+      "Draws": "79%"
     },
     {
       "Version": "13.0",
@@ -359,14 +373,14 @@
     },
     {
       "Version": "13.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3470,
-      "Range": 30,
-      "Matches": 272,
-      "Score": "47%",
-      "AverageOpponentElo": 3487.0,
-      "Draws": "79%"
+      "Elo": 3259,
+      "Range": 25,
+      "Matches": 400,
+      "Score": "46%",
+      "AverageOpponentElo": 3285.0,
+      "Draws": "66%"
     },
     {
       "Version": "13.0",
@@ -389,17 +403,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3372.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "13.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3259,
-      "Range": 25,
-      "Matches": 400,
-      "Score": "46%",
-      "AverageOpponentElo": 3285.0,
-      "Draws": "66%"
     },
     {
       "Version": "12.0",
