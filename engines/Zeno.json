@@ -3,7 +3,7 @@
     "Name": "Zeno",
     "Author": "Oswald Nounagnon",
     "Home": "https://github.com/Toudonou/zeno",
-    "Generated": "2026-12-20 09:31:06",
+    "Generated": "2026-12-20 23:47:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeno+<version>&body=###%20Engine%20name%0AZeno%0A%0A###%20Version%0A3.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -137,6 +140,17 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2392,
+      "Range": 32,
+      "Matches": 356,
+      "Score": "47%",
+      "AverageOpponentElo": 2438.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2257,
       "Range": 28,
@@ -155,17 +169,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2381.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2392,
-      "Range": 32,
-      "Matches": 356,
-      "Score": "47%",
-      "AverageOpponentElo": 2438.0,
-      "Draws": "21%"
     },
     {
       "Version": "3.0",
