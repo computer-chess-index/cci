@@ -3,7 +3,7 @@
     "Name": "Koivisto",
     "Author": "Finn Eggers",
     "Home": "https://github.com/Luecx/Koivisto",
-    "Generated": "2026-12-20 08:35:42",
+    "Generated": "2026-12-20 22:49:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Koivisto+<version>&body=###%20Engine%20name%0AKoivisto%0A%0A###%20Version%0A9.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -143,6 +146,17 @@
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3406,
+      "Range": 23,
+      "Matches": 484,
+      "Score": "50%",
+      "AverageOpponentElo": 3406.0,
+      "Draws": "67%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3433,
       "Range": 11,
@@ -164,14 +178,14 @@
     },
     {
       "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3406,
-      "Range": 23,
-      "Matches": 484,
-      "Score": "50%",
-      "AverageOpponentElo": 3406.0,
-      "Draws": "67%"
+      "Elo": 3209,
+      "Range": 21,
+      "Matches": 600,
+      "Score": "49%",
+      "AverageOpponentElo": 3218.0,
+      "Draws": "60%"
     },
     {
       "Version": "9.0",
@@ -194,17 +208,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3348.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3209,
-      "Range": 21,
-      "Matches": 600,
-      "Score": "49%",
-      "AverageOpponentElo": 3218.0,
-      "Draws": "60%"
     }
   ],
   "TestConditions": {
