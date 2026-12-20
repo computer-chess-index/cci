@@ -3,7 +3,7 @@
     "Name": "Seer",
     "Author": "Connor McMonigle",
     "Home": "https://github.com/connormcmonigle/seer-nnue",
-    "Generated": "2026-12-20 09:10:40",
+    "Generated": "2026-12-20 23:26:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Seer+<version>&body=###%20Engine%20name%0ASeer%0A%0A###%20Version%0A2.8",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -156,17 +159,6 @@
     {
       "Version": "2.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3488,
-      "Range": 42,
-      "Matches": 132,
-      "Score": "52%",
-      "AverageOpponentElo": 3479.0,
-      "Draws": "88%"
-    },
-    {
-      "Version": "2.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3564,
       "Range": 80,
@@ -177,14 +169,14 @@
     },
     {
       "Version": "2.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3532,
-      "Range": 58,
-      "Matches": 68,
-      "Score": "49%",
-      "AverageOpponentElo": 3537.0,
-      "Draws": "81%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3488,
+      "Range": 42,
+      "Matches": 132,
+      "Score": "52%",
+      "AverageOpponentElo": 3479.0,
+      "Draws": "88%"
     },
     {
       "Version": "2.9.0",
@@ -199,14 +191,14 @@
     },
     {
       "Version": "2.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3360,
-      "Range": 35,
-      "Matches": 204,
-      "Score": "51%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "70%"
+      "Elo": 3532,
+      "Range": 58,
+      "Matches": 68,
+      "Score": "49%",
+      "AverageOpponentElo": 3537.0,
+      "Draws": "81%"
     },
     {
       "Version": "2.9.0",
@@ -218,6 +210,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3151.0,
       "Draws": "60%"
+    },
+    {
+      "Version": "2.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3360,
+      "Range": 35,
+      "Matches": 204,
+      "Score": "51%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "70%"
     },
     {
       "Version": "2.8",
