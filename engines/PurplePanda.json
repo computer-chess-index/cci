@@ -3,7 +3,7 @@
     "Name": "PurplePanda",
     "Author": "Jakob Steininger",
     "Home": "https://github.com/Jakob256/PurplePanda",
-    "Generated": "2026-12-20 06:55:28",
+    "Generated": "2026-12-20 09:00:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PurplePanda+<version>&body=###%20Engine%20name%0APurplePanda%0A%0A###%20Version%0A21",
     "description": null,
     "descriptionShort": null,
@@ -238,6 +238,17 @@
     {
       "Version": "20",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1976,
+      "Range": 49,
+      "Matches": 164,
+      "Score": "53%",
+      "AverageOpponentElo": 1944.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "20",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1937,
       "Range": 48,
@@ -259,14 +270,14 @@
     },
     {
       "Version": "20",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1976,
-      "Range": 49,
-      "Matches": 164,
-      "Score": "53%",
-      "AverageOpponentElo": 1944.0,
-      "Draws": "16%"
+      "Elo": 1917,
+      "Range": 52,
+      "Matches": 140,
+      "Score": "47%",
+      "AverageOpponentElo": 1975.0,
+      "Draws": "19%"
     },
     {
       "Version": "20",
@@ -292,14 +303,14 @@
     },
     {
       "Version": "20",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1917,
-      "Range": 52,
-      "Matches": 140,
-      "Score": "47%",
-      "AverageOpponentElo": 1975.0,
-      "Draws": "19%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1551,
+      "Range": 45,
+      "Matches": 196,
+      "Score": "50%",
+      "AverageOpponentElo": 1594.0,
+      "Draws": "16%"
     },
     {
       "Version": "20",
@@ -322,17 +333,6 @@
       "Score": "44%",
       "AverageOpponentElo": 1733.0,
       "Draws": "15%"
-    },
-    {
-      "Version": "20",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1551,
-      "Range": 45,
-      "Matches": 196,
-      "Score": "50%",
-      "AverageOpponentElo": 1594.0,
-      "Draws": "16%"
     }
   ],
   "TestConditions": {
