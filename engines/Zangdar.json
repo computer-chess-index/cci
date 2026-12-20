@@ -3,7 +3,7 @@
     "Name": "Zangdar",
     "Author": "Carbecq",
     "Home": "https://github.com/Carbecq/Zangdar",
-    "Generated": "2026-12-19 12:09:52",
+    "Generated": "2026-12-20 00:04:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zangdar+<version>&body=###%20Engine%20name%0AZangdar%0A%0A###%20Version%0A7",
     "description": null,
     "descriptionShort": null,
@@ -351,6 +351,17 @@
     {
       "Version": "7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3232,
+      "Range": 22,
+      "Matches": 564,
+      "Score": "47%",
+      "AverageOpponentElo": 3252.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3313,
       "Range": 27,
@@ -369,17 +380,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3336.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3232,
-      "Range": 22,
-      "Matches": 564,
-      "Score": "47%",
-      "AverageOpponentElo": 3252.0,
-      "Draws": "61%"
     },
     {
       "Version": "6.1.1",
