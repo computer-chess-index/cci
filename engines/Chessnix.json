@@ -3,7 +3,7 @@
     "Name": "Chessnix",
     "Author": "Langedijk Eric",
     "Home": "https://github.com/ericlangedijk/chessnix/",
-    "Generated": "2026-12-20 08:00:40",
+    "Generated": "2026-12-20 22:12:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chessnix+<version>&body=###%20Engine%20name%0AChessnix%0A%0A###%20Version%0A1.4",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "Other",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -250,17 +253,6 @@
     {
       "Version": "1.4b",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2835,
-      "Range": 37,
-      "Matches": 216,
-      "Score": "50%",
-      "AverageOpponentElo": 2828.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "1.4b",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2715,
       "Range": 27,
@@ -301,6 +293,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2800.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "1.4b",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2835,
+      "Range": 37,
+      "Matches": 216,
+      "Score": "50%",
+      "AverageOpponentElo": 2828.0,
+      "Draws": "45%"
     },
     {
       "Version": "1.3",
