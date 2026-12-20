@@ -3,7 +3,7 @@
     "Name": "Rista",
     "Author": "Phan Khoi Nguyen",
     "Home": "https://github.com/Nguyen-dev1506/Rista",
-    "Generated": "2026-12-20 09:05:00",
+    "Generated": "2026-12-20 23:20:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rista+<version>&body=###%20Engine%20name%0ARista%0A%0A###%20Version%0A5.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -304,17 +307,6 @@
     {
       "Version": "3.9",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2940,
-      "Range": 33,
-      "Matches": 280,
-      "Score": "51%",
-      "AverageOpponentElo": 2930.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "3.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2994,
       "Range": 45,
@@ -322,6 +314,17 @@
       "Score": "57%",
       "AverageOpponentElo": 2901.0,
       "Draws": "50%"
+    },
+    {
+      "Version": "3.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2940,
+      "Range": 33,
+      "Matches": 280,
+      "Score": "51%",
+      "AverageOpponentElo": 2930.0,
+      "Draws": "45%"
     }
   ],
   "TestConditions": {
