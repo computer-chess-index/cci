@@ -3,7 +3,7 @@
     "Name": "chess4j",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/chess4j",
-    "Generated": "2026-12-20 07:58:53",
+    "Generated": "2026-12-20 22:10:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+chess4j+<version>&body=###%20Engine%20name%0Achess4j%0A%0A###%20Version%0A6.3",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -261,17 +264,6 @@
     {
       "Version": "6.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2215,
-      "Range": 27,
-      "Matches": 452,
-      "Score": "50%",
-      "AverageOpponentElo": 2207.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "6.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2102,
       "Range": 49,
@@ -293,14 +285,14 @@
     },
     {
       "Version": "6.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1859,
-      "Range": 25,
-      "Matches": 584,
-      "Score": "51%",
-      "AverageOpponentElo": 1848.0,
-      "Draws": "20%"
+      "Elo": 2215,
+      "Range": 27,
+      "Matches": 452,
+      "Score": "50%",
+      "AverageOpponentElo": 2207.0,
+      "Draws": "28%"
     },
     {
       "Version": "6.2",
@@ -323,6 +315,17 @@
       "Score": "45%",
       "AverageOpponentElo": 1623.0,
       "Draws": "15%"
+    },
+    {
+      "Version": "6.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1859,
+      "Range": 25,
+      "Matches": 584,
+      "Score": "51%",
+      "AverageOpponentElo": 1848.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
