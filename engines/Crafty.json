@@ -3,7 +3,7 @@
     "Name": "Crafty",
     "Author": "Robert M. Hyatt",
     "Home": "https://github.com/stevemaughan/Crafty-Chess",
-    "Generated": "2026-12-20 08:05:00",
+    "Generated": "2026-12-20 22:17:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crafty+<version>&body=###%20Engine%20name%0ACrafty%0A%0A###%20Version%0A25.6.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -231,17 +234,6 @@
     {
       "Version": "25.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2786,
-      "Range": 56,
-      "Matches": 112,
-      "Score": "49%",
-      "AverageOpponentElo": 2801.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "25.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2781,
       "Range": 42,
@@ -263,14 +255,14 @@
     },
     {
       "Version": "25.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2516,
-      "Range": 59,
-      "Matches": 96,
-      "Score": "52%",
-      "AverageOpponentElo": 2499.0,
-      "Draws": "26%"
+      "Elo": 2786,
+      "Range": 56,
+      "Matches": 112,
+      "Score": "49%",
+      "AverageOpponentElo": 2801.0,
+      "Draws": "24%"
     },
     {
       "Version": "25.2.1",
@@ -293,6 +285,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2492.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "25.2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2516,
+      "Range": 59,
+      "Matches": 96,
+      "Score": "52%",
+      "AverageOpponentElo": 2499.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
