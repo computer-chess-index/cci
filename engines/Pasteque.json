@@ -3,7 +3,7 @@
     "Name": "Pasteque",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/pasteque",
-    "Generated": "2026-12-19 23:29:09",
+    "Generated": "2026-12-20 06:49:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pasteque+<version>&body=###%20Engine%20name%0APasteque%0A%0A###%20Version%0A0.0.0",
     "description": null,
     "descriptionShort": null,
@@ -136,6 +136,17 @@
     {
       "Version": "0.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 290,
+      "Range": 55,
+      "Matches": 144,
+      "Score": "29%",
+      "AverageOpponentElo": 798.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 259,
       "Range": 60,
@@ -154,17 +165,6 @@
       "Score": "43%",
       "AverageOpponentElo": 424.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 290,
-      "Range": 55,
-      "Matches": 144,
-      "Score": "29%",
-      "AverageOpponentElo": 798.0,
-      "Draws": "40%"
     }
   ],
   "TestConditions": {
