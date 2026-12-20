@@ -3,7 +3,7 @@
     "Name": "Shahmat",
     "Author": "Daniel Feigin",
     "Home": "https://github.com/fatcatsat6/shahmat",
-    "Generated": "2026-12-20 07:05:40",
+    "Generated": "2026-12-20 09:11:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shahmat+<version>&body=###%20Engine%20name%0AShahmat%0A%0A###%20Version%0A0.2.0",
     "description": null,
     "descriptionShort": null,
@@ -66,6 +66,17 @@
     {
       "Version": "0.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2728,
+      "Range": 33,
+      "Matches": 292,
+      "Score": "53%",
+      "AverageOpponentElo": 2695.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "0.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2761,
       "Range": 49,
@@ -76,13 +87,13 @@
     },
     {
       "Version": "0.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2728,
-      "Range": 33,
-      "Matches": 292,
+      "Elo": 2655,
+      "Range": 37,
+      "Matches": 236,
       "Score": "53%",
-      "AverageOpponentElo": 2695.0,
+      "AverageOpponentElo": 2623.0,
       "Draws": "38%"
     },
     {
@@ -98,14 +109,14 @@
     },
     {
       "Version": "0.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2655,
-      "Range": 37,
-      "Matches": 236,
-      "Score": "53%",
-      "AverageOpponentElo": 2623.0,
-      "Draws": "38%"
+      "Elo": 2277,
+      "Range": 44,
+      "Matches": 172,
+      "Score": "50%",
+      "AverageOpponentElo": 2279.0,
+      "Draws": "28%"
     },
     {
       "Version": "0.2.0",
@@ -117,17 +128,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2410.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "0.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2277,
-      "Range": 44,
-      "Matches": 172,
-      "Score": "50%",
-      "AverageOpponentElo": 2279.0,
-      "Draws": "28%"
     }
   ],
   "TestConditions": {
