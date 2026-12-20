@@ -3,7 +3,7 @@
     "Name": "Buster",
     "Author": "Anders Carlsson",
     "Home": "https://github.com/andersrcarlsson-stack/Buster-Chess",
-    "Generated": "2026-12-20 07:52:55",
+    "Generated": "2026-12-20 22:04:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Buster+<version>&body=###%20Engine%20name%0ABuster%0A%0A###%20Version%0A7.0.4",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -191,6 +194,17 @@
     {
       "Version": "7.0.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2543,
+      "Range": 42,
+      "Matches": 204,
+      "Score": "57%",
+      "AverageOpponentElo": 2426.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "7.0.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2483,
       "Range": 29,
@@ -201,13 +215,13 @@
     },
     {
       "Version": "7.0.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2543,
-      "Range": 42,
-      "Matches": 204,
+      "Elo": 2237,
+      "Range": 40,
+      "Matches": 226,
       "Score": "57%",
-      "AverageOpponentElo": 2426.0,
+      "AverageOpponentElo": 2148.0,
       "Draws": "27%"
     },
     {
@@ -220,17 +234,6 @@
       "Score": "56%",
       "AverageOpponentElo": 2064.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "7.0.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2237,
-      "Range": 40,
-      "Matches": 226,
-      "Score": "57%",
-      "AverageOpponentElo": 2148.0,
-      "Draws": "27%"
     },
     {
       "Version": "7.0.2",
