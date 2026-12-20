@@ -3,15 +3,15 @@
     "Name": "Marty",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/Marty",
-    "Generated": "2026-12-20 06:37:22",
+    "Generated": "2026-12-20 08:42:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Marty+<version>&body=###%20Engine%20name%0AMarty%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C",
+    "LicenseType": "MIT",
     "Platforms": "?",
     "Variants": "?"
   },
@@ -71,17 +71,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3393,
-      "Range": 34,
-      "Matches": 228,
-      "Score": "52%",
-      "AverageOpponentElo": 3356.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3332,
       "Range": 29,
@@ -89,6 +78,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3252.0,
       "Draws": "57%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3393,
+      "Range": 34,
+      "Matches": 228,
+      "Score": "52%",
+      "AverageOpponentElo": 3356.0,
+      "Draws": "69%"
     },
     {
       "Version": "2.1",
