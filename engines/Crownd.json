@@ -3,16 +3,16 @@
     "Name": "Crownd",
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-20 06:02:20",
+    "Generated": "2026-12-20 08:05:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C",
+    "LicenseType": "GPL-3.0",
+    "Platforms": "Linux",
     "Variants": "?"
   },
   "Versions": [
@@ -61,17 +61,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3611,
-      "Range": 26,
-      "Matches": 434,
-      "Score": "65%",
-      "AverageOpponentElo": 3345.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3676,
       "Range": 33,
@@ -82,13 +71,13 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3578,
-      "Range": 25,
-      "Matches": 448,
-      "Score": "64%",
-      "AverageOpponentElo": 3343.0,
+      "Elo": 3611,
+      "Range": 26,
+      "Matches": 434,
+      "Score": "65%",
+      "AverageOpponentElo": 3345.0,
       "Draws": "67%"
     },
     {
@@ -101,6 +90,17 @@
       "Score": "63%",
       "AverageOpponentElo": 3445.0,
       "Draws": "73%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3578,
+      "Range": 25,
+      "Matches": 448,
+      "Score": "64%",
+      "AverageOpponentElo": 3343.0,
+      "Draws": "67%"
     },
     {
       "Version": "1.0",
