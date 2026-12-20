@@ -3,15 +3,15 @@
     "Name": "Malika",
     "Author": "Fauzi Dabat Akram",
     "Home": "https://github.com/FauziAkram/Malika-releases",
-    "Generated": "2026-12-20 06:36:51",
+    "Generated": "2026-12-20 08:41:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Malika+<version>&body=###%20Engine%20name%0AMalika%0A%0A###%20Version%0A1.821",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "ProgrammingLanguages": null,
+    "LicenseType": null,
     "Platforms": "?",
     "Variants": "?"
   },
@@ -151,17 +151,6 @@
     {
       "Version": "1.821",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3402,
-      "Range": 23,
-      "Matches": 478,
-      "Score": "49%",
-      "AverageOpponentElo": 3409.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "1.821",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3430,
       "Range": 27,
@@ -180,6 +169,28 @@
       "Score": "48%",
       "AverageOpponentElo": 3463.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "1.821",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3402,
+      "Range": 23,
+      "Matches": 478,
+      "Score": "49%",
+      "AverageOpponentElo": 3409.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "1.821",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3394,
+      "Range": 27,
+      "Matches": 372,
+      "Score": "50%",
+      "AverageOpponentElo": 3393.0,
+      "Draws": "62%"
     },
     {
       "Version": "1.821",
@@ -205,14 +216,14 @@
     },
     {
       "Version": "1.821",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3394,
-      "Range": 27,
-      "Matches": 372,
-      "Score": "50%",
-      "AverageOpponentElo": 3393.0,
-      "Draws": "62%"
+      "Elo": 3168,
+      "Range": 28,
+      "Matches": 378,
+      "Score": "51%",
+      "AverageOpponentElo": 3164.0,
+      "Draws": "46%"
     },
     {
       "Version": "1.821",
@@ -235,17 +246,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3104.0,
       "Draws": "55%"
-    },
-    {
-      "Version": "1.821",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3168,
-      "Range": 28,
-      "Matches": 378,
-      "Score": "51%",
-      "AverageOpponentElo": 3164.0,
-      "Draws": "46%"
     },
     {
       "Version": "1.685",
