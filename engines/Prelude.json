@@ -3,16 +3,16 @@
     "Name": "Prelude",
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Prelude",
-    "Generated": "2026-12-20 06:53:53",
+    "Generated": "2026-12-20 08:59:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prelude+<version>&body=###%20Engine%20name%0APrelude%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -80,17 +80,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3302,
-      "Range": 23,
-      "Matches": 502,
-      "Score": "51%",
-      "AverageOpponentElo": 3266.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3314,
       "Range": 23,
@@ -112,14 +101,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3209,
-      "Range": 22,
-      "Matches": 546,
-      "Score": "53%",
-      "AverageOpponentElo": 3160.0,
-      "Draws": "62%"
+      "Elo": 3302,
+      "Range": 23,
+      "Matches": 502,
+      "Score": "51%",
+      "AverageOpponentElo": 3266.0,
+      "Draws": "61%"
     },
     {
       "Version": "2.1",
@@ -142,6 +131,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3290.0,
       "Draws": "61%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3209,
+      "Range": 22,
+      "Matches": 546,
+      "Score": "53%",
+      "AverageOpponentElo": 3160.0,
+      "Draws": "62%"
     },
     {
       "Version": "2.1",
