@@ -3,15 +3,15 @@
     "Name": "Laser",
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-20 06:32:18",
+    "Generated": "2026-12-20 08:37:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C++",
+    "LicenseType": "GPL-3.0",
     "Platforms": "?",
     "Variants": "?"
   },
@@ -120,17 +120,6 @@
     {
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3132,
-      "Range": 12,
-      "Matches": 1930,
-      "Score": "50%",
-      "AverageOpponentElo": 3131.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3150,
       "Range": 33,
@@ -152,14 +141,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3070,
+      "Elo": 3132,
       "Range": 12,
-      "Matches": 1966,
-      "Score": "51%",
-      "AverageOpponentElo": 3059.0,
-      "Draws": "44%"
+      "Matches": 1930,
+      "Score": "50%",
+      "AverageOpponentElo": 3131.0,
+      "Draws": "48%"
     },
     {
       "Version": "1.7",
@@ -185,6 +174,28 @@
     },
     {
       "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3070,
+      "Range": 12,
+      "Matches": 1966,
+      "Score": "51%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2705,
+      "Range": 25,
+      "Matches": 542,
+      "Score": "48%",
+      "AverageOpponentElo": 2728.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "1.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2795,
@@ -204,17 +215,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2827.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2705,
-      "Range": 25,
-      "Matches": 542,
-      "Score": "48%",
-      "AverageOpponentElo": 2728.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
