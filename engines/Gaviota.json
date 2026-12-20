@@ -3,7 +3,7 @@
     "Name": "Gaviota",
     "Author": "Miguel Ballicora",
     "Home": null,
-    "Generated": "2026-12-19 22:56:58",
+    "Generated": "2026-12-20 06:16:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gaviota+<version>&body=###%20Engine%20name%0AGaviota%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -63,17 +63,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2624,
-      "Range": 27,
-      "Matches": 496,
-      "Score": "50%",
-      "AverageOpponentElo": 2603.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2670,
       "Range": 13,
@@ -86,11 +75,22 @@
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2660,
+      "Elo": 2654,
       "Range": 32,
-      "Matches": 368,
+      "Matches": 376,
       "Score": "55%",
       "AverageOpponentElo": 2535.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2619,
+      "Range": 27,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 2601.0,
       "Draws": "24%"
     },
     {
@@ -108,12 +108,12 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2448,
+      "Elo": 2445,
       "Range": 35,
-      "Matches": 282,
+      "Matches": 286,
       "Score": "49%",
-      "AverageOpponentElo": 2465.0,
-      "Draws": "23%"
+      "AverageOpponentElo": 2462.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0",
@@ -123,7 +123,7 @@
       "Range": 27,
       "Matches": 474,
       "Score": "48%",
-      "AverageOpponentElo": 2326.0,
+      "AverageOpponentElo": 2327.0,
       "Draws": "25%"
     }
   ],
