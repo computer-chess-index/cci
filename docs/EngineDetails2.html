@@ -452,6 +452,14 @@
             .sort((left, right) => left.localeCompare(right));
         const firstRelease = releaseDates.length ? releaseDates[0] : "—";
         const latestRelease = releaseDates.length ? releaseDates[releaseDates.length - 1] : "—";
+        const latestReleaseRow = releaseDates.length
+            ? versions.find(row => row.Published === releaseDates[releaseDates.length - 1])
+            : versions.find(row => row && row.Version);
+        const explicitCurrentRelease = engine.CurrentRelease ?? data.CurrentRelease;
+        const currentRelease = explicitCurrentRelease && typeof explicitCurrentRelease === "object"
+            ? explicitCurrentRelease.Version
+            : explicitCurrentRelease;
+        const currentReleaseVersion = currentRelease || latestReleaseRow?.Version || "—";
 
         const overview = element("section", null, "card");
         overview.append(element("h2", "General Engine Information"));
@@ -464,10 +472,15 @@
             ["License Type", engine.LicenseType || "—"],
             ["Platforms", engine.Platforms || "—"],
             ["Variants", engine.Variants || "—"],
+            ["Search Algorithm", engine.SearchAlgorithm || "—"],
+            ["Evaluation Method", engine.EvaluationMethod || "—"],
+            ["Neural Network", engine.NeuralNetwork || "—"],
             ["Short Description", engine.descriptionShort || "—"],
             ["Description", engine.description || "—"],
             ["AI Usage", engine.AIUsage || "—"],
             ["Origins", engine.Origins || "—"],
+            ["Current Release", currentReleaseVersion],
+            ["Known Releases", versions.length],
             ["First Release", firstRelease],
             ["Latest Release", latestRelease]
         ];
