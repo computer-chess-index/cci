@@ -3,7 +3,7 @@
     "Name": "Onechess",
     "Author": "Julien Orlandini",
     "Home": "https://github.com/ovnice-dev/onechess",
-    "Generated": "2026-12-20 08:52:42",
+    "Generated": "2026-12-20 23:07:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onechess+<version>&body=###%20Engine%20name%0AOnechess%0A%0A###%20Version%0A1.2.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -130,17 +133,6 @@
     {
       "Version": "1.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3360,
-      "Range": 21,
-      "Matches": 676,
-      "Score": "58%",
-      "AverageOpponentElo": 3290.0,
-      "Draws": "49%"
-    },
-    {
-      "Version": "1.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3488,
       "Range": 27,
@@ -151,14 +143,14 @@
     },
     {
       "Version": "1.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3054,
-      "Range": 23,
-      "Matches": 696,
-      "Score": "60%",
-      "AverageOpponentElo": 2921.0,
-      "Draws": "24%"
+      "Elo": 3360,
+      "Range": 21,
+      "Matches": 676,
+      "Score": "58%",
+      "AverageOpponentElo": 3290.0,
+      "Draws": "49%"
     },
     {
       "Version": "1.2.1",
@@ -170,6 +162,17 @@
       "Score": "58%",
       "AverageOpponentElo": 3121.0,
       "Draws": "36%"
+    },
+    {
+      "Version": "1.2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3054,
+      "Range": 23,
+      "Matches": 696,
+      "Score": "60%",
+      "AverageOpponentElo": 2921.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.2",
@@ -284,17 +287,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2427,
-      "Range": 37,
-      "Matches": 260,
-      "Score": "50%",
-      "AverageOpponentElo": 2435.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2554,
       "Range": 40,
@@ -302,6 +294,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2573.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2427,
+      "Range": 37,
+      "Matches": 260,
+      "Score": "50%",
+      "AverageOpponentElo": 2435.0,
+      "Draws": "19%"
     }
   ],
   "TestConditions": {
