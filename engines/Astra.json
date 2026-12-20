@@ -3,7 +3,7 @@
     "Name": "Astra",
     "Author": "Semih Özalp",
     "Home": "https://github.com/h1me01/Astra",
-    "Generated": "2026-12-20 07:45:46",
+    "Generated": "2026-12-20 21:57:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Astra+<version>&body=###%20Engine%20name%0AAstra%0A%0A###%20Version%0A7.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -192,17 +195,6 @@
     {
       "Version": "7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3538,
-      "Range": 28,
-      "Matches": 332,
-      "Score": "57%",
-      "AverageOpponentElo": 3397.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3546,
       "Range": 28,
@@ -224,14 +216,14 @@
     },
     {
       "Version": "7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3324,
-      "Range": 20,
-      "Matches": 660,
-      "Score": "48%",
-      "AverageOpponentElo": 3337.0,
-      "Draws": "67%"
+      "Elo": 3538,
+      "Range": 28,
+      "Matches": 332,
+      "Score": "57%",
+      "AverageOpponentElo": 3397.0,
+      "Draws": "73%"
     },
     {
       "Version": "7.0",
@@ -254,6 +246,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3437.0,
       "Draws": "74%"
+    },
+    {
+      "Version": "7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3324,
+      "Range": 20,
+      "Matches": 660,
+      "Score": "48%",
+      "AverageOpponentElo": 3337.0,
+      "Draws": "67%"
     },
     {
       "Version": "6.1.1",
