@@ -3,7 +3,7 @@
     "Name": "Hypernova",
     "Author": null,
     "Home": "https://github.com/samarthkalani0-lab/hypernova",
-    "Generated": "2026-12-20 08:27:40",
+    "Generated": "2026-12-20 22:40:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hypernova+<version>&body=###%20Engine%20name%0AHypernova%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -110,17 +113,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2526,
-      "Range": 32,
-      "Matches": 332,
-      "Score": "53%",
-      "AverageOpponentElo": 2495.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2637,
       "Range": 36,
@@ -128,6 +120,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2624.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2526,
+      "Range": 32,
+      "Matches": 332,
+      "Score": "53%",
+      "AverageOpponentElo": 2495.0,
+      "Draws": "32%"
     }
   ],
   "TestConditions": {
