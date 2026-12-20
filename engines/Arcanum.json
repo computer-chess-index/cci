@@ -3,7 +3,7 @@
     "Name": "Arcanum",
     "Author": "Lars Aurud",
     "Home": "https://github.com/LarsAur/Arcanum",
-    "Generated": "2026-12-20 07:44:26",
+    "Generated": "2026-12-20 21:56:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arcanum+<version>&body=###%20Engine%20name%0AArcanum%0A%0A###%20Version%0A2.8",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -258,17 +261,6 @@
     {
       "Version": "2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3272,
-      "Range": 27,
-      "Matches": 394,
-      "Score": "54%",
-      "AverageOpponentElo": 3237.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3329,
       "Range": 97,
@@ -290,14 +282,14 @@
     },
     {
       "Version": "2.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3212,
-      "Range": 26,
-      "Matches": 424,
-      "Score": "50%",
-      "AverageOpponentElo": 3193.0,
-      "Draws": "57%"
+      "Elo": 3272,
+      "Range": 27,
+      "Matches": 394,
+      "Score": "54%",
+      "AverageOpponentElo": 3237.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.7",
@@ -320,6 +312,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3054.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3212,
+      "Range": 26,
+      "Matches": 424,
+      "Score": "50%",
+      "AverageOpponentElo": 3193.0,
+      "Draws": "57%"
     },
     {
       "Version": "2.7",
