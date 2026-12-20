@@ -3,15 +3,15 @@
     "Name": "Igel",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/igel",
-    "Generated": "2026-12-20 06:24:21",
+    "Generated": "2026-12-20 08:28:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Igel+<version>&body=###%20Engine%20name%0AIgel%0A%0A###%20Version%0A3.7.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C++",
+    "LicenseType": "GPL-3.0",
     "Platforms": "?",
     "Variants": "?"
   },
@@ -469,17 +469,6 @@
     {
       "Version": "3.8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3587,
-      "Range": 37,
-      "Matches": 172,
-      "Score": "48%",
-      "AverageOpponentElo": 3598.0,
-      "Draws": "85%"
-    },
-    {
-      "Version": "3.8.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3528,
       "Range": 27,
@@ -490,14 +479,14 @@
     },
     {
       "Version": "3.8.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3430,
-      "Range": 32,
-      "Matches": 240,
-      "Score": "51%",
-      "AverageOpponentElo": 3425.0,
-      "Draws": "70%"
+      "Elo": 3587,
+      "Range": 37,
+      "Matches": 172,
+      "Score": "48%",
+      "AverageOpponentElo": 3598.0,
+      "Draws": "85%"
     },
     {
       "Version": "3.8.0",
@@ -511,15 +500,15 @@
       "Draws": "69%"
     },
     {
-      "Version": "3.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "3.8.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3617,
-      "Range": 38,
-      "Matches": 154,
+      "Elo": 3430,
+      "Range": 32,
+      "Matches": 240,
       "Score": "51%",
-      "AverageOpponentElo": 3609.0,
-      "Draws": "88%"
+      "AverageOpponentElo": 3425.0,
+      "Draws": "70%"
     },
     {
       "Version": "3.7.0",
@@ -545,14 +534,14 @@
     },
     {
       "Version": "3.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3578,
-      "Range": 35,
-      "Matches": 200,
-      "Score": "52%",
-      "AverageOpponentElo": 3565.0,
-      "Draws": "78%"
+      "Elo": 3617,
+      "Range": 38,
+      "Matches": 154,
+      "Score": "51%",
+      "AverageOpponentElo": 3609.0,
+      "Draws": "88%"
     },
     {
       "Version": "3.7.0",
@@ -578,6 +567,28 @@
     },
     {
       "Version": "3.7.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3578,
+      "Range": 35,
+      "Matches": 200,
+      "Score": "52%",
+      "AverageOpponentElo": 3565.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "3.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3295,
+      "Range": 32,
+      "Matches": 248,
+      "Score": "50%",
+      "AverageOpponentElo": 3298.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "3.7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3344,
@@ -597,17 +608,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3231.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "3.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3295,
-      "Range": 32,
-      "Matches": 248,
-      "Score": "50%",
-      "AverageOpponentElo": 3298.0,
-      "Draws": "71%"
     },
     {
       "Version": "3.6.0",
