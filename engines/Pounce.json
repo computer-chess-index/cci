@@ -3,7 +3,7 @@
     "Name": "Pounce",
     "Author": "Alex Flick",
     "Home": "https://github.com/0xflick/pounce",
-    "Generated": "2026-12-20 08:58:51",
+    "Generated": "2026-12-20 23:13:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pounce+<version>&body=###%20Engine%20name%0APounce%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -153,17 +156,6 @@
     {
       "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2990,
-      "Range": 23,
-      "Matches": 568,
-      "Score": "52%",
-      "AverageOpponentElo": 2974.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2994,
       "Range": 32,
@@ -185,14 +177,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2730,
-      "Range": 21,
-      "Matches": 736,
-      "Score": "50%",
-      "AverageOpponentElo": 2723.0,
-      "Draws": "35%"
+      "Elo": 2990,
+      "Range": 23,
+      "Matches": 568,
+      "Score": "52%",
+      "AverageOpponentElo": 2974.0,
+      "Draws": "43%"
     },
     {
       "Version": "3.0.0",
@@ -215,6 +207,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2638.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2730,
+      "Range": 21,
+      "Matches": 736,
+      "Score": "50%",
+      "AverageOpponentElo": 2723.0,
+      "Draws": "35%"
     }
   ],
   "TestConditions": {
