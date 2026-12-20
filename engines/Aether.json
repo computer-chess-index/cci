@@ -3,7 +3,7 @@
     "Name": "Aether",
     "Author": "Mohamed",
     "Home": "https://github.com/ma787/aether",
-    "Generated": "2026-12-20 07:39:59",
+    "Generated": "2026-12-20 21:51:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aether+<version>&body=###%20Engine%20name%0AAether%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "BSD-3-Clause",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -103,17 +106,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1986,
-      "Range": 34,
-      "Matches": 326,
-      "Score": "48%",
-      "AverageOpponentElo": 2007.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1935,
       "Range": 35,
@@ -135,14 +127,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1742,
-      "Range": 32,
-      "Matches": 372,
-      "Score": "49%",
-      "AverageOpponentElo": 1756.0,
-      "Draws": "18%"
+      "Elo": 1986,
+      "Range": 34,
+      "Matches": 326,
+      "Score": "48%",
+      "AverageOpponentElo": 2007.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.0",
@@ -165,6 +157,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1615.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1742,
+      "Range": 32,
+      "Matches": 372,
+      "Score": "49%",
+      "AverageOpponentElo": 1756.0,
+      "Draws": "18%"
     }
   ],
   "TestConditions": {
