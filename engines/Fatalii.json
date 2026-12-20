@@ -3,16 +3,16 @@
     "Name": "Fatalii",
     "Author": "Patrick Heck",
     "Home": "https://github.com/FitzOReilly/fatalii",
-    "Generated": "2026-12-20 06:12:41",
+    "Generated": "2026-12-20 08:15:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fatalii+<version>&body=###%20Engine%20name%0AFatalii%0A%0A###%20Version%0A0.10.1",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "Rust",
+    "LicenseType": "MIT",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -268,6 +268,17 @@
     {
       "Version": "0.10.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2639,
+      "Range": 49,
+      "Matches": 148,
+      "Score": "50%",
+      "AverageOpponentElo": 2647.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "0.10.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2604,
       "Range": 51,
@@ -289,14 +300,14 @@
     },
     {
       "Version": "0.10.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2639,
-      "Range": 49,
-      "Matches": 148,
-      "Score": "50%",
-      "AverageOpponentElo": 2647.0,
-      "Draws": "25%"
+      "Elo": 2527,
+      "Range": 53,
+      "Matches": 136,
+      "Score": "47%",
+      "AverageOpponentElo": 2580.0,
+      "Draws": "21%"
     },
     {
       "Version": "0.10.0",
@@ -322,14 +333,14 @@
     },
     {
       "Version": "0.10.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2527,
-      "Range": 53,
-      "Matches": 136,
-      "Score": "47%",
-      "AverageOpponentElo": 2580.0,
-      "Draws": "21%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2124,
+      "Range": 39,
+      "Matches": 234,
+      "Score": "51%",
+      "AverageOpponentElo": 2102.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.10.0",
@@ -352,17 +363,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2214.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "0.10.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2124,
-      "Range": 39,
-      "Matches": 234,
-      "Score": "51%",
-      "AverageOpponentElo": 2102.0,
-      "Draws": "24%"
     }
   ],
   "TestConditions": {
