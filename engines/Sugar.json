@@ -3,7 +3,7 @@
     "Name": "Sugar",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-20 09:18:12",
+    "Generated": "2026-12-20 23:34:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sugar+<version>&body=###%20Engine%20name%0ASugar%0A%0A###%20Version%0A2.50",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -103,17 +106,6 @@
     {
       "Version": "2.50",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3545,
-      "Range": 27,
-      "Matches": 330,
-      "Score": "50%",
-      "AverageOpponentElo": 3548.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "2.50",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3605,
       "Range": 33,
@@ -132,6 +124,28 @@
       "Score": "51%",
       "AverageOpponentElo": 3544.0,
       "Draws": "87%"
+    },
+    {
+      "Version": "2.50",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3545,
+      "Range": 27,
+      "Matches": 330,
+      "Score": "50%",
+      "AverageOpponentElo": 3548.0,
+      "Draws": "84%"
+    },
+    {
+      "Version": "2.50",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3411,
+      "Range": 10,
+      "Matches": 2320,
+      "Score": "51%",
+      "AverageOpponentElo": 3406.0,
+      "Draws": "77%"
     },
     {
       "Version": "2.50",
@@ -154,17 +168,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3432.0,
       "Draws": "70%"
-    },
-    {
-      "Version": "2.50",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3411,
-      "Range": 10,
-      "Matches": 2320,
-      "Score": "51%",
-      "AverageOpponentElo": 3406.0,
-      "Draws": "77%"
     }
   ],
   "TestConditions": {
