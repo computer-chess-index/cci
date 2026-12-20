@@ -3,16 +3,16 @@
     "Name": "Chelo",
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-20 05:54:01",
+    "Generated": "2026-12-20 07:57:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "ProgrammingLanguages": "C++",
+    "LicenseType": "Other",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -61,17 +61,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 682,
-      "Range": 44,
-      "Matches": 250,
-      "Score": "32%",
-      "AverageOpponentElo": 941.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 729,
       "Range": 126,
@@ -82,14 +71,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 603,
-      "Range": 41,
-      "Matches": 244,
-      "Score": "39%",
-      "AverageOpponentElo": 859.0,
-      "Draws": "33%"
+      "Elo": 682,
+      "Range": 44,
+      "Matches": 250,
+      "Score": "32%",
+      "AverageOpponentElo": 941.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0",
@@ -101,6 +90,17 @@
       "Score": "33%",
       "AverageOpponentElo": 802.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 603,
+      "Range": 41,
+      "Matches": 244,
+      "Score": "39%",
+      "AverageOpponentElo": 859.0,
+      "Draws": "33%"
     },
     {
       "Version": "1.0",
