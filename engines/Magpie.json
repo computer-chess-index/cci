@@ -3,7 +3,7 @@
     "Name": "Magpie",
     "Author": "George Bland",
     "Home": "https://github.com/mrgwbland/Magpie",
-    "Generated": "2026-12-20 08:41:28",
+    "Generated": "2026-12-20 22:55:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Magpie+<version>&body=###%20Engine%20name%0AMagpie%0A%0A###%20Version%0A0.3",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -236,6 +239,17 @@
     {
       "Version": "0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 547,
+      "Range": 106,
+      "Matches": 56,
+      "Score": "18%",
+      "AverageOpponentElo": 1256.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 473,
       "Range": 77,
@@ -257,14 +271,14 @@
     },
     {
       "Version": "0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 547,
-      "Range": 106,
-      "Matches": 56,
-      "Score": "18%",
-      "AverageOpponentElo": 1256.0,
-      "Draws": "18%"
+      "Elo": 425,
+      "Range": 87,
+      "Matches": 60,
+      "Score": "26%",
+      "AverageOpponentElo": 1007.0,
+      "Draws": "32%"
     },
     {
       "Version": "0.2",
@@ -287,17 +301,6 @@
       "Score": "37%",
       "AverageOpponentElo": 598.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 425,
-      "Range": 87,
-      "Matches": 60,
-      "Score": "26%",
-      "AverageOpponentElo": 1007.0,
-      "Draws": "32%"
     }
   ],
   "TestConditions": {
