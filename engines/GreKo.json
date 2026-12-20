@@ -3,7 +3,7 @@
     "Name": "GreKo",
     "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2026-12-20 06:19:48",
+    "Generated": "2026-12-20 08:23:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
     "description": null,
     "descriptionShort": null,
@@ -74,17 +74,6 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2620,
-      "Range": 29,
-      "Matches": 430,
-      "Score": "50%",
-      "AverageOpponentElo": 2607.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2592,
       "Range": 13,
@@ -92,6 +81,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2591.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2620,
+      "Range": 29,
+      "Matches": 430,
+      "Score": "50%",
+      "AverageOpponentElo": 2607.0,
+      "Draws": "24%"
     },
     {
       "Version": "2021.12",
