@@ -3,7 +3,7 @@
     "Name": "Leorik",
     "Author": "Thomas Jahn",
     "Home": "https://github.com/lithander/Leorik",
-    "Generated": "2026-12-20 08:37:54",
+    "Generated": "2026-12-20 22:51:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leorik+<version>&body=###%20Engine%20name%0ALeorik%0A%0A###%20Version%0A3.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -115,6 +118,17 @@
     {
       "Version": "3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 431,
+      "Range": 34,
+      "Matches": 422,
+      "Score": "21%",
+      "AverageOpponentElo": 911.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 332,
       "Range": 62,
@@ -133,17 +147,6 @@
       "Score": "30%",
       "AverageOpponentElo": 846.0,
       "Draws": "40%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 431,
-      "Range": 34,
-      "Matches": 422,
-      "Score": "21%",
-      "AverageOpponentElo": 911.0,
-      "Draws": "34%"
     },
     {
       "Version": "3.2",
@@ -181,6 +184,17 @@
     {
       "Version": "3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 342,
+      "Range": 47,
+      "Matches": 140,
+      "Score": "39%",
+      "AverageOpponentElo": 682.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 340,
       "Range": 29,
@@ -199,17 +213,6 @@
       "Score": "22%",
       "AverageOpponentElo": 838.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 342,
-      "Range": 47,
-      "Matches": 140,
-      "Score": "39%",
-      "AverageOpponentElo": 682.0,
-      "Draws": "56%"
     }
   ],
   "TestConditions": {
