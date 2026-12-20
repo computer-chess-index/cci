@@ -3,7 +3,7 @@
     "Name": "Yukari",
     "Author": "Yukari Chess",
     "Home": "https://github.com/yukarichess/yukari",
-    "Generated": "2026-12-20 07:24:36",
+    "Generated": "2026-12-20 09:30:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukari+<version>&body=###%20Engine%20name%0AYukari%0A%0A###%20Version%0A2025.11.1",
     "description": null,
     "descriptionShort": null,
@@ -156,6 +156,17 @@
     {
       "Version": "2025.11.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3116,
+      "Range": 19,
+      "Matches": 792,
+      "Score": "51%",
+      "AverageOpponentElo": 3087.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "2025.11.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3136,
       "Range": 28,
@@ -174,17 +185,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3055.0,
       "Draws": "60%"
-    },
-    {
-      "Version": "2025.11.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3116,
-      "Range": 19,
-      "Matches": 792,
-      "Score": "51%",
-      "AverageOpponentElo": 3087.0,
-      "Draws": "61%"
     }
   ],
   "TestConditions": {
