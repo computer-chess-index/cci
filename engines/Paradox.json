@@ -3,15 +3,15 @@
     "Name": "Paradox",
     "Author": null,
     "Home": "https://github.com/AdrianGHUB15/Simple-Engine-Paradox",
-    "Generated": "2026-12-20 06:49:00",
+    "Generated": "2026-12-20 08:54:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Paradox+<version>&body=###%20Engine%20name%0AParadox%0A%0A###%20Version%0A2",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "ProgrammingLanguages": "C++",
+    "LicenseType": null,
     "Platforms": "?",
     "Variants": "?"
   },
@@ -70,17 +70,6 @@
     {
       "Version": "2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1627,
-      "Range": 29,
-      "Matches": 404,
-      "Score": "44%",
-      "AverageOpponentElo": 1710.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1621,
       "Range": 37,
@@ -102,13 +91,13 @@
     },
     {
       "Version": "2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 1513,
-      "Range": 30,
-      "Matches": 370,
-      "Score": "47%",
-      "AverageOpponentElo": 1557.0,
+      "Elo": 1627,
+      "Range": 29,
+      "Matches": 404,
+      "Score": "44%",
+      "AverageOpponentElo": 1710.0,
       "Draws": "31%"
     },
     {
@@ -135,6 +124,28 @@
     },
     {
       "Version": "2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1513,
+      "Range": 30,
+      "Matches": 370,
+      "Score": "47%",
+      "AverageOpponentElo": 1557.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 919,
+      "Range": 31,
+      "Matches": 356,
+      "Score": "48%",
+      "AverageOpponentElo": 960.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1000,
@@ -154,17 +165,6 @@
       "Score": "48%",
       "AverageOpponentElo": 980.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 919,
-      "Range": 31,
-      "Matches": 356,
-      "Score": "48%",
-      "AverageOpponentElo": 960.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
