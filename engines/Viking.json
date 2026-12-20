@@ -3,7 +3,7 @@
     "Name": "Viking",
     "Author": "Dario Pendic",
     "Home": "https://github.com/nbqofficial/viking",
-    "Generated": "2026-12-20 07:21:04",
+    "Generated": "2026-12-20 09:26:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Viking+<version>&body=###%20Engine%20name%0AViking%0A%0A###%20Version%0AR5",
     "description": null,
     "descriptionShort": null,
@@ -114,6 +114,17 @@
     {
       "Version": "R5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2191,
+      "Range": 31,
+      "Matches": 370,
+      "Score": "51%",
+      "AverageOpponentElo": 2191.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "R5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2354,
       "Range": 26,
@@ -132,17 +143,6 @@
       "Score": "43%",
       "AverageOpponentElo": 2488.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "R5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2191,
-      "Range": 31,
-      "Matches": 370,
-      "Score": "51%",
-      "AverageOpponentElo": 2191.0,
-      "Draws": "28%"
     },
     {
       "Version": "R5",
@@ -213,6 +213,17 @@
     {
       "Version": "R4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2125,
+      "Range": 31,
+      "Matches": 372,
+      "Score": "41%",
+      "AverageOpponentElo": 2236.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "R4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2009,
       "Range": 50,
@@ -234,14 +245,14 @@
     },
     {
       "Version": "R4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2125,
-      "Range": 31,
-      "Matches": 372,
-      "Score": "41%",
-      "AverageOpponentElo": 2236.0,
-      "Draws": "28%"
+      "Elo": 1836,
+      "Range": 36,
+      "Matches": 298,
+      "Score": "46%",
+      "AverageOpponentElo": 1906.0,
+      "Draws": "23%"
     },
     {
       "Version": "R4",
@@ -267,14 +278,14 @@
     },
     {
       "Version": "R4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1836,
-      "Range": 36,
-      "Matches": 298,
-      "Score": "46%",
-      "AverageOpponentElo": 1906.0,
-      "Draws": "23%"
+      "Elo": 1354,
+      "Range": 38,
+      "Matches": 288,
+      "Score": "47%",
+      "AverageOpponentElo": 1418.0,
+      "Draws": "19%"
     },
     {
       "Version": "R4",
@@ -297,17 +308,6 @@
       "Score": "46%",
       "AverageOpponentElo": 1177.0,
       "Draws": "16%"
-    },
-    {
-      "Version": "R4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1354,
-      "Range": 38,
-      "Matches": 288,
-      "Score": "47%",
-      "AverageOpponentElo": 1418.0,
-      "Draws": "19%"
     }
   ],
   "TestConditions": {
