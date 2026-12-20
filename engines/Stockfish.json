@@ -3,16 +3,16 @@
     "Name": "Stockfish",
     "Author": "<a href=\"https://github.com/official-stockfish/Stockfish/blob/master/AUTHORS\" target=\"_blank\">Stockfish Authors</a>",
     "Home": "https://github.com/official-stockfish/Stockfish",
-    "Generated": "2026-12-20 07:11:36",
+    "Generated": "2026-12-20 09:17:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stockfish+<version>&body=###%20Engine%20name%0AStockfish%0A%0A###%20Version%0A19.0",
-    "description": null,
-    "descriptionShort": null,
+    "description": "Stockfish is hosted in the GitHub repository official-stockfish/Stockfish. Repository metadata describes the project as: \"A free and strong UCI chess engine\". The README overview states: \"Glaurung 2.1 that analyzes chess positions and computes the optimal moves. Stockfish does not include a graphical user interface (GUI) that is required to display a chessboard and to make it easy to input moves. These GUIs are.\" Repository topics are chess, chess-engine, cpp, stockfish, uci and the project homepage is https://stockfishchess.org/. This description is based only on repository sources; unsupported background, algorithm, strength, and quality claims were not added.",
+    "descriptionShort": "Stockfish is a chess engine project in a GitHub repository.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Android, Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -319,6 +319,17 @@
     {
       "Version": "19.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3641,
+      "Range": 18,
+      "Matches": 688,
+      "Score": "52%",
+      "AverageOpponentElo": 3627.0,
+      "Draws": "92%"
+    },
+    {
+      "Version": "19.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3617,
       "Range": 50,
@@ -340,14 +351,14 @@
     },
     {
       "Version": "19.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3641,
-      "Range": 18,
-      "Matches": 688,
-      "Score": "52%",
-      "AverageOpponentElo": 3627.0,
-      "Draws": "92%"
+      "Elo": 3536,
+      "Range": 25,
+      "Matches": 390,
+      "Score": "48%",
+      "AverageOpponentElo": 3546.0,
+      "Draws": "83%"
     },
     {
       "Version": "19.0",
@@ -372,15 +383,15 @@
       "Draws": "86%"
     },
     {
-      "Version": "19.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3536,
-      "Range": 25,
-      "Matches": 390,
-      "Score": "48%",
-      "AverageOpponentElo": 3546.0,
-      "Draws": "83%"
+      "Version": "18.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3707,
+      "Range": 70,
+      "Matches": 52,
+      "Score": "62%",
+      "AverageOpponentElo": 3575.0,
+      "Draws": "73%"
     },
     {
       "Version": "18.0",
@@ -403,17 +414,6 @@
       "Score": "55%",
       "AverageOpponentElo": 3588.0,
       "Draws": "88%"
-    },
-    {
-      "Version": "18.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3707,
-      "Range": 70,
-      "Matches": 52,
-      "Score": "62%",
-      "AverageOpponentElo": 3575.0,
-      "Draws": "73%"
     },
     {
       "Version": "18.0",
@@ -451,6 +451,17 @@
     {
       "Version": "18.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3486,
+      "Range": 45,
+      "Matches": 124,
+      "Score": "55%",
+      "AverageOpponentElo": 3383.0,
+      "Draws": "73%"
+    },
+    {
+      "Version": "18.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3521,
       "Range": 20,
@@ -469,17 +480,6 @@
       "Score": "63%",
       "AverageOpponentElo": 3414.0,
       "Draws": "63%"
-    },
-    {
-      "Version": "18.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3486,
-      "Range": 45,
-      "Matches": 124,
-      "Score": "55%",
-      "AverageOpponentElo": 3383.0,
-      "Draws": "73%"
     },
     {
       "Version": "17.1",
