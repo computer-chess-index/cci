@@ -3,7 +3,7 @@
     "Name": "MihanSolo",
     "Author": "Benaragama Mihan",
     "Home": "https://github.com/montypylons/mihansolo_bot",
-    "Generated": "2026-12-20 08:44:07",
+    "Generated": "2026-12-20 22:58:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MihanSolo+<version>&body=###%20Engine%20name%0AMihanSolo%0A%0A###%20Version%0A9.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -110,6 +113,17 @@
     {
       "Version": "9.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1484,
+      "Range": 26,
+      "Matches": 536,
+      "Score": "51%",
+      "AverageOpponentElo": 1499.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "9.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1416,
       "Range": 39,
@@ -128,17 +142,6 @@
       "Score": "50%",
       "AverageOpponentElo": 1439.0,
       "Draws": "43%"
-    },
-    {
-      "Version": "9.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1484,
-      "Range": 26,
-      "Matches": 536,
-      "Score": "51%",
-      "AverageOpponentElo": 1499.0,
-      "Draws": "29%"
     },
     {
       "Version": "9.0.0",
@@ -176,6 +179,17 @@
     {
       "Version": "9.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1204,
+      "Range": 37,
+      "Matches": 238,
+      "Score": "51%",
+      "AverageOpponentElo": 1222.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "9.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1206,
       "Range": 27,
@@ -194,17 +208,6 @@
       "Score": "54%",
       "AverageOpponentElo": 1169.0,
       "Draws": "29%"
-    },
-    {
-      "Version": "9.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1204,
-      "Range": 37,
-      "Matches": 238,
-      "Score": "51%",
-      "AverageOpponentElo": 1222.0,
-      "Draws": "34%"
     }
   ],
   "TestConditions": {
