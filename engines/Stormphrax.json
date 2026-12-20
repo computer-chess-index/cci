@@ -3,7 +3,7 @@
     "Name": "Stormphrax",
     "Author": "Ciekce",
     "Home": "https://github.com/Ciekce/Stormphrax",
-    "Generated": "2026-12-20 09:17:40",
+    "Generated": "2026-12-20 23:33:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stormphrax+<version>&body=###%20Engine%20name%0AStormphrax%0A%0A###%20Version%0A8.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "macOS",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -150,6 +153,17 @@
     {
       "Version": "8.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3609,
+      "Range": 28,
+      "Matches": 298,
+      "Score": "50%",
+      "AverageOpponentElo": 3607.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "8.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3664,
       "Range": 32,
@@ -168,17 +182,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3582.0,
       "Draws": "89%"
-    },
-    {
-      "Version": "8.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3609,
-      "Range": 28,
-      "Matches": 298,
-      "Score": "50%",
-      "AverageOpponentElo": 3607.0,
-      "Draws": "86%"
     },
     {
       "Version": "8.0.0",
@@ -249,6 +252,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3565,
+      "Range": 18,
+      "Matches": 722,
+      "Score": "51%",
+      "AverageOpponentElo": 3563.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3567,
       "Range": 60,
@@ -267,17 +281,6 @@
       "Score": "63%",
       "AverageOpponentElo": 3472.0,
       "Draws": "71%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3565,
-      "Range": 18,
-      "Matches": 722,
-      "Score": "51%",
-      "AverageOpponentElo": 3563.0,
-      "Draws": "87%"
     },
     {
       "Version": "7.0.0",
@@ -315,6 +318,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3389,
+      "Range": 42,
+      "Matches": 150,
+      "Score": "53%",
+      "AverageOpponentElo": 3353.0,
+      "Draws": "67%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3362,
       "Range": 17,
@@ -333,17 +347,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3267.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3389,
-      "Range": 42,
-      "Matches": 150,
-      "Score": "53%",
-      "AverageOpponentElo": 3353.0,
-      "Draws": "67%"
     },
     {
       "Version": "6.0.0",
