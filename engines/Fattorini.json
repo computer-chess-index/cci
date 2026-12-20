@@ -3,7 +3,7 @@
     "Name": "Fattorini",
     "Author": "Calogero Zarba",
     "Home": "https://github.com/cigizeta/fattorini",
-    "Generated": "2026-12-20 08:16:06",
+    "Generated": "2026-12-20 22:28:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -105,17 +108,6 @@
     {
       "Version": "2026.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2651,
-      "Range": 31,
-      "Matches": 330,
-      "Score": "48%",
-      "AverageOpponentElo": 2672.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "2026.11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2782,
       "Range": 35,
@@ -123,6 +115,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2699.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "2026.11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2651,
+      "Range": 31,
+      "Matches": 330,
+      "Score": "48%",
+      "AverageOpponentElo": 2672.0,
+      "Draws": "37%"
     }
   ],
   "TestConditions": {
