@@ -3,7 +3,7 @@
     "Name": "Tornado",
     "Author": "Engin Ustun",
     "Home": null,
-    "Generated": "2026-12-20 07:17:31",
+    "Generated": "2026-12-20 09:23:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0",
     "description": null,
     "descriptionShort": null,
@@ -70,6 +70,17 @@
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3114,
+      "Range": 12,
+      "Matches": 1946,
+      "Score": "49%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3025,
       "Range": 25,
@@ -91,25 +102,14 @@
     },
     {
       "Version": "9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3114,
-      "Range": 12,
-      "Matches": 1946,
-      "Score": "49%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2917,
-      "Range": 23,
-      "Matches": 564,
-      "Score": "53%",
-      "AverageOpponentElo": 2885.0,
-      "Draws": "43%"
+      "Variant": "T1",
+      "Elo": 2966,
+      "Range": 13,
+      "Matches": 1812,
+      "Score": "50%",
+      "AverageOpponentElo": 2961.0,
+      "Draws": "47%"
     },
     {
       "Version": "9.0",
@@ -125,13 +125,13 @@
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2966,
-      "Range": 13,
-      "Matches": 1812,
-      "Score": "50%",
-      "AverageOpponentElo": 2961.0,
-      "Draws": "47%"
+      "Variant": "E1",
+      "Elo": 2917,
+      "Range": 23,
+      "Matches": 564,
+      "Score": "53%",
+      "AverageOpponentElo": 2885.0,
+      "Draws": "43%"
     },
     {
       "Version": "9.0",
