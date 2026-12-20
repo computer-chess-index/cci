@@ -3,7 +3,7 @@
     "Name": "RatchetHCE",
     "Author": "Tony Harmelink",
     "Home": "https://github.com/ratchet-chess/ratchet-hce",
-    "Generated": "2026-12-20 09:02:57",
+    "Generated": "2026-12-20 23:18:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.5.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "TypeScript",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -192,17 +195,6 @@
     {
       "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2898,
-      "Range": 32,
-      "Matches": 304,
-      "Score": "52%",
-      "AverageOpponentElo": 2867.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "0.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3055,
       "Range": 35,
@@ -210,6 +202,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3008.0,
       "Draws": "45%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2898,
+      "Range": 32,
+      "Matches": 304,
+      "Score": "52%",
+      "AverageOpponentElo": 2867.0,
+      "Draws": "37%"
     }
   ],
   "TestConditions": {
