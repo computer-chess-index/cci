@@ -3,16 +3,16 @@
     "Name": "Lynx",
     "Author": "Eduardo Caceres",
     "Home": "https://github.com/lynx-chess/Lynx",
-    "Generated": "2026-12-20 06:35:37",
+    "Generated": "2026-12-20 08:40:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lynx+<version>&body=###%20Engine%20name%0ALynx%0A%0A###%20Version%0A1.11.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -285,17 +285,6 @@
     {
       "Version": "1.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3163,
-      "Range": 25,
-      "Matches": 482,
-      "Score": "55%",
-      "AverageOpponentElo": 3083.0,
-      "Draws": "53%"
-    },
-    {
-      "Version": "1.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3214,
       "Range": 22,
@@ -317,14 +306,14 @@
     },
     {
       "Version": "1.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3066,
-      "Range": 24,
-      "Matches": 512,
-      "Score": "50%",
-      "AverageOpponentElo": 3033.0,
-      "Draws": "51%"
+      "Elo": 3163,
+      "Range": 25,
+      "Matches": 482,
+      "Score": "55%",
+      "AverageOpponentElo": 3083.0,
+      "Draws": "53%"
     },
     {
       "Version": "1.11.0",
@@ -347,6 +336,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3186.0,
       "Draws": "45%"
+    },
+    {
+      "Version": "1.11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3066,
+      "Range": 24,
+      "Matches": 512,
+      "Score": "50%",
+      "AverageOpponentElo": 3033.0,
+      "Draws": "51%"
     },
     {
       "Version": "1.11.0",
