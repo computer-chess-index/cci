@@ -3,7 +3,7 @@
     "Name": "Lizard",
     "Author": "Liam McGuire",
     "Home": "https://github.com/liamt19/Lizard",
-    "Generated": "2026-12-20 08:39:07",
+    "Generated": "2026-12-20 22:52:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -218,6 +221,17 @@
     {
       "Version": "11.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3540,
+      "Range": 31,
+      "Matches": 240,
+      "Score": "50%",
+      "AverageOpponentElo": 3541.0,
+      "Draws": "85%"
+    },
+    {
+      "Version": "11.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3455,
       "Range": 26,
@@ -239,14 +253,14 @@
     },
     {
       "Version": "11.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3540,
-      "Range": 31,
-      "Matches": 240,
-      "Score": "50%",
-      "AverageOpponentElo": 3541.0,
-      "Draws": "85%"
+      "Elo": 3341,
+      "Range": 24,
+      "Matches": 468,
+      "Score": "49%",
+      "AverageOpponentElo": 3349.0,
+      "Draws": "66%"
     },
     {
       "Version": "11.2",
@@ -271,15 +285,15 @@
       "Draws": "63%"
     },
     {
-      "Version": "11.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3341,
-      "Range": 24,
-      "Matches": 468,
-      "Score": "49%",
-      "AverageOpponentElo": 3349.0,
-      "Draws": "66%"
+      "Version": "11.1.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3503,
+      "Range": 53,
+      "Matches": 88,
+      "Score": "56%",
+      "AverageOpponentElo": 3449.0,
+      "Draws": "78%"
     },
     {
       "Version": "11.1.5",
@@ -302,17 +316,6 @@
       "Score": "86%",
       "AverageOpponentElo": 2924.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "11.1.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3503,
-      "Range": 53,
-      "Matches": 88,
-      "Score": "56%",
-      "AverageOpponentElo": 3449.0,
-      "Draws": "78%"
     },
     {
       "Version": "11.1.5",
@@ -350,6 +353,17 @@
     {
       "Version": "11.1.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3298,
+      "Range": 22,
+      "Matches": 552,
+      "Score": "49%",
+      "AverageOpponentElo": 3306.0,
+      "Draws": "65%"
+    },
+    {
+      "Version": "11.1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3356,
       "Range": 37,
@@ -368,17 +382,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3150.0,
       "Draws": "58%"
-    },
-    {
-      "Version": "11.1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3298,
-      "Range": 22,
-      "Matches": 552,
-      "Score": "49%",
-      "AverageOpponentElo": 3306.0,
-      "Draws": "65%"
     },
     {
       "Version": "11.0",
