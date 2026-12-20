@@ -3,7 +3,7 @@
     "Name": "Annie",
     "Author": "Jost Triller",
     "Home": "https://github.com/tsoj/Annie",
-    "Generated": "2026-12-20 07:43:14",
+    "Generated": "2026-12-20 21:54:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Annie+<version>&body=###%20Engine%20name%0AAnnie%0A%0A###%20Version%0A1.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Nim",
     "LicenseType": null,
     "Platforms": "Linux",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -108,17 +111,6 @@
     {
       "Version": "1.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1524,
-      "Range": 25,
-      "Matches": 652,
-      "Score": "44%",
-      "AverageOpponentElo": 1596.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1416,
       "Range": 42,
@@ -140,14 +132,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1330,
-      "Range": 27,
-      "Matches": 600,
-      "Score": "55%",
-      "AverageOpponentElo": 1251.0,
-      "Draws": "16%"
+      "Elo": 1524,
+      "Range": 25,
+      "Matches": 652,
+      "Score": "44%",
+      "AverageOpponentElo": 1596.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.2",
@@ -170,6 +162,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1278.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1330,
+      "Range": 27,
+      "Matches": 600,
+      "Score": "55%",
+      "AverageOpponentElo": 1251.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
