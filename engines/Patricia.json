@@ -3,16 +3,16 @@
     "Name": "Patricia",
     "Author": "Adam Kulju",
     "Home": "https://github.com/Adam-Kulju/Patricia",
-    "Generated": "2026-12-20 06:49:19",
+    "Generated": "2026-12-20 08:54:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Patricia+<version>&body=###%20Engine%20name%0APatricia%0A%0A###%20Version%0A5.1",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -105,17 +105,6 @@
     {
       "Version": "5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3409,
-      "Range": 24,
-      "Matches": 442,
-      "Score": "50%",
-      "AverageOpponentElo": 3410.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3444,
       "Range": 30,
@@ -137,14 +126,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3363,
-      "Range": 23,
-      "Matches": 482,
-      "Score": "49%",
-      "AverageOpponentElo": 3366.0,
-      "Draws": "65%"
+      "Elo": 3409,
+      "Range": 24,
+      "Matches": 442,
+      "Score": "50%",
+      "AverageOpponentElo": 3410.0,
+      "Draws": "68%"
     },
     {
       "Version": "5.1",
@@ -170,14 +159,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3100,
+      "Elo": 3363,
       "Range": 23,
-      "Matches": 560,
-      "Score": "47%",
-      "AverageOpponentElo": 3125.0,
-      "Draws": "51%"
+      "Matches": 482,
+      "Score": "49%",
+      "AverageOpponentElo": 3366.0,
+      "Draws": "65%"
     },
     {
       "Version": "5.1",
@@ -200,6 +189,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3222.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3100,
+      "Range": 23,
+      "Matches": 560,
+      "Score": "47%",
+      "AverageOpponentElo": 3125.0,
+      "Draws": "51%"
     }
   ],
   "TestConditions": {
