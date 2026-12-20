@@ -3,7 +3,7 @@
     "Name": "Ruthorin",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/Ruthorin-Chess",
-    "Generated": "2026-12-20 07:02:37",
+    "Generated": "2026-12-20 09:08:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6",
     "description": null,
     "descriptionShort": null,
@@ -12,7 +12,7 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Android, Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -66,17 +66,6 @@
     {
       "Version": "3.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3637,
-      "Range": 94,
-      "Matches": 44,
-      "Score": "73%",
-      "AverageOpponentElo": 3259.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "3.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3571,
       "Range": 35,
@@ -87,13 +76,13 @@
     },
     {
       "Version": "3.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3532,
-      "Range": 95,
+      "Elo": 3637,
+      "Range": 94,
       "Matches": 44,
-      "Score": "77%",
-      "AverageOpponentElo": 3140.0,
+      "Score": "73%",
+      "AverageOpponentElo": 3259.0,
       "Draws": "45%"
     },
     {
@@ -106,6 +95,17 @@
       "Score": "58%",
       "AverageOpponentElo": 3406.0,
       "Draws": "72%"
+    },
+    {
+      "Version": "3.6",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3532,
+      "Range": 95,
+      "Matches": 44,
+      "Score": "77%",
+      "AverageOpponentElo": 3140.0,
+      "Draws": "45%"
     },
     {
       "Version": "3.6",
