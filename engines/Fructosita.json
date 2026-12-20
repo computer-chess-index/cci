@@ -3,16 +3,16 @@
     "Name": "Fructosita",
     "Author": "Antonio Espinosa",
     "Home": "https://github.com/josantesbo/Fructosita-Chess-Engine",
-    "Generated": "2026-12-20 06:15:53",
+    "Generated": "2026-12-20 08:19:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fructosita+<version>&body=###%20Engine%20name%0AFructosita%0A%0A###%20Version%0A3.5.2",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "Rust",
+    "LicenseType": "GPL-3.0",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -163,17 +163,6 @@
     {
       "Version": "3.5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3021,
-      "Range": 34,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 3019.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "3.5.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3085,
       "Range": 46,
@@ -181,6 +170,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3073.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "3.5.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3021,
+      "Range": 34,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 3019.0,
+      "Draws": "47%"
     },
     {
       "Version": "3.5.2",
@@ -229,17 +229,6 @@
     {
       "Version": "3.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3019,
-      "Range": 33,
-      "Matches": 276,
-      "Score": "53%",
-      "AverageOpponentElo": 2990.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "3.4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2917,
       "Range": 27,
@@ -250,14 +239,14 @@
     },
     {
       "Version": "3.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2888,
-      "Range": 44,
-      "Matches": 160,
-      "Score": "51%",
-      "AverageOpponentElo": 2885.0,
-      "Draws": "35%"
+      "Elo": 3019,
+      "Range": 33,
+      "Matches": 276,
+      "Score": "53%",
+      "AverageOpponentElo": 2990.0,
+      "Draws": "41%"
     },
     {
       "Version": "3.4.0",
@@ -272,14 +261,14 @@
     },
     {
       "Version": "3.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2645,
-      "Range": 34,
-      "Matches": 282,
-      "Score": "54%",
-      "AverageOpponentElo": 2614.0,
-      "Draws": "30%"
+      "Elo": 2888,
+      "Range": 44,
+      "Matches": 160,
+      "Score": "51%",
+      "AverageOpponentElo": 2885.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.4.0",
@@ -291,6 +280,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2552.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "3.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2645,
+      "Range": 34,
+      "Matches": 282,
+      "Score": "54%",
+      "AverageOpponentElo": 2614.0,
+      "Draws": "30%"
     },
     {
       "Version": "3.3.0",
