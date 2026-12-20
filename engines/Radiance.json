@@ -3,7 +3,7 @@
     "Name": "Radiance",
     "Author": "Paul-Elie Pipelin",
     "Home": "https://github.com/ppipelin/radiance",
-    "Generated": "2026-12-20 09:02:11",
+    "Generated": "2026-12-20 23:17:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Radiance+<version>&body=###%20Engine%20name%0ARadiance%0A%0A###%20Version%0A4.4",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -231,6 +234,17 @@
     {
       "Version": "4.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2067,
+      "Range": 26,
+      "Matches": 510,
+      "Score": "50%",
+      "AverageOpponentElo": 2057.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "4.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2010,
       "Range": 49,
@@ -252,14 +266,14 @@
     },
     {
       "Version": "4.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2067,
+      "Elo": 1709,
       "Range": 26,
-      "Matches": 510,
-      "Score": "50%",
-      "AverageOpponentElo": 2057.0,
-      "Draws": "22%"
+      "Matches": 576,
+      "Score": "48%",
+      "AverageOpponentElo": 1721.0,
+      "Draws": "19%"
     },
     {
       "Version": "4.4",
@@ -282,17 +296,6 @@
       "Score": "44%",
       "AverageOpponentElo": 1586.0,
       "Draws": "17%"
-    },
-    {
-      "Version": "4.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1709,
-      "Range": 26,
-      "Matches": 576,
-      "Score": "48%",
-      "AverageOpponentElo": 1721.0,
-      "Draws": "19%"
     },
     {
       "Version": "4.3",
