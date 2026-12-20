@@ -3,15 +3,15 @@
     "Name": "RustyPigeon",
     "Author": "Scarinci Daniele",
     "Home": "https://github.com/TrinTragula/rusty-pigeon",
-    "Generated": "2026-12-19 23:42:11",
+    "Generated": "2026-12-20 07:02:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RustyPigeon+<version>&body=###%20Engine%20name%0ARustyPigeon%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
+    "ProgrammingLanguages": "Rust",
+    "LicenseType": "MIT",
     "Platforms": "?",
     "Variants": "?"
   },
@@ -40,8 +40,8 @@
         {
           "Version": "1.2.0",
           "Published": "2026-12-13",
-          "STC": 1424,
-          "LTC": 1608,
+          "STC": 1423,
+          "LTC": 1607,
           "VLTC": 1716,
           "Comment": null
         }
@@ -56,7 +56,7 @@
           "Published": "2026-12-13",
           "STC": 1453,
           "LTC": 1666,
-          "VLTC": 1710,
+          "VLTC": 1697,
           "Comment": null
         }
       ]
@@ -72,12 +72,12 @@
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1710,
-      "Range": 73,
-      "Matches": 72,
-      "Score": "51%",
+      "Elo": 1697,
+      "Range": 71,
+      "Matches": 76,
+      "Score": "49%",
       "AverageOpponentElo": 1715.0,
-      "Draws": "15%"
+      "Draws": "14%"
     },
     {
       "Version": "1.2.0",
@@ -93,17 +93,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1608,
-      "Range": 47,
-      "Matches": 180,
-      "Score": "44%",
-      "AverageOpponentElo": 1685.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1666,
       "Range": 60,
@@ -114,14 +103,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1424,
-      "Range": 42,
-      "Matches": 232,
+      "Elo": 1607,
+      "Range": 47,
+      "Matches": 180,
       "Score": "44%",
-      "AverageOpponentElo": 1531.0,
-      "Draws": "14%"
+      "AverageOpponentElo": 1685.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.2.0",
@@ -133,6 +122,17 @@
       "Score": "43%",
       "AverageOpponentElo": 1557.0,
       "Draws": "12%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1423,
+      "Range": 42,
+      "Matches": 232,
+      "Score": "44%",
+      "AverageOpponentElo": 1531.0,
+      "Draws": "14%"
     }
   ],
   "TestConditions": {
