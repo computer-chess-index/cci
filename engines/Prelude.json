@@ -3,7 +3,7 @@
     "Name": "Prelude",
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Prelude",
-    "Generated": "2026-12-20 08:59:14",
+    "Generated": "2026-12-20 23:14:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prelude+<version>&body=###%20Engine%20name%0APrelude%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -113,17 +116,6 @@
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3275,
-      "Range": 23,
-      "Matches": 514,
-      "Score": "53%",
-      "AverageOpponentElo": 3243.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3310,
       "Range": 25,
@@ -145,14 +137,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3048,
-      "Range": 20,
-      "Matches": 700,
-      "Score": "50%",
-      "AverageOpponentElo": 3036.0,
-      "Draws": "48%"
+      "Elo": 3275,
+      "Range": 23,
+      "Matches": 514,
+      "Score": "53%",
+      "AverageOpponentElo": 3243.0,
+      "Draws": "63%"
     },
     {
       "Version": "2.1",
@@ -175,6 +167,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2939.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3048,
+      "Range": 20,
+      "Matches": 700,
+      "Score": "50%",
+      "AverageOpponentElo": 3036.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
