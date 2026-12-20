@@ -3,7 +3,7 @@
     "Name": "Chal",
     "Author": "Naman Thanki",
     "Home": "https://github.com/namanthanki/chal",
-    "Generated": "2026-12-20 07:56:24",
+    "Generated": "2026-12-20 22:08:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chal+<version>&body=###%20Engine%20name%0AChal%0A%0A###%20Version%0A2.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -179,17 +182,6 @@
     {
       "Version": "2.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2916,
-      "Range": 24,
-      "Matches": 552,
-      "Score": "51%",
-      "AverageOpponentElo": 2898.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "2.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2938,
       "Range": 34,
@@ -208,6 +200,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2989.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "2.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2916,
+      "Range": 24,
+      "Matches": 552,
+      "Score": "51%",
+      "AverageOpponentElo": 2898.0,
+      "Draws": "39%"
     },
     {
       "Version": "2.0.0",
@@ -344,17 +347,6 @@
     {
       "Version": "1.4.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2291,
-      "Range": 26,
-      "Matches": 488,
-      "Score": "48%",
-      "AverageOpponentElo": 2314.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "1.4.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2309,
       "Range": 45,
@@ -373,6 +365,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2057.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.4.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2291,
+      "Range": 26,
+      "Matches": 488,
+      "Score": "48%",
+      "AverageOpponentElo": 2314.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.4.0",
