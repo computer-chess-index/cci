@@ -3,7 +3,7 @@
     "Name": "Lambergar",
     "Author": "Jabolcni Strudelj",
     "Home": "https://github.com/jabolcni/Lambergar",
-    "Generated": "2026-12-20 08:36:49",
+    "Generated": "2026-12-20 22:50:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lambergar+<version>&body=###%20Engine%20name%0ALambergar%0A%0A###%20Version%0A1.5",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -180,17 +183,6 @@
     {
       "Version": "1.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3428,
-      "Range": 120,
-      "Matches": 16,
-      "Score": "56%",
-      "AverageOpponentElo": 3389.0,
-      "Draws": "75%"
-    },
-    {
-      "Version": "1.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3317,
       "Range": 43,
@@ -201,14 +193,14 @@
     },
     {
       "Version": "1.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3337,
-      "Range": 113,
-      "Matches": 20,
-      "Score": "50%",
-      "AverageOpponentElo": 3335.0,
-      "Draws": "60%"
+      "Elo": 3428,
+      "Range": 120,
+      "Matches": 16,
+      "Score": "56%",
+      "AverageOpponentElo": 3389.0,
+      "Draws": "75%"
     },
     {
       "Version": "1.6",
@@ -220,6 +212,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3227.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "1.6",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3337,
+      "Range": 113,
+      "Matches": 20,
+      "Score": "50%",
+      "AverageOpponentElo": 3335.0,
+      "Draws": "60%"
     },
     {
       "Version": "1.6",
@@ -378,6 +381,17 @@
     {
       "Version": "1.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3263,
+      "Range": 46,
+      "Matches": 136,
+      "Score": "51%",
+      "AverageOpponentElo": 3239.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "1.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3119,
       "Range": 32,
@@ -399,14 +413,14 @@
     },
     {
       "Version": "1.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3263,
-      "Range": 46,
-      "Matches": 136,
-      "Score": "51%",
-      "AverageOpponentElo": 3239.0,
-      "Draws": "54%"
+      "Elo": 2947,
+      "Range": 37,
+      "Matches": 220,
+      "Score": "48%",
+      "AverageOpponentElo": 2971.0,
+      "Draws": "45%"
     },
     {
       "Version": "1.3",
@@ -429,17 +443,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2877.0,
       "Draws": "42%"
-    },
-    {
-      "Version": "1.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2947,
-      "Range": 37,
-      "Matches": 220,
-      "Score": "48%",
-      "AverageOpponentElo": 2971.0,
-      "Draws": "45%"
     }
   ],
   "TestConditions": {
