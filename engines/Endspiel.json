@@ -3,7 +3,7 @@
     "Name": "Endspiel",
     "Author": "Thilo Horstmann",
     "Home": "https://github.com/thilo11/endspiel",
-    "Generated": "2026-12-20 08:13:30",
+    "Generated": "2026-12-20 22:26:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Endspiel+<version>&body=###%20Engine%20name%0AEndspiel%0A%0A###%20Version%0A2.4.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -219,17 +222,6 @@
     {
       "Version": "2.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3333,
-      "Range": 34,
-      "Matches": 232,
-      "Score": "54%",
-      "AverageOpponentElo": 3267.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3417,
       "Range": 44,
@@ -240,14 +232,14 @@
     },
     {
       "Version": "2.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3303,
-      "Range": 31,
-      "Matches": 277,
-      "Score": "55%",
-      "AverageOpponentElo": 3252.0,
-      "Draws": "65%"
+      "Elo": 3333,
+      "Range": 34,
+      "Matches": 232,
+      "Score": "54%",
+      "AverageOpponentElo": 3267.0,
+      "Draws": "67%"
     },
     {
       "Version": "2.3.0",
@@ -259,6 +251,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3294.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3303,
+      "Range": 31,
+      "Matches": 277,
+      "Score": "55%",
+      "AverageOpponentElo": 3252.0,
+      "Draws": "65%"
     },
     {
       "Version": "2.3.0",
