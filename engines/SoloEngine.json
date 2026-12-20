@@ -3,13 +3,13 @@
     "Name": "SoloEngine",
     "Author": "Yunus Emre Yıldız",
     "Home": "https://github.com/yunusemreyldz07/SoloEngine",
-    "Generated": "2026-12-20 07:09:47",
+    "Generated": "2026-12-20 09:15:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+SoloEngine+<version>&body=###%20Engine%20name%0ASoloEngine%0A%0A###%20Version%0A2.2.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
@@ -169,17 +169,6 @@
     {
       "Version": "2.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3244,
-      "Range": 26,
-      "Matches": 380,
-      "Score": "50%",
-      "AverageOpponentElo": 3243.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "2.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3258,
       "Range": 28,
@@ -198,6 +187,28 @@
       "Score": "53%",
       "AverageOpponentElo": 3143.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "2.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3244,
+      "Range": 26,
+      "Matches": 380,
+      "Score": "50%",
+      "AverageOpponentElo": 3243.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "2.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3077,
+      "Range": 25,
+      "Matches": 494,
+      "Score": "52%",
+      "AverageOpponentElo": 3019.0,
+      "Draws": "50%"
     },
     {
       "Version": "2.2.0",
@@ -223,14 +234,14 @@
     },
     {
       "Version": "2.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3077,
+      "Elo": 2788,
       "Range": 25,
-      "Matches": 494,
-      "Score": "52%",
-      "AverageOpponentElo": 3019.0,
-      "Draws": "50%"
+      "Matches": 476,
+      "Score": "48%",
+      "AverageOpponentElo": 2804.0,
+      "Draws": "42%"
     },
     {
       "Version": "2.2.0",
@@ -252,17 +263,6 @@
       "Matches": 366,
       "Score": "48%",
       "AverageOpponentElo": 2873.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "2.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2788,
-      "Range": 25,
-      "Matches": 476,
-      "Score": "48%",
-      "AverageOpponentElo": 2804.0,
       "Draws": "42%"
     },
     {
