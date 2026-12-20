@@ -3,7 +3,7 @@
     "Name": "Pea",
     "Author": "Warre Gevers",
     "Home": "https://github.com/WGCodings/Pea",
-    "Generated": "2026-12-20 08:55:18",
+    "Generated": "2026-12-20 23:10:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pea+<version>&body=###%20Engine%20name%0APea%0A%0A###%20Version%0A9.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -307,6 +310,17 @@
     {
       "Version": "9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3081,
+      "Range": 25,
+      "Matches": 476,
+      "Score": "47%",
+      "AverageOpponentElo": 3102.0,
+      "Draws": "51%"
+    },
+    {
+      "Version": "9.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3164,
       "Range": 29,
@@ -328,14 +342,14 @@
     },
     {
       "Version": "9.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3081,
-      "Range": 25,
-      "Matches": 476,
-      "Score": "47%",
-      "AverageOpponentElo": 3102.0,
-      "Draws": "51%"
+      "Elo": 2777,
+      "Range": 24,
+      "Matches": 550,
+      "Score": "48%",
+      "AverageOpponentElo": 2797.0,
+      "Draws": "37%"
     },
     {
       "Version": "9.1",
@@ -358,17 +372,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2919.0,
       "Draws": "42%"
-    },
-    {
-      "Version": "9.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2777,
-      "Range": 24,
-      "Matches": 550,
-      "Score": "48%",
-      "AverageOpponentElo": 2797.0,
-      "Draws": "37%"
     },
     {
       "Version": "9.0",
