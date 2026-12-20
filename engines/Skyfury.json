@@ -3,16 +3,16 @@
     "Name": "Skyfury",
     "Author": "Artanis Plays",
     "Home": "https://github.com/ArtanisPlays/skyfury",
-    "Generated": "2026-12-20 07:08:26",
+    "Generated": "2026-12-20 09:13:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skyfury+<version>&body=###%20Engine%20name%0ASkyfury%0A%0A###%20Version%0A2.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -82,17 +82,6 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3186,
-      "Range": 32,
-      "Matches": 270,
-      "Score": "52%",
-      "AverageOpponentElo": 3171.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3266,
       "Range": 59,
@@ -103,14 +92,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3098,
+      "Elo": 3186,
       "Range": 32,
-      "Matches": 276,
-      "Score": "49%",
-      "AverageOpponentElo": 3106.0,
-      "Draws": "55%"
+      "Matches": 270,
+      "Score": "52%",
+      "AverageOpponentElo": 3171.0,
+      "Draws": "57%"
     },
     {
       "Version": "2.0",
@@ -122,6 +111,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3208.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3098,
+      "Range": 32,
+      "Matches": 276,
+      "Score": "49%",
+      "AverageOpponentElo": 3106.0,
+      "Draws": "55%"
     },
     {
       "Version": "2.0",
