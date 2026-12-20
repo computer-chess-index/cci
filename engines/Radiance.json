@@ -3,16 +3,16 @@
     "Name": "Radiance",
     "Author": "Paul-Elie Pipelin",
     "Home": "https://github.com/ppipelin/radiance",
-    "Generated": "2026-12-20 06:56:45",
+    "Generated": "2026-12-20 09:02:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Radiance+<version>&body=###%20Engine%20name%0ARadiance%0A%0A###%20Version%0A4.4",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -198,6 +198,17 @@
     {
       "Version": "4.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2207,
+      "Range": 28,
+      "Matches": 444,
+      "Score": "50%",
+      "AverageOpponentElo": 2201.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "4.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2052,
       "Range": 64,
@@ -219,14 +230,14 @@
     },
     {
       "Version": "4.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2207,
-      "Range": 28,
-      "Matches": 444,
-      "Score": "50%",
-      "AverageOpponentElo": 2201.0,
-      "Draws": "21%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2010,
+      "Range": 49,
+      "Matches": 144,
+      "Score": "53%",
+      "AverageOpponentElo": 1993.0,
+      "Draws": "23%"
     },
     {
       "Version": "4.4",
@@ -252,14 +263,14 @@
     },
     {
       "Version": "4.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2010,
-      "Range": 49,
-      "Matches": 144,
-      "Score": "53%",
-      "AverageOpponentElo": 1993.0,
-      "Draws": "23%"
+      "Elo": 1704,
+      "Range": 60,
+      "Matches": 100,
+      "Score": "54%",
+      "AverageOpponentElo": 1642.0,
+      "Draws": "20%"
     },
     {
       "Version": "4.4",
@@ -282,17 +293,6 @@
       "Score": "48%",
       "AverageOpponentElo": 1721.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "4.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1704,
-      "Range": 60,
-      "Matches": 100,
-      "Score": "54%",
-      "AverageOpponentElo": 1642.0,
-      "Draws": "20%"
     },
     {
       "Version": "4.3",
