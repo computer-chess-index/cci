@@ -3,7 +3,7 @@
     "Name": "Prophet",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/prophet",
-    "Generated": "2026-12-20 08:59:48",
+    "Generated": "2026-12-20 23:14:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prophet+<version>&body=###%20Engine%20name%0AProphet%0A%0A###%20Version%0A5.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -228,6 +231,17 @@
     {
       "Version": "5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2506,
+      "Range": 30,
+      "Matches": 380,
+      "Score": "48%",
+      "AverageOpponentElo": 2537.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2476,
       "Range": 52,
@@ -246,17 +260,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2507.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2506,
-      "Range": 30,
-      "Matches": 380,
-      "Score": "48%",
-      "AverageOpponentElo": 2537.0,
-      "Draws": "26%"
     },
     {
       "Version": "5.1",
@@ -294,6 +297,17 @@
     {
       "Version": "5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2113,
+      "Range": 47,
+      "Matches": 164,
+      "Score": "49%",
+      "AverageOpponentElo": 2156.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2048,
       "Range": 36,
@@ -312,17 +326,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2165.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2113,
-      "Range": 47,
-      "Matches": 164,
-      "Score": "49%",
-      "AverageOpponentElo": 2156.0,
-      "Draws": "20%"
     }
   ],
   "TestConditions": {
