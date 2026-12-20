@@ -3,7 +3,7 @@
     "Name": "Titan",
     "Author": "Jeff Powell",
     "Home": "https://github.com/jeff-pow/Titan",
-    "Generated": "2026-12-20 09:22:08",
+    "Generated": "2026-12-20 23:38:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Titan+<version>&body=###%20Engine%20name%0ATitan%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -75,6 +78,17 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3546,
+      "Range": 37,
+      "Matches": 172,
+      "Score": "50%",
+      "AverageOpponentElo": 3545.0,
+      "Draws": "80%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3486,
       "Range": 29,
@@ -93,17 +107,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3479.0,
       "Draws": "81%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3546,
-      "Range": 37,
-      "Matches": 172,
-      "Score": "50%",
-      "AverageOpponentElo": 3545.0,
-      "Draws": "80%"
     },
     {
       "Version": "1.1",
