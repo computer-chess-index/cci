@@ -3,7 +3,7 @@
     "Name": "Weak",
     "Author": "Ethan Pan",
     "Home": "https://github.com/Dragjon/weak-chess-engine",
-    "Generated": "2026-12-20 09:27:55",
+    "Generated": "2026-12-20 23:44:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Weak+<version>&body=###%20Engine%20name%0AWeak%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -70,6 +73,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2989,
+      "Range": 26,
+      "Matches": 444,
+      "Score": "46%",
+      "AverageOpponentElo": 3021.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2912,
       "Range": 23,
@@ -91,14 +105,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2989,
-      "Range": 26,
-      "Matches": 444,
-      "Score": "46%",
-      "AverageOpponentElo": 3021.0,
-      "Draws": "42%"
+      "Elo": 2876,
+      "Range": 30,
+      "Matches": 352,
+      "Score": "53%",
+      "AverageOpponentElo": 2816.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.0.0",
@@ -121,17 +135,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2858.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2876,
-      "Range": 30,
-      "Matches": 352,
-      "Score": "53%",
-      "AverageOpponentElo": 2816.0,
-      "Draws": "38%"
     },
     {
       "Version": "1.0.0",
