@@ -3,16 +3,16 @@
     "Name": "Maelstrom",
     "Author": "Saigautam Bonam",
     "Home": "https://github.com/saisree27/Maelstrom",
-    "Generated": "2026-12-20 06:36:10",
+    "Generated": "2026-12-20 08:41:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maelstrom+<version>&body=###%20Engine%20name%0AMaelstrom%0A%0A###%20Version%0A3.3.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -110,6 +110,17 @@
     {
       "Version": "3.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3217,
+      "Range": 27,
+      "Matches": 372,
+      "Score": "48%",
+      "AverageOpponentElo": 3228.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "3.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3129,
       "Range": 24,
@@ -131,14 +142,14 @@
     },
     {
       "Version": "3.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3217,
-      "Range": 27,
-      "Matches": 372,
-      "Score": "48%",
-      "AverageOpponentElo": 3228.0,
-      "Draws": "61%"
+      "Elo": 3116,
+      "Range": 28,
+      "Matches": 384,
+      "Score": "54%",
+      "AverageOpponentElo": 3062.0,
+      "Draws": "47%"
     },
     {
       "Version": "3.3.0",
@@ -164,14 +175,14 @@
     },
     {
       "Version": "3.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3116,
-      "Range": 28,
-      "Matches": 384,
-      "Score": "54%",
-      "AverageOpponentElo": 3062.0,
-      "Draws": "47%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2676,
+      "Range": 26,
+      "Matches": 492,
+      "Score": "49%",
+      "AverageOpponentElo": 2676.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.3.0",
@@ -194,17 +205,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2790.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "3.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2676,
-      "Range": 26,
-      "Matches": 492,
-      "Score": "49%",
-      "AverageOpponentElo": 2676.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
