@@ -3,16 +3,16 @@
     "Name": "Pounce",
     "Author": "Alex Flick",
     "Home": "https://github.com/0xflick/pounce",
-    "Generated": "2026-12-20 06:53:31",
+    "Generated": "2026-12-20 08:58:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pounce+<version>&body=###%20Engine%20name%0APounce%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -120,17 +120,6 @@
     {
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2984,
-      "Range": 25,
-      "Matches": 474,
-      "Score": "48%",
-      "AverageOpponentElo": 2997.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3017,
       "Range": 22,
@@ -152,14 +141,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2894,
-      "Range": 26,
-      "Matches": 454,
-      "Score": "52%",
-      "AverageOpponentElo": 2873.0,
-      "Draws": "46%"
+      "Elo": 2984,
+      "Range": 25,
+      "Matches": 474,
+      "Score": "48%",
+      "AverageOpponentElo": 2997.0,
+      "Draws": "48%"
     },
     {
       "Version": "3.0.0",
@@ -182,6 +171,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3020.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2894,
+      "Range": 26,
+      "Matches": 454,
+      "Score": "52%",
+      "AverageOpponentElo": 2873.0,
+      "Draws": "46%"
     },
     {
       "Version": "3.0.0",
