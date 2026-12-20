@@ -3,7 +3,7 @@
     "Name": "PZChessBot",
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/PZChessBot",
-    "Generated": "2026-12-20 09:01:25",
+    "Generated": "2026-12-20 23:16:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PZChessBot+<version>&body=###%20Engine%20name%0APZChessBot%0A%0A###%20Version%0A7.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -369,6 +372,17 @@
     {
       "Version": "7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3542,
+      "Range": 25,
+      "Matches": 362,
+      "Score": "50%",
+      "AverageOpponentElo": 3542.0,
+      "Draws": "84%"
+    },
+    {
+      "Version": "7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3578,
       "Range": 118,
@@ -390,13 +404,13 @@
     },
     {
       "Version": "7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3542,
+      "Elo": 3495,
       "Range": 25,
-      "Matches": 362,
-      "Score": "50%",
-      "AverageOpponentElo": 3542.0,
+      "Matches": 388,
+      "Score": "51%",
+      "AverageOpponentElo": 3490.0,
       "Draws": "84%"
     },
     {
@@ -420,17 +434,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3447.0,
       "Draws": "63%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3495,
-      "Range": 25,
-      "Matches": 388,
-      "Score": "51%",
-      "AverageOpponentElo": 3490.0,
-      "Draws": "84%"
     },
     {
       "Version": "7.0",
