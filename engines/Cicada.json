@@ -3,7 +3,7 @@
     "Name": "Cicada",
     "Author": "Mohammad Kayali",
     "Home": "https://github.com/mkyl/cicada",
-    "Generated": "2026-12-20 08:02:09",
+    "Generated": "2026-12-20 22:14:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cicada+<version>&body=###%20Engine%20name%0ACicada%0A%0A###%20Version%0A0.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -103,17 +106,6 @@
     {
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1516,
-      "Range": 32,
-      "Matches": 344,
-      "Score": "49%",
-      "AverageOpponentElo": 1521.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1497,
       "Range": 38,
@@ -135,14 +127,14 @@
     },
     {
       "Version": "0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1303,
+      "Elo": 1516,
       "Range": 32,
-      "Matches": 358,
+      "Matches": 344,
       "Score": "49%",
-      "AverageOpponentElo": 1310.0,
-      "Draws": "20%"
+      "AverageOpponentElo": 1521.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.1",
@@ -165,6 +157,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1269.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1303,
+      "Range": 32,
+      "Matches": 358,
+      "Score": "49%",
+      "AverageOpponentElo": 1310.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
