@@ -3,7 +3,7 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-19 23:02:00",
+    "Generated": "2026-12-20 06:21:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -30,9 +30,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3046,
+          "STC": 3044,
           "LTC": 3362,
-          "VLTC": 3418,
+          "VLTC": 3416,
           "Comment": null
         }
       ]
@@ -44,9 +44,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3198,
-          "LTC": 3432,
-          "VLTC": 3472,
+          "STC": 3195,
+          "LTC": 3429,
+          "VLTC": 3468,
           "Comment": null
         }
       ]
@@ -70,6 +70,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3416,
+      "Range": 25,
+      "Matches": 434,
+      "Score": "54%",
+      "AverageOpponentElo": 3355.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3434,
       "Range": 22,
@@ -82,23 +93,23 @@
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3472,
+      "Elo": 3468,
       "Range": 28,
       "Matches": 322,
       "Score": "55%",
-      "AverageOpponentElo": 3394.0,
+      "AverageOpponentElo": 3391.0,
       "Draws": "71%"
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3418,
-      "Range": 25,
-      "Matches": 434,
-      "Score": "54%",
-      "AverageOpponentElo": 3356.0,
-      "Draws": "69%"
+      "Elo": 3362,
+      "Range": 23,
+      "Matches": 524,
+      "Score": "52%",
+      "AverageOpponentElo": 3294.0,
+      "Draws": "64%"
     },
     {
       "Version": "1.4.2",
@@ -115,45 +126,12 @@
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3432,
+      "Elo": 3429,
       "Range": 30,
       "Matches": 302,
       "Score": "53%",
-      "AverageOpponentElo": 3389.0,
+      "AverageOpponentElo": 3386.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3362,
-      "Range": 23,
-      "Matches": 520,
-      "Score": "52%",
-      "AverageOpponentElo": 3295.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3198,
-      "Range": 26,
-      "Matches": 422,
-      "Score": "47%",
-      "AverageOpponentElo": 3225.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3046,
-      "Range": 23,
-      "Matches": 546,
-      "Score": "47%",
-      "AverageOpponentElo": 3071.0,
-      "Draws": "48%"
     },
     {
       "Version": "1.4.2",
@@ -165,6 +143,28 @@
       "Score": "51%",
       "AverageOpponentElo": 3120.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3195,
+      "Range": 26,
+      "Matches": 426,
+      "Score": "47%",
+      "AverageOpponentElo": 3222.0,
+      "Draws": "51%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3044,
+      "Range": 23,
+      "Matches": 546,
+      "Score": "47%",
+      "AverageOpponentElo": 3070.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
