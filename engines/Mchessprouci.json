@@ -3,7 +3,7 @@
     "Name": "Mchessprouci",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/MChessProUCI",
-    "Generated": "2026-12-20 08:43:07",
+    "Generated": "2026-12-20 22:57:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mchessprouci+<version>&body=###%20Engine%20name%0AMchessprouci%0A%0A###%20Version%0A3.5",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -105,17 +108,6 @@
     {
       "Version": "3.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1175,
-      "Range": 44,
-      "Matches": 214,
-      "Score": "42%",
-      "AverageOpponentElo": 1392.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "3.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1331,
       "Range": 71,
@@ -123,6 +115,17 @@
       "Score": "37%",
       "AverageOpponentElo": 1710.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "3.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1175,
+      "Range": 44,
+      "Matches": 214,
+      "Score": "42%",
+      "AverageOpponentElo": 1392.0,
+      "Draws": "17%"
     }
   ],
   "TestConditions": {
