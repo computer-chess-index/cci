@@ -3,7 +3,7 @@
     "Name": "Cinder",
     "Author": "Bruno Dutra",
     "Home": "https://github.com/brunocodutra/cinder",
-    "Generated": "2026-12-20 08:02:17",
+    "Generated": "2026-12-20 22:14:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cinder+<version>&body=###%20Engine%20name%0ACinder%0A%0A###%20Version%0A0.6.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -328,17 +331,6 @@
     {
       "Version": "0.5.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3555,
-      "Range": 25,
-      "Matches": 354,
-      "Score": "51%",
-      "AverageOpponentElo": 3549.0,
-      "Draws": "91%"
-    },
-    {
-      "Version": "0.5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3582,
       "Range": 87,
@@ -360,14 +352,14 @@
     },
     {
       "Version": "0.5.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3390,
-      "Range": 27,
-      "Matches": 322,
-      "Score": "49%",
-      "AverageOpponentElo": 3399.0,
-      "Draws": "83%"
+      "Elo": 3555,
+      "Range": 25,
+      "Matches": 354,
+      "Score": "51%",
+      "AverageOpponentElo": 3549.0,
+      "Draws": "91%"
     },
     {
       "Version": "0.5.2",
@@ -390,6 +382,17 @@
       "Score": "63%",
       "AverageOpponentElo": 3073.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "0.5.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3390,
+      "Range": 27,
+      "Matches": 322,
+      "Score": "49%",
+      "AverageOpponentElo": 3399.0,
+      "Draws": "83%"
     },
     {
       "Version": "0.5.1",
