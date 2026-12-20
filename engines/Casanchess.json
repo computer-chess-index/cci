@@ -3,7 +3,7 @@
     "Name": "Casanchess",
     "Author": "Carlos Sanchez Mayordomo",
     "Home": "https://github.com/casanche/casanchess",
-    "Generated": "2026-12-20 07:54:45",
+    "Generated": "2026-12-20 22:06:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Casanchess+<version>&body=###%20Engine%20name%0ACasanchess%0A%0A###%20Version%0A1.1.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -226,17 +229,6 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2832,
-      "Range": 40,
-      "Matches": 194,
-      "Score": "55%",
-      "AverageOpponentElo": 2778.0,
-      "Draws": "46%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2766,
       "Range": 35,
@@ -258,14 +250,14 @@
     },
     {
       "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2759,
-      "Range": 51,
-      "Matches": 120,
-      "Score": "51%",
-      "AverageOpponentElo": 2731.0,
-      "Draws": "47%"
+      "Elo": 2832,
+      "Range": 40,
+      "Matches": 194,
+      "Score": "55%",
+      "AverageOpponentElo": 2778.0,
+      "Draws": "46%"
     },
     {
       "Version": "1.1",
@@ -288,6 +280,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2772.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2759,
+      "Range": 51,
+      "Matches": 120,
+      "Score": "51%",
+      "AverageOpponentElo": 2731.0,
+      "Draws": "47%"
     },
     {
       "Version": "1.1",
