@@ -3,7 +3,7 @@
     "Name": "Challenger",
     "Author": "Simjanovski Nikola",
     "Home": "https://github.com/SimjanovskiNikola/FRI_Challenger",
-    "Generated": "2026-12-20 07:56:28",
+    "Generated": "2026-12-20 22:08:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Challenger+<version>&body=###%20Engine%20name%0AChallenger%0A%0A###%20Version%0A0.6.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -133,17 +136,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2369,
-      "Range": 24,
-      "Matches": 586,
-      "Score": "49%",
-      "AverageOpponentElo": 2377.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2333,
       "Range": 34,
@@ -165,14 +157,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2060,
-      "Range": 22,
-      "Matches": 774,
+      "Elo": 2369,
+      "Range": 24,
+      "Matches": 586,
       "Score": "49%",
-      "AverageOpponentElo": 2063.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2377.0,
+      "Draws": "27%"
     },
     {
       "Version": "0.6.0",
@@ -195,6 +187,17 @@
       "Score": "47%",
       "AverageOpponentElo": 1914.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2060,
+      "Range": 22,
+      "Matches": 774,
+      "Score": "49%",
+      "AverageOpponentElo": 2063.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
