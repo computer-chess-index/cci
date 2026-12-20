@@ -3,7 +3,7 @@
     "Name": "Zugblitz",
     "Author": null,
     "Home": "https://github.com/P1X3R/zugblitz",
-    "Generated": "2026-12-20 07:26:34",
+    "Generated": "2026-12-20 09:32:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zugblitz+<version>&body=###%20Engine%20name%0AZugblitz%0A%0A###%20Version%0A1.3.2",
     "description": null,
     "descriptionShort": null,
@@ -198,6 +198,17 @@
     {
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2068,
+      "Range": 49,
+      "Matches": 150,
+      "Score": "53%",
+      "AverageOpponentElo": 2043.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1960,
       "Range": 45,
@@ -219,14 +230,14 @@
     },
     {
       "Version": "1.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2068,
-      "Range": 49,
-      "Matches": 150,
-      "Score": "53%",
-      "AverageOpponentElo": 2043.0,
-      "Draws": "27%"
+      "Elo": 1893,
+      "Range": 46,
+      "Matches": 176,
+      "Score": "39%",
+      "AverageOpponentElo": 2030.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.3.1",
@@ -252,14 +263,14 @@
     },
     {
       "Version": "1.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1893,
-      "Range": 46,
-      "Matches": 176,
-      "Score": "39%",
-      "AverageOpponentElo": 2030.0,
-      "Draws": "24%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1412,
+      "Range": 44,
+      "Matches": 214,
+      "Score": "41%",
+      "AverageOpponentElo": 1574.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.3.1",
@@ -282,17 +293,6 @@
       "Score": "44%",
       "AverageOpponentElo": 1658.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1412,
-      "Range": 44,
-      "Matches": 214,
-      "Score": "41%",
-      "AverageOpponentElo": 1574.0,
-      "Draws": "17%"
     }
   ],
   "TestConditions": {
