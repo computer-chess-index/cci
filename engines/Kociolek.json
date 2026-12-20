@@ -3,7 +3,7 @@
     "Name": "Kociolek",
     "Author": "Kociolek",
     "Home": "https://github.com/Koci0l/NNUE-Chess-engine",
-    "Generated": "2026-12-20 08:35:34",
+    "Generated": "2026-12-20 22:48:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kociolek+<version>&body=###%20Engine%20name%0AKociolek%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -85,6 +88,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 344,
+      "Range": 37,
+      "Matches": 384,
+      "Score": "20%",
+      "AverageOpponentElo": 860.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 290,
       "Range": 60,
@@ -103,17 +117,6 @@
       "Score": "38%",
       "AverageOpponentElo": 559.0,
       "Draws": "64%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 344,
-      "Range": 37,
-      "Matches": 384,
-      "Score": "20%",
-      "AverageOpponentElo": 860.0,
-      "Draws": "33%"
     },
     {
       "Version": "2.1",
@@ -151,6 +154,17 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 240,
+      "Range": 43,
+      "Matches": 148,
+      "Score": "50%",
+      "AverageOpponentElo": 246.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 258,
       "Range": 30,
@@ -169,17 +183,6 @@
       "Score": "19%",
       "AverageOpponentElo": 794.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 240,
-      "Range": 43,
-      "Matches": 148,
-      "Score": "50%",
-      "AverageOpponentElo": 246.0,
-      "Draws": "71%"
     }
   ],
   "TestConditions": {
