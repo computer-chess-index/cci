@@ -3,7 +3,7 @@
     "Name": "Soomi",
     "Author": "Otto Laukkanen",
     "Home": "https://github.com/Koma1867/Soomi-V1-Chess-engine-in-golang",
-    "Generated": "2026-12-20 09:15:22",
+    "Generated": "2026-12-20 23:31:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Soomi+<version>&body=###%20Engine%20name%0ASoomi%0A%0A###%20Version%0A1.2.0B",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -138,6 +141,17 @@
     {
       "Version": "1.2.0B",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2306,
+      "Range": 35,
+      "Matches": 298,
+      "Score": "55%",
+      "AverageOpponentElo": 2229.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "1.2.0B",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2264,
       "Range": 30,
@@ -156,17 +170,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2379.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "1.2.0B",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2306,
-      "Range": 35,
-      "Matches": 298,
-      "Score": "55%",
-      "AverageOpponentElo": 2229.0,
-      "Draws": "23%"
     },
     {
       "Version": "1.2.0B",
@@ -204,6 +207,17 @@
     {
       "Version": "1.2.0B",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1886,
+      "Range": 30,
+      "Matches": 382,
+      "Score": "48%",
+      "AverageOpponentElo": 1905.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.2.0B",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2033,
       "Range": 26,
@@ -222,17 +236,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1968.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "1.2.0B",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1886,
-      "Range": 30,
-      "Matches": 382,
-      "Score": "48%",
-      "AverageOpponentElo": 1905.0,
-      "Draws": "24%"
     },
     {
       "Version": "1.2.0",
