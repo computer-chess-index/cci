@@ -3,16 +3,16 @@
     "Name": "Reyna",
     "Author": "Renz Targa",
     "Home": "https://github.com/renztarga/Reyna",
-    "Generated": "2026-12-20 06:59:19",
+    "Generated": "2026-12-20 09:04:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Reyna+<version>&body=###%20Engine%20name%0AReyna%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -70,17 +70,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2535,
-      "Range": 27,
-      "Matches": 481,
-      "Score": "49%",
-      "AverageOpponentElo": 2541.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2600,
       "Range": 23,
@@ -102,14 +91,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2462,
-      "Range": 26,
-      "Matches": 512,
-      "Score": "51%",
-      "AverageOpponentElo": 2435.0,
-      "Draws": "29%"
+      "Elo": 2535,
+      "Range": 27,
+      "Matches": 481,
+      "Score": "49%",
+      "AverageOpponentElo": 2541.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0",
@@ -132,6 +121,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2514.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2462,
+      "Range": 26,
+      "Matches": 512,
+      "Score": "51%",
+      "AverageOpponentElo": 2435.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.0",
