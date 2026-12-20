@@ -3,7 +3,7 @@
     "Name": "Spike",
     "Author": "Volker Böhm, Ralf Schäfer",
     "Home": "https://github.com/Mangar2/Spike",
-    "Generated": "2026-12-20 07:10:41",
+    "Generated": "2026-12-20 09:16:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spike+<version>&body=###%20Engine%20name%0ASpike%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -12,7 +12,7 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": null,
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -104,6 +104,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2826,
+      "Range": 31,
+      "Matches": 346,
+      "Score": "46%",
+      "AverageOpponentElo": 2863.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2820,
       "Range": 26,
@@ -125,14 +136,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2826,
-      "Range": 31,
-      "Matches": 346,
-      "Score": "46%",
-      "AverageOpponentElo": 2863.0,
-      "Draws": "30%"
+      "Elo": 2749,
+      "Range": 30,
+      "Matches": 364,
+      "Score": "50%",
+      "AverageOpponentElo": 2747.0,
+      "Draws": "34%"
     },
     {
       "Version": "1.4.2",
@@ -158,28 +169,6 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2749,
-      "Range": 30,
-      "Matches": 364,
-      "Score": "50%",
-      "AverageOpponentElo": 2747.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2403,
-      "Range": 35,
-      "Matches": 276,
-      "Score": "51%",
-      "AverageOpponentElo": 2395.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2325,
@@ -199,6 +188,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2253.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2403,
+      "Range": 35,
+      "Matches": 276,
+      "Score": "51%",
+      "AverageOpponentElo": 2395.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.4",
