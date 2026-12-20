@@ -3,7 +3,7 @@
     "Name": "Kreveta",
     "Author": "Daniel Michna",
     "Home": "https://github.com/ZlomenyMesic/Kreveta",
-    "Generated": "2026-12-20 08:36:04",
+    "Generated": "2026-12-20 22:49:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kreveta+<version>&body=###%20Engine%20name%0AKreveta%0A%0A###%20Version%0A2.3.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -226,6 +229,17 @@
     {
       "Version": "2.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2240,
+      "Range": 31,
+      "Matches": 366,
+      "Score": "49%",
+      "AverageOpponentElo": 2261.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "2.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2319,
       "Range": 29,
@@ -244,17 +258,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2329.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "2.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2240,
-      "Range": 31,
-      "Matches": 366,
-      "Score": "49%",
-      "AverageOpponentElo": 2261.0,
-      "Draws": "21%"
     },
     {
       "Version": "2.3.1",
@@ -391,6 +394,17 @@
     {
       "Version": "2.3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1902,
+      "Range": 33,
+      "Matches": 328,
+      "Score": "49%",
+      "AverageOpponentElo": 1901.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1777,
       "Range": 51,
@@ -409,17 +423,6 @@
       "Score": "41%",
       "AverageOpponentElo": 1782.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1902,
-      "Range": 33,
-      "Matches": 328,
-      "Score": "49%",
-      "AverageOpponentElo": 1901.0,
-      "Draws": "22%"
     },
     {
       "Version": "2.2.5",
