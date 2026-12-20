@@ -3,7 +3,7 @@
     "Name": "Zerog",
     "Author": "Kristian Ekman",
     "Home": "https://github.com/KristianEkman/ZeroG",
-    "Generated": "2026-12-20 07:25:34",
+    "Generated": "2026-12-20 09:31:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zerog+<version>&body=###%20Engine%20name%0AZerog%0A%0A###%20Version%0A1.0.2",
     "description": null,
     "descriptionShort": null,
@@ -80,6 +80,17 @@
     {
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2596,
+      "Range": 46,
+      "Matches": 164,
+      "Score": "54%",
+      "AverageOpponentElo": 2535.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2546,
       "Range": 34,
@@ -101,14 +112,14 @@
     },
     {
       "Version": "1.0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2596,
-      "Range": 46,
-      "Matches": 164,
-      "Score": "54%",
-      "AverageOpponentElo": 2535.0,
-      "Draws": "28%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2412,
+      "Range": 34,
+      "Matches": 306,
+      "Score": "46%",
+      "AverageOpponentElo": 2438.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.0.2",
@@ -134,14 +145,14 @@
     },
     {
       "Version": "1.0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2412,
-      "Range": 34,
-      "Matches": 306,
-      "Score": "46%",
-      "AverageOpponentElo": 2438.0,
-      "Draws": "27%"
+      "Elo": 2079,
+      "Range": 36,
+      "Matches": 288,
+      "Score": "47%",
+      "AverageOpponentElo": 2110.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.0.2",
@@ -164,17 +175,6 @@
       "Score": "56%",
       "AverageOpponentElo": 2013.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "1.0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2079,
-      "Range": 36,
-      "Matches": 288,
-      "Score": "47%",
-      "AverageOpponentElo": 2110.0,
-      "Draws": "19%"
     }
   ],
   "TestConditions": {
