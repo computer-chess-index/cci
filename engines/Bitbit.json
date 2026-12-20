@@ -3,7 +3,7 @@
     "Name": "Bitbit",
     "Author": "Isak Ellmer",
     "Home": "https://github.com/Spinojara/bitbit",
-    "Generated": "2026-12-20 07:49:57",
+    "Generated": "2026-12-20 22:01:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitbit+<version>&body=###%20Engine%20name%0ABitbit%0A%0A###%20Version%0A1.7",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-2.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -256,17 +259,6 @@
     {
       "Version": "1.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3151,
-      "Range": 24,
-      "Matches": 510,
-      "Score": "52%",
-      "AverageOpponentElo": 3123.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "1.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3181,
       "Range": 38,
@@ -288,14 +280,14 @@
     },
     {
       "Version": "1.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2912,
-      "Range": 21,
-      "Matches": 692,
-      "Score": "50%",
-      "AverageOpponentElo": 2900.0,
-      "Draws": "40%"
+      "Elo": 3151,
+      "Range": 24,
+      "Matches": 510,
+      "Score": "52%",
+      "AverageOpponentElo": 3123.0,
+      "Draws": "52%"
     },
     {
       "Version": "1.6",
@@ -318,6 +310,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2743.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "1.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2912,
+      "Range": 21,
+      "Matches": 692,
+      "Score": "50%",
+      "AverageOpponentElo": 2900.0,
+      "Draws": "40%"
     }
   ],
   "TestConditions": {
