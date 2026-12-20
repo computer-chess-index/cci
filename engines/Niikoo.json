@@ -3,7 +3,7 @@
     "Name": "Niikoo",
     "Author": "Riwaz Upadhyaya",
     "Home": "https://github.com/Perfyyyyy/Niikoo",
-    "Generated": "2026-12-19 23:25:39",
+    "Generated": "2026-12-20 06:45:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Niikoo+<version>&body=###%20Engine%20name%0ANiikoo%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -35,9 +35,9 @@
         {
           "Version": "1.1",
           "Published": "2026-11-21",
-          "STC": 2336,
-          "LTC": 2638,
-          "VLTC": 2688,
+          "STC": 2338,
+          "LTC": 2634,
+          "VLTC": 2687,
           "Comment": null
         }
       ]
@@ -49,9 +49,9 @@
         {
           "Version": "1.1",
           "Published": "2026-11-21",
-          "STC": 2396,
-          "LTC": 2711,
-          "VLTC": 2768,
+          "STC": 2394,
+          "LTC": 2707,
+          "VLTC": 2765,
           "Comment": null
         }
       ]
@@ -66,67 +66,67 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2768,
-      "Range": 39,
-      "Matches": 208,
-      "Score": "50%",
-      "AverageOpponentElo": 2759.0,
-      "Draws": "36%"
+      "Variant": "E1",
+      "Elo": 2687,
+      "Range": 34,
+      "Matches": 296,
+      "Score": "53%",
+      "AverageOpponentElo": 2631.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2688,
-      "Range": 34,
-      "Matches": 296,
-      "Score": "53%",
-      "AverageOpponentElo": 2633.0,
-      "Draws": "30%"
+      "Variant": "P1",
+      "Elo": 2765,
+      "Range": 39,
+      "Matches": 208,
+      "Score": "50%",
+      "AverageOpponentElo": 2758.0,
+      "Draws": "36%"
     },
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2711,
+      "Elo": 2707,
       "Range": 37,
       "Matches": 246,
       "Score": "54%",
-      "AverageOpponentElo": 2669.0,
+      "AverageOpponentElo": 2666.0,
       "Draws": "29%"
     },
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2638,
-      "Range": 33,
-      "Matches": 328,
-      "Score": "50%",
-      "AverageOpponentElo": 2638.0,
+      "Elo": 2634,
+      "Range": 32,
+      "Matches": 332,
+      "Score": "49%",
+      "AverageOpponentElo": 2637.0,
       "Draws": "23%"
     },
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2396,
+      "Elo": 2394,
       "Range": 39,
       "Matches": 226,
       "Score": "52%",
-      "AverageOpponentElo": 2380.0,
+      "AverageOpponentElo": 2377.0,
       "Draws": "24%"
     },
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2336,
+      "Elo": 2338,
       "Range": 36,
       "Matches": 268,
       "Score": "51%",
-      "AverageOpponentElo": 2322.0,
+      "AverageOpponentElo": 2323.0,
       "Draws": "22%"
     }
   ],
