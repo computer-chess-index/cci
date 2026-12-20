@@ -3,7 +3,7 @@
     "Name": "Noggin",
     "Author": "Jeremy Lim",
     "Home": "https://github.com/jeremyylimmm/noggin",
-    "Generated": "2026-12-20 08:51:13",
+    "Generated": "2026-12-20 23:05:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noggin+<version>&body=###%20Engine%20name%0ANoggin%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -104,6 +107,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3015,
+      "Range": 39,
+      "Matches": 196,
+      "Score": "50%",
+      "AverageOpponentElo": 3021.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2923,
       "Range": 30,
@@ -122,17 +136,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2935.0,
       "Draws": "45%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3015,
-      "Range": 39,
-      "Matches": 196,
-      "Score": "50%",
-      "AverageOpponentElo": 3021.0,
-      "Draws": "42%"
     },
     {
       "Version": "2.1",
