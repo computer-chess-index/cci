@@ -3,7 +3,7 @@
     "Name": "Ice4",
     "Author": "Carlson Mark",
     "Home": "https://github.com/MinusKelvin/ice4",
-    "Generated": "2026-12-20 08:28:14",
+    "Generated": "2026-12-20 22:41:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ice4+<version>&body=###%20Engine%20name%0AIce4%0A%0A###%20Version%0A6.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -105,6 +108,17 @@
     {
       "Version": "6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3023,
+      "Range": 23,
+      "Matches": 588,
+      "Score": "49%",
+      "AverageOpponentElo": 3029.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3005,
       "Range": 29,
@@ -126,14 +140,14 @@
     },
     {
       "Version": "6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3023,
+      "Elo": 2928,
       "Range": 23,
-      "Matches": 588,
-      "Score": "49%",
-      "AverageOpponentElo": 3029.0,
-      "Draws": "44%"
+      "Matches": 584,
+      "Score": "51%",
+      "AverageOpponentElo": 2921.0,
+      "Draws": "42%"
     },
     {
       "Version": "6.1",
@@ -159,28 +173,6 @@
     },
     {
       "Version": "6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2928,
-      "Range": 23,
-      "Matches": 584,
-      "Score": "51%",
-      "AverageOpponentElo": 2921.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2411,
-      "Range": 26,
-      "Matches": 484,
-      "Score": "47%",
-      "AverageOpponentElo": 2438.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "6.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2558,
@@ -200,6 +192,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2591.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2411,
+      "Range": 26,
+      "Matches": 484,
+      "Score": "47%",
+      "AverageOpponentElo": 2438.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
