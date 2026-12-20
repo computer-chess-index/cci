@@ -3,7 +3,7 @@
     "Name": "Benbot",
     "Author": "Ben Vining",
     "Home": "https://github.com/benthevining/BenBot",
-    "Generated": "2026-12-19 22:25:31",
+    "Generated": "2026-12-20 05:45:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Benbot+<version>&body=###%20Engine%20name%0ABenbot%0A%0A###%20Version%0A1.7.5",
     "description": null,
     "descriptionShort": null,
@@ -190,16 +190,16 @@
         {
           "Version": "1.7.8",
           "Published": "2026-12-08",
-          "STC": 2074,
-          "LTC": 2550,
-          "VLTC": 2606,
+          "STC": 2068,
+          "LTC": 2549,
+          "VLTC": 2607,
           "Comment": null
         },
         {
           "Version": "1.7.5",
           "Published": "2026-03-06",
-          "STC": 1154,
-          "LTC": 1314,
+          "STC": 1153,
+          "LTC": 1312,
           "VLTC": 1365,
           "Comment": null
         }
@@ -212,15 +212,15 @@
         {
           "Version": "1.7.8",
           "Published": "2026-12-08",
-          "STC": 2191,
-          "LTC": 2510,
+          "STC": 2190,
+          "LTC": 2520,
           "VLTC": 2650,
           "Comment": null
         },
         {
           "Version": "1.7.5",
           "Published": "2026-03-06",
-          "STC": 1191,
+          "STC": 1192,
           "LTC": 1339,
           "VLTC": 1407,
           "Comment": null
@@ -248,65 +248,65 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2650,
-      "Range": 41,
-      "Matches": 224,
+      "Range": 40,
+      "Matches": 232,
       "Score": "60%",
-      "AverageOpponentElo": 2504.0,
+      "AverageOpponentElo": 2507.0,
       "Draws": "25%"
     },
     {
       "Version": "1.7.8",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2606,
-      "Range": 36,
-      "Matches": 282,
+      "Elo": 2607,
+      "Range": 34,
+      "Matches": 310,
       "Score": "56%",
-      "AverageOpponentElo": 2484.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2493.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.7.8",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2510,
-      "Range": 55,
-      "Matches": 132,
+      "Elo": 2520,
+      "Range": 53,
+      "Matches": 140,
       "Score": "59%",
-      "AverageOpponentElo": 2344.0,
-      "Draws": "23%"
+      "AverageOpponentElo": 2354.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.7.8",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2550,
+      "Elo": 2549,
       "Range": 35,
       "Matches": 290,
       "Score": "56%",
-      "AverageOpponentElo": 2433.0,
+      "AverageOpponentElo": 2431.0,
       "Draws": "27%"
     },
     {
       "Version": "1.7.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2191,
+      "Elo": 2190,
       "Range": 51,
       "Matches": 150,
       "Score": "59%",
-      "AverageOpponentElo": 2049.0,
+      "AverageOpponentElo": 2047.0,
       "Draws": "24%"
     },
     {
       "Version": "1.7.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2074,
-      "Range": 39,
-      "Matches": 258,
-      "Score": "56%",
-      "AverageOpponentElo": 1978.0,
+      "Elo": 2068,
+      "Range": 38,
+      "Matches": 266,
+      "Score": "55%",
+      "AverageOpponentElo": 1982.0,
       "Draws": "18%"
     },
     {
@@ -361,18 +361,18 @@
       "Range": 38,
       "Matches": 246,
       "Score": "54%",
-      "AverageOpponentElo": 1330.0,
+      "AverageOpponentElo": 1328.0,
       "Draws": "27%"
     },
     {
       "Version": "1.7.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1314,
+      "Elo": 1312,
       "Range": 30,
       "Matches": 378,
       "Score": "50%",
-      "AverageOpponentElo": 1335.0,
+      "AverageOpponentElo": 1334.0,
       "Draws": "29%"
     },
     {
@@ -390,7 +390,7 @@
       "Version": "1.7.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1191,
+      "Elo": 1192,
       "Range": 35,
       "Matches": 278,
       "Score": "52%",
@@ -401,7 +401,7 @@
       "Version": "1.7.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1154,
+      "Elo": 1153,
       "Range": 28,
       "Matches": 448,
       "Score": "50%",
@@ -442,26 +442,26 @@
       ],
       "E1": {
         "STC": [
-          1154,
-          2074
+          1153,
+          2068
         ],
         "LTC": [
-          1314,
-          2550
+          1312,
+          2549
         ],
         "VLTC": [
           1365,
-          2606
+          2607
         ]
       },
       "P1": {
         "STC": [
-          1191,
-          2191
+          1192,
+          2190
         ],
         "LTC": [
           1339,
-          2510
+          2520
         ],
         "VLTC": [
           1407,
