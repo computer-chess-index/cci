@@ -3,7 +3,7 @@
     "Name": "Cataphract",
     "Author": null,
     "Home": "https://github.com/masceron/Cataphract",
-    "Generated": "2026-12-20 07:55:04",
+    "Generated": "2026-12-20 22:06:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cataphract+<version>&body=###%20Engine%20name%0ACataphract%0A%0A###%20Version%0A1.5.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -158,17 +161,6 @@
     {
       "Version": "1.5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3430,
-      "Range": 24,
-      "Matches": 436,
-      "Score": "52%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3472,
       "Range": 26,
@@ -190,14 +182,14 @@
     },
     {
       "Version": "1.5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3150,
-      "Range": 23,
-      "Matches": 546,
-      "Score": "48%",
-      "AverageOpponentElo": 3168.0,
-      "Draws": "54%"
+      "Elo": 3430,
+      "Range": 24,
+      "Matches": 436,
+      "Score": "52%",
+      "AverageOpponentElo": 3387.0,
+      "Draws": "72%"
     },
     {
       "Version": "1.5.1",
@@ -220,6 +212,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3314.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3150,
+      "Range": 23,
+      "Matches": 546,
+      "Score": "48%",
+      "AverageOpponentElo": 3168.0,
+      "Draws": "54%"
     }
   ],
   "TestConditions": {
