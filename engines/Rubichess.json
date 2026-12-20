@@ -3,16 +3,16 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-20 07:01:32",
+    "Generated": "2026-12-20 09:07:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Android, Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -245,17 +245,6 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3542,
-      "Range": 30,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 3542.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3534,
       "Range": 11,
@@ -277,14 +266,14 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3499,
-      "Range": 27,
-      "Matches": 332,
+      "Elo": 3542,
+      "Range": 30,
+      "Matches": 252,
       "Score": "50%",
-      "AverageOpponentElo": 3498.0,
-      "Draws": "80%"
+      "AverageOpponentElo": 3542.0,
+      "Draws": "87%"
     },
     {
       "Version": "20240817",
@@ -307,6 +296,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3567.0,
       "Draws": "85%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3499,
+      "Range": 27,
+      "Matches": 332,
+      "Score": "50%",
+      "AverageOpponentElo": 3498.0,
+      "Draws": "80%"
     },
     {
       "Version": "20240817",
