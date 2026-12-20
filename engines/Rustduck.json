@@ -3,7 +3,7 @@
     "Name": "Rustduck",
     "Author": "Andreas Holley",
     "Home": "https://github.com/dukky/rustduck",
-    "Generated": "2026-12-20 09:07:34",
+    "Generated": "2026-12-20 23:23:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustduck+<version>&body=###%20Engine%20name%0ARustduck%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "Apache-2.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -83,17 +86,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3480,
-      "Range": 31,
-      "Matches": 292,
-      "Score": "60%",
-      "AverageOpponentElo": 3336.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3552,
       "Range": 52,
@@ -104,14 +96,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3267,
-      "Range": 32,
-      "Matches": 256,
-      "Score": "54%",
-      "AverageOpponentElo": 3217.0,
-      "Draws": "67%"
+      "Elo": 3480,
+      "Range": 31,
+      "Matches": 292,
+      "Score": "60%",
+      "AverageOpponentElo": 3336.0,
+      "Draws": "69%"
     },
     {
       "Version": "1.0",
@@ -123,6 +115,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3364.0,
       "Draws": "73%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3267,
+      "Range": 32,
+      "Matches": 256,
+      "Score": "54%",
+      "AverageOpponentElo": 3217.0,
+      "Draws": "67%"
     }
   ],
   "TestConditions": {
