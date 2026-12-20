@@ -3,7 +3,7 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-20 08:25:43",
+    "Generated": "2026-12-20 22:38:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Nim",
     "LicenseType": "Apache-2.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -70,6 +73,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3434,
+      "Range": 22,
+      "Matches": 506,
+      "Score": "51%",
+      "AverageOpponentElo": 3426.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3468,
       "Range": 28,
@@ -91,13 +105,13 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3434,
-      "Range": 22,
-      "Matches": 506,
+      "Elo": 3378,
+      "Range": 24,
+      "Matches": 448,
       "Score": "51%",
-      "AverageOpponentElo": 3426.0,
+      "AverageOpponentElo": 3366.0,
       "Draws": "70%"
     },
     {
@@ -124,28 +138,6 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3378,
-      "Range": 24,
-      "Matches": 448,
-      "Score": "51%",
-      "AverageOpponentElo": 3366.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3044,
-      "Range": 23,
-      "Matches": 546,
-      "Score": "47%",
-      "AverageOpponentElo": 3070.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3129,
@@ -165,6 +157,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3222.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3044,
+      "Range": 23,
+      "Matches": 546,
+      "Score": "47%",
+      "AverageOpponentElo": 3070.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
