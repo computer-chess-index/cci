@@ -3,7 +3,7 @@
     "Name": "Pachetron",
     "Author": "Juan Manuel Pache Marconell",
     "Home": "https://github.com/jumapama/pachetron",
-    "Generated": "2026-12-20 08:54:01",
+    "Generated": "2026-12-20 23:08:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pachetron+<version>&body=###%20Engine%20name%0APachetron%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": null,
     "LicenseType": "Other",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -105,17 +108,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3125,
-      "Range": 29,
-      "Matches": 336,
-      "Score": "53%",
-      "AverageOpponentElo": 3082.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3213,
       "Range": 31,
@@ -123,6 +115,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3171.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3125,
+      "Range": 29,
+      "Matches": 336,
+      "Score": "53%",
+      "AverageOpponentElo": 3082.0,
+      "Draws": "55%"
     }
   ],
   "TestConditions": {
