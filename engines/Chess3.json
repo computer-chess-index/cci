@@ -3,7 +3,7 @@
     "Name": "Chess3",
     "Author": "Paul Sonkoly",
     "Home": "https://github.com/paulsonkoly/chess-3",
-    "Generated": "2026-12-20 07:58:45",
+    "Generated": "2026-12-20 22:10:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess3+<version>&body=###%20Engine%20name%0AChess3%0A%0A###%20Version%0A4.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -241,17 +244,6 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2762,
-      "Range": 32,
-      "Matches": 320,
-      "Score": "50%",
-      "AverageOpponentElo": 2758.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2769,
       "Range": 41,
@@ -273,14 +265,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2476,
-      "Range": 27,
-      "Matches": 440,
-      "Score": "49%",
-      "AverageOpponentElo": 2480.0,
-      "Draws": "34%"
+      "Elo": 2762,
+      "Range": 32,
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 2758.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.0",
@@ -303,6 +295,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2372.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2476,
+      "Range": 27,
+      "Matches": 440,
+      "Score": "49%",
+      "AverageOpponentElo": 2480.0,
+      "Draws": "34%"
     }
   ],
   "TestConditions": {
