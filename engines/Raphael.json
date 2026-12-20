@@ -3,16 +3,16 @@
     "Name": "Raphael",
     "Author": "Rei Meguro",
     "Home": "https://github.com/Orbital-Web/Raphael",
-    "Generated": "2026-12-20 06:57:11",
+    "Generated": "2026-12-20 09:02:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Raphael+<version>&body=###%20Engine%20name%0ARaphael%0A%0A###%20Version%0A4.2.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -375,6 +375,17 @@
     {
       "Version": "4.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3555,
+      "Range": 27,
+      "Matches": 310,
+      "Score": "50%",
+      "AverageOpponentElo": 3557.0,
+      "Draws": "90%"
+    },
+    {
+      "Version": "4.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3645,
       "Range": 96,
@@ -396,14 +407,14 @@
     },
     {
       "Version": "4.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3555,
-      "Range": 27,
-      "Matches": 310,
-      "Score": "50%",
-      "AverageOpponentElo": 3557.0,
-      "Draws": "90%"
+      "Elo": 3515,
+      "Range": 28,
+      "Matches": 304,
+      "Score": "51%",
+      "AverageOpponentElo": 3510.0,
+      "Draws": "84%"
     },
     {
       "Version": "4.1.0",
@@ -429,28 +440,6 @@
     },
     {
       "Version": "4.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3515,
-      "Range": 28,
-      "Matches": 304,
-      "Score": "51%",
-      "AverageOpponentElo": 3510.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "4.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3318,
-      "Range": 31,
-      "Matches": 268,
-      "Score": "51%",
-      "AverageOpponentElo": 3271.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "4.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3402,
@@ -470,6 +459,17 @@
       "Score": "57%",
       "AverageOpponentElo": 3341.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "4.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3318,
+      "Range": 31,
+      "Matches": 268,
+      "Score": "51%",
+      "AverageOpponentElo": 3271.0,
+      "Draws": "66%"
     },
     {
       "Version": "4.0.0",
