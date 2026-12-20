@@ -3,7 +3,7 @@
     "Name": "Pedone",
     "Author": "Fabio Gobbato",
     "Home": null,
-    "Generated": "2026-12-20 08:55:33",
+    "Generated": "2026-12-20 23:10:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pedone+<version>&body=###%20Engine%20name%0APedone%0A%0A###%20Version%0A3.1",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -70,6 +73,17 @@
     {
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3299,
+      "Range": 11,
+      "Matches": 2024,
+      "Score": "51%",
+      "AverageOpponentElo": 3295.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3317,
       "Range": 31,
@@ -88,17 +102,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3262.0,
       "Draws": "58%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3299,
-      "Range": 11,
-      "Matches": 2024,
-      "Score": "51%",
-      "AverageOpponentElo": 3295.0,
-      "Draws": "64%"
     },
     {
       "Version": "3.1",
@@ -136,6 +139,17 @@
     {
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3002,
+      "Range": 28,
+      "Matches": 382,
+      "Score": "50%",
+      "AverageOpponentElo": 3008.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2858,
       "Range": 23,
@@ -154,17 +168,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2948.0,
       "Draws": "46%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3002,
-      "Range": 28,
-      "Matches": 382,
-      "Score": "50%",
-      "AverageOpponentElo": 3008.0,
-      "Draws": "43%"
     }
   ],
   "TestConditions": {
