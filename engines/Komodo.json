@@ -3,7 +3,7 @@
     "Name": "Komodo",
     "Author": "Dailey Don, Lefler Mark, Kaufmann Larry",
     "Home": null,
-    "Generated": "2026-12-20 06:31:12",
+    "Generated": "2026-12-20 08:35:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Komodo+<version>&body=###%20Engine%20name%0AKomodo%0A%0A###%20Version%0A14.1",
     "description": null,
     "descriptionShort": null,
@@ -103,6 +103,17 @@
     {
       "Version": "14.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3232,
+      "Range": 24,
+      "Matches": 482,
+      "Score": "51%",
+      "AverageOpponentElo": 3220.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "14.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3274,
       "Range": 12,
@@ -121,17 +132,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3306.0,
       "Draws": "57%"
-    },
-    {
-      "Version": "14.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3232,
-      "Range": 24,
-      "Matches": 482,
-      "Score": "51%",
-      "AverageOpponentElo": 3220.0,
-      "Draws": "53%"
     },
     {
       "Version": "14.1",
