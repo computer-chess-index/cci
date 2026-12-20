@@ -3,16 +3,16 @@
     "Name": "GOOB",
     "Author": "Gabriel Montes",
     "Home": "https://github.com/Gabrielkaos/ChessEngineGoobC",
-    "Generated": "2026-12-20 06:19:04",
+    "Generated": "2026-12-20 08:22:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GOOB+<version>&body=###%20Engine%20name%0AGOOB%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C",
+    "LicenseType": "GPL-3.0",
+    "Platforms": "Linux, macOS, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -167,6 +167,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3094,
+      "Range": 32,
+      "Matches": 310,
+      "Score": "51%",
+      "AverageOpponentElo": 3087.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2986,
       "Range": 26,
@@ -188,14 +199,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3094,
-      "Range": 32,
-      "Matches": 310,
-      "Score": "51%",
-      "AverageOpponentElo": 3087.0,
-      "Draws": "39%"
+      "Elo": 2940,
+      "Range": 30,
+      "Matches": 356,
+      "Score": "49%",
+      "AverageOpponentElo": 2944.0,
+      "Draws": "38%"
     },
     {
       "Version": "2.1",
@@ -221,14 +232,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2940,
-      "Range": 30,
-      "Matches": 356,
-      "Score": "49%",
-      "AverageOpponentElo": 2944.0,
-      "Draws": "38%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2441,
+      "Range": 27,
+      "Matches": 482,
+      "Score": "47%",
+      "AverageOpponentElo": 2466.0,
+      "Draws": "27%"
     },
     {
       "Version": "2.1",
@@ -251,17 +262,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2600.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2441,
-      "Range": 27,
-      "Matches": 482,
-      "Score": "47%",
-      "AverageOpponentElo": 2466.0,
-      "Draws": "27%"
     }
   ],
   "TestConditions": {
