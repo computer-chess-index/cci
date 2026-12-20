@@ -3,7 +3,7 @@
     "Name": "Tuna",
     "Author": "Bill Chow",
     "Home": "https://github.com/billchow98/chess",
-    "Generated": "2026-12-20 09:24:21",
+    "Generated": "2026-12-20 23:40:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tuna+<version>&body=###%20Engine%20name%0ATuna%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -103,17 +106,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2437,
-      "Range": 26,
-      "Matches": 500,
-      "Score": "51%",
-      "AverageOpponentElo": 2433.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2410,
       "Range": 32,
@@ -135,14 +127,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2141,
-      "Range": 23,
-      "Matches": 652,
-      "Score": "52%",
-      "AverageOpponentElo": 2118.0,
-      "Draws": "27%"
+      "Elo": 2437,
+      "Range": 26,
+      "Matches": 500,
+      "Score": "51%",
+      "AverageOpponentElo": 2433.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.0.0",
@@ -165,6 +157,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2043.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2141,
+      "Range": 23,
+      "Matches": 652,
+      "Score": "52%",
+      "AverageOpponentElo": 2118.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
