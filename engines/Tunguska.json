@@ -3,7 +3,7 @@
     "Name": "Tunguska",
     "Author": "Fernando Tenorio",
     "Home": "https://github.com/fernandotenorio/Tunguska",
-    "Generated": "2026-12-20 09:24:25",
+    "Generated": "2026-12-20 23:40:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tunguska+<version>&body=###%20Engine%20name%0ATunguska%0A%0A###%20Version%0A2.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -211,6 +214,17 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3268,
+      "Range": 50,
+      "Matches": 100,
+      "Score": "46%",
+      "AverageOpponentElo": 3294.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3104,
       "Range": 32,
@@ -229,17 +243,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3217.0,
       "Draws": "59%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3268,
-      "Range": 50,
-      "Matches": 100,
-      "Score": "46%",
-      "AverageOpponentElo": 3294.0,
-      "Draws": "70%"
     },
     {
       "Version": "2.1",
@@ -277,6 +280,17 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2676,
+      "Range": 34,
+      "Matches": 268,
+      "Score": "46%",
+      "AverageOpponentElo": 2718.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2820,
       "Range": 23,
@@ -295,17 +309,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2824.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2676,
-      "Range": 34,
-      "Matches": 268,
-      "Score": "46%",
-      "AverageOpponentElo": 2718.0,
-      "Draws": "40%"
     },
     {
       "Version": "2.0",
