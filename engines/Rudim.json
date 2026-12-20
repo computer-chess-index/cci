@@ -3,7 +3,7 @@
     "Name": "Rudim",
     "Author": "Vishnu Bhagyanath",
     "Home": "https://github.com/znxftw/rudim",
-    "Generated": "2026-12-20 09:07:12",
+    "Generated": "2026-12-20 23:22:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rudim+<version>&body=###%20Engine%20name%0ARudim%0A%0A###%20Version%0A3.0.5",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -261,6 +264,17 @@
     {
       "Version": "3.0.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3008,
+      "Range": 27,
+      "Matches": 398,
+      "Score": "48%",
+      "AverageOpponentElo": 3020.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "3.0.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3027,
       "Range": 29,
@@ -279,17 +293,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2950.0,
       "Draws": "50%"
-    },
-    {
-      "Version": "3.0.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3008,
-      "Range": 27,
-      "Matches": 398,
-      "Score": "48%",
-      "AverageOpponentElo": 3020.0,
-      "Draws": "46%"
     },
     {
       "Version": "3.0.5",
@@ -360,6 +363,17 @@
     {
       "Version": "3.0.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2861,
+      "Range": 37,
+      "Matches": 215,
+      "Score": "51%",
+      "AverageOpponentElo": 2823.0,
+      "Draws": "49%"
+    },
+    {
+      "Version": "3.0.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2888,
       "Range": 47,
@@ -378,17 +392,6 @@
       "Score": "55%",
       "AverageOpponentElo": 2861.0,
       "Draws": "44%"
-    },
-    {
-      "Version": "3.0.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2861,
-      "Range": 37,
-      "Matches": 215,
-      "Score": "51%",
-      "AverageOpponentElo": 2823.0,
-      "Draws": "49%"
     },
     {
       "Version": "3.0.4",
