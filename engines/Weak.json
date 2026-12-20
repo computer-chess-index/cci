@@ -3,7 +3,7 @@
     "Name": "Weak",
     "Author": "Ethan Pan",
     "Home": "https://github.com/Dragjon/weak-chess-engine",
-    "Generated": "2026-12-19 12:07:43",
+    "Generated": "2026-12-20 00:01:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Weak+<version>&body=###%20Engine%20name%0AWeak%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -136,6 +136,17 @@
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2558,
+      "Range": 35,
+      "Matches": 286,
+      "Score": "52%",
+      "AverageOpponentElo": 2519.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2407,
       "Range": 26,
@@ -154,17 +165,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2518.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2558,
-      "Range": 35,
-      "Matches": 286,
-      "Score": "52%",
-      "AverageOpponentElo": 2519.0,
-      "Draws": "25%"
     }
   ],
   "TestConditions": {
