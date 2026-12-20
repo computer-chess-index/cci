@@ -3,7 +3,7 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-19 22:58:26",
+    "Generated": "2026-12-20 06:18:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08",
     "description": null,
     "descriptionShort": null,
@@ -32,7 +32,7 @@
           "Published": "2026-02-08",
           "STC": 1311,
           "LTC": 1453,
-          "VLTC": 1519,
+          "VLTC": 1520,
           "Comment": null
         }
       ]
@@ -44,7 +44,7 @@
         {
           "Version": "2026.02.08",
           "Published": "2026-02-08",
-          "STC": 1400,
+          "STC": 1401,
           "LTC": 1554,
           "VLTC": 1512,
           "Comment": null
@@ -70,6 +70,17 @@
     {
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1520,
+      "Range": 27,
+      "Matches": 466,
+      "Score": "52%",
+      "AverageOpponentElo": 1531.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1582,
       "Range": 24,
@@ -86,18 +97,18 @@
       "Range": 36,
       "Matches": 248,
       "Score": "44%",
-      "AverageOpponentElo": 1627.0,
+      "AverageOpponentElo": 1628.0,
       "Draws": "38%"
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1519,
-      "Range": 27,
-      "Matches": 462,
-      "Score": "51%",
-      "AverageOpponentElo": 1531.0,
+      "Elo": 1453,
+      "Range": 30,
+      "Matches": 382,
+      "Score": "48%",
+      "AverageOpponentElo": 1513.0,
       "Draws": "35%"
     },
     {
@@ -124,17 +135,6 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1453,
-      "Range": 30,
-      "Matches": 382,
-      "Score": "48%",
-      "AverageOpponentElo": 1515.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "2026.02.08",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1372,
@@ -148,7 +148,7 @@
       "Version": "2026.02.08",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1400,
+      "Elo": 1401,
       "Range": 34,
       "Matches": 260,
       "Score": "53%",
