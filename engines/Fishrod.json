@@ -3,16 +3,16 @@
     "Name": "Fishrod",
     "Author": "Murat Can Isbilen",
     "Home": "https://github.com/Xelma123/Fishrod",
-    "Generated": "2026-12-20 06:13:51",
+    "Generated": "2026-12-20 08:17:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fishrod+<version>&body=###%20Engine%20name%0AFishrod%0A%0A###%20Version%0A0.1.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "Rust",
+    "LicenseType": "GPL-3.0",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -105,17 +105,6 @@
     {
       "Version": "0.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2039,
-      "Range": 76,
-      "Matches": 64,
-      "Score": "50%",
-      "AverageOpponentElo": 2041.0,
-      "Draws": "13%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1897,
       "Range": 57,
@@ -123,6 +112,17 @@
       "Score": "45%",
       "AverageOpponentElo": 1948.0,
       "Draws": "14%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2039,
+      "Range": 76,
+      "Matches": 64,
+      "Score": "50%",
+      "AverageOpponentElo": 2041.0,
+      "Draws": "13%"
     }
   ],
   "TestConditions": {
