@@ -3,7 +3,7 @@
     "Name": "Revolver",
     "Author": "Deshawn Mohan-Smith",
     "Home": "https://github.com/GoldenRare/Revolver",
-    "Generated": "2026-12-20 06:59:12",
+    "Generated": "2026-12-20 09:04:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Revolver+<version>&body=###%20Engine%20name%0ARevolver%0A%0A###%20Version%0A2.0",
     "description": null,
     "descriptionShort": null,
@@ -12,7 +12,7 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -99,17 +99,6 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2836,
-      "Range": 25,
-      "Matches": 508,
-      "Score": "52%",
-      "AverageOpponentElo": 2819.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2871,
       "Range": 30,
@@ -128,6 +117,28 @@
       "Score": "53%",
       "AverageOpponentElo": 2749.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2836,
+      "Range": 25,
+      "Matches": 508,
+      "Score": "52%",
+      "AverageOpponentElo": 2819.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2699,
+      "Range": 26,
+      "Matches": 484,
+      "Score": "49%",
+      "AverageOpponentElo": 2700.0,
+      "Draws": "37%"
     },
     {
       "Version": "2.0",
@@ -153,14 +164,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2699,
+      "Elo": 2411,
       "Range": 26,
-      "Matches": 484,
+      "Matches": 496,
       "Score": "49%",
-      "AverageOpponentElo": 2700.0,
-      "Draws": "37%"
+      "AverageOpponentElo": 2411.0,
+      "Draws": "27%"
     },
     {
       "Version": "2.0",
@@ -183,28 +194,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2514.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2411,
-      "Range": 26,
-      "Matches": 496,
-      "Score": "49%",
-      "AverageOpponentElo": 2411.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2502,
-      "Range": 45,
-      "Matches": 174,
-      "Score": "50%",
-      "AverageOpponentElo": 2507.0,
-      "Draws": "24%"
     },
     {
       "Version": "1.0",
@@ -230,14 +219,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2464,
-      "Range": 42,
-      "Matches": 200,
-      "Score": "49%",
-      "AverageOpponentElo": 2465.0,
-      "Draws": "27%"
+      "Elo": 2502,
+      "Range": 45,
+      "Matches": 174,
+      "Score": "50%",
+      "AverageOpponentElo": 2507.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0",
@@ -260,6 +249,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2448.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2464,
+      "Range": 42,
+      "Matches": 200,
+      "Score": "49%",
+      "AverageOpponentElo": 2465.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.0",
