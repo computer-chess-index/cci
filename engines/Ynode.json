@@ -3,7 +3,7 @@
     "Name": "Ynode",
     "Author": "oozturk777",
     "Home": "https://github.com/oozturk777/ynode",
-    "Generated": "2026-12-20 09:30:05",
+    "Generated": "2026-12-20 23:46:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ynode+<version>&body=###%20Engine%20name%0AYnode%0A%0A###%20Version%0A0234",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -134,17 +137,6 @@
     {
       "Version": "0234",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3407,
-      "Range": 25,
-      "Matches": 382,
-      "Score": "50%",
-      "AverageOpponentElo": 3409.0,
-      "Draws": "81%"
-    },
-    {
-      "Version": "0234",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3422,
       "Range": 30,
@@ -166,14 +158,14 @@
     },
     {
       "Version": "0234",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3356,
-      "Range": 24,
-      "Matches": 416,
-      "Score": "51%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "74%"
+      "Elo": 3407,
+      "Range": 25,
+      "Matches": 382,
+      "Score": "50%",
+      "AverageOpponentElo": 3409.0,
+      "Draws": "81%"
     },
     {
       "Version": "0234",
@@ -199,6 +191,28 @@
     },
     {
       "Version": "0234",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3356,
+      "Range": 24,
+      "Matches": 416,
+      "Score": "51%",
+      "AverageOpponentElo": 3347.0,
+      "Draws": "74%"
+    },
+    {
+      "Version": "0234",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3055,
+      "Range": 22,
+      "Matches": 576,
+      "Score": "46%",
+      "AverageOpponentElo": 3086.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "0234",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3141,
@@ -220,15 +234,15 @@
       "Draws": "62%"
     },
     {
-      "Version": "0234",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3055,
-      "Range": 22,
-      "Matches": 576,
-      "Score": "46%",
-      "AverageOpponentElo": 3086.0,
-      "Draws": "55%"
+      "Version": "0219",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3382,
+      "Range": 27,
+      "Matches": 336,
+      "Score": "52%",
+      "AverageOpponentElo": 3357.0,
+      "Draws": "79%"
     },
     {
       "Version": "0219",
@@ -254,14 +268,14 @@
     },
     {
       "Version": "0219",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3382,
-      "Range": 27,
-      "Matches": 336,
-      "Score": "52%",
-      "AverageOpponentElo": 3357.0,
-      "Draws": "79%"
+      "Elo": 3333,
+      "Range": 25,
+      "Matches": 406,
+      "Score": "49%",
+      "AverageOpponentElo": 3326.0,
+      "Draws": "72%"
     },
     {
       "Version": "0219",
@@ -287,28 +301,6 @@
     },
     {
       "Version": "0219",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3333,
-      "Range": 25,
-      "Matches": 406,
-      "Score": "49%",
-      "AverageOpponentElo": 3326.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "0219",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3019,
-      "Range": 36,
-      "Matches": 218,
-      "Score": "51%",
-      "AverageOpponentElo": 3006.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "0219",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3151,
@@ -328,6 +320,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3141.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "0219",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3019,
+      "Range": 36,
+      "Matches": 218,
+      "Score": "51%",
+      "AverageOpponentElo": 3006.0,
+      "Draws": "55%"
     }
   ],
   "TestConditions": {
