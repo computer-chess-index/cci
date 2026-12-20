@@ -3,7 +3,7 @@
     "Name": "Tal",
     "Author": "Chris Whittington",
     "Home": "https://github.com/ChrisWhittington/Chess-System-Tal-NNUE-2",
-    "Generated": "2026-12-20 07:14:02",
+    "Generated": "2026-12-20 09:19:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tal+<version>&body=###%20Engine%20name%0ATal%0A%0A###%20Version%0A2.07",
     "description": null,
     "descriptionShort": null,
@@ -90,6 +90,17 @@
     {
       "Version": "2.07",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3502,
+      "Range": 23,
+      "Matches": 464,
+      "Score": "49%",
+      "AverageOpponentElo": 3505.0,
+      "Draws": "82%"
+    },
+    {
+      "Version": "2.07",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3540,
       "Range": 32,
@@ -111,14 +122,14 @@
     },
     {
       "Version": "2.07",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3502,
-      "Range": 23,
-      "Matches": 464,
-      "Score": "49%",
-      "AverageOpponentElo": 3505.0,
-      "Draws": "82%"
+      "Elo": 3453,
+      "Range": 22,
+      "Matches": 492,
+      "Score": "52%",
+      "AverageOpponentElo": 3430.0,
+      "Draws": "78%"
     },
     {
       "Version": "2.07",
@@ -144,28 +155,6 @@
     },
     {
       "Version": "2.07",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3453,
-      "Range": 22,
-      "Matches": 492,
-      "Score": "52%",
-      "AverageOpponentElo": 3430.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "2.07",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3155,
-      "Range": 23,
-      "Matches": 528,
-      "Score": "47%",
-      "AverageOpponentElo": 3177.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "2.07",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3260,
@@ -185,6 +174,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3306.0,
       "Draws": "64%"
+    },
+    {
+      "Version": "2.07",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3155,
+      "Range": 23,
+      "Matches": 528,
+      "Score": "47%",
+      "AverageOpponentElo": 3177.0,
+      "Draws": "58%"
     }
   ],
   "TestConditions": {
