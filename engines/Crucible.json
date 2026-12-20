@@ -3,7 +3,7 @@
     "Name": "Crucible",
     "Author": "Rithik Banerjee",
     "Home": "https://github.com/rithikbanerjee314/crucible",
-    "Generated": "2026-12-20 08:05:33",
+    "Generated": "2026-12-20 22:17:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crucible+<version>&body=###%20Engine%20name%0ACrucible%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -103,17 +106,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2198,
-      "Range": 33,
-      "Matches": 342,
-      "Score": "50%",
-      "AverageOpponentElo": 2194.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2152,
       "Range": 37,
@@ -135,14 +127,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1906,
-      "Range": 32,
-      "Matches": 364,
-      "Score": "49%",
-      "AverageOpponentElo": 1918.0,
-      "Draws": "18%"
+      "Elo": 2198,
+      "Range": 33,
+      "Matches": 342,
+      "Score": "50%",
+      "AverageOpponentElo": 2194.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.0.0",
@@ -165,6 +157,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1801.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1906,
+      "Range": 32,
+      "Matches": 364,
+      "Score": "49%",
+      "AverageOpponentElo": 1918.0,
+      "Draws": "18%"
     }
   ],
   "TestConditions": {
