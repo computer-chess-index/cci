@@ -3,16 +3,16 @@
     "Name": "Noachess",
     "Author": "Juan Carlos Jimenez Vadillo",
     "Home": "https://github.com/jcjimenezvadillo/NoaChess",
-    "Generated": "2026-12-20 06:45:58",
+    "Generated": "2026-12-20 08:51:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noachess+<version>&body=###%20Engine%20name%0ANoachess%0A%0A###%20Version%0A6.7.11",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C#",
+    "LicenseType": "MIT",
+    "Platforms": "Linux, Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -130,17 +130,6 @@
     {
       "Version": "6.7.11",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2994,
-      "Range": 30,
-      "Matches": 344,
-      "Score": "56%",
-      "AverageOpponentElo": 2925.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "6.7.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3131,
       "Range": 40,
@@ -148,6 +137,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3101.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "6.7.11",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2994,
+      "Range": 30,
+      "Matches": 344,
+      "Score": "56%",
+      "AverageOpponentElo": 2925.0,
+      "Draws": "42%"
     }
   ],
   "TestConditions": {
