@@ -3,13 +3,13 @@
     "Name": "Myrddin",
     "Author": "John Merlino",
     "Home": "https://github.com/JVMerlino/Myrddin",
-    "Generated": "2026-12-20 06:42:39",
+    "Generated": "2026-12-20 08:47:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Myrddin+<version>&body=###%20Engine%20name%0AMyrddin%0A%0A###%20Version%0A0.96",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
@@ -142,17 +142,6 @@
     {
       "Version": "0.96",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3173,
-      "Range": 33,
-      "Matches": 252,
-      "Score": "49%",
-      "AverageOpponentElo": 3187.0,
-      "Draws": "53%"
-    },
-    {
-      "Version": "0.96",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3094,
       "Range": 24,
@@ -171,6 +160,28 @@
       "Score": "50%",
       "AverageOpponentElo": 3128.0,
       "Draws": "54%"
+    },
+    {
+      "Version": "0.96",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3173,
+      "Range": 33,
+      "Matches": 252,
+      "Score": "49%",
+      "AverageOpponentElo": 3187.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "0.96",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3070,
+      "Range": 27,
+      "Matches": 390,
+      "Score": "50%",
+      "AverageOpponentElo": 3069.0,
+      "Draws": "49%"
     },
     {
       "Version": "0.96",
@@ -196,14 +207,14 @@
     },
     {
       "Version": "0.96",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3070,
-      "Range": 27,
-      "Matches": 390,
-      "Score": "50%",
-      "AverageOpponentElo": 3069.0,
-      "Draws": "49%"
+      "Elo": 2753,
+      "Range": 28,
+      "Matches": 418,
+      "Score": "48%",
+      "AverageOpponentElo": 2768.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.96",
@@ -226,17 +237,6 @@
       "Score": "44%",
       "AverageOpponentElo": 2658.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "0.96",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2753,
-      "Range": 28,
-      "Matches": 418,
-      "Score": "48%",
-      "AverageOpponentElo": 2768.0,
-      "Draws": "35%"
     },
     {
       "Version": "0.95",
