@@ -3,7 +3,7 @@
     "Name": "Thrawn",
     "Author": "Feiyu Lin",
     "Home": "https://github.com/feftywacky/Thrawn",
-    "Generated": "2026-12-20 09:21:30",
+    "Generated": "2026-12-20 23:37:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Thrawn+<version>&body=###%20Engine%20name%0AThrawn%0A%0A###%20Version%0A3.2",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -170,6 +173,17 @@
     {
       "Version": "3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3457,
+      "Range": 30,
+      "Matches": 266,
+      "Score": "51%",
+      "AverageOpponentElo": 3455.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3366,
       "Range": 23,
@@ -188,17 +202,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3403.0,
       "Draws": "80%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3457,
-      "Range": 30,
-      "Matches": 266,
-      "Score": "51%",
-      "AverageOpponentElo": 3455.0,
-      "Draws": "77%"
     },
     {
       "Version": "3.2",
@@ -236,6 +239,17 @@
     {
       "Version": "3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2928,
+      "Range": 23,
+      "Matches": 560,
+      "Score": "49%",
+      "AverageOpponentElo": 2939.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3040,
       "Range": 31,
@@ -254,17 +268,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3112.0,
       "Draws": "49%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2928,
-      "Range": 23,
-      "Matches": 560,
-      "Score": "49%",
-      "AverageOpponentElo": 2939.0,
-      "Draws": "44%"
     },
     {
       "Version": "3.1",
