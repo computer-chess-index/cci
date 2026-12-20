@@ -3,7 +3,7 @@
     "Name": "Roc",
     "Author": "Tom Hyer",
     "Home": "https://github.com/TomHyer/Roc",
-    "Generated": "2026-12-20 09:05:42",
+    "Generated": "2026-12-20 23:21:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roc+<version>&body=###%20Engine%20name%0ARoc%0A%0A###%20Version%0A1.11",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -312,17 +315,6 @@
     {
       "Version": "1.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2982,
-      "Range": 36,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 2984.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "1.12",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3097,
       "Range": 46,
@@ -330,6 +322,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3078.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "1.12",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2982,
+      "Range": 36,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 2984.0,
+      "Draws": "34%"
     },
     {
       "Version": "1.12",
@@ -543,6 +546,17 @@
     {
       "Version": "1.10",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2728,
+      "Range": 72,
+      "Matches": 64,
+      "Score": "54%",
+      "AverageOpponentElo": 2689.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.10",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2719,
       "Range": 59,
@@ -561,17 +575,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2709.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "1.10",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2728,
-      "Range": 72,
-      "Matches": 64,
-      "Score": "54%",
-      "AverageOpponentElo": 2689.0,
-      "Draws": "27%"
     }
   ],
   "TestConditions": {
