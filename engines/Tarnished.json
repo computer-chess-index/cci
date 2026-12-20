@@ -3,7 +3,7 @@
     "Name": "Tarnished",
     "Author": "Anik Patel",
     "Home": "https://github.com/Bobingstern/Tarnished",
-    "Generated": "2026-12-20 09:20:08",
+    "Generated": "2026-12-20 23:35:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tarnished+<version>&body=###%20Engine%20name%0ATarnished%0A%0A###%20Version%0A6.0",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -297,6 +300,17 @@
     {
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3375,
+      "Range": 23,
+      "Matches": 474,
+      "Score": "50%",
+      "AverageOpponentElo": 3374.0,
+      "Draws": "72%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3409,
       "Range": 50,
@@ -315,17 +329,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3208.0,
       "Draws": "57%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3375,
-      "Range": 23,
-      "Matches": 474,
-      "Score": "50%",
-      "AverageOpponentElo": 3374.0,
-      "Draws": "72%"
     },
     {
       "Version": "4.0",
