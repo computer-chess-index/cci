@@ -3,13 +3,13 @@
     "Name": "Princhess",
     "Author": "Lana Samson",
     "Home": "https://github.com/princesslana/princhess",
-    "Generated": "2026-12-20 06:54:04",
+    "Generated": "2026-12-20 08:59:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Princhess+<version>&body=###%20Engine%20name%0APrinchess%0A%0A###%20Version%0A0.22.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
+    "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
@@ -358,17 +358,6 @@
     {
       "Version": "0.21.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3123,
-      "Range": 24,
-      "Matches": 504,
-      "Score": "50%",
-      "AverageOpponentElo": 3124.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "0.21.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3200,
       "Range": 42,
@@ -390,14 +379,14 @@
     },
     {
       "Version": "0.21.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3086,
-      "Range": 23,
-      "Matches": 542,
+      "Elo": 3123,
+      "Range": 24,
+      "Matches": 504,
       "Score": "50%",
-      "AverageOpponentElo": 3082.0,
-      "Draws": "50%"
+      "AverageOpponentElo": 3124.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.21.0",
@@ -423,6 +412,28 @@
     },
     {
       "Version": "0.21.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3086,
+      "Range": 23,
+      "Matches": 542,
+      "Score": "50%",
+      "AverageOpponentElo": 3082.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "0.21.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2823,
+      "Range": 35,
+      "Matches": 274,
+      "Score": "53%",
+      "AverageOpponentElo": 2797.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "0.21.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2844,
@@ -442,17 +453,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2819.0,
       "Draws": "39%"
-    },
-    {
-      "Version": "0.21.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2823,
-      "Range": 35,
-      "Matches": 274,
-      "Score": "53%",
-      "AverageOpponentElo": 2797.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
