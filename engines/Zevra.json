@@ -3,7 +3,7 @@
     "Name": "Zevra",
     "Author": "Oleg Smirnov",
     "Home": "https://github.com/sovaz1997/Zevra2",
-    "Generated": "2026-12-20 09:31:37",
+    "Generated": "2026-12-20 23:48:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zevra+<version>&body=###%20Engine%20name%0AZevra%0A%0A###%20Version%0A2.7",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "Other",
     "Platforms": "macOS",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -195,6 +198,17 @@
     {
       "Version": "2.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2566,
+      "Range": 35,
+      "Matches": 268,
+      "Score": "51%",
+      "AverageOpponentElo": 2560.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2522,
       "Range": 25,
@@ -213,17 +227,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2666.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2566,
-      "Range": 35,
-      "Matches": 268,
-      "Score": "51%",
-      "AverageOpponentElo": 2560.0,
-      "Draws": "30%"
     },
     {
       "Version": "2.5",
