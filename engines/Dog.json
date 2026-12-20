@@ -3,16 +3,16 @@
     "Name": "Dog",
     "Author": "Folkert van Heusden",
     "Home": "https://github.com/folkertvanheusden/Dog",
-    "Generated": "2026-12-20 06:06:38",
+    "Generated": "2026-12-20 08:09:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dog+<version>&body=###%20Engine%20name%0ADog%0A%0A###%20Version%0A4.10.2",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
     "Origins": null,
-    "OpenSource": "?",
-    "ProgrammingLanguages": "?",
-    "LicenseType": "?",
-    "Platforms": "?",
+    "OpenSource": "Yes",
+    "ProgrammingLanguages": "C++",
+    "LicenseType": "MIT",
+    "Platforms": "Windows",
     "Variants": "?"
   },
   "Versions": [
@@ -110,6 +110,17 @@
     {
       "Version": "4.10.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3104,
+      "Range": 22,
+      "Matches": 606,
+      "Score": "53%",
+      "AverageOpponentElo": 3074.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "4.10.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3112,
       "Range": 31,
@@ -131,14 +142,14 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3104,
-      "Range": 22,
-      "Matches": 606,
-      "Score": "53%",
-      "AverageOpponentElo": 3074.0,
-      "Draws": "55%"
+      "Elo": 3044,
+      "Range": 24,
+      "Matches": 498,
+      "Score": "52%",
+      "AverageOpponentElo": 3029.0,
+      "Draws": "54%"
     },
     {
       "Version": "4.10.2",
@@ -164,14 +175,14 @@
     },
     {
       "Version": "4.10.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3044,
-      "Range": 24,
-      "Matches": 498,
-      "Score": "52%",
-      "AverageOpponentElo": 3029.0,
-      "Draws": "54%"
+      "Elo": 2812,
+      "Range": 20,
+      "Matches": 780,
+      "Score": "49%",
+      "AverageOpponentElo": 2820.0,
+      "Draws": "40%"
     },
     {
       "Version": "4.10.2",
@@ -194,17 +205,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2716.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "4.10.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2812,
-      "Range": 20,
-      "Matches": 780,
-      "Score": "49%",
-      "AverageOpponentElo": 2820.0,
-      "Draws": "40%"
     }
   ],
   "TestConditions": {
