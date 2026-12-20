@@ -3,7 +3,7 @@
     "Name": "Soomi",
     "Author": "Otto Laukkanen",
     "Home": "https://github.com/Koma1867/Soomi-V1-Chess-engine-in-golang",
-    "Generated": "2026-12-20 07:09:51",
+    "Generated": "2026-12-20 09:15:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Soomi+<version>&body=###%20Engine%20name%0ASoomi%0A%0A###%20Version%0A1.2.0B",
     "description": null,
     "descriptionShort": null,
@@ -138,6 +138,17 @@
     {
       "Version": "1.2.0B",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2264,
+      "Range": 30,
+      "Matches": 416,
+      "Score": "52%",
+      "AverageOpponentElo": 2215.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.2.0B",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2388,
       "Range": 28,
@@ -159,14 +170,14 @@
     },
     {
       "Version": "1.2.0B",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2264,
-      "Range": 30,
-      "Matches": 416,
-      "Score": "52%",
-      "AverageOpponentElo": 2215.0,
-      "Draws": "24%"
+      "Elo": 2171,
+      "Range": 28,
+      "Matches": 464,
+      "Score": "50%",
+      "AverageOpponentElo": 2179.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.2.0B",
@@ -189,17 +200,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2342.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "1.2.0B",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2171,
-      "Range": 28,
-      "Matches": 464,
-      "Score": "50%",
-      "AverageOpponentElo": 2179.0,
-      "Draws": "22%"
     },
     {
       "Version": "1.2.0B",
@@ -303,6 +303,17 @@
     {
       "Version": "1.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2037,
+      "Range": 26,
+      "Matches": 502,
+      "Score": "50%",
+      "AverageOpponentElo": 2037.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1986,
       "Range": 45,
@@ -321,17 +332,6 @@
       "Score": "46%",
       "AverageOpponentElo": 1967.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2037,
-      "Range": 26,
-      "Matches": 502,
-      "Score": "50%",
-      "AverageOpponentElo": 2037.0,
-      "Draws": "23%"
     },
     {
       "Version": "1.1.8",
