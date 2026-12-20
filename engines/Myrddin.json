@@ -3,7 +3,7 @@
     "Name": "Myrddin",
     "Author": "John Merlino",
     "Home": "https://github.com/JVMerlino/Myrddin",
-    "Generated": "2026-12-20 08:47:38",
+    "Generated": "2026-12-20 23:02:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Myrddin+<version>&body=###%20Engine%20name%0AMyrddin%0A%0A###%20Version%0A0.96",
     "description": null,
     "descriptionShort": null,
@@ -13,7 +13,10 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?"
+    "Variants": "?",
+    "SearchAlgorithm": "?",
+    "EvaluationMethod": "?",
+    "NeuralNetwork": "?"
   },
   "Versions": [
     {
@@ -175,6 +178,17 @@
     {
       "Version": "0.96",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3001,
+      "Range": 25,
+      "Matches": 492,
+      "Score": "51%",
+      "AverageOpponentElo": 2981.0,
+      "Draws": "47%"
+    },
+    {
+      "Version": "0.96",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3070,
       "Range": 27,
@@ -193,17 +207,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3078.0,
       "Draws": "52%"
-    },
-    {
-      "Version": "0.96",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3001,
-      "Range": 25,
-      "Matches": 492,
-      "Score": "51%",
-      "AverageOpponentElo": 2981.0,
-      "Draws": "47%"
     },
     {
       "Version": "0.96",
