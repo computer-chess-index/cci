@@ -3,7 +3,7 @@
     "Name": "Oxide",
     "Author": "Miguel Angel De la Vega Rodríguez",
     "Home": "https://github.com/Miguevrgo/Oxide",
-    "Generated": "2026-12-20 23:08:32",
+    "Generated": "2026-12-21 06:49:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oxide+<version>&body=###%20Engine%20name%0AOxide%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
@@ -63,9 +63,9 @@
         {
           "Version": "3.0.0",
           "Published": "2026-08-31",
-          "STC": 3002,
+          "STC": 3001,
           "LTC": 3270,
-          "VLTC": 3360,
+          "VLTC": 3359,
           "Comment": null
         }
       ]
@@ -77,9 +77,9 @@
         {
           "Version": "3.0.0",
           "Published": "2026-08-31",
-          "STC": 3143,
-          "LTC": 3384,
-          "VLTC": 3436,
+          "STC": 3144,
+          "LTC": 3386,
+          "VLTC": 3437,
           "Comment": null
         }
       ]
@@ -115,18 +115,18 @@
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3436,
+      "Elo": 3437,
       "Range": 30,
       "Matches": 262,
       "Score": "51%",
-      "AverageOpponentElo": 3429.0,
+      "AverageOpponentElo": 3432.0,
       "Draws": "77%"
     },
     {
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3360,
+      "Elo": 3359,
       "Range": 23,
       "Matches": 450,
       "Score": "50%",
@@ -148,12 +148,12 @@
       "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3384,
+      "Elo": 3386,
       "Range": 24,
-      "Matches": 420,
+      "Matches": 428,
       "Score": "50%",
-      "AverageOpponentElo": 3386.0,
-      "Draws": "74%"
+      "AverageOpponentElo": 3387.0,
+      "Draws": "73%"
     },
     {
       "Version": "3.0.0",
@@ -161,32 +161,10 @@
       "Variant": "E1",
       "Elo": 3270,
       "Range": 22,
-      "Matches": 528,
+      "Matches": 532,
       "Score": "49%",
       "AverageOpponentElo": 3278.0,
       "Draws": "67%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3143,
-      "Range": 26,
-      "Matches": 406,
-      "Score": "47%",
-      "AverageOpponentElo": 3167.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3002,
-      "Range": 22,
-      "Matches": 588,
-      "Score": "46%",
-      "AverageOpponentElo": 3032.0,
-      "Draws": "52%"
     },
     {
       "Version": "3.0.0",
@@ -198,6 +176,28 @@
       "Score": "55%",
       "AverageOpponentElo": 3073.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3144,
+      "Range": 26,
+      "Matches": 410,
+      "Score": "47%",
+      "AverageOpponentElo": 3168.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3001,
+      "Range": 22,
+      "Matches": 592,
+      "Score": "46%",
+      "AverageOpponentElo": 3032.0,
+      "Draws": "52%"
     }
   ],
   "TestConditions": {
