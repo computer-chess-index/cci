@@ -3,7 +3,7 @@
     "Name": "Kraken",
     "Author": null,
     "Home": "https://github.com/Thibor/Kraken",
-    "Generated": "2026-12-20 22:49:31",
+    "Generated": "2026-12-21 06:32:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kraken+<version>&body=###%20Engine%20name%0AKraken%0A%0A###%20Version%0A",
     "description": null,
     "descriptionShort": null,
@@ -18,7 +18,13 @@
     "EvaluationMethod": "?",
     "NeuralNetwork": "?"
   },
-  "Versions": [],
+  "Versions": [
+    {
+      "Version": "2025-06-16",
+      "Published": "2025-06-16",
+      "Comment": null
+    }
+  ],
   "Ratings": {
     "E1": {
       "Title": "Elo Ratings E1",
