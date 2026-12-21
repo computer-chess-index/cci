@@ -1,0 +1,1544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CCI Engine Details — V5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: #172033;
+            --muted: #697386;
+            --paper: #ffffff;
+            --canvas: #f4f6fb;
+            --line: #e5e8f0;
+            --accent: #6558d9;
+            --accent-soft: #eeecff;
+            --shadow: 0 12px 36px rgba(35, 42, 74, .08);
+            font-family: "DM Sans", Arial, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background:
+                radial-gradient(circle at 85% 0%, rgba(101, 88, 217, .09), transparent 29rem),
+                var(--canvas);
+            color: var(--ink);
+        }
+        main { width: min(1180px, calc(100% - 40px)); margin: 44px auto 72px; }
+        h1, h2, h3 { font-family: "Manrope", "DM Sans", sans-serif; color: var(--ink); }
+        h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.35rem); letter-spacing: -.045em; line-height: 1; }
+        h2 { margin: 0 0 20px; font-size: 1.25rem; letter-spacing: -.025em; }
+        h3 { margin: 0 0 8px; }
+        a { color: var(--accent); }
+        .page-heading { margin-bottom: 28px; }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px;
+            color: var(--accent); font-size: .76rem; font-weight: 700;
+            letter-spacing: .16em; text-transform: uppercase;
+        }
+        .eyebrow::before { content: ""; width: 24px; height: 2px; background: var(--accent); }
+        .toolbar, .card {
+            background: rgba(255,255,255,.92);
+            border: 1px solid rgba(225,228,238,.9);
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(12px);
+        }
+        .toolbar {
+            display: grid; grid-template-columns: auto minmax(180px, 1fr) auto minmax(280px, 520px); align-items: center;
+            gap: 18px; padding: 16px 18px; margin-bottom: 18px;
+        }
+        .toolbar label { font-size: .9rem; font-weight: 700; }
+        .toolbar input {
+            width: 100%; padding: 12px 14px; border: 1px solid #d7dbea;
+            border-radius: 11px; background: #fff; color: var(--ink); font: inherit;
+        }
+        .toolbar input:focus { outline: 3px solid rgba(101,88,217,.16); border-color: var(--accent); }
+        select {
+            width: 100%; padding: 12px 42px 12px 14px;
+            border: 1px solid #d7dbea; border-radius: 11px;
+            background: #fff; color: var(--ink); font: inherit;
+        }
+        select:focus { outline: 3px solid rgba(101,88,217,.16); border-color: var(--accent); }
+        .muted, .meta { color: var(--muted); }
+        .meta { margin: 0 0 16px; }
+        .card { margin-top: 18px; padding: 26px; }
+        .stats-grid, .info-grid, .version-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .info-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 20px; }
+        .stat-card, .info-tile, .version-card {
+            min-width: 0;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: #fbfbfd;
+        }
+        .stat-card { padding: 17px; }
+        .stat-card.accent {
+            border-color: transparent;
+            background: linear-gradient(135deg, #6558d9, #8278e8);
+            color: #fff;
+        }
+        .stat-label, .tile-label {
+            display: block; color: var(--muted); font-size: .72rem;
+            font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+        }
+        .stat-card.accent .stat-label { color: rgba(255,255,255,.76); }
+        .stat-value { display: block; margin-top: 7px; font-family: "Manrope", sans-serif; font-size: 1.45rem; font-weight: 700; overflow-wrap: anywhere; }
+        .info-tile { padding: 15px; }
+        .tile-value { display: block; margin-top: 8px; font-size: .92rem; line-height: 1.45; overflow-wrap: anywhere; }
+        .tile-wide { grid-column: 1 / -1; }
+        .tile-description { background: #fff; }
+        .version-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .version-card { position: relative; padding: 18px; }
+        .version-card.current { border-color: rgba(101,88,217,.45); background: var(--accent-soft); }
+        .version-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+        .version-card time { color: var(--muted); font-size: .82rem; }
+        .version-card p { margin: 10px 0 0; color: var(--muted); line-height: 1.45; }
+        .current-badge {
+            position: absolute; top: 12px; right: 12px; padding: 4px 7px;
+            border-radius: 999px; background: #6558d9; color: #fff;
+            font-size: .65rem; font-weight: 700; text-transform: uppercase;
+        }
+        .timeline-scroll {
+            width: 100%;
+            overflow-x: auto;
+            padding: 8px 0 12px;
+            scrollbar-width: thin;
+            scrollbar-color: #c9c7e8 #f5f5f9;
+        }
+        .version-timeline {
+            position: relative;
+            height: 270px;
+            margin: 0 auto;
+        }
+        .timeline-axis {
+            position: absolute;
+            top: 150px;
+            height: 2px;
+            background: linear-gradient(to right, #dcdaf6, #6558d9);
+        }
+        .timeline-tick {
+            position: absolute;
+            width: 1px;
+            height: 7px;
+            background: #8d86ce;
+        }
+        .timeline-tick-label {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--muted);
+            font-size: .72rem;
+            white-space: nowrap;
+        }
+        .timeline-item {
+            position: absolute;
+            width: 0;
+            height: 0;
+        }
+        .timeline-dot {
+            position: absolute;
+            z-index: 2;
+            left: -11px;
+            top: -11px;
+            width: 22px;
+            height: 22px;
+            border: 5px solid #fff;
+            border-radius: 50%;
+            background: #aaa4df;
+            box-shadow: 0 0 0 2px #dcdaf6;
+        }
+        .timeline-item.current .timeline-dot {
+            background: #6558d9;
+            box-shadow: 0 0 0 2px #6558d9, 0 0 0 7px #efedff;
+        }
+        .timeline-entry {
+            position: absolute;
+            width: 56px;
+            color: #4f4a78;
+            text-align: center;
+            line-height: 18px;
+        }
+        .timeline-entry h3 {
+            margin: 0;
+            overflow: hidden;
+            color: inherit;
+            font-family: "DM Sans", sans-serif;
+            font-size: .68rem;
+            font-weight: 700;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .timeline-item.above .timeline-entry { bottom: calc(var(--label-offset) * 1px); }
+        .timeline-item.below .timeline-entry { top: calc(var(--label-offset) * 1px); }
+        .timeline-item.edge-start .timeline-entry { left: -28px; }
+        .timeline-item.edge-middle .timeline-entry { left: -28px; }
+        .timeline-item.edge-end .timeline-entry { right: -28px; }
+        .timeline-item.current .timeline-entry h3 { color: #6558d9; }
+        .timeline-entry::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            width: 1px;
+            background: #aaa4df;
+            opacity: .85;
+        }
+        .timeline-item.above .timeline-entry::after {
+            top: 100%;
+            height: calc(var(--connector-offset) * 1px);
+        }
+        .timeline-item.below .timeline-entry::after {
+            bottom: 100%;
+            height: calc(var(--connector-offset) * 1px);
+        }
+        .comparison-controls { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0; }
+        .comparison-controls label { display: grid; gap: 7px; min-width: 220px; font-size: .85rem; font-weight: 700; }
+        .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th {
+            background: #f7f8fc; color: #545d70; padding: 12px 14px;
+            text-align: left; white-space: nowrap; font-size: .76rem;
+            letter-spacing: .05em; text-transform: uppercase;
+        }
+        td { border-top: 1px solid var(--line); padding: 12px 14px; font-size: .9rem; }
+        tbody tr:nth-child(even) { background: #fbfbfd; }
+        tbody tr:hover { background: var(--accent-soft); }
+        .status {
+            margin: 18px 0; padding: 13px 16px; border-radius: 12px;
+            background: var(--accent-soft); color: #4d449e;
+        }
+        .error { background: #fff0f0; color: #9c2d2d; }
+        .empty { color: var(--muted); font-style: italic; }
+        .retry-button, .sort-button {
+            border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer;
+        }
+        .retry-button {
+            margin-left: 10px; padding: 5px 9px; border: 1px solid currentColor;
+            border-radius: 8px; font-weight: 700;
+        }
+        .sort-button { padding: 0; font-weight: 700; text-transform: uppercase; }
+        .sort-button::after { content: " ↕"; opacity: .55; }
+        .sort-button[data-direction="asc"]::after { content: " ↑"; }
+        .sort-button[data-direction="desc"]::after { content: " ↓"; }
+        .chart-data { margin-top: 14px; }
+        .chart-data summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+        .chart-svg { display: block; width: 100%; height: auto; margin-top: 12px; }
+        .chart-grid { stroke: #e8eaf1; stroke-width: 1; }
+        .chart-axis { stroke: #8e96a8; stroke-width: 1.2; }
+        .chart-label { fill: #747d91; font: 12px "DM Sans", sans-serif; }
+        .chart-line { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+        .chart-point { stroke: #fff; stroke-width: 1.5; }
+        .chart-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 16px 0 0; padding: 0; list-style: none; }
+        .chart-legend li { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: .82rem; }
+        .chart-key { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+        @media (max-width: 720px) {
+            main { width: calc(100% - 24px); margin: 24px auto 48px; }
+            .toolbar { grid-template-columns: 1fr; gap: 9px; }
+            .card { padding: 18px 14px; border-radius: 14px; }
+            .stats-grid, .info-grid, .version-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .comparison-controls label { width: 100%; min-width: 0; }
+            .table-wrap th:first-child, .table-wrap td:first-child {
+                position: sticky; left: 0; z-index: 1; background: #fff;
+            }
+        }
+        @media (max-width: 480px) {
+            .stats-grid, .info-grid, .version-grid { grid-template-columns: 1fr; }
+            .tile-wide { grid-column: auto; }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .card { animation: rise .45s ease-out both; }
+            .card:nth-of-type(2n) { animation-delay: .04s; }
+            @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+        }
+        /* V4 visual layer */
+        :root {
+            --accent: #6255d8;
+            --accent-bright: #7669eb;
+            --accent-soft: #efedff;
+            --ink: #1b2140;
+            --canvas: #f3f4f8;
+            --line: #e3e5ef;
+        }
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 12% 8%, rgba(117, 105, 235, .13), transparent 23rem),
+                radial-gradient(circle at 92% 18%, rgba(55, 189, 170, .10), transparent 27rem),
+                linear-gradient(180deg, #f8f8fc 0, var(--canvas) 36rem);
+        }
+        main {
+            width: min(1240px, calc(100% - 48px));
+            margin-top: 34px;
+        }
+        .page-heading {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 28px;
+            margin-bottom: 24px;
+        }
+        .heading-copy { min-width: 0; }
+        .page-subtitle {
+            max-width: 620px;
+            margin: 14px 0 0;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+        .heading-mark {
+            display: grid;
+            place-items: center;
+            width: 78px;
+            height: 78px;
+            flex: 0 0 auto;
+            border: 1px solid rgba(98,85,216,.18);
+            border-radius: 24px;
+            background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(238,236,255,.9));
+            box-shadow: 0 18px 42px rgba(73,63,157,.14);
+            transform: rotate(3deg);
+        }
+        .heading-mark span {
+            color: var(--accent);
+            font-family: "Manrope", sans-serif;
+            font-weight: 700;
+            letter-spacing: .08em;
+        }
+        .toolbar, .card {
+            border-color: rgba(220,222,235,.92);
+            background: rgba(255,255,255,.88);
+            box-shadow: 0 18px 52px rgba(35,42,74,.09);
+        }
+        .toolbar {
+            grid-template-columns: minmax(145px, .7fr) minmax(200px, 1fr) minmax(230px, 1.35fr);
+            gap: 14px 18px;
+            padding: 18px;
+            border-radius: 20px;
+        }
+        .toolbar-title {
+            grid-row: 1 / span 2;
+            align-self: stretch;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #6255d8, #8177ed);
+            color: #fff;
+        }
+        .toolbar-title strong { margin-top: 3px; font-family: "Manrope", sans-serif; }
+        .toolbar-kicker {
+            font-size: .68rem;
+            font-weight: 700;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            opacity: .72;
+        }
+        .toolbar label {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+        }
+        .toolbar input, .toolbar select {
+            min-height: 50px;
+            border: 1px solid #dcdeea;
+            border-radius: 13px;
+            background: rgba(250,250,253,.92);
+        }
+        .toolbar input { grid-column: 2; }
+        .toolbar select { grid-column: 3; }
+        .status {
+            border: 1px solid rgba(98,85,216,.12);
+            border-radius: 14px;
+        }
+        .card {
+            position: relative;
+            overflow: hidden;
+            margin-top: 22px;
+            padding: 30px;
+            border-radius: 22px;
+        }
+        .card > h2 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+        .card > h2::before {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--accent-bright);
+            box-shadow: 0 0 0 5px var(--accent-soft);
+        }
+        .stat-card, .info-tile, .version-card {
+            border-color: #e5e6ef;
+            background: linear-gradient(180deg, #fff, #fbfbfd);
+            transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+        }
+        .stat-card:not(.accent):hover, .info-tile:hover, .version-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(98,85,216,.28);
+            box-shadow: 0 12px 26px rgba(44,45,78,.08);
+        }
+        .stat-card.accent {
+            background: linear-gradient(135deg, #6255d8, #857bee);
+            box-shadow: 0 16px 32px rgba(98,85,216,.22);
+        }
+        .table-wrap {
+            border-radius: 14px;
+            box-shadow: inset 0 0 0 1px rgba(229,232,240,.35);
+        }
+        th {
+            background: #f5f5fa;
+            border-bottom: 1px solid #dedfea;
+        }
+        tbody tr:nth-child(even) { background: #fafafd; }
+        tbody tr { transition: background .12s ease; }
+        tbody tr:hover { background: #f0efff; }
+        .chart-svg {
+            padding: 8px;
+            border: 1px solid #ececf4;
+            border-radius: 16px;
+            background: linear-gradient(180deg, #fff, #fbfbfe);
+        }
+        .chart-key {
+            box-shadow: 0 0 0 3px rgba(98,85,216,.08);
+        }
+        @media (max-width: 720px) {
+            main { width: calc(100% - 24px); margin-top: 22px; }
+            .page-heading { align-items: center; }
+            .heading-mark { width: 62px; height: 62px; border-radius: 19px; }
+            .page-subtitle { font-size: .92rem; }
+            .toolbar { grid-template-columns: 1fr 1fr; }
+            .toolbar-title { grid-column: 1 / -1; grid-row: auto; min-height: 76px; }
+            .toolbar input { grid-column: 1; }
+            .toolbar select { grid-column: 2; }
+            .card { padding: 20px 14px; border-radius: 18px; }
+        }
+        /* V5 premium refinements */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            opacity: .32;
+            background-image:
+                linear-gradient(rgba(97,84,216,.035) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(97,84,216,.035) 1px, transparent 1px);
+            background-size: 32px 32px;
+            mask-image: linear-gradient(to bottom, #000, transparent 72%);
+        }
+        main {
+            width: min(1280px, calc(100% - 56px));
+        }
+        .page-heading {
+            position: relative;
+            min-height: 190px;
+            align-items: center;
+            overflow: hidden;
+            margin: 8px 0 26px;
+            padding: 34px 38px;
+            border: 1px solid rgba(220,222,235,.72);
+            border-radius: 28px;
+            background:
+                linear-gradient(110deg, rgba(255,255,255,.97) 0 58%, rgba(239,237,255,.78)),
+                #fff;
+            box-shadow: 0 22px 64px rgba(37,43,79,.10);
+        }
+        .page-heading::after {
+            content: "";
+            position: absolute;
+            right: -70px;
+            bottom: -120px;
+            width: 330px;
+            height: 330px;
+            border: 1px solid rgba(98,85,216,.13);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 38px rgba(98,85,216,.035),
+                0 0 0 76px rgba(98,85,216,.025);
+        }
+        .heading-copy { position: relative; z-index: 1; }
+        h1 {
+            font-size: clamp(2.35rem, 5.8vw, 4.15rem);
+            line-height: .96;
+        }
+        .page-subtitle {
+            color: #626980;
+            font-size: 1.04rem;
+        }
+        .heading-mark {
+            position: relative;
+            z-index: 1;
+            width: 92px;
+            height: 92px;
+            margin-right: 30px;
+            border: 1px solid rgba(98,85,216,.22);
+            border-radius: 29px;
+            background: rgba(255,255,255,.82);
+            backdrop-filter: blur(10px);
+        }
+        .heading-mark span {
+            font-size: 1.08rem;
+        }
+        .toolbar {
+            position: sticky;
+            top: 12px;
+            z-index: 20;
+            grid-template-columns: minmax(180px, .65fr) minmax(220px, 1fr) minmax(260px, 1.25fr);
+            padding: 12px;
+            border-radius: 18px;
+            background: rgba(255,255,255,.94);
+            backdrop-filter: blur(18px);
+        }
+        .toolbar-title {
+            min-height: 58px;
+            padding: 10px 15px;
+            border-radius: 12px;
+        }
+        .toolbar input, .toolbar select {
+            min-height: 58px;
+            background: #fbfbfe;
+        }
+        .toolbar input {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23717a91' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: 15px center;
+            padding-left: 43px;
+        }
+        .status {
+            display: flex;
+            align-items: center;
+            min-height: 48px;
+        }
+        .status:not(.error):empty { display: none; }
+        .card {
+            padding: 34px;
+            border-radius: 24px;
+            background: rgba(255,255,255,.94);
+        }
+        .card > h2 {
+            margin-bottom: 24px;
+            font-size: 1.32rem;
+        }
+        .stats-grid {
+            gap: 14px;
+        }
+        .stat-card {
+            min-height: 112px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 19px;
+        }
+        .stat-value {
+            font-size: 1.58rem;
+        }
+        .info-grid {
+            gap: 14px;
+        }
+        .info-tile {
+            padding: 17px;
+            border-radius: 15px;
+        }
+        .version-grid {
+            gap: 14px;
+        }
+        .version-card {
+            min-height: 110px;
+            border-radius: 16px;
+        }
+        .table-wrap {
+            scrollbar-width: thin;
+            scrollbar-color: #c9c7e8 #f5f5f9;
+        }
+        th {
+            position: relative;
+        }
+        td {
+            color: #343a50;
+        }
+        .chart-svg {
+            box-shadow: 0 14px 38px rgba(38,43,75,.055);
+        }
+        .retry-button {
+            margin-left: auto;
+            transition: background .15s ease, color .15s ease;
+        }
+        .retry-button:hover {
+            background: currentColor;
+            color: #fff;
+        }
+        *:focus-visible {
+            outline: 3px solid rgba(98,85,216,.28);
+            outline-offset: 3px;
+        }
+        @media (max-width: 720px) {
+            main { width: calc(100% - 24px); }
+            .page-heading {
+                min-height: 0;
+                padding: 28px 24px;
+                border-radius: 22px;
+            }
+            .heading-mark { margin-right: 0; }
+            .toolbar {
+                position: relative;
+                top: 0;
+                grid-template-columns: 1fr 1fr;
+            }
+            .toolbar-title { grid-column: 1 / -1; }
+            .toolbar input, .toolbar select { grid-column: auto; }
+            .card { padding: 20px 14px; }
+        }
+        @media (max-width: 520px) {
+            .page-heading { padding: 24px 20px; }
+            .toolbar { grid-template-columns: 1fr; }
+            .toolbar input, .toolbar select { grid-column: 1; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+        @media (prefers-contrast: more) {
+            .toolbar, .card, .page-heading {
+                border-color: #777d93;
+            }
+        }
+        @media (prefers-color-scheme: dark) {
+            .page-heading {
+                background: linear-gradient(110deg, rgba(29,33,54,.98), rgba(49,45,88,.94));
+            }
+            .page-subtitle { color: #bdc2d4; }
+        }
+        @media print {
+            body { background: #fff; }
+            body::before, .toolbar, .heading-mark { display: none; }
+            main { width: 100%; margin: 0; }
+            .page-heading { min-height: 0; box-shadow: none; border: 0; padding: 0 0 20px; }
+            .card { break-inside: avoid; box-shadow: none; border: 1px solid #ddd; }
+        }
+        @media (max-width: 520px) {
+            .heading-mark { display: none; }
+            .toolbar { grid-template-columns: 1fr; }
+            .toolbar input, .toolbar select { grid-column: 1; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <header class="page-heading">
+        <div class="heading-copy">
+            <div class="eyebrow">Computer Chess Index</div>
+            <h1 id="pageTitle">CCI Engine Details</h1>
+            <p class="page-subtitle">Engine profiles, release history and rating evolution in one focused view.</p>
+        </div>
+        <div class="heading-mark" aria-hidden="true">
+            <span>CCI</span>
+        </div>
+    </header>
+    <div class="toolbar" aria-label="Engine selection">
+        <div class="toolbar-title">
+            <span class="toolbar-kicker">Explore</span>
+            <strong>Choose an engine</strong>
+        </div>
+        <label for="engineSearch">Search</label>
+        <input id="engineSearch" type="search" placeholder="Filter engines…" autocomplete="off" disabled>
+        <label for="engineSelect">Engine</label>
+        <select id="engineSelect" disabled>
+            <option>Loading engine list …</option>
+        </select>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite">Loading engine list …</div>
+    <div id="details" hidden></div>
+</main>
+<script>
+    const select = document.getElementById("engineSelect");
+    const engineSearch = document.getElementById("engineSearch");
+    const statusBox = document.getElementById("status");
+    const details = document.getElementById("details");
+    let engineEntries = [];
+    let activeLoadController = null;
+    let loadGeneration = 0;
+
+    function showStatus(message, isError = false, retry = null) {
+        statusBox.replaceChildren();
+        if (message) statusBox.append(document.createTextNode(message));
+        statusBox.className = isError ? "status error" : "status";
+        statusBox.hidden = !message;
+        if (isError && typeof retry === "function") {
+            const button = element("button", "Erneut versuchen", "retry-button");
+            button.type = "button";
+            button.addEventListener("click", retry, { once: true });
+            statusBox.append(button);
+        }
+    }
+
+    function element(tag, text, className) {
+        const node = document.createElement(tag);
+        if (text !== null && text !== undefined && text !== "") node.textContent = String(text);
+        if (className) node.className = className;
+        return node;
+    }
+
+    function safeLink(label, value, parent) {
+        if (!value) return;
+        let url;
+        try {
+            url = new URL(value);
+        } catch {
+            parent.append(document.createTextNode(String(label || value)));
+            return;
+        }
+        if (!["http:", "https:"].includes(url.protocol)) {
+            parent.append(document.createTextNode(String(label || value)));
+            return;
+        }
+        const link = element("a", label || value);
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        parent.append(link);
+    }
+
+    function renderAuthor(value, parent) {
+        if (!value) return;
+        const parsed = new DOMParser().parseFromString(String(value), "text/html");
+        const sourceLink = parsed.querySelector("a[href]");
+        if (!sourceLink) {
+            parent.append(document.createTextNode(parsed.body.textContent || String(value)));
+            return;
+        }
+        const label = sourceLink.textContent.trim() || sourceLink.getAttribute("href");
+        safeLink(label, sourceLink.getAttribute("href"), parent);
+    }
+
+    function renderTable(headers, rows, emptyMessage) {
+        const wrap = element("div", null, "table-wrap");
+        if (!rows.length) {
+            wrap.append(element("p", emptyMessage, "empty"));
+            return wrap;
+        }
+        const table = element("table");
+        const thead = element("thead");
+        const headerRow = element("tr");
+        headers.forEach((header, columnIndex) => {
+            const th = element("th");
+            const button = element("button", header, "sort-button");
+            button.type = "button";
+            button.dataset.column = String(columnIndex);
+            th.append(button);
+            headerRow.append(th);
+        });
+        thead.append(headerRow);
+        const tbody = element("tbody");
+        const appendRows = orderedRows => orderedRows.forEach(row => {
+            const tr = element("tr");
+            row.forEach(value => tr.append(element("td", value ?? "")));
+            tbody.append(tr);
+        });
+        appendRows(rows);
+        table.append(thead, tbody);
+        wrap.append(table);
+        headerRow.querySelectorAll(".sort-button").forEach(button => {
+            button.addEventListener("click", () => {
+                const column = Number(button.dataset.column);
+                const direction = button.dataset.direction === "asc" ? "desc" : "asc";
+                headerRow.querySelectorAll(".sort-button").forEach(other => {
+                    if (other !== button) delete other.dataset.direction;
+                });
+                button.dataset.direction = direction;
+                const ordered = [...rows].sort((left, right) => {
+                    const a = String(left[column] ?? "").replace(/[^0-9.+-]/g, "");
+                    const b = String(right[column] ?? "").replace(/[^0-9.+-]/g, "");
+                    const aNumber = Number(a);
+                    const bNumber = Number(b);
+                    const numeric = a !== "" && b !== "" && Number.isFinite(aNumber) && Number.isFinite(bNumber);
+                    const comparison = numeric
+                        ? aNumber - bNumber
+                        : String(left[column] ?? "").localeCompare(String(right[column] ?? ""), undefined, { numeric: true });
+                    return direction === "asc" ? comparison : -comparison;
+                });
+                tbody.replaceChildren();
+                appendRows(ordered);
+            });
+        });
+        return wrap;
+    }
+
+    function statCard(label, value, accent = false) {
+        const card = element("article", null, `stat-card${accent ? " accent" : ""}`);
+        card.append(element("span", label, "stat-label"));
+        card.append(element("strong", value ?? "—", "stat-value"));
+        return card;
+    }
+
+    function infoTile(label, value, wide = false) {
+        const tile = element("article", null, `info-tile${wide ? " tile-wide" : ""}`);
+        tile.append(element("span", label, "tile-label"));
+        if (value instanceof Node) tile.append(value);
+        else tile.append(element("div", value || "—", "tile-value"));
+        return tile;
+    }
+
+    function svgElement(tag, attributes = {}) {
+        const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.entries(attributes).forEach(([name, value]) => node.setAttribute(name, String(value)));
+        return node;
+    }
+
+    function finiteNumber(value) {
+        if (value === null || value === undefined || value === "") return null;
+        const number = Number(value);
+        return Number.isFinite(number) ? number : null;
+    }
+
+    function chartColor(palette, index) {
+        const fallback = ["#a3a3a3", "#222221", "#faa371"];
+        const candidate = Array.isArray(palette) ? palette[index % palette.length] : null;
+        const color = typeof candidate === "string" && /^#[0-9a-f]{6}$/i.test(candidate)
+            ? candidate
+            : fallback[index % fallback.length];
+        if (!window.matchMedia("(prefers-color-scheme: dark)").matches) return color;
+        const channels = color.slice(1).match(/.{2}/g).map(channel => parseInt(channel, 16));
+        const brightness = (channels[0] * 299 + channels[1] * 587 + channels[2] * 114) / 1000;
+        return brightness < 75 ? "#d5d9e3" : color;
+    }
+
+    function renderLineChart(title, chart, series) {
+        const values = series.flatMap(item => item.values)
+            .map(finiteNumber)
+            .filter(value => value !== null);
+        if (!chart.Versions.length || !values.length) return null;
+
+        const dataMin = Math.min(...values);
+        const dataMax = Math.max(...values);
+        const axisMin = finiteNumber(chart.YAxisMin);
+        const axisMax = finiteNumber(chart.YAxisMax);
+        const min = axisMin !== null ? axisMin : Math.floor(dataMin / 100) * 100;
+        const maxCandidate = axisMax !== null ? axisMax : Math.ceil(dataMax / 100) * 100;
+        const max = maxCandidate > min ? maxCandidate : min + 1;
+        const width = 1000;
+        const height = 470;
+        const left = 76;
+        const right = 28;
+        const top = 24;
+        const bottom = 360;
+        const plotWidth = width - left - right;
+        const plotHeight = bottom - top;
+        const xPosition = index => chart.Versions.length === 1
+            ? left + plotWidth / 2
+            : left + index * plotWidth / (chart.Versions.length - 1);
+        const yPosition = value => bottom - ((value - min) / (max - min)) * plotHeight;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", title));
+        const svg = svgElement("svg", {
+            class: "chart-svg",
+            viewBox: `0 0 ${width} ${height}`,
+            role: "img",
+            "aria-label": title
+        });
+        svg.append(svgElement("title"), svgElement("desc"));
+        svg.querySelector("title").textContent = title;
+        svg.querySelector("desc").textContent = "Elo rating by engine version.";
+
+        for (let tick = 0; tick <= 4; tick++) {
+            const value = min + (max - min) * tick / 4;
+            const y = yPosition(value);
+            svg.append(svgElement("line", {
+                x1: left, y1: y, x2: width - right, y2: y, class: "chart-grid"
+            }));
+            const label = svgElement("text", {
+                x: left - 12, y: y + 4, "text-anchor": "end", class: "chart-label"
+            });
+            label.textContent = String(Math.round(value));
+            svg.append(label);
+        }
+
+        svg.append(
+            svgElement("line", { x1: left, y1: top, x2: left, y2: bottom, class: "chart-axis" }),
+            svgElement("line", { x1: left, y1: bottom, x2: width - right, y2: bottom, class: "chart-axis" })
+        );
+        const yAxisLabel = svgElement("text", {
+            x: 18, y: top + plotHeight / 2, transform: `rotate(-90 18 ${top + plotHeight / 2})`,
+            "text-anchor": "middle", class: "chart-label"
+        });
+        yAxisLabel.textContent = "Elo Rating";
+        svg.append(yAxisLabel);
+
+        chart.Versions.forEach((version, index) => {
+            const x = xPosition(index);
+            svg.append(svgElement("line", {
+                x1: x, y1: bottom, x2: x, y2: bottom + 5, class: "chart-axis"
+            }));
+            const label = svgElement("text", {
+                x, y: bottom + 21, "text-anchor": "middle", class: "chart-label"
+            });
+            label.textContent = String(version);
+            svg.append(label);
+        });
+
+        const legend = element("ul", null, "chart-legend");
+        series.forEach(item => {
+            const color = item.color;
+            let pathData = "";
+            let startsSegment = true;
+            item.values.slice(0, chart.Versions.length).forEach((rawValue, index) => {
+                const value = finiteNumber(rawValue);
+                if (value === null) {
+                    startsSegment = true;
+                    return;
+                }
+                const x = xPosition(index);
+                const y = yPosition(value);
+                pathData += `${startsSegment ? "M" : "L"} ${x} ${y} `;
+                startsSegment = false;
+            });
+            if (pathData) {
+                svg.append(svgElement("path", {
+                    d: pathData.trim(), stroke: color, class: "chart-line"
+                }));
+            }
+            item.values.slice(0, chart.Versions.length).forEach((rawValue, index) => {
+                const value = finiteNumber(rawValue);
+                if (value === null) return;
+                const point = svgElement("circle", {
+                    cx: xPosition(index), cy: yPosition(value), r: 4,
+                    fill: color, class: "chart-point"
+                });
+                const pointTitle = svgElement("title");
+                pointTitle.textContent = `${item.label}: ${chart.Versions[index]} — ${value}`;
+                point.append(pointTitle);
+                svg.append(point);
+            });
+            const legendItem = element("li");
+            const key = element("span", null, "chart-key");
+            key.style.backgroundColor = color;
+            key.setAttribute("aria-hidden", "true");
+            legendItem.append(key, document.createTextNode(item.label));
+            legend.append(legendItem);
+        });
+
+        const dataRows = chart.Versions.map((version, index) => [
+            version,
+            ...series.map(item => item.values[index] ?? "")
+        ]);
+        const dataDetails = element("details", null, "chart-data");
+        dataDetails.append(element("summary", "Chart data"));
+        dataDetails.append(renderTable(["Version", ...series.map(item => item.label)], dataRows, "No chart data available."));
+        section.append(svg, legend, dataDetails);
+        return section;
+    }
+
+    function renderRatingCharts(charts) {
+        const timeControls = [
+            { key: "STC", label: "STC (8.0+0.08s)" },
+            { key: "LTC", label: "LTC (60.0+0.60s)" },
+            { key: "VLTC", label: "VLTC (2m24s+1.12s)" }
+        ];
+        const combined = charts?.E1P1;
+        if (combined && Array.isArray(combined.Versions)) {
+            const series = ["E1", "P1"].flatMap(variant =>
+                timeControls.map((timeControl, index) => ({
+                    label: `${variant}: ${timeControl.label}`,
+                    values: combined[variant]?.[timeControl.key],
+                    color: chartColor(combined.SeriesColors, index)
+                }))
+            ).filter(item => Array.isArray(item.values));
+            const chart = renderLineChart("Rating History E1 / P1", combined, series);
+            if (chart) details.append(chart);
+        }
+
+        const t1 = charts?.T1;
+        if (t1 && Array.isArray(t1.Versions)) {
+            const series = timeControls
+                .filter(timeControl => Array.isArray(t1[timeControl.key]))
+                .map((timeControl, index) => ({
+                    label: `T1: ${timeControl.label}`,
+                    values: t1[timeControl.key],
+                    color: chartColor(t1.SeriesColors, index)
+                }));
+            const chart = renderLineChart("Rating History T1", t1, series);
+            if (chart) details.append(chart);
+        }
+    }
+
+    function ratingWithDelta(entries, index, key) {
+        const value = entries[index]?.[key];
+        const currentRating = finiteNumber(value);
+        const previousRating = finiteNumber(entries[index + 1]?.[key]);
+        if (currentRating === null || previousRating === null) return value;
+        const difference = currentRating - previousRating;
+        return `${value} (${difference >= 0 ? "+" : ""}${difference})`;
+    }
+
+    function renderVersionComparison(ratings) {
+        const variants = ["E1", "P1", "T1"];
+        const metrics = [
+            { key: "STC", label: "STC" },
+            { key: "LTC", label: "LTC" },
+            { key: "VLTC", label: "VLTC" }
+        ];
+        const versions = [];
+        variants.forEach(variant => {
+            const entries = Array.isArray(ratings[variant]?.Entries) ? ratings[variant].Entries : [];
+            entries.forEach(entry => {
+                if (entry.Version && !versions.includes(String(entry.Version))) {
+                    versions.push(String(entry.Version));
+                }
+            });
+        });
+        if (versions.length < 2) return;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", "Version Comparison"));
+        section.append(element("p", "Difference = newer version minus older version.", "meta"));
+        const controls = element("div", null, "comparison-controls");
+        const olderLabel = element("label", "Older Version");
+        const olderSelect = element("select");
+        const newerLabel = element("label", "Newer Version");
+        const newerSelect = element("select");
+        versions.forEach(version => {
+            olderSelect.append(element("option", version));
+            newerSelect.append(element("option", version));
+        });
+        olderSelect.value = versions[1];
+        newerSelect.value = versions[0];
+        olderLabel.append(olderSelect);
+        newerLabel.append(newerSelect);
+        controls.append(olderLabel, newerLabel);
+        section.append(controls);
+
+        const tableContainer = element("div");
+        const renderComparisonTable = () => {
+            const rows = variants.flatMap(variant => {
+                const entries = Array.isArray(ratings[variant]?.Entries) ? ratings[variant].Entries : [];
+                const byVersion = new Map(entries.map(entry => [String(entry.Version), entry]));
+                const older = byVersion.get(olderSelect.value);
+                const newer = byVersion.get(newerSelect.value);
+                return metrics.map(metric => {
+                    const olderValue = finiteNumber(older?.[metric.key]);
+                    const newerValue = finiteNumber(newer?.[metric.key]);
+                    const difference = olderValue !== null && newerValue !== null
+                        ? newerValue - olderValue
+                        : null;
+                    return [
+                        variant,
+                        metric.label,
+                        olderValue ?? "—",
+                        newerValue ?? "—",
+                        difference === null ? "—" : `${difference > 0 ? "+" : ""}${difference}`
+                    ];
+                });
+            });
+            tableContainer.replaceChildren(renderTable(
+                ["Variant", "Time Control", olderSelect.value, newerSelect.value, "Difference"],
+                rows,
+                "No common rating data exists for these versions."
+            ));
+        };
+        const keepVersionsDifferent = (changed, other) => {
+            if (changed.value === other.value) {
+                const alternative = versions.find(version => version !== changed.value);
+                if (alternative) other.value = alternative;
+            }
+        };
+        olderSelect.addEventListener("change", () => {
+            keepVersionsDifferent(olderSelect, newerSelect);
+            renderComparisonTable();
+        });
+        newerSelect.addEventListener("change", () => {
+            keepVersionsDifferent(newerSelect, olderSelect);
+            renderComparisonTable();
+        });
+        renderComparisonTable();
+        section.append(tableContainer);
+        details.append(section);
+    }
+
+    function renderEngine(data, cciRating = null) {
+        const engine = data.Engine || {};
+        document.title = `CCI Engine: ${engine.Name || "Details"}`;
+        document.getElementById("pageTitle").textContent = engine.Name || "CCI Engine Details";
+        details.replaceChildren();
+
+        const versions = Array.isArray(data.Versions) ? data.Versions : [];
+        const releaseDates = versions
+            .map(row => row.Published)
+            .filter(value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value))
+            .sort((left, right) => left.localeCompare(right));
+        const firstRelease = releaseDates.length ? releaseDates[0] : "—";
+        const latestRelease = releaseDates.length ? releaseDates[releaseDates.length - 1] : "—";
+        const latestReleaseRow = releaseDates.length
+            ? versions.find(row => row.Published === releaseDates[releaseDates.length - 1])
+            : versions.find(row => row && row.Version);
+        const explicitCurrentRelease = engine.CurrentRelease ?? data.CurrentRelease;
+        const currentRelease = explicitCurrentRelease && typeof explicitCurrentRelease === "object"
+            ? explicitCurrentRelease.Version
+            : explicitCurrentRelease;
+        const currentReleaseVersion = currentRelease || latestReleaseRow?.Version || "—";
+
+        const ratingValue = cciRating !== null && cciRating !== undefined && cciRating !== ""
+            ? cciRating
+            : "?";
+        const overview = element("section", null, "card");
+        overview.append(element("h2", "General Engine Information"));
+
+        const stats = element("div", null, "stats-grid");
+        stats.append(
+            statCard("CCI Rating", ratingValue, true),
+            statCard("Current Release", currentReleaseVersion),
+            statCard("Known Releases", versions.length),
+            statCard("Latest Release", latestRelease)
+        );
+        overview.append(stats);
+
+        const infoGrid = element("div", null, "info-grid");
+        const author = element("div", null, "tile-value");
+        renderAuthor(engine.Author, author);
+        const home = element("div", null, "tile-value");
+        safeLink(engine.Home || "Homepage", engine.Home, home);
+        infoGrid.append(
+            infoTile("Author", author),
+            infoTile("Homepage", home),
+            infoTile("Open Source", engine.OpenSource),
+            infoTile("Programming Languages", engine.ProgrammingLanguages),
+            infoTile("License", engine.LicenseType),
+            infoTile("Platforms", engine.Platforms),
+            infoTile("Variants", engine.Variants),
+            infoTile("Search Algorithm", engine.SearchAlgorithm),
+            infoTile("Evaluation Method", engine.EvaluationMethod),
+            infoTile("Neural Network", engine.NeuralNetwork),
+            infoTile("AI Usage", engine.AIUsage),
+            infoTile("Origins", engine.Origins),
+            infoTile("First Release", firstRelease),
+            infoTile("Generated", engine.Generated)
+        );
+        if (engine.descriptionShort) infoGrid.append(infoTile("Short Description", engine.descriptionShort, true));
+        if (engine.description) infoGrid.append(infoTile("Description", engine.description, true));
+        overview.append(infoGrid);
+
+        if (engine.SubmitVersionUrl) {
+            const submit = element("p", null, "meta");
+            safeLink("Submit a new engine version", engine.SubmitVersionUrl, submit);
+            overview.append(submit);
+        }
+        details.append(overview);
+
+        const versionsSection = element("section", null, "card");
+        versionsSection.append(element("h2", "Versions"));
+        if (!versions.length) {
+            versionsSection.append(element("p", "No version data available.", "empty"));
+        } else {
+            const timelineScroll = element("div", null, "timeline-scroll");
+            const timeline = element("div", null, "version-timeline");
+            const axis = element("div", null, "timeline-axis");
+            const timelineVersions = [...versions].sort((left, right) => {
+                const leftTime = Date.parse(String(left.Published || ""));
+                const rightTime = Date.parse(String(right.Published || ""));
+                if (Number.isFinite(leftTime) && Number.isFinite(rightTime)) return leftTime - rightTime;
+                if (Number.isFinite(leftTime)) return -1;
+                if (Number.isFinite(rightTime)) return 1;
+                return String(left.Published || "").localeCompare(String(right.Published || ""));
+            });
+            const datedTimes = timelineVersions
+                .map(row => Date.parse(String(row.Published || "")))
+                .filter(Number.isFinite);
+            const firstTime = datedTimes.length ? Math.min(...datedTimes) : 0;
+            const lastTime = datedTimes.length ? Math.max(...datedTimes) : firstTime;
+            const axisWidth = 960;
+            const axisOffset = 70;
+            timeline.style.width = `${axisWidth + axisOffset * 2}px`;
+            const cardWidth = 56;
+            const cardHalfWidth = cardWidth / 2;
+            const laneGap = 32;
+            const laneOccupancy = { above: [], below: [] };
+            const positionedVersions = timelineVersions.map(row => {
+                const time = Date.parse(String(row.Published || ""));
+                const ratio = Number.isFinite(time) && lastTime > firstTime
+                    ? (time - firstTime) / (lastTime - firstTime)
+                    : 1;
+                const position = axisOffset + ratio * axisWidth;
+                return { row, position };
+            }).sort((left, right) => left.position - right.position);
+
+            positionedVersions.forEach(({ row, position }) => {
+                const ratio = (position - axisOffset) / axisWidth;
+                const cardInterval = ratio < .08
+                    ? { start: position, end: position + cardWidth }
+                    : ratio > .92
+                        ? { start: position - cardWidth, end: position }
+                        : { start: position - cardHalfWidth, end: position + cardHalfWidth };
+                let selectedSide = "above";
+                let selectedLane = 0;
+                let selectedCost = Infinity;
+                ["above", "below"].forEach((side, sideIndex) => {
+                    for (let lane = 0; lane < 3; lane++) {
+                        const occupied = laneOccupancy[side][lane] || [];
+                        const overlaps = occupied.some(interval =>
+                            cardInterval.start < interval.end && cardInterval.end > interval.start
+                        );
+                        if (overlaps) continue;
+                        const cost = lane * 10 + sideIndex;
+                        if (cost < selectedCost) {
+                            selectedSide = side;
+                            selectedLane = lane;
+                            selectedCost = cost;
+                        }
+                        break;
+                    }
+                });
+                if (selectedCost === Infinity) {
+                    const aboveCount = laneOccupancy.above.flat().length;
+                    const belowCount = laneOccupancy.below.flat().length;
+                    selectedSide = aboveCount <= belowCount ? "above" : "below";
+                    selectedLane = 0;
+                }
+                if (!laneOccupancy[selectedSide][selectedLane]) laneOccupancy[selectedSide][selectedLane] = [];
+                laneOccupancy[selectedSide][selectedLane].push(cardInterval);
+                row.timelineSide = selectedSide;
+                row.timelineLane = selectedLane;
+            });
+
+            const axisTop = 150;
+            timeline.style.height = "270px";
+            axis.style.top = `${axisTop}px`;
+            axis.style.left = `${axisOffset}px`;
+            axis.style.width = `${axisWidth}px`;
+            timeline.append(axis);
+            if (lastTime > firstTime) {
+                for (let tickIndex = 0; tickIndex <= 4; tickIndex++) {
+                    const ratio = tickIndex / 4;
+                    const tickTime = firstTime + (lastTime - firstTime) * ratio;
+                    const tick = element("div", null, "timeline-tick");
+                    tick.style.left = `${axisOffset + ratio * axisWidth}px`;
+                    tick.style.top = `${axisTop + 3}px`;
+                    const label = element("span",
+                        new Date(tickTime).toLocaleDateString("de-DE", {
+                            year: "numeric", month: "short", timeZone: "UTC"
+                        }),
+                        "timeline-tick-label");
+                    tick.append(label);
+                    timeline.append(tick);
+                }
+            }
+
+            positionedVersions.forEach(({ row, position }) => {
+                const isCurrent = String(row.Version || "") === String(currentReleaseVersion);
+                const item = element("article", null,
+                    `timeline-item ${row.timelineSide}${isCurrent ? " current" : ""}`);
+                item.style.top = `${axisTop}px`;
+                const ratio = (position - axisOffset) / axisWidth;
+                if (ratio < .08) item.classList.add("edge-start");
+                else if (ratio > .92) item.classList.add("edge-end");
+                else item.classList.add("edge-middle");
+                item.style.left = `${position}px`;
+                const dot = element("span", null, "timeline-dot");
+                dot.setAttribute("aria-hidden", "true");
+                item.append(dot);
+                const entry = element("div", null, "timeline-entry");
+                const labelOffset = 28 + row.timelineLane * laneGap;
+                entry.style.setProperty("--label-offset", labelOffset);
+                entry.style.setProperty("--connector-offset", labelOffset);
+                entry.append(element("h3", row.Version || "—"));
+                item.append(entry);
+                timeline.append(item);
+            });
+            timelineScroll.append(timeline);
+            versionsSection.append(timelineScroll);
+        }
+        details.append(versionsSection);
+
+        const ratings = data.Ratings || {};
+        ["E1", "P1", "T1"].forEach(key => {
+            const sectionData = ratings[key] || {};
+            const section = element("section", null, "card");
+            section.append(element("h2", sectionData.Title || `Elo Ratings ${key}`));
+            if (sectionData.CPU) section.append(element("p", `CPU: ${sectionData.CPU}`, "meta"));
+            const entries = Array.isArray(sectionData.Entries) ? sectionData.Entries : [];
+            section.append(renderTable(
+                ["Version", "Published", "STC 8.0+0.08s", "LTC 60.0+0.60s", "VLTC 2m24s+1.12s", "Comment"],
+                entries.map((row, index) => [
+                    row.Version,
+                    row.Published,
+                    ratingWithDelta(entries, index, "STC"),
+                    ratingWithDelta(entries, index, "LTC"),
+                    ratingWithDelta(entries, index, "VLTC"),
+                    row.Comment
+                ]),
+                "No rating data available."
+            ));
+            details.append(section);
+        });
+
+        renderVersionComparison(ratings);
+        renderRatingCharts(data.Charts);
+
+        const resultSection = element("section", null, "card");
+        resultSection.append(element("h2", "Detailed Evaluation Results"));
+        const results = Array.isArray(data.DetailedEvaluationResults) ? data.DetailedEvaluationResults : [];
+        resultSection.append(renderTable(
+            ["Version", "Time Control", "Variant", "Elo", "Range +/-", "Matches", "Score", "Average Opponent Elo", "Draws"],
+            results.map(row => [
+                row.Version,
+                row.TimeControl ? new DOMParser().parseFromString(String(row.TimeControl), "text/html").body.textContent : "",
+                row.Variant,
+                row.Elo,
+                row.Range,
+                row.Matches,
+                row.Score,
+                row.AverageOpponentElo,
+                row.Draws
+            ]),
+            "No detailed evaluation results available."
+        ));
+        details.append(resultSection);
+
+        const conditions = data.TestConditions || {};
+        const conditionSection = element("section", null, "card");
+        conditionSection.append(element("h2", "Test Conditions"));
+        const conditionRows = [];
+        [
+            ["GUI/CLI", conditions.GUI],
+            ["Elo Calculation", conditions.EloCalculation]
+        ].forEach(([label, item]) => {
+            if (item) conditionRows.push([label, item.Name || "", item.Url || ""]);
+        });
+        [
+            ["CPU for P1", conditions.CPUForP1],
+            ["CPU for E1", conditions.CPUForE1],
+            ["CPU for T1", conditions.CPUForT1],
+            ["Opening book", conditions.OpeningBook],
+            ["STC", conditions.STC],
+            ["LTC", conditions.LTC],
+            ["VLTC", conditions.VLTC]
+        ].forEach(([label, value]) => {
+            if (value) conditionRows.push([label, value, ""]);
+        });
+        const conditionTable = element("table");
+        const conditionBody = element("tbody");
+        conditionRows.forEach(([label, value, url]) => {
+            const row = element("tr");
+            row.append(element("th", label));
+            const cell = element("td");
+            safeLink(value, url, cell);
+            if (!url) cell.textContent = value;
+            row.append(cell);
+            conditionBody.append(row);
+        });
+        if (conditions.RatingsListUrl) {
+            const row = element("tr");
+            row.append(element("th", "Lists: Ratings"));
+            const cell = element("td");
+            safeLink("Complete list", conditions.RatingsListUrl, cell);
+            row.append(cell);
+            conditionBody.append(row);
+        }
+        conditionTable.append(conditionBody);
+        const conditionWrap = element("div", null, "table-wrap");
+        conditionWrap.append(conditionTable);
+        conditionSection.append(conditionWrap);
+        details.append(conditionSection);
+    }
+
+    function readCache(key) {
+        try {
+            const cached = JSON.parse(sessionStorage.getItem(key));
+            if (cached && Date.now() - cached.savedAt < 60 * 60 * 1000) return cached.value;
+        } catch {
+            // Storage can be unavailable or contain stale data.
+        }
+        return null;
+    }
+
+    function writeCache(key, value) {
+        try {
+            sessionStorage.setItem(key, JSON.stringify({ savedAt: Date.now(), value }));
+        } catch {
+            // The in-memory request result remains usable without storage.
+        }
+    }
+
+    async function loadCciRating(engineName, signal) {
+        const urls = [
+            "https://raw.githubusercontent.com/computer-chess-index/cci/main/lists/CCIRatings.json",
+            "CCIRatings.json"
+        ];
+        const cacheKey = "cci-ratings-cache";
+        const cached = readCache(cacheKey);
+        if (Array.isArray(cached)) {
+            const matches = cached
+                .filter(row => row?.Engine === engineName && finiteNumber(row.C0) !== null)
+                .sort((left, right) => String(right.Published || "").localeCompare(String(left.Published || "")));
+            if (matches.length) return finiteNumber(matches[0].C0);
+            return null;
+        }
+        for (const url of urls) {
+            try {
+                const response = await fetch(url, { signal });
+                if (!response.ok) continue;
+                const ratings = await response.json();
+                if (!Array.isArray(ratings)) continue;
+                writeCache(cacheKey, ratings);
+                const matches = ratings
+                    .filter(row => row?.Engine === engineName && finiteNumber(row.C0) !== null)
+                    .sort((left, right) => String(right.Published || "").localeCompare(String(left.Published || "")));
+                if (matches.length) return finiteNumber(matches[0].C0);
+            } catch {
+                if (signal?.aborted) throw new DOMException("The request was cancelled.", "AbortError");
+                // Try the next available ratings source.
+            }
+        }
+        return null;
+    }
+
+    async function loadEngine(entry) {
+        if (!entry) return;
+        if (activeLoadController) activeLoadController.abort();
+        activeLoadController = new AbortController();
+        const signal = activeLoadController.signal;
+        const requestGeneration = ++loadGeneration;
+        showStatus("Loading engine data …");
+        details.hidden = true;
+        try {
+            const path = entry.Path.split("/").map(encodeURIComponent).join("/");
+            const response = await fetch(`https://raw.githubusercontent.com/computer-chess-index/cci/main/${path}`, { signal });
+            if (!response.ok) throw new Error(`HTTP ${response.status} while loading ${entry.File}`);
+            const data = await response.json();
+            let cciRating = null;
+            try {
+                cciRating = await loadCciRating(data.Engine?.Name || entry.File.replace(/\.json$/i, ""), signal);
+            } catch (error) {
+                if (error.name === "AbortError") throw error;
+            }
+            if (requestGeneration !== loadGeneration || signal.aborted) return;
+            renderEngine(data, cciRating);
+            details.hidden = false;
+            showStatus("");
+            try {
+                localStorage.setItem("cci-last-engine", entry.Path);
+            } catch {
+                // Local preferences are optional.
+            }
+        } catch (error) {
+            if (error.name === "AbortError" || requestGeneration !== loadGeneration) return;
+            showStatus(`Engine data could not be loaded: ${error.message}`, true, () => loadEngine(entry));
+        }
+    }
+
+    function renderEngineOptions(query = "") {
+        const normalizedQuery = query.trim().toLocaleLowerCase();
+        const matches = engineEntries.filter(entry =>
+            entry.File.replace(/\.json$/i, "").toLocaleLowerCase().includes(normalizedQuery)
+        );
+        select.replaceChildren();
+        if (!matches.length) {
+            select.append(element("option", "No matching engines"));
+            select.disabled = true;
+            return;
+        }
+        matches.forEach(entry => {
+            const option = element("option", entry.File.replace(/\.json$/i, ""));
+            option.value = entry.Path;
+            select.append(option);
+        });
+        select.disabled = false;
+        return matches;
+    }
+
+    function setEngineUrl(entry, historyMode = "push") {
+        if (!entry) return;
+        const url = new URL(window.location.href);
+        url.searchParams.set("engine", entry.File.replace(/\.json$/i, ""));
+        if (historyMode === "replace") window.history.replaceState({}, "", url);
+        else window.history.pushState({}, "", url);
+    }
+
+    async function initialize() {
+        try {
+            const cacheKey = "cci-engine-list-cache";
+            let entries = readCache(cacheKey);
+            if (!Array.isArray(entries)) {
+                const response = await fetch(
+                    "https://api.github.com/repos/computer-chess-index/cci/git/trees/main?recursive=1",
+                    { headers: { Accept: "application/vnd.github+json" } }
+                );
+                if (!response.ok) throw new Error(`GitHub-API antwortet mit HTTP ${response.status}.`);
+                const result = await response.json();
+                if (result.truncated) throw new Error("The GitHub file list was truncated.");
+                if (!Array.isArray(result.tree)) throw new Error("The GitHub response contains no file list.");
+                entries = result.tree
+                    .filter(item => item.type === "blob" && /^engines\/[^/]+\.json$/i.test(item.path))
+                    .map(item => ({
+                        File: item.path.slice("engines/".length),
+                        Path: item.path
+                    }))
+                    .sort((left, right) => left.File.localeCompare(right.File));
+                writeCache(cacheKey, entries);
+            }
+            if (!entries.length) throw new Error("No JSON files were found in the GitHub engines folder.");
+            engineEntries = entries;
+            renderEngineOptions();
+            engineSearch.disabled = false;
+            const requested = new URLSearchParams(window.location.search).get("engine");
+            let lastEngine = null;
+            try { lastEngine = localStorage.getItem("cci-last-engine"); } catch {}
+            const selected = requested
+                ? entries.find(entry => entry.File === requested || entry.File.replace(/\.json$/i, "") === requested)
+                : entries.find(entry => entry.Path === lastEngine) || entries.find(entry => entry.File === "Stockfish.json");
+            if (selected) {
+                select.value = selected.Path;
+                setEngineUrl(selected, "replace");
+            }
+            const loadSelectedEngine = (historyMode = "push") => {
+                const entry = entries.find(candidate => candidate.Path === select.value);
+                if (!entry) return;
+                setEngineUrl(entry, historyMode);
+                loadEngine(entry);
+            };
+            select.addEventListener("change", () => loadSelectedEngine("push"));
+            engineSearch.addEventListener("input", () => {
+                const matches = renderEngineOptions(engineSearch.value);
+                if (matches?.length) {
+                    select.value = matches[0].Path;
+                    setEngineUrl(matches[0], "replace");
+                    loadEngine(matches[0]);
+                }
+            });
+            window.addEventListener("popstate", () => {
+                const requestedName = new URLSearchParams(window.location.search).get("engine");
+                const entry = entries.find(candidate =>
+                    candidate.File === requestedName || candidate.File.replace(/\.json$/i, "") === requestedName
+                );
+                if (!entry) return;
+                renderEngineOptions();
+                select.value = entry.Path;
+                engineSearch.value = "";
+                loadEngine(entry);
+            });
+            await loadSelectedEngine("replace");
+        } catch (error) {
+            showStatus(`GitHub engine list could not be loaded: ${error.message}`, true, initialize);
+        }
+    }
+
+    initialize();
+</script>
+</body>
+</html>
