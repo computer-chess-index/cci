@@ -3,7 +3,7 @@
     "Name": "Tulpar",
     "Author": "Şeref Gül",
     "Home": "https://github.com/Resfiu/tulpar-engine",
-    "Generated": "2026-12-20 23:40:19",
+    "Generated": "2026-12-21 07:20:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tulpar+<version>&body=###%20Engine%20name%0ATulpar%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -39,7 +39,7 @@
           "Version": "1.0",
           "Published": "2026-12-07",
           "STC": 2954,
-          "LTC": 3289,
+          "LTC": 3290,
           "VLTC": 3352,
           "Comment": null
         }
@@ -54,7 +54,7 @@
           "Published": "2026-12-07",
           "STC": 3119,
           "LTC": 3416,
-          "VLTC": 3448,
+          "VLTC": 3449,
           "Comment": null
         }
       ]
@@ -70,11 +70,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3448,
+      "Elo": 3449,
       "Range": 44,
       "Matches": 140,
       "Score": "53%",
-      "AverageOpponentElo": 3379.0,
+      "AverageOpponentElo": 3382.0,
       "Draws": "69%"
     },
     {
@@ -83,7 +83,7 @@
       "Variant": "E1",
       "Elo": 3352,
       "Range": 29,
-      "Matches": 322,
+      "Matches": 326,
       "Score": "56%",
       "AverageOpponentElo": 3268.0,
       "Draws": "66%"
@@ -91,46 +91,46 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3416,
-      "Range": 38,
-      "Matches": 184,
-      "Score": "54%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3289,
+      "Elo": 3290,
       "Range": 33,
-      "Matches": 256,
+      "Matches": 260,
       "Score": "53%",
       "AverageOpponentElo": 3241.0,
       "Draws": "59%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3119,
+      "Elo": 3416,
       "Range": 37,
-      "Matches": 220,
-      "Score": "57%",
-      "AverageOpponentElo": 3050.0,
-      "Draws": "47%"
+      "Matches": 192,
+      "Score": "53%",
+      "AverageOpponentElo": 3356.0,
+      "Draws": "65%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2954,
-      "Range": 35,
-      "Matches": 260,
+      "Range": 34,
+      "Matches": 264,
       "Score": "55%",
-      "AverageOpponentElo": 2892.0,
+      "AverageOpponentElo": 2893.0,
       "Draws": "43%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3119,
+      "Range": 36,
+      "Matches": 232,
+      "Score": "56%",
+      "AverageOpponentElo": 3055.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
