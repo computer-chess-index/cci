@@ -3,7 +3,7 @@
     "Name": "Gull",
     "Author": "Demichev Vadim",
     "Home": "https://github.com/basil00/Gull",
-    "Generated": "2026-12-20 22:36:54",
+    "Generated": "2026-12-21 06:20:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3",
     "description": null,
     "descriptionShort": null,
@@ -66,23 +66,12 @@
     {
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2982,
-      "Range": 27,
-      "Matches": 422,
-      "Score": "49%",
-      "AverageOpponentElo": 2984.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2921,
+      "Elo": 2920,
       "Range": 25,
-      "Matches": 512,
-      "Score": "51%",
-      "AverageOpponentElo": 2907.0,
+      "Matches": 524,
+      "Score": "50%",
+      "AverageOpponentElo": 2908.0,
       "Draws": "35%"
     },
     {
@@ -95,6 +84,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3001.0,
       "Draws": "39%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2984,
+      "Range": 27,
+      "Matches": 422,
+      "Score": "49%",
+      "AverageOpponentElo": 2985.0,
+      "Draws": "38%"
     },
     {
       "Version": "3",
@@ -122,11 +122,11 @@
       "Version": "3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2712,
+      "Elo": 2714,
       "Range": 30,
-      "Matches": 368,
+      "Matches": 372,
       "Score": "49%",
-      "AverageOpponentElo": 2723.0,
+      "AverageOpponentElo": 2726.0,
       "Draws": "31%"
     }
   ],
