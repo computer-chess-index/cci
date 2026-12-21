@@ -3,7 +3,7 @@
     "Name": "Carp",
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-20 22:06:37",
+    "Generated": "2026-12-21 05:51:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
     "description": null,
     "descriptionShort": null,
@@ -63,7 +63,7 @@
         {
           "Version": "3.0.1",
           "Published": "2023-09-25",
-          "STC": 2951,
+          "STC": 2952,
           "LTC": 3225,
           "VLTC": 3317,
           "Comment": null
@@ -78,8 +78,8 @@
           "Version": "3.0.1",
           "Published": "2023-09-25",
           "STC": 3069,
-          "LTC": 3312,
-          "VLTC": 3406,
+          "LTC": 3313,
+          "VLTC": 3410,
           "Comment": null
         }
       ]
@@ -106,20 +106,20 @@
       "Variant": "E1",
       "Elo": 3317,
       "Range": 21,
-      "Matches": 588,
+      "Matches": 612,
       "Score": "54%",
-      "AverageOpponentElo": 3287.0,
+      "AverageOpponentElo": 3289.0,
       "Draws": "65%"
     },
     {
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3406,
+      "Elo": 3410,
       "Range": 27,
-      "Matches": 350,
+      "Matches": 354,
       "Score": "54%",
-      "AverageOpponentElo": 3371.0,
+      "AverageOpponentElo": 3372.0,
       "Draws": "65%"
     },
     {
@@ -150,7 +150,7 @@
       "Variant": "E1",
       "Elo": 3225,
       "Range": 23,
-      "Matches": 507,
+      "Matches": 511,
       "Score": "48%",
       "AverageOpponentElo": 3241.0,
       "Draws": "60%"
@@ -159,11 +159,11 @@
       "Version": "3.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3312,
+      "Elo": 3313,
       "Range": 26,
       "Matches": 384,
       "Score": "49%",
-      "AverageOpponentElo": 3316.0,
+      "AverageOpponentElo": 3318.0,
       "Draws": "60%"
     },
     {
@@ -181,9 +181,9 @@
       "Version": "3.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2951,
+      "Elo": 2952,
       "Range": 23,
-      "Matches": 586,
+      "Matches": 590,
       "Score": "49%",
       "AverageOpponentElo": 2966.0,
       "Draws": "44%"
@@ -194,9 +194,9 @@
       "Variant": "P1",
       "Elo": 3069,
       "Range": 27,
-      "Matches": 392,
+      "Matches": 396,
       "Score": "49%",
-      "AverageOpponentElo": 3073.0,
+      "AverageOpponentElo": 3074.0,
       "Draws": "51%"
     }
   ],
