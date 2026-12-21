@@ -3,7 +3,7 @@
     "Name": "Chesslabnnet",
     "Author": null,
     "Home": "https://github.com/juansaturn2-arch/ChesslabNnet9",
-    "Generated": "2026-12-20 22:12:32",
+    "Generated": "2026-12-21 05:57:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesslabnnet+<version>&body=###%20Engine%20name%0AChesslabnnet%0A%0A###%20Version%0A9.0",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2026-11-15",
           "STC": 2743,
           "LTC": 3087,
-          "VLTC": 3182,
+          "VLTC": 3181,
           "Comment": null
         }
       ]
@@ -47,8 +47,8 @@
         {
           "Version": "9.0",
           "Published": "2026-11-15",
-          "STC": 2880,
-          "LTC": 3152,
+          "STC": 2881,
+          "LTC": 3154,
           "VLTC": 3258,
           "Comment": null
         }
@@ -66,32 +66,32 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3258,
-      "Range": 40,
-      "Matches": 170,
+      "Range": 39,
+      "Matches": 174,
       "Score": "51%",
-      "AverageOpponentElo": 3243.0,
-      "Draws": "60%"
+      "AverageOpponentElo": 3245.0,
+      "Draws": "59%"
     },
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3182,
+      "Elo": 3181,
       "Range": 30,
       "Matches": 304,
       "Score": "52%",
-      "AverageOpponentElo": 3156.0,
+      "AverageOpponentElo": 3155.0,
       "Draws": "57%"
     },
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3152,
+      "Elo": 3154,
       "Range": 33,
       "Matches": 272,
       "Score": "50%",
-      "AverageOpponentElo": 3152.0,
+      "AverageOpponentElo": 3154.0,
       "Draws": "49%"
     },
     {
@@ -109,11 +109,11 @@
       "Version": "9.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2880,
+      "Elo": 2881,
       "Range": 33,
       "Matches": 288,
       "Score": "56%",
-      "AverageOpponentElo": 2823.0,
+      "AverageOpponentElo": 2824.0,
       "Draws": "44%"
     },
     {
@@ -122,9 +122,9 @@
       "Variant": "E1",
       "Elo": 2743,
       "Range": 30,
-      "Matches": 346,
+      "Matches": 350,
       "Score": "49%",
-      "AverageOpponentElo": 2746.0,
+      "AverageOpponentElo": 2745.0,
       "Draws": "35%"
     }
   ],
