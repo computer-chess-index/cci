@@ -3,7 +3,7 @@
     "Name": "StreetTiger",
     "Author": "John Redmond",
     "Home": "https://github.com/StreetTigerEngine/street-tiger",
-    "Generated": "2026-12-20 23:33:38",
+    "Generated": "2026-12-21 07:14:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+StreetTiger+<version>&body=###%20Engine%20name%0AStreetTiger%0A%0A###%20Version%0A2.0",
     "description": null,
     "descriptionShort": null,
@@ -33,9 +33,9 @@
         {
           "Version": "2.0",
           "Published": "2026-12-14",
-          "STC": 2152,
-          "LTC": 2483,
-          "VLTC": 2560,
+          "STC": 2153,
+          "LTC": 2487,
+          "VLTC": 2564,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "2.0",
           "Published": "2026-12-14",
-          "STC": 2292,
-          "LTC": 2518,
-          "VLTC": 2529,
+          "STC": 2294,
+          "LTC": 2519,
+          "VLTC": 2530,
           "Comment": null
         }
       ]
@@ -65,67 +65,67 @@
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2529,
+      "Elo": 2530,
       "Range": 64,
       "Matches": 84,
       "Score": "51%",
-      "AverageOpponentElo": 2516.0,
+      "AverageOpponentElo": 2519.0,
       "Draws": "24%"
     },
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2560,
-      "Range": 38,
-      "Matches": 244,
-      "Score": "48%",
-      "AverageOpponentElo": 2577.0,
+      "Elo": 2564,
+      "Range": 37,
+      "Matches": 248,
+      "Score": "49%",
+      "AverageOpponentElo": 2576.0,
       "Draws": "23%"
     },
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2518,
+      "Elo": 2519,
       "Range": 50,
       "Matches": 140,
       "Score": "48%",
-      "AverageOpponentElo": 2535.0,
+      "AverageOpponentElo": 2537.0,
       "Draws": "19%"
     },
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2483,
+      "Elo": 2487,
       "Range": 29,
-      "Matches": 426,
+      "Matches": 450,
       "Score": "58%",
-      "AverageOpponentElo": 2398.0,
-      "Draws": "19%"
+      "AverageOpponentElo": 2403.0,
+      "Draws": "20%"
     },
     {
       "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2292,
+      "Elo": 2294,
       "Range": 51,
       "Matches": 146,
       "Score": "46%",
-      "AverageOpponentElo": 2334.0,
+      "AverageOpponentElo": 2336.0,
       "Draws": "16%"
     },
     {
       "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2152,
-      "Range": 34,
-      "Matches": 324,
+      "Elo": 2153,
+      "Range": 33,
+      "Matches": 340,
       "Score": "44%",
-      "AverageOpponentElo": 2214.0,
-      "Draws": "19%"
+      "AverageOpponentElo": 2210.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
