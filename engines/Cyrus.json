@@ -3,7 +3,7 @@
     "Name": "Cyrus",
     "Author": "Steve Maughan",
     "Home": "https://github.com/stevemaughan/Cyrus-IS-Chess",
-    "Generated": "2026-12-20 22:18:24",
+    "Generated": "2026-12-21 06:03:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cyrus+<version>&body=###%20Engine%20name%0ACyrus%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -47,9 +47,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-10-22",
-          "STC": 1505,
-          "LTC": 1689,
-          "VLTC": 1796,
+          "STC": 1507,
+          "LTC": 1690,
+          "VLTC": 1797,
           "Comment": null
         }
       ]
@@ -65,11 +65,11 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1796,
+      "Elo": 1797,
       "Range": 43,
       "Matches": 184,
       "Score": "45%",
-      "AverageOpponentElo": 1851.0,
+      "AverageOpponentElo": 1854.0,
       "Draws": "32%"
     },
     {
@@ -80,18 +80,18 @@
       "Range": 29,
       "Matches": 418,
       "Score": "45%",
-      "AverageOpponentElo": 1767.0,
+      "AverageOpponentElo": 1766.0,
       "Draws": "28%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1689,
+      "Elo": 1690,
       "Range": 38,
       "Matches": 238,
       "Score": "50%",
-      "AverageOpponentElo": 1694.0,
+      "AverageOpponentElo": 1696.0,
       "Draws": "27%"
     },
     {
@@ -102,18 +102,18 @@
       "Range": 30,
       "Matches": 388,
       "Score": "52%",
-      "AverageOpponentElo": 1615.0,
+      "AverageOpponentElo": 1613.0,
       "Draws": "28%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1505,
+      "Elo": 1507,
       "Range": 34,
       "Matches": 302,
       "Score": "54%",
-      "AverageOpponentElo": 1478.0,
+      "AverageOpponentElo": 1480.0,
       "Draws": "25%"
     },
     {
@@ -122,10 +122,10 @@
       "Variant": "E1",
       "Elo": 1488,
       "Range": 30,
-      "Matches": 380,
+      "Matches": 384,
       "Score": "51%",
       "AverageOpponentElo": 1480.0,
-      "Draws": "28%"
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
