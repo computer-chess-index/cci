@@ -3,7 +3,7 @@
     "Name": "CleverGirl2",
     "Author": "Seth Kasmann",
     "Home": "https://github.com/aglasscage/clever-girl2",
-    "Generated": "2026-12-20 22:14:54",
+    "Generated": "2026-12-21 05:59:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CleverGirl2+<version>&body=###%20Engine%20name%0ACleverGirl2%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -40,7 +40,7 @@
           "Published": "2026-12-05",
           "STC": 3293,
           "LTC": 3525,
-          "VLTC": 3560,
+          "VLTC": 3561,
           "Comment": null
         }
       ]
@@ -52,9 +52,9 @@
         {
           "Version": "2.1",
           "Published": "2026-12-05",
-          "STC": 3414,
-          "LTC": 3572,
-          "VLTC": 3615,
+          "STC": 3418,
+          "LTC": 3573,
+          "VLTC": 3618,
           "Comment": null
         }
       ]
@@ -70,34 +70,23 @@
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3615,
+      "Elo": 3618,
       "Range": 53,
       "Matches": 104,
       "Score": "66%",
-      "AverageOpponentElo": 3413.0,
+      "AverageOpponentElo": 3416.0,
       "Draws": "65%"
     },
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3560,
-      "Range": 47,
-      "Matches": 126,
+      "Elo": 3561,
+      "Range": 44,
+      "Matches": 138,
       "Score": "59%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3572,
-      "Range": 42,
-      "Matches": 148,
-      "Score": "59%",
-      "AverageOpponentElo": 3465.0,
-      "Draws": "76%"
+      "AverageOpponentElo": 3370.0,
+      "Draws": "74%"
     },
     {
       "Version": "2.1",
@@ -105,10 +94,21 @@
       "Variant": "E1",
       "Elo": 3525,
       "Range": 32,
-      "Matches": 272,
+      "Matches": 276,
       "Score": "59%",
       "AverageOpponentElo": 3391.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3573,
+      "Range": 42,
+      "Matches": 148,
+      "Score": "59%",
+      "AverageOpponentElo": 3467.0,
+      "Draws": "76%"
     },
     {
       "Version": "2.1",
@@ -125,12 +125,12 @@
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3414,
-      "Range": 36,
-      "Matches": 204,
-      "Score": "52%",
-      "AverageOpponentElo": 3374.0,
-      "Draws": "68%"
+      "Elo": 3418,
+      "Range": 35,
+      "Matches": 216,
+      "Score": "53%",
+      "AverageOpponentElo": 3378.0,
+      "Draws": "69%"
     }
   ],
   "TestConditions": {
