@@ -3,7 +3,7 @@
     "Name": "Allayachess",
     "Author": null,
     "Home": "https://github.com/Dawidgda/AllayaChess",
-    "Generated": "2026-12-21 05:38:26",
+    "Generated": "2026-12-22 05:38:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Allayachess+<version>&body=###%20Engine%20name%0AAllayachess%0A%0A###%20Version%0A2.1",
     "description": null,
     "descriptionShort": null,
@@ -83,9 +83,9 @@
         {
           "Version": "2.1",
           "Published": "2026-09-14",
-          "STC": 2043,
-          "LTC": 2421,
-          "VLTC": 2545,
+          "STC": 2040,
+          "LTC": 2418,
+          "VLTC": 2542,
           "Comment": null
         }
       ]
@@ -117,21 +117,21 @@
       "Variant": "P1",
       "Elo": 2601,
       "Range": 48,
-      "Matches": 142,
+      "Matches": 146,
       "Score": "53%",
-      "AverageOpponentElo": 2566.0,
-      "Draws": "32%"
+      "AverageOpponentElo": 2568.0,
+      "Draws": "31%"
     },
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2545,
+      "Elo": 2542,
       "Range": 28,
-      "Matches": 424,
+      "Matches": 432,
       "Score": "55%",
       "AverageOpponentElo": 2495.0,
-      "Draws": "32%"
+      "Draws": "33%"
     },
     {
       "Version": "2.1",
@@ -141,18 +141,18 @@
       "Range": 33,
       "Matches": 308,
       "Score": "55%",
-      "AverageOpponentElo": 2460.0,
+      "AverageOpponentElo": 2458.0,
       "Draws": "33%"
     },
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2421,
-      "Range": 36,
-      "Matches": 246,
+      "Elo": 2418,
+      "Range": 35,
+      "Matches": 250,
       "Score": "51%",
-      "AverageOpponentElo": 2408.0,
+      "AverageOpponentElo": 2407.0,
       "Draws": "39%"
     },
     {
@@ -163,18 +163,18 @@
       "Range": 39,
       "Matches": 212,
       "Score": "51%",
-      "AverageOpponentElo": 2138.0,
+      "AverageOpponentElo": 2137.0,
       "Draws": "29%"
     },
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2043,
+      "Elo": 2040,
       "Range": 34,
       "Matches": 288,
       "Score": "50%",
-      "AverageOpponentElo": 2043.0,
+      "AverageOpponentElo": 2040.0,
       "Draws": "30%"
     }
   ],
