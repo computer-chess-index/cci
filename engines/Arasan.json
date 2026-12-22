@@ -3,7 +3,7 @@
     "Name": "Arasan",
     "Author": "Jon Dart",
     "Home": "https://github.com/jdart1/arasan-chess",
-    "Generated": "2026-12-21 05:41:08",
+    "Generated": "2026-12-22 05:41:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arasan+<version>&body=###%20Engine%20name%0AArasan%0A%0A###%20Version%0A26.0",
     "description": null,
     "descriptionShort": null,
@@ -73,9 +73,9 @@
         {
           "Version": "26.0",
           "Published": "2026-07-24",
-          "STC": 3168,
-          "LTC": 3429,
-          "VLTC": 3461,
+          "STC": 3166,
+          "LTC": 3426,
+          "VLTC": 3459,
           "Comment": null
         }
       ]
@@ -129,17 +129,6 @@
     {
       "Version": "26.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3461,
-      "Range": 25,
-      "Matches": 380,
-      "Score": "49%",
-      "AverageOpponentElo": 3472.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "26.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3483,
       "Range": 27,
@@ -161,6 +150,17 @@
     },
     {
       "Version": "26.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3459,
+      "Range": 25,
+      "Matches": 388,
+      "Score": "49%",
+      "AverageOpponentElo": 3468.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "26.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3449,
@@ -176,20 +176,20 @@
       "Variant": "P1",
       "Elo": 3492,
       "Range": 28,
-      "Matches": 306,
+      "Matches": 310,
       "Score": "48%",
       "AverageOpponentElo": 3505.0,
-      "Draws": "78%"
+      "Draws": "79%"
     },
     {
       "Version": "26.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3429,
+      "Elo": 3426,
       "Range": 23,
       "Matches": 460,
       "Score": "49%",
-      "AverageOpponentElo": 3436.0,
+      "AverageOpponentElo": 3433.0,
       "Draws": "77%"
     },
     {
@@ -218,11 +218,11 @@
       "Version": "26.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3168,
+      "Elo": 3166,
       "Range": 22,
       "Matches": 562,
       "Score": "49%",
-      "AverageOpponentElo": 3177.0,
+      "AverageOpponentElo": 3174.0,
       "Draws": "60%"
     },
     {
