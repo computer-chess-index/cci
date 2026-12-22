@@ -3,7 +3,7 @@
     "Name": "GreKo",
     "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2026-12-21 06:19:57",
+    "Generated": "2026-12-22 06:22:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
     "description": null,
     "descriptionShort": null,
@@ -67,11 +67,11 @@
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2565,
+      "Elo": 2564,
       "Range": 28,
       "Matches": 462,
       "Score": "51%",
-      "AverageOpponentElo": 2533.0,
+      "AverageOpponentElo": 2531.0,
       "Draws": "25%"
     },
     {
@@ -89,22 +89,22 @@
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2622,
+      "Elo": 2620,
       "Range": 29,
-      "Matches": 430,
+      "Matches": 434,
       "Score": "50%",
-      "AverageOpponentElo": 2608.0,
+      "AverageOpponentElo": 2607.0,
       "Draws": "24%"
     },
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2226,
+      "Elo": 2225,
       "Range": 28,
       "Matches": 432,
       "Score": "48%",
-      "AverageOpponentElo": 2244.0,
+      "AverageOpponentElo": 2242.0,
       "Draws": "25%"
     },
     {
@@ -122,12 +122,12 @@
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2288,
+      "Elo": 2291,
       "Range": 33,
-      "Matches": 320,
-      "Score": "49%",
+      "Matches": 324,
+      "Score": "50%",
       "AverageOpponentElo": 2309.0,
-      "Draws": "23%"
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
