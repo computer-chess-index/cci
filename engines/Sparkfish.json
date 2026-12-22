@@ -3,7 +3,7 @@
     "Name": "Sparkfish",
     "Author": "Charles Everett",
     "Home": "https://github.com/Lester-chess/SparkFish-NNUE-Chess-Engine",
-    "Generated": "2026-12-21 07:12:18",
+    "Generated": "2026-12-22 07:16:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sparkfish+<version>&body=###%20Engine%20name%0ASparkfish%0A%0A###%20Version%0A4.0",
     "description": null,
     "descriptionShort": null,
@@ -58,9 +58,9 @@
         {
           "Version": "4.0",
           "Published": "2026-11-25",
-          "STC": 2911,
-          "LTC": 3227,
-          "VLTC": 3312,
+          "STC": 2908,
+          "LTC": 3224,
+          "VLTC": 3309,
           "Comment": null
         }
       ]
@@ -89,24 +89,35 @@
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3401,
-      "Range": 34,
-      "Matches": 224,
-      "Score": "52%",
-      "AverageOpponentElo": 3360.0,
+      "Variant": "E1",
+      "Elo": 3309,
+      "Range": 28,
+      "Matches": 344,
+      "Score": "53%",
+      "AverageOpponentElo": 3264.0,
       "Draws": "68%"
     },
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3312,
-      "Range": 28,
-      "Matches": 344,
-      "Score": "53%",
-      "AverageOpponentElo": 3267.0,
+      "Variant": "P1",
+      "Elo": 3401,
+      "Range": 34,
+      "Matches": 224,
+      "Score": "52%",
+      "AverageOpponentElo": 3359.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3224,
+      "Range": 25,
+      "Matches": 432,
+      "Score": "53%",
+      "AverageOpponentElo": 3186.0,
+      "Draws": "58%"
     },
     {
       "Version": "4.0",
@@ -118,17 +129,6 @@
       "Score": "56%",
       "AverageOpponentElo": 3255.0,
       "Draws": "64%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3227,
-      "Range": 25,
-      "Matches": 432,
-      "Score": "53%",
-      "AverageOpponentElo": 3187.0,
-      "Draws": "58%"
     },
     {
       "Version": "4.0",
@@ -145,11 +145,11 @@
       "Version": "4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2911,
+      "Elo": 2908,
       "Range": 26,
       "Matches": 456,
       "Score": "54%",
-      "AverageOpponentElo": 2865.0,
+      "AverageOpponentElo": 2863.0,
       "Draws": "44%"
     }
   ],
