@@ -3,7 +3,7 @@
     "Name": "Hypernova",
     "Author": null,
     "Home": "https://github.com/samarthkalani0-lab/hypernova",
-    "Generated": "2026-12-21 06:24:07",
+    "Generated": "2026-12-22 06:26:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hypernova+<version>&body=###%20Engine%20name%0AHypernova%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -38,9 +38,9 @@
         {
           "Version": "1.0",
           "Published": "2026-10-24",
-          "STC": 2527,
-          "LTC": 2812,
-          "VLTC": 2898,
+          "STC": 2525,
+          "LTC": 2809,
+          "VLTC": 2896,
           "Comment": null
         }
       ]
@@ -53,8 +53,8 @@
           "Version": "1.0",
           "Published": "2026-10-24",
           "STC": 2637,
-          "LTC": 2884,
-          "VLTC": 2984,
+          "LTC": 2882,
+          "VLTC": 2982,
           "Comment": null
         }
       ]
@@ -70,7 +70,7 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2984,
+      "Elo": 2982,
       "Range": 37,
       "Matches": 220,
       "Score": "51%",
@@ -81,29 +81,29 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2898,
+      "Elo": 2896,
       "Range": 24,
       "Matches": 550,
       "Score": "56%",
-      "AverageOpponentElo": 2838.0,
+      "AverageOpponentElo": 2835.0,
       "Draws": "39%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2812,
+      "Elo": 2809,
       "Range": 30,
       "Matches": 360,
       "Score": "53%",
-      "AverageOpponentElo": 2768.0,
+      "AverageOpponentElo": 2766.0,
       "Draws": "37%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2884,
+      "Elo": 2882,
       "Range": 34,
       "Matches": 272,
       "Score": "51%",
@@ -114,9 +114,9 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2527,
+      "Elo": 2525,
       "Range": 31,
-      "Matches": 336,
+      "Matches": 340,
       "Score": "53%",
       "AverageOpponentElo": 2495.0,
       "Draws": "31%"
