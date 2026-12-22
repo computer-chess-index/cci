@@ -3,7 +3,7 @@
     "Name": "Carp",
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-21 05:51:43",
+    "Generated": "2026-12-22 05:52:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
     "description": null,
     "descriptionShort": null,
@@ -64,8 +64,8 @@
           "Version": "3.0.1",
           "Published": "2023-09-25",
           "STC": 2952,
-          "LTC": 3225,
-          "VLTC": 3317,
+          "LTC": 3222,
+          "VLTC": 3316,
           "Comment": null
         }
       ]
@@ -79,7 +79,7 @@
           "Published": "2023-09-25",
           "STC": 3069,
           "LTC": 3313,
-          "VLTC": 3410,
+          "VLTC": 3409,
           "Comment": null
         }
       ]
@@ -104,22 +104,22 @@
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3317,
+      "Elo": 3316,
       "Range": 21,
-      "Matches": 612,
+      "Matches": 616,
       "Score": "54%",
-      "AverageOpponentElo": 3289.0,
-      "Draws": "65%"
+      "AverageOpponentElo": 3286.0,
+      "Draws": "64%"
     },
     {
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3410,
+      "Elo": 3409,
       "Range": 27,
-      "Matches": 354,
+      "Matches": 358,
       "Score": "54%",
-      "AverageOpponentElo": 3372.0,
+      "AverageOpponentElo": 3374.0,
       "Draws": "65%"
     },
     {
@@ -148,11 +148,11 @@
       "Version": "3.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3225,
+      "Elo": 3222,
       "Range": 23,
-      "Matches": 511,
-      "Score": "48%",
-      "AverageOpponentElo": 3241.0,
+      "Matches": 519,
+      "Score": "47%",
+      "AverageOpponentElo": 3240.0,
       "Draws": "60%"
     },
     {
@@ -182,10 +182,10 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2952,
-      "Range": 23,
-      "Matches": 590,
+      "Range": 22,
+      "Matches": 602,
       "Score": "49%",
-      "AverageOpponentElo": 2966.0,
+      "AverageOpponentElo": 2963.0,
       "Draws": "44%"
     },
     {
