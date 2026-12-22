@@ -3,7 +3,7 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-21 06:49:26",
+    "Generated": "2026-12-22 06:53:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -33,9 +33,9 @@
         {
           "Version": "1.0",
           "Published": "2026-09-08",
-          "STC": 1373,
-          "LTC": 1632,
-          "VLTC": 1715,
+          "STC": 1369,
+          "LTC": 1629,
+          "VLTC": 1712,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "1.0",
           "Published": "2026-09-08",
-          "STC": 1419,
-          "LTC": 1706,
-          "VLTC": 1790,
+          "STC": 1420,
+          "LTC": 1713,
+          "VLTC": 1789,
           "Comment": null
         }
       ]
@@ -73,28 +73,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1790,
-      "Range": 62,
-      "Matches": 104,
-      "Score": "48%",
-      "AverageOpponentElo": 1816.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1715,
-      "Range": 41,
-      "Matches": 224,
-      "Score": "55%",
-      "AverageOpponentElo": 1652.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1814,
       "Range": 64,
@@ -105,14 +83,25 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1789,
+      "Range": 62,
+      "Matches": 104,
+      "Score": "48%",
+      "AverageOpponentElo": 1814.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1632,
-      "Range": 42,
-      "Matches": 236,
-      "Score": "51%",
-      "AverageOpponentElo": 1615.0,
-      "Draws": "15%"
+      "Elo": 1712,
+      "Range": 41,
+      "Matches": 224,
+      "Score": "55%",
+      "AverageOpponentElo": 1651.0,
+      "Draws": "20%"
     },
     {
       "Version": "1.0",
@@ -129,23 +118,23 @@
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1706,
-      "Range": 59,
-      "Matches": 112,
-      "Score": "46%",
-      "AverageOpponentElo": 1802.0,
-      "Draws": "17%"
+      "Elo": 1713,
+      "Range": 58,
+      "Matches": 116,
+      "Score": "47%",
+      "AverageOpponentElo": 1797.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1373,
-      "Range": 46,
-      "Matches": 182,
-      "Score": "45%",
-      "AverageOpponentElo": 1482.0,
-      "Draws": "22%"
+      "Elo": 1629,
+      "Range": 42,
+      "Matches": 236,
+      "Score": "51%",
+      "AverageOpponentElo": 1613.0,
+      "Draws": "15%"
     },
     {
       "Version": "1.0",
@@ -162,12 +151,23 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1419,
+      "Elo": 1420,
       "Range": 61,
       "Matches": 114,
       "Score": "41%",
-      "AverageOpponentElo": 1571.0,
+      "AverageOpponentElo": 1573.0,
       "Draws": "13%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1369,
+      "Range": 45,
+      "Matches": 186,
+      "Score": "45%",
+      "AverageOpponentElo": 1480.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
