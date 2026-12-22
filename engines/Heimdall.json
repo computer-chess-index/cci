@@ -3,7 +3,7 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-21 06:22:08",
+    "Generated": "2026-12-22 06:24:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -33,9 +33,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3044,
-          "LTC": 3360,
-          "VLTC": 3416,
+          "STC": 3043,
+          "LTC": 3357,
+          "VLTC": 3411,
           "Comment": null
         }
       ]
@@ -85,11 +85,11 @@
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3416,
+      "Elo": 3411,
       "Range": 25,
-      "Matches": 434,
+      "Matches": 436,
       "Score": "54%",
-      "AverageOpponentElo": 3355.0,
+      "AverageOpponentElo": 3352.0,
       "Draws": "69%"
     },
     {
@@ -107,11 +107,11 @@
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3360,
+      "Elo": 3357,
       "Range": 23,
       "Matches": 524,
       "Score": "52%",
-      "AverageOpponentElo": 3294.0,
+      "AverageOpponentElo": 3291.0,
       "Draws": "64%"
     },
     {
@@ -131,7 +131,7 @@
       "Variant": "P1",
       "Elo": 3432,
       "Range": 29,
-      "Matches": 306,
+      "Matches": 310,
       "Score": "53%",
       "AverageOpponentElo": 3389.0,
       "Draws": "64%"
@@ -140,11 +140,11 @@
       "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3044,
+      "Elo": 3043,
       "Range": 23,
-      "Matches": 546,
+      "Matches": 550,
       "Score": "47%",
-      "AverageOpponentElo": 3069.0,
+      "AverageOpponentElo": 3067.0,
       "Draws": "48%"
     },
     {
@@ -164,7 +164,7 @@
       "Variant": "P1",
       "Elo": 3197,
       "Range": 26,
-      "Matches": 430,
+      "Matches": 434,
       "Score": "47%",
       "AverageOpponentElo": 3224.0,
       "Draws": "51%"
