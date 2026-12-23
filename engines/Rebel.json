@@ -3,7 +3,7 @@
     "Name": "Rebel",
     "Author": "Ed Schroder",
     "Home": null,
-    "Generated": "2026-12-22 07:04:07",
+    "Generated": "2026-12-23 07:04:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rebel+<version>&body=###%20Engine%20name%0ARebel%0A%0A###%20Version%0A16.2",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2024-03-11",
           "STC": 3114,
           "LTC": 3389,
-          "VLTC": 3451,
+          "VLTC": 3452,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "16.2",
           "Published": "2024-03-11",
-          "STC": 3256,
-          "LTC": 3464,
-          "VLTC": 3526,
+          "STC": 3254,
+          "LTC": 3463,
+          "VLTC": 3525,
           "Comment": null
         }
       ]
@@ -73,10 +73,21 @@
     {
       "Version": "16.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3452,
+      "Range": 28,
+      "Matches": 316,
+      "Score": "51%",
+      "AverageOpponentElo": 3444.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3526,
-      "Range": 35,
-      "Matches": 204,
+      "Elo": 3525,
+      "Range": 34,
+      "Matches": 208,
       "Score": "52%",
       "AverageOpponentElo": 3501.0,
       "Draws": "76%"
@@ -91,17 +102,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3468.0,
       "Draws": "83%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3451,
-      "Range": 28,
-      "Matches": 308,
-      "Score": "51%",
-      "AverageOpponentElo": 3444.0,
-      "Draws": "78%"
     },
     {
       "Version": "16.2",
@@ -129,7 +129,7 @@
       "Version": "16.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3464,
+      "Elo": 3463,
       "Range": 28,
       "Matches": 310,
       "Score": "51%",
@@ -144,7 +144,7 @@
       "Range": 22,
       "Matches": 588,
       "Score": "47%",
-      "AverageOpponentElo": 3136.0,
+      "AverageOpponentElo": 3137.0,
       "Draws": "57%"
     },
     {
@@ -162,10 +162,10 @@
       "Version": "16.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3256,
+      "Elo": 3254,
       "Range": 25,
-      "Matches": 412,
-      "Score": "50%",
+      "Matches": 416,
+      "Score": "49%",
       "AverageOpponentElo": 3258.0,
       "Draws": "61%"
     }
