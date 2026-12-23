@@ -3,7 +3,7 @@
     "Name": "JackyChess",
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-22 06:29:32",
+    "Generated": "2026-12-23 06:30:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12",
     "description": null,
     "descriptionShort": null,
@@ -19,6 +19,11 @@
     "NeuralNetwork": "?"
   },
   "Versions": [
+    {
+      "Version": "26.12",
+      "Published": "2026-12-22",
+      "Comment": null
+    },
     {
       "Version": "25.12",
       "Published": "2025-12-03",
@@ -186,17 +191,6 @@
     {
       "Version": "25.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2655,
-      "Range": 23,
-      "Matches": 602,
-      "Score": "52%",
-      "AverageOpponentElo": 2641.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "25.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2687,
       "Range": 27,
@@ -215,6 +209,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2597.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "25.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2655,
+      "Range": 23,
+      "Matches": 602,
+      "Score": "52%",
+      "AverageOpponentElo": 2641.0,
+      "Draws": "35%"
     },
     {
       "Version": "25.12",
