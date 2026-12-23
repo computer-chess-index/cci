@@ -3,7 +3,7 @@
     "Name": "Nullstar",
     "Author": null,
     "Home": "https://github.com/jasper-sinclair/nullstar",
-    "Generated": "2026-12-22 06:51:19",
+    "Generated": "2026-12-23 06:52:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nullstar+<version>&body=###%20Engine%20name%0ANullstar%0A%0A###%20Version%0A032",
     "description": null,
     "descriptionShort": null,
@@ -43,7 +43,7 @@
         {
           "Version": "032",
           "Published": "2026-07-30",
-          "STC": 2495,
+          "STC": 2496,
           "LTC": 2816,
           "VLTC": 2885,
           "Comment": null
@@ -83,17 +83,6 @@
     {
       "Version": "032",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2885,
-      "Range": 23,
-      "Matches": 544,
-      "Score": "46%",
-      "AverageOpponentElo": 2917.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "032",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3006,
       "Range": 26,
@@ -112,6 +101,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3019.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "032",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2885,
+      "Range": 23,
+      "Matches": 544,
+      "Score": "46%",
+      "AverageOpponentElo": 2917.0,
+      "Draws": "44%"
     },
     {
       "Version": "032",
@@ -149,17 +149,6 @@
     {
       "Version": "032",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2607,
-      "Range": 32,
-      "Matches": 338,
-      "Score": "49%",
-      "AverageOpponentElo": 2589.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "032",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2655,
       "Range": 27,
@@ -172,12 +161,23 @@
       "Version": "032",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2495,
+      "Elo": 2496,
       "Range": 24,
       "Matches": 550,
       "Score": "48%",
       "AverageOpponentElo": 2515.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "032",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2607,
+      "Range": 32,
+      "Matches": 338,
+      "Score": "49%",
+      "AverageOpponentElo": 2589.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
