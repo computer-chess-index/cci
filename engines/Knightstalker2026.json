@@ -3,7 +3,7 @@
     "Name": "Knightstalker2026",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker-2026",
-    "Generated": "2026-12-22 06:34:00",
+    "Generated": "2026-12-23 06:35:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Knightstalker2026+<version>&body=###%20Engine%20name%0AKnightstalker2026%0A%0A###%20Version%0A2026.6",
     "description": null,
     "descriptionShort": null,
@@ -93,7 +93,7 @@
         {
           "Version": "2026.6",
           "Published": "2026-12-12",
-          "STC": 2479,
+          "STC": 2484,
           "LTC": 2849,
           "VLTC": 2975,
           "Comment": null
@@ -107,7 +107,7 @@
         {
           "Version": "2026.6",
           "Published": "2026-12-12",
-          "STC": 2634,
+          "STC": 2626,
           "LTC": 2948,
           "VLTC": 2985,
           "Comment": null
@@ -124,24 +124,24 @@
     {
       "Version": "2026.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2975,
-      "Range": 29,
-      "Matches": 356,
-      "Score": "51%",
-      "AverageOpponentElo": 2959.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "2026.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2985,
       "Range": 36,
       "Matches": 236,
       "Score": "54%",
-      "AverageOpponentElo": 2944.0,
+      "AverageOpponentElo": 2946.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "2026.6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2975,
+      "Range": 29,
+      "Matches": 364,
+      "Score": "51%",
+      "AverageOpponentElo": 2959.0,
+      "Draws": "44%"
     },
     {
       "Version": "2026.6",
@@ -169,22 +169,22 @@
       "Version": "2026.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2634,
-      "Range": 37,
-      "Matches": 232,
-      "Score": "55%",
-      "AverageOpponentElo": 2584.0,
-      "Draws": "33%"
+      "Elo": 2626,
+      "Range": 36,
+      "Matches": 244,
+      "Score": "54%",
+      "AverageOpponentElo": 2585.0,
+      "Draws": "35%"
     },
     {
       "Version": "2026.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2479,
-      "Range": 39,
-      "Matches": 228,
+      "Elo": 2484,
+      "Range": 38,
+      "Matches": 240,
       "Score": "51%",
-      "AverageOpponentElo": 2475.0,
+      "AverageOpponentElo": 2476.0,
       "Draws": "26%"
     }
   ],
