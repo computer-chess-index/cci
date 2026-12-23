@@ -3,7 +3,7 @@
     "Name": "ChessGM",
     "Author": "Ilyin Yegor",
     "Home": "https://github.com/CoreJust/ChessGM",
-    "Generated": "2026-12-22 05:57:46",
+    "Generated": "2026-12-23 05:57:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGM+<version>&body=###%20Engine%20name%0AChessGM%0A%0A###%20Version%0A0.7.1",
     "description": null,
     "descriptionShort": null,
@@ -48,8 +48,8 @@
         {
           "Version": "0.7.1",
           "Published": "2026-12-09",
-          "STC": 2295,
-          "LTC": 2538,
+          "STC": 2290,
+          "LTC": 2552,
           "VLTC": 2657,
           "Comment": null
         }
@@ -64,7 +64,7 @@
           "Published": "2026-12-09",
           "STC": 2399,
           "LTC": 2682,
-          "VLTC": 2738,
+          "VLTC": 2734,
           "Comment": null
         }
       ]
@@ -80,9 +80,9 @@
       "Version": "0.7.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2738,
+      "Elo": 2734,
       "Range": 37,
-      "Matches": 228,
+      "Matches": 232,
       "Score": "49%",
       "AverageOpponentElo": 2746.0,
       "Draws": "36%"
@@ -113,23 +113,12 @@
       "Version": "0.7.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2538,
-      "Range": 32,
-      "Matches": 326,
+      "Elo": 2552,
+      "Range": 29,
+      "Matches": 402,
       "Score": "55%",
-      "AverageOpponentElo": 2492.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "0.7.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2295,
-      "Range": 37,
-      "Matches": 248,
-      "Score": "47%",
-      "AverageOpponentElo": 2325.0,
-      "Draws": "25%"
+      "AverageOpponentElo": 2506.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.7.1",
@@ -139,8 +128,19 @@
       "Range": 51,
       "Matches": 136,
       "Score": "51%",
-      "AverageOpponentElo": 2391.0,
+      "AverageOpponentElo": 2392.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "0.7.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2290,
+      "Range": 37,
+      "Matches": 256,
+      "Score": "47%",
+      "AverageOpponentElo": 2322.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
