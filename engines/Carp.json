@@ -3,7 +3,7 @@
     "Name": "Carp",
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-22 05:52:08",
+    "Generated": "2026-12-23 05:52:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
     "description": null,
     "descriptionShort": null,
@@ -65,7 +65,7 @@
           "Published": "2023-09-25",
           "STC": 2952,
           "LTC": 3222,
-          "VLTC": 3316,
+          "VLTC": 3314,
           "Comment": null
         }
       ]
@@ -78,8 +78,8 @@
           "Version": "3.0.1",
           "Published": "2023-09-25",
           "STC": 3069,
-          "LTC": 3313,
-          "VLTC": 3409,
+          "LTC": 3314,
+          "VLTC": 3407,
           "Comment": null
         }
       ]
@@ -104,23 +104,23 @@
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3316,
-      "Range": 21,
-      "Matches": 616,
+      "Elo": 3314,
+      "Range": 20,
+      "Matches": 636,
       "Score": "54%",
-      "AverageOpponentElo": 3286.0,
-      "Draws": "64%"
+      "AverageOpponentElo": 3287.0,
+      "Draws": "65%"
     },
     {
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3409,
+      "Elo": 3407,
       "Range": 27,
-      "Matches": 358,
+      "Matches": 366,
       "Score": "54%",
       "AverageOpponentElo": 3374.0,
-      "Draws": "65%"
+      "Draws": "64%"
     },
     {
       "Version": "3.0.1",
@@ -159,7 +159,7 @@
       "Version": "3.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3313,
+      "Elo": 3314,
       "Range": 26,
       "Matches": 384,
       "Score": "49%",
