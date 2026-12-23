@@ -3,7 +3,7 @@
     "Name": "Fishrod",
     "Author": "Murat Can Isbilen",
     "Home": "https://github.com/Xelma123/Fishrod",
-    "Generated": "2026-12-22 06:15:58",
+    "Generated": "2026-12-23 06:17:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fishrod+<version>&body=###%20Engine%20name%0AFishrod%0A%0A###%20Version%0A0.1.0",
     "description": null,
     "descriptionShort": null,
@@ -86,17 +86,6 @@
     {
       "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2168,
-      "Range": 51,
-      "Matches": 144,
-      "Score": "49%",
-      "AverageOpponentElo": 2111.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2242,
       "Range": 58,
@@ -107,14 +96,14 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1894,
-      "Range": 57,
-      "Matches": 118,
-      "Score": "45%",
-      "AverageOpponentElo": 1945.0,
-      "Draws": "14%"
+      "Elo": 2168,
+      "Range": 51,
+      "Matches": 144,
+      "Score": "49%",
+      "AverageOpponentElo": 2111.0,
+      "Draws": "19%"
     },
     {
       "Version": "0.1.0",
@@ -126,6 +115,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2043.0,
       "Draws": "13%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1894,
+      "Range": 57,
+      "Matches": 118,
+      "Score": "45%",
+      "AverageOpponentElo": 1944.0,
+      "Draws": "14%"
     }
   ],
   "TestConditions": {
