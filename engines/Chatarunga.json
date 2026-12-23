@@ -3,7 +3,7 @@
     "Name": "Chatarunga",
     "Author": "Deedy Das",
     "Home": "https://github.com/deedy/chess-chatarunga",
-    "Generated": "2026-12-22 05:54:23",
+    "Generated": "2026-12-23 05:54:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chatarunga+<version>&body=###%20Engine%20name%0AChatarunga%0A%0A###%20Version%0A2.0.0",
     "description": null,
     "descriptionShort": null,
@@ -38,7 +38,7 @@
         {
           "Version": "2.0.0",
           "Published": "2026-11-27",
-          "STC": 3089,
+          "STC": 3087,
           "LTC": 3335,
           "VLTC": 3416,
           "Comment": null
@@ -52,8 +52,8 @@
         {
           "Version": "2.0.0",
           "Published": "2026-11-27",
-          "STC": 3187,
-          "LTC": 3441,
+          "STC": 3189,
+          "LTC": 3440,
           "VLTC": 3486,
           "Comment": null
         }
@@ -72,9 +72,9 @@
       "Variant": "P1",
       "Elo": 3486,
       "Range": 35,
-      "Matches": 216,
-      "Score": "57%",
-      "AverageOpponentElo": 3360.0,
+      "Matches": 220,
+      "Score": "58%",
+      "AverageOpponentElo": 3362.0,
       "Draws": "68%"
     },
     {
@@ -92,7 +92,7 @@
       "Version": "2.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3441,
+      "Elo": 3440,
       "Range": 26,
       "Matches": 368,
       "Score": "56%",
@@ -105,32 +105,32 @@
       "Variant": "E1",
       "Elo": 3335,
       "Range": 26,
-      "Matches": 392,
+      "Matches": 396,
       "Score": "54%",
-      "AverageOpponentElo": 3270.0,
+      "AverageOpponentElo": 3271.0,
       "Draws": "67%"
     },
     {
       "Version": "2.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3187,
+      "Elo": 3189,
       "Range": 32,
-      "Matches": 266,
+      "Matches": 274,
       "Score": "51%",
-      "AverageOpponentElo": 3162.0,
-      "Draws": "56%"
+      "AverageOpponentElo": 3163.0,
+      "Draws": "57%"
     },
     {
       "Version": "2.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3089,
-      "Range": 29,
-      "Matches": 346,
+      "Elo": 3087,
+      "Range": 28,
+      "Matches": 360,
       "Score": "50%",
       "AverageOpponentElo": 3074.0,
-      "Draws": "51%"
+      "Draws": "52%"
     }
   ],
   "TestConditions": {
