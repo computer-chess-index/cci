@@ -3,7 +3,7 @@
     "Name": "Scuff",
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/Scuff",
-    "Generated": "2026-12-22 07:10:57",
+    "Generated": "2026-12-23 07:10:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scuff+<version>&body=###%20Engine%20name%0AScuff%0A%0A###%20Version%0A0.1",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2026-03-02",
           "STC": 1972,
           "LTC": 2345,
-          "VLTC": 2448,
+          "VLTC": 2442,
           "Comment": null
         }
       ]
@@ -48,7 +48,7 @@
           "Version": "0.1",
           "Published": "2026-03-02",
           "STC": 2125,
-          "LTC": 2452,
+          "LTC": 2453,
           "VLTC": 2506,
           "Comment": null
         }
@@ -85,9 +85,9 @@
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2448,
-      "Range": 30,
-      "Matches": 408,
+      "Elo": 2442,
+      "Range": 29,
+      "Matches": 416,
       "Score": "50%",
       "AverageOpponentElo": 2437.0,
       "Draws": "24%"
@@ -102,6 +102,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2527.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2453,
+      "Range": 33,
+      "Matches": 360,
+      "Score": "56%",
+      "AverageOpponentElo": 2327.0,
+      "Draws": "20%"
     },
     {
       "Version": "0.1",
@@ -124,17 +135,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2431.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2452,
-      "Range": 33,
-      "Matches": 360,
-      "Score": "56%",
-      "AverageOpponentElo": 2326.0,
-      "Draws": "20%"
     },
     {
       "Version": "0.1",
