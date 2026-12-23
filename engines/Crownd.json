@@ -3,7 +3,7 @@
     "Name": "Crownd",
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-22 06:03:17",
+    "Generated": "2026-12-23 06:02:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -48,8 +48,8 @@
           "Version": "1.0",
           "Published": "2026-11-17",
           "STC": 3498,
-          "LTC": 3636,
-          "VLTC": 3677,
+          "LTC": 3634,
+          "VLTC": 3676,
           "Comment": null
         }
       ]
@@ -65,11 +65,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3677,
-      "Range": 33,
-      "Matches": 250,
+      "Elo": 3676,
+      "Range": 32,
+      "Matches": 254,
       "Score": "63%",
-      "AverageOpponentElo": 3510.0,
+      "AverageOpponentElo": 3511.0,
       "Draws": "72%"
     },
     {
@@ -80,8 +80,19 @@
       "Range": 26,
       "Matches": 446,
       "Score": "64%",
-      "AverageOpponentElo": 3349.0,
+      "AverageOpponentElo": 3348.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3634,
+      "Range": 36,
+      "Matches": 204,
+      "Score": "62%",
+      "AverageOpponentElo": 3448.0,
+      "Draws": "74%"
     },
     {
       "Version": "1.0",
@@ -89,21 +100,10 @@
       "Variant": "E1",
       "Elo": 3572,
       "Range": 24,
-      "Matches": 472,
+      "Matches": 476,
       "Score": "63%",
       "AverageOpponentElo": 3352.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3636,
-      "Range": 37,
-      "Matches": 200,
-      "Score": "63%",
-      "AverageOpponentElo": 3445.0,
-      "Draws": "73%"
     },
     {
       "Version": "1.0",
@@ -122,10 +122,10 @@
       "Variant": "P1",
       "Elo": 3498,
       "Range": 33,
-      "Matches": 238,
+      "Matches": 242,
       "Score": "58%",
-      "AverageOpponentElo": 3375.0,
-      "Draws": "76%"
+      "AverageOpponentElo": 3376.0,
+      "Draws": "75%"
     }
   ],
   "TestConditions": {
