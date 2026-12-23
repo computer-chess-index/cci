@@ -3,7 +3,7 @@
     "Name": "TiltEngine",
     "Author": "thealing",
     "Home": "https://github.com/thealing/TiltEngine",
-    "Generated": "2026-12-22 07:23:01",
+    "Generated": "2026-12-23 07:22:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+TiltEngine+<version>&body=###%20Engine%20name%0ATiltEngine%0A%0A###%20Version%0A1.3",
     "description": null,
     "descriptionShort": null,
@@ -43,7 +43,7 @@
         {
           "Version": "1.3",
           "Published": "2026-03-15",
-          "STC": 2101,
+          "STC": 2099,
           "LTC": 2395,
           "VLTC": 2531,
           "Comment": null
@@ -86,7 +86,7 @@
       "Variant": "E1",
       "Elo": 2531,
       "Range": 27,
-      "Matches": 467,
+      "Matches": 471,
       "Score": "49%",
       "AverageOpponentElo": 2526.0,
       "Draws": "25%"
@@ -116,6 +116,17 @@
     {
       "Version": "1.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2395,
+      "Range": 30,
+      "Matches": 384,
+      "Score": "49%",
+      "AverageOpponentElo": 2410.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2496,
       "Range": 27,
@@ -132,19 +143,19 @@
       "Range": 37,
       "Matches": 266,
       "Score": "51%",
-      "AverageOpponentElo": 2442.0,
+      "AverageOpponentElo": 2444.0,
       "Draws": "23%"
     },
     {
       "Version": "1.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2395,
-      "Range": 30,
-      "Matches": 384,
+      "Elo": 2099,
+      "Range": 28,
+      "Matches": 448,
       "Score": "49%",
-      "AverageOpponentElo": 2410.0,
-      "Draws": "27%"
+      "AverageOpponentElo": 2107.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.3",
@@ -167,17 +178,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2218.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "1.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2101,
-      "Range": 28,
-      "Matches": 448,
-      "Score": "49%",
-      "AverageOpponentElo": 2107.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
