@@ -3,7 +3,7 @@
     "Name": "Titan",
     "Author": "Jeff Powell",
     "Home": "https://github.com/jeff-pow/Titan",
-    "Generated": "2026-12-22 07:23:16",
+    "Generated": "2026-12-23 07:23:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Titan+<version>&body=###%20Engine%20name%0ATitan%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -39,7 +39,7 @@
           "Version": "1.1",
           "Published": "2024-06-09",
           "STC": 3144,
-          "LTC": 3418,
+          "LTC": 3420,
           "VLTC": 3483,
           "Comment": null
         }
@@ -81,10 +81,10 @@
       "Variant": "E1",
       "Elo": 3483,
       "Range": 28,
-      "Matches": 304,
+      "Matches": 312,
       "Score": "51%",
       "AverageOpponentElo": 3478.0,
-      "Draws": "74%"
+      "Draws": "73%"
     },
     {
       "Version": "1.1",
@@ -111,6 +111,17 @@
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3420,
+      "Range": 25,
+      "Matches": 384,
+      "Score": "50%",
+      "AverageOpponentElo": 3417.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3447,
       "Range": 11,
@@ -127,30 +138,8 @@
       "Range": 29,
       "Matches": 290,
       "Score": "49%",
-      "AverageOpponentElo": 3498.0,
+      "AverageOpponentElo": 3497.0,
       "Draws": "76%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3418,
-      "Range": 25,
-      "Matches": 384,
-      "Score": "50%",
-      "AverageOpponentElo": 3417.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3317,
-      "Range": 28,
-      "Matches": 332,
-      "Score": "50%",
-      "AverageOpponentElo": 3313.0,
-      "Draws": "65%"
     },
     {
       "Version": "1.1",
@@ -158,7 +147,7 @@
       "Variant": "E1",
       "Elo": 3144,
       "Range": 20,
-      "Matches": 654,
+      "Matches": 658,
       "Score": "48%",
       "AverageOpponentElo": 3159.0,
       "Draws": "61%"
@@ -173,6 +162,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3244.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3317,
+      "Range": 28,
+      "Matches": 336,
+      "Score": "50%",
+      "AverageOpponentElo": 3313.0,
+      "Draws": "65%"
     }
   ],
   "TestConditions": {
