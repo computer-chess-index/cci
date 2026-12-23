@@ -3,7 +3,7 @@
     "Name": "Rybka",
     "Author": "Vasik Rajlich",
     "Home": null,
-    "Generated": "2026-12-22 07:08:54",
+    "Generated": "2026-12-23 07:08:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a",
     "description": null,
     "descriptionShort": null,
@@ -66,17 +66,6 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2811,
-      "Range": 13,
-      "Matches": 1884,
-      "Score": "50%",
-      "AverageOpponentElo": 2807.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2742,
       "Range": 26,
@@ -98,14 +87,14 @@
     },
     {
       "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2314,
+      "Elo": 2811,
       "Range": 13,
-      "Matches": 2226,
-      "Score": "45%",
-      "AverageOpponentElo": 2368.0,
-      "Draws": "23%"
+      "Matches": 1884,
+      "Score": "50%",
+      "AverageOpponentElo": 2807.0,
+      "Draws": "34%"
     },
     {
       "Version": "2.3.2a",
@@ -126,8 +115,19 @@
       "Range": 35,
       "Matches": 308,
       "Score": "44%",
-      "AverageOpponentElo": 2134.0,
+      "AverageOpponentElo": 2136.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2314,
+      "Range": 13,
+      "Matches": 2226,
+      "Score": "45%",
+      "AverageOpponentElo": 2368.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
