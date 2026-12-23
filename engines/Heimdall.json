@@ -3,7 +3,7 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-22 06:24:36",
+    "Generated": "2026-12-23 06:26:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2025-09-25",
           "STC": 3043,
           "LTC": 3357,
-          "VLTC": 3411,
+          "VLTC": 3413,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3197,
-          "LTC": 3432,
-          "VLTC": 3471,
+          "STC": 3198,
+          "LTC": 3430,
+          "VLTC": 3470,
           "Comment": null
         }
       ]
@@ -73,28 +73,6 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3471,
-      "Range": 28,
-      "Matches": 326,
-      "Score": "55%",
-      "AverageOpponentElo": 3394.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3411,
-      "Range": 25,
-      "Matches": 436,
-      "Score": "54%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3434,
       "Range": 22,
@@ -105,14 +83,25 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3470,
+      "Range": 28,
+      "Matches": 326,
+      "Score": "55%",
+      "AverageOpponentElo": 3394.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3357,
-      "Range": 23,
-      "Matches": 524,
-      "Score": "52%",
-      "AverageOpponentElo": 3291.0,
-      "Draws": "64%"
+      "Elo": 3413,
+      "Range": 25,
+      "Matches": 438,
+      "Score": "54%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "69%"
     },
     {
       "Version": "1.4.2",
@@ -129,7 +118,7 @@
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3432,
+      "Elo": 3430,
       "Range": 29,
       "Matches": 310,
       "Score": "53%",
@@ -138,14 +127,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3043,
+      "Elo": 3357,
       "Range": 23,
-      "Matches": 550,
-      "Score": "47%",
-      "AverageOpponentElo": 3067.0,
-      "Draws": "48%"
+      "Matches": 524,
+      "Score": "52%",
+      "AverageOpponentElo": 3291.0,
+      "Draws": "64%"
     },
     {
       "Version": "1.4.2",
@@ -162,12 +151,23 @@
       "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3197,
+      "Elo": 3198,
       "Range": 26,
-      "Matches": 434,
+      "Matches": 438,
       "Score": "47%",
-      "AverageOpponentElo": 3224.0,
+      "AverageOpponentElo": 3225.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3043,
+      "Range": 23,
+      "Matches": 550,
+      "Score": "47%",
+      "AverageOpponentElo": 3067.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
