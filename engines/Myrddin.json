@@ -3,7 +3,7 @@
     "Name": "Myrddin",
     "Author": "John Merlino",
     "Home": "https://github.com/JVMerlino/Myrddin",
-    "Generated": "2026-12-22 06:47:10",
+    "Generated": "2026-12-23 06:48:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Myrddin+<version>&body=###%20Engine%20name%0AMyrddin%0A%0A###%20Version%0A0.96",
     "description": null,
     "descriptionShort": null,
@@ -104,7 +104,7 @@
           "Version": "0.95",
           "Published": "2026-04-23",
           "STC": 2593,
-          "LTC": 2973,
+          "LTC": 2978,
           "VLTC": 3098,
           "Comment": null
         }
@@ -161,7 +161,7 @@
       "Range": 33,
       "Matches": 256,
       "Score": "48%",
-      "AverageOpponentElo": 3189.0,
+      "AverageOpponentElo": 3190.0,
       "Draws": "53%"
     },
     {
@@ -170,7 +170,7 @@
       "Variant": "E1",
       "Elo": 3092,
       "Range": 24,
-      "Matches": 516,
+      "Matches": 520,
       "Score": "53%",
       "AverageOpponentElo": 3032.0,
       "Draws": "47%"
@@ -192,9 +192,9 @@
       "Variant": "P1",
       "Elo": 3074,
       "Range": 24,
-      "Matches": 488,
+      "Matches": 492,
       "Score": "49%",
-      "AverageOpponentElo": 3079.0,
+      "AverageOpponentElo": 3081.0,
       "Draws": "52%"
     },
     {
@@ -207,6 +207,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2978.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "0.96",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2753,
+      "Range": 28,
+      "Matches": 418,
+      "Score": "48%",
+      "AverageOpponentElo": 2768.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.96",
@@ -231,28 +242,6 @@
       "Draws": "32%"
     },
     {
-      "Version": "0.96",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2753,
-      "Range": 28,
-      "Matches": 418,
-      "Score": "48%",
-      "AverageOpponentElo": 2768.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "0.95",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2990,
-      "Range": 39,
-      "Matches": 190,
-      "Score": "48%",
-      "AverageOpponentElo": 3011.0,
-      "Draws": "47%"
-    },
-    {
       "Version": "0.95",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
@@ -271,8 +260,19 @@
       "Range": 48,
       "Matches": 136,
       "Score": "49%",
-      "AverageOpponentElo": 3102.0,
+      "AverageOpponentElo": 3104.0,
       "Draws": "42%"
+    },
+    {
+      "Version": "0.95",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2990,
+      "Range": 39,
+      "Matches": 190,
+      "Score": "48%",
+      "AverageOpponentElo": 3011.0,
+      "Draws": "47%"
     },
     {
       "Version": "0.95",
@@ -289,12 +289,12 @@
       "Version": "0.95",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2973,
-      "Range": 42,
-      "Matches": 184,
+      "Elo": 2978,
+      "Range": 41,
+      "Matches": 192,
       "Score": "46%",
       "AverageOpponentElo": 3009.0,
-      "Draws": "37%"
+      "Draws": "36%"
     },
     {
       "Version": "0.95",
@@ -306,17 +306,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2912.0,
       "Draws": "43%"
-    },
-    {
-      "Version": "0.95",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2635,
-      "Range": 29,
-      "Matches": 398,
-      "Score": "52%",
-      "AverageOpponentElo": 2614.0,
-      "Draws": "33%"
     },
     {
       "Version": "0.95",
@@ -339,6 +328,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2472.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "0.95",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2635,
+      "Range": 29,
+      "Matches": 398,
+      "Score": "52%",
+      "AverageOpponentElo": 2614.0,
+      "Draws": "33%"
     },
     {
       "Version": "0.94",
@@ -425,7 +425,7 @@
           2762
         ],
         "LTC": [
-          2973,
+          2978,
           3074
         ],
         "VLTC": [
