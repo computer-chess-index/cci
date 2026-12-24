@@ -3,7 +3,7 @@
     "Name": "Hakkapeliitta",
     "Author": "Mikko Aarnos",
     "Home": "https://github.com/mAarnos/Hakkapeliitta",
-    "Generated": "2026-12-23 06:25:00",
+    "Generated": "2026-12-24 06:23:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hakkapeliitta+<version>&body=###%20Engine%20name%0AHakkapeliitta%0A%0A###%20Version%0A3.0",
     "description": null,
     "descriptionShort": null,
@@ -77,24 +77,24 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2839,
-      "Range": 30,
-      "Matches": 400,
-      "Score": "56%",
-      "AverageOpponentElo": 2780.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2712,
+      "Elo": 2711,
       "Range": 26,
       "Matches": 480,
       "Score": "50%",
       "AverageOpponentElo": 2711.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2836,
+      "Range": 30,
+      "Matches": 404,
+      "Score": "55%",
+      "AverageOpponentElo": 2781.0,
+      "Draws": "28%"
     },
     {
       "Version": "3.0",
@@ -110,24 +110,24 @@
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2531,
-      "Range": 33,
-      "Matches": 330,
-      "Score": "48%",
-      "AverageOpponentElo": 2566.0,
-      "Draws": "26%"
+      "Variant": "E1",
+      "Elo": 2429,
+      "Range": 27,
+      "Matches": 443,
+      "Score": "50%",
+      "AverageOpponentElo": 2429.0,
+      "Draws": "30%"
     },
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2430,
-      "Range": 27,
-      "Matches": 443,
-      "Score": "50%",
-      "AverageOpponentElo": 2430.0,
-      "Draws": "30%"
+      "Variant": "P1",
+      "Elo": 2533,
+      "Range": 33,
+      "Matches": 330,
+      "Score": "48%",
+      "AverageOpponentElo": 2568.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
