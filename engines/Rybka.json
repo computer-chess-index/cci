@@ -3,7 +3,7 @@
     "Name": "Rybka",
     "Author": "Vasik Rajlich",
     "Home": null,
-    "Generated": "2026-12-23 07:08:48",
+    "Generated": "2026-12-24 07:08:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a",
     "description": null,
     "descriptionShort": null,
@@ -66,24 +66,13 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2742,
-      "Range": 26,
-      "Matches": 498,
-      "Score": "51%",
-      "AverageOpponentElo": 2719.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2789,
-      "Range": 33,
-      "Matches": 312,
-      "Score": "55%",
-      "AverageOpponentElo": 2666.0,
-      "Draws": "32%"
+      "Elo": 2784,
+      "Range": 32,
+      "Matches": 328,
+      "Score": "54%",
+      "AverageOpponentElo": 2673.0,
+      "Draws": "31%"
     },
     {
       "Version": "2.3.2a",
@@ -98,24 +87,24 @@
     },
     {
       "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1974,
-      "Range": 28,
-      "Matches": 468,
-      "Score": "43%",
-      "AverageOpponentElo": 2052.0,
-      "Draws": "21%"
+      "Elo": 2742,
+      "Range": 26,
+      "Matches": 502,
+      "Score": "51%",
+      "AverageOpponentElo": 2718.0,
+      "Draws": "31%"
     },
     {
       "Version": "2.3.2a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2070,
+      "Elo": 2071,
       "Range": 35,
       "Matches": 308,
       "Score": "44%",
-      "AverageOpponentElo": 2136.0,
+      "AverageOpponentElo": 2137.0,
       "Draws": "21%"
     },
     {
@@ -128,6 +117,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2368.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1975,
+      "Range": 28,
+      "Matches": 472,
+      "Score": "43%",
+      "AverageOpponentElo": 2051.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
