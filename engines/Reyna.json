@@ -3,7 +3,7 @@
     "Name": "Reyna",
     "Author": "Renz Targa",
     "Home": "https://github.com/renztarga/Reyna",
-    "Generated": "2026-12-23 07:05:23",
+    "Generated": "2026-12-24 07:04:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Reyna+<version>&body=###%20Engine%20name%0AReyna%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -33,9 +33,9 @@
         {
           "Version": "1.0",
           "Published": "2025-10-20",
-          "STC": 2144,
+          "STC": 2142,
           "LTC": 2461,
-          "VLTC": 2527,
+          "VLTC": 2525,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "1.0",
           "Published": "2025-10-20",
-          "STC": 2244,
+          "STC": 2245,
           "LTC": 2518,
-          "VLTC": 2595,
+          "VLTC": 2599,
           "Comment": null
         }
       ]
@@ -73,28 +73,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2595,
-      "Range": 33,
-      "Matches": 356,
-      "Score": "57%",
-      "AverageOpponentElo": 2412.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2527,
-      "Range": 26,
-      "Matches": 505,
-      "Score": "48%",
-      "AverageOpponentElo": 2538.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2600,
       "Range": 23,
@@ -105,13 +83,35 @@
     },
     {
       "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2599,
+      "Range": 32,
+      "Matches": 364,
+      "Score": "57%",
+      "AverageOpponentElo": 2418.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2525,
+      "Range": 26,
+      "Matches": 513,
+      "Score": "48%",
+      "AverageOpponentElo": 2537.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2518,
       "Range": 35,
-      "Matches": 304,
-      "Score": "50%",
-      "AverageOpponentElo": 2514.0,
+      "Matches": 306,
+      "Score": "49%",
+      "AverageOpponentElo": 2516.0,
       "Draws": "23%"
     },
     {
@@ -122,7 +122,7 @@
       "Range": 26,
       "Matches": 512,
       "Score": "51%",
-      "AverageOpponentElo": 2434.0,
+      "AverageOpponentElo": 2433.0,
       "Draws": "29%"
     },
     {
@@ -139,12 +139,23 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2245,
+      "Range": 32,
+      "Matches": 340,
+      "Score": "49%",
+      "AverageOpponentElo": 2253.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2144,
+      "Elo": 2142,
       "Range": 27,
-      "Matches": 460,
-      "Score": "48%",
-      "AverageOpponentElo": 2183.0,
+      "Matches": 464,
+      "Score": "47%",
+      "AverageOpponentElo": 2182.0,
       "Draws": "28%"
     },
     {
@@ -157,17 +168,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2307.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2244,
-      "Range": 32,
-      "Matches": 340,
-      "Score": "49%",
-      "AverageOpponentElo": 2253.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
