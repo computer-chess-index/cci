@@ -3,7 +3,7 @@
     "Name": "Titan",
     "Author": "Jeff Powell",
     "Home": "https://github.com/jeff-pow/Titan",
-    "Generated": "2026-12-23 07:23:14",
+    "Generated": "2026-12-24 07:23:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Titan+<version>&body=###%20Engine%20name%0ATitan%0A%0A###%20Version%0A1.1",
     "description": null,
     "descriptionShort": null,
@@ -52,9 +52,9 @@
         {
           "Version": "1.1",
           "Published": "2024-06-09",
-          "STC": 3317,
-          "LTC": 3492,
-          "VLTC": 3546,
+          "STC": 3318,
+          "LTC": 3495,
+          "VLTC": 3548,
           "Comment": null
         }
       ]
@@ -81,10 +81,10 @@
       "Variant": "E1",
       "Elo": 3483,
       "Range": 28,
-      "Matches": 312,
+      "Matches": 316,
       "Score": "51%",
-      "AverageOpponentElo": 3478.0,
-      "Draws": "73%"
+      "AverageOpponentElo": 3476.0,
+      "Draws": "74%"
     },
     {
       "Version": "1.1",
@@ -101,11 +101,11 @@
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3546,
+      "Elo": 3548,
       "Range": 37,
       "Matches": 172,
       "Score": "50%",
-      "AverageOpponentElo": 3546.0,
+      "AverageOpponentElo": 3548.0,
       "Draws": "80%"
     },
     {
@@ -134,11 +134,11 @@
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3492,
+      "Elo": 3495,
       "Range": 29,
-      "Matches": 290,
+      "Matches": 294,
       "Score": "49%",
-      "AverageOpponentElo": 3497.0,
+      "AverageOpponentElo": 3499.0,
       "Draws": "76%"
     },
     {
@@ -167,12 +167,12 @@
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3317,
+      "Elo": 3318,
       "Range": 28,
-      "Matches": 336,
+      "Matches": 340,
       "Score": "50%",
-      "AverageOpponentElo": 3313.0,
-      "Draws": "65%"
+      "AverageOpponentElo": 3314.0,
+      "Draws": "64%"
     }
   ],
   "TestConditions": {
