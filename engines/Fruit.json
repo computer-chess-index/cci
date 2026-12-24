@@ -3,7 +3,7 @@
     "Name": "Fruit",
     "Author": "Fabien Letouzey",
     "Home": null,
-    "Generated": "2026-12-23 06:19:38",
+    "Generated": "2026-12-24 06:17:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fruit+<version>&body=###%20Engine%20name%0AFruit%0A%0A###%20Version%0A2.3.1",
     "description": null,
     "descriptionShort": null,
@@ -77,17 +77,6 @@
     {
       "Version": "2.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2336,
-      "Range": 13,
-      "Matches": 2074,
-      "Score": "49%",
-      "AverageOpponentElo": 2354.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "2.3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2295,
       "Range": 32,
@@ -99,13 +88,24 @@
     {
       "Version": "2.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2336,
+      "Range": 13,
+      "Matches": 2074,
+      "Score": "49%",
+      "AverageOpponentElo": 2354.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "2.3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2223,
       "Range": 29,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "50%",
-      "AverageOpponentElo": 2230.0,
-      "Draws": "24%"
+      "AverageOpponentElo": 2229.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
