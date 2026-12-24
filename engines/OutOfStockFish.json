@@ -3,7 +3,7 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-23 06:53:52",
+    "Generated": "2026-12-24 06:52:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -47,9 +47,9 @@
         {
           "Version": "1.0",
           "Published": "2026-09-08",
-          "STC": 1420,
+          "STC": 1422,
           "LTC": 1713,
-          "VLTC": 1789,
+          "VLTC": 1790,
           "Comment": null
         }
       ]
@@ -85,11 +85,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1789,
+      "Elo": 1790,
       "Range": 62,
       "Matches": 104,
       "Score": "48%",
-      "AverageOpponentElo": 1813.0,
+      "AverageOpponentElo": 1814.0,
       "Draws": "17%"
     },
     {
@@ -106,23 +106,12 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1750,
-      "Range": 60,
-      "Matches": 112,
-      "Score": "46%",
-      "AverageOpponentElo": 1802.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1713,
       "Range": 58,
       "Matches": 116,
       "Score": "47%",
-      "AverageOpponentElo": 1796.0,
+      "AverageOpponentElo": 1797.0,
       "Draws": "16%"
     },
     {
@@ -138,20 +127,20 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1349,
+      "Elo": 1750,
       "Range": 60,
-      "Matches": 106,
-      "Score": "47%",
-      "AverageOpponentElo": 1399.0,
-      "Draws": "22%"
+      "Matches": 112,
+      "Score": "46%",
+      "AverageOpponentElo": 1802.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1420,
+      "Elo": 1422,
       "Range": 61,
       "Matches": 114,
       "Score": "41%",
@@ -167,6 +156,17 @@
       "Matches": 186,
       "Score": "45%",
       "AverageOpponentElo": 1478.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1349,
+      "Range": 60,
+      "Matches": 106,
+      "Score": "47%",
+      "AverageOpponentElo": 1399.0,
       "Draws": "22%"
     }
   ],
