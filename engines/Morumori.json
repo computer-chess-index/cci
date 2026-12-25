@@ -3,8 +3,8 @@
     "Name": "Morumori",
     "Author": "D. Kováč, A. H. Štefkov",
     "Home": "https://github.com/damiankovac0-pixel/MoruMori-1-releases",
-    "Generated": "2026-12-24 06:45:45",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Morumori+<version>&body=###%20Engine%20name%0AMorumori%0A%0A###%20Version%0A",
+    "Generated": "2026-12-25 06:42:17",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Morumori+<version>&body=###%20Engine%20name%0AMorumori%0A%0A###%20Version%0A0.2.3",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -29,12 +29,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "0.2.3",
+          "Published": "2026-12-14",
+          "STC": 3074,
+          "LTC": 3294,
+          "VLTC": 3380,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "0.2.3",
+          "Published": "2026-12-14",
+          "STC": 3241,
+          "LTC": 3399,
+          "VLTC": 3484,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -42,7 +60,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "0.2.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3484,
+      "Range": 64,
+      "Matches": 72,
+      "Score": "63%",
+      "AverageOpponentElo": 3332.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3380,
+      "Range": 36,
+      "Matches": 216,
+      "Score": "56%",
+      "AverageOpponentElo": 3305.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3399,
+      "Range": 44,
+      "Matches": 138,
+      "Score": "57%",
+      "AverageOpponentElo": 3325.0,
+      "Draws": "62%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3294,
+      "Range": 82,
+      "Matches": 48,
+      "Score": "59%",
+      "AverageOpponentElo": 3160.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3241,
+      "Range": 83,
+      "Matches": 52,
+      "Score": "56%",
+      "AverageOpponentElo": 3101.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3074,
+      "Range": 43,
+      "Matches": 160,
+      "Score": "55%",
+      "AverageOpponentElo": 3013.0,
+      "Draws": "52%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
