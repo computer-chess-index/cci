@@ -3,7 +3,7 @@
     "Name": "JackyChess",
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-24 06:29:16",
+    "Generated": "2026-12-25 06:26:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12",
     "description": null,
     "descriptionShort": null,
@@ -119,8 +119,8 @@
           "Version": "25.12",
           "Published": "2025-12-03",
           "STC": null,
-          "LTC": 2587,
-          "VLTC": 2739,
+          "LTC": 2588,
+          "VLTC": 2742,
           "Comment": null
         }
       ]
@@ -133,8 +133,8 @@
           "Version": "25.12",
           "Published": "2025-12-03",
           "STC": null,
-          "LTC": 2687,
-          "VLTC": 2751,
+          "LTC": 2691,
+          "VLTC": 2755,
           "Comment": null
         }
       ]
@@ -158,6 +158,17 @@
     {
       "Version": "25.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2742,
+      "Range": 25,
+      "Matches": 562,
+      "Score": "53%",
+      "AverageOpponentElo": 2699.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "25.12",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2772,
       "Range": 25,
@@ -170,23 +181,23 @@
       "Version": "25.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2751,
+      "Elo": 2755,
       "Range": 30,
       "Matches": 374,
       "Score": "55%",
-      "AverageOpponentElo": 2687.0,
+      "AverageOpponentElo": 2691.0,
       "Draws": "33%"
     },
     {
       "Version": "25.12",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2739,
-      "Range": 25,
-      "Matches": 562,
-      "Score": "53%",
-      "AverageOpponentElo": 2697.0,
-      "Draws": "30%"
+      "Elo": 2588,
+      "Range": 28,
+      "Matches": 422,
+      "Score": "49%",
+      "AverageOpponentElo": 2597.0,
+      "Draws": "28%"
     },
     {
       "Version": "25.12",
@@ -203,23 +214,12 @@
       "Version": "25.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2687,
+      "Elo": 2691,
       "Range": 27,
       "Matches": 470,
       "Score": "53%",
-      "AverageOpponentElo": 2622.0,
+      "AverageOpponentElo": 2626.0,
       "Draws": "29%"
-    },
-    {
-      "Version": "25.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2587,
-      "Range": 28,
-      "Matches": 422,
-      "Score": "49%",
-      "AverageOpponentElo": 2596.0,
-      "Draws": "28%"
     },
     {
       "Version": "25.12",
