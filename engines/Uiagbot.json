@@ -3,8 +3,8 @@
     "Name": "Uiagbot",
     "Author": "Jakob Maisch",
     "Home": "https://github.com/uiag/uiagBot",
-    "Generated": "2026-12-24 07:27:05",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uiagbot+<version>&body=###%20Engine%20name%0AUiagbot%0A%0A###%20Version%0A",
+    "Generated": "2026-12-25 07:21:12",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uiagbot+<version>&body=###%20Engine%20name%0AUiagbot%0A%0A###%20Version%0A1.5",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -29,12 +29,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.5",
+          "Published": "2026-12-17",
+          "STC": 3054,
+          "LTC": 3339,
+          "VLTC": 3376,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.5",
+          "Published": "2026-12-17",
+          "STC": 3175,
+          "LTC": 3298,
+          "VLTC": 3488,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -42,7 +60,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "1.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3488,
+      "Range": 96,
+      "Matches": 32,
+      "Score": "64%",
+      "AverageOpponentElo": 3271.0,
+      "Draws": "59%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3376,
+      "Range": 36,
+      "Matches": 214,
+      "Score": "54%",
+      "AverageOpponentElo": 3322.0,
+      "Draws": "59%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3298,
+      "Range": 98,
+      "Matches": 36,
+      "Score": "68%",
+      "AverageOpponentElo": 3078.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3339,
+      "Range": 66,
+      "Matches": 80,
+      "Score": "67%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3175,
+      "Range": 68,
+      "Matches": 70,
+      "Score": "60%",
+      "AverageOpponentElo": 3067.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3054,
+      "Range": 40,
+      "Matches": 188,
+      "Score": "55%",
+      "AverageOpponentElo": 3000.0,
+      "Draws": "47%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
