@@ -1,9 +1,9 @@
 {
   "Engine": {
     "Name": "Esper",
-    "Author": null,
+    "Author": "Peter Tran",
     "Home": "https://github.com/proc/Esper",
-    "Generated": "2026-12-24 06:12:31",
+    "Generated": "2026-12-25 06:11:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Esper+<version>&body=###%20Engine%20name%0AEsper%0A%0A###%20Version%0A",
     "description": null,
     "descriptionShort": null,
@@ -19,6 +19,11 @@
     "NeuralNetwork": "?"
   },
   "Versions": [
+    {
+      "Version": "4.1.0",
+      "Published": "2026-12-24",
+      "Comment": null
+    },
     {
       "Version": "4.0.1",
       "Published": "2026-12-22",
