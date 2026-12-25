@@ -3,7 +3,7 @@
     "Name": "Akimbo",
     "Author": "Jamie Whiting",
     "Home": "https://github.com/jw1912/akimbo",
-    "Generated": "2026-12-24 05:37:24",
+    "Generated": "2026-12-25 05:37:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Akimbo+<version>&body=###%20Engine%20name%0AAkimbo%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -84,8 +84,8 @@
           "Version": "1.0.0",
           "Published": "2024-05-26",
           "STC": 3040,
-          "LTC": 3291,
-          "VLTC": 3367,
+          "LTC": 3294,
+          "VLTC": 3366,
           "Comment": null
         }
       ]
@@ -97,9 +97,9 @@
         {
           "Version": "1.0.0",
           "Published": "2024-05-26",
-          "STC": 3227,
-          "LTC": 3386,
-          "VLTC": 3445,
+          "STC": 3229,
+          "LTC": 3387,
+          "VLTC": 3449,
           "Comment": null
         }
       ]
@@ -123,13 +123,24 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3367,
-      "Range": 22,
-      "Matches": 504,
+      "Variant": "P1",
+      "Elo": 3449,
+      "Range": 30,
+      "Matches": 278,
       "Score": "49%",
-      "AverageOpponentElo": 3376.0,
-      "Draws": "71%"
+      "AverageOpponentElo": 3455.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3366,
+      "Range": 22,
+      "Matches": 512,
+      "Score": "48%",
+      "AverageOpponentElo": 3378.0,
+      "Draws": "70%"
     },
     {
       "Version": "1.0.0",
@@ -144,35 +155,13 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3445,
-      "Range": 30,
-      "Matches": 278,
-      "Score": "49%",
-      "AverageOpponentElo": 3452.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3386,
-      "Range": 25,
-      "Matches": 398,
-      "Score": "52%",
-      "AverageOpponentElo": 3370.0,
-      "Draws": "67%"
-    },
-    {
-      "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3291,
+      "Elo": 3294,
       "Range": 23,
-      "Matches": 508,
+      "Matches": 516,
       "Score": "48%",
-      "AverageOpponentElo": 3305.0,
+      "AverageOpponentElo": 3306.0,
       "Draws": "63%"
     },
     {
@@ -188,14 +177,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3227,
-      "Range": 24,
-      "Matches": 462,
-      "Score": "48%",
-      "AverageOpponentElo": 3241.0,
-      "Draws": "58%"
+      "Elo": 3387,
+      "Range": 25,
+      "Matches": 402,
+      "Score": "51%",
+      "AverageOpponentElo": 3372.0,
+      "Draws": "67%"
     },
     {
       "Version": "1.0.0",
@@ -203,9 +192,9 @@
       "Variant": "E1",
       "Elo": 3040,
       "Range": 23,
-      "Matches": 550,
-      "Score": "46%",
-      "AverageOpponentElo": 3077.0,
+      "Matches": 554,
+      "Score": "45%",
+      "AverageOpponentElo": 3078.0,
       "Draws": "52%"
     },
     {
@@ -217,6 +206,17 @@
       "Matches": 2082,
       "Score": "50%",
       "AverageOpponentElo": 3175.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3229,
+      "Range": 24,
+      "Matches": 462,
+      "Score": "48%",
+      "AverageOpponentElo": 3244.0,
       "Draws": "58%"
     }
   ],
