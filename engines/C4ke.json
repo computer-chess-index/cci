@@ -3,7 +3,7 @@
     "Name": "C4ke",
     "Author": null,
     "Home": "https://github.com/citrus610/c4ke",
-    "Generated": "2026-12-24 05:50:57",
+    "Generated": "2026-12-25 05:50:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+C4ke+<version>&body=###%20Engine%20name%0AC4ke%0A%0A###%20Version%0A3.0",
     "description": null,
     "descriptionShort": null,
@@ -48,9 +48,9 @@
         {
           "Version": "3.0",
           "Published": "2026-01-05",
-          "STC": 2641,
-          "LTC": 3025,
-          "VLTC": 3093,
+          "STC": 2643,
+          "LTC": 3027,
+          "VLTC": 3094,
           "Comment": null
         }
       ]
@@ -62,9 +62,9 @@
         {
           "Version": "3.0",
           "Published": "2026-01-05",
-          "STC": 2736,
-          "LTC": 3110,
-          "VLTC": 3177,
+          "STC": 2741,
+          "LTC": 3113,
+          "VLTC": 3181,
           "Comment": null
         }
       ]
@@ -88,6 +88,28 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3181,
+      "Range": 29,
+      "Matches": 372,
+      "Score": "54%",
+      "AverageOpponentElo": 3119.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3094,
+      "Range": 25,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 3070.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3150,
       "Range": 24,
@@ -98,25 +120,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3177,
-      "Range": 29,
-      "Matches": 368,
-      "Score": "54%",
-      "AverageOpponentElo": 3113.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3093,
-      "Range": 25,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 3069.0,
-      "Draws": "46%"
+      "Elo": 3027,
+      "Range": 23,
+      "Matches": 554,
+      "Score": "51%",
+      "AverageOpponentElo": 3005.0,
+      "Draws": "45%"
     },
     {
       "Version": "3.0",
@@ -133,23 +144,23 @@
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3110,
+      "Elo": 3113,
       "Range": 28,
-      "Matches": 374,
+      "Matches": 378,
       "Score": "51%",
-      "AverageOpponentElo": 3092.0,
+      "AverageOpponentElo": 3094.0,
       "Draws": "46%"
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3025,
-      "Range": 23,
-      "Matches": 550,
-      "Score": "51%",
-      "AverageOpponentElo": 3004.0,
-      "Draws": "45%"
+      "Elo": 2643,
+      "Range": 25,
+      "Matches": 520,
+      "Score": "47%",
+      "AverageOpponentElo": 2669.0,
+      "Draws": "31%"
     },
     {
       "Version": "3.0",
@@ -166,23 +177,12 @@
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2736,
+      "Elo": 2741,
       "Range": 30,
       "Matches": 350,
       "Score": "49%",
-      "AverageOpponentElo": 2747.0,
+      "AverageOpponentElo": 2751.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2641,
-      "Range": 25,
-      "Matches": 520,
-      "Score": "47%",
-      "AverageOpponentElo": 2668.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
