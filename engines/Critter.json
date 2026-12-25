@@ -3,7 +3,7 @@
     "Name": "Critter",
     "Author": "Richard Vida",
     "Home": null,
-    "Generated": "2026-12-24 06:03:04",
+    "Generated": "2026-12-25 06:02:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Critter+<version>&body=###%20Engine%20name%0ACritter%0A%0A###%20Version%0A1.6a",
     "description": null,
     "descriptionShort": null,
@@ -77,23 +77,12 @@
     {
       "Version": "1.6a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1715,
-      "Range": 30,
-      "Matches": 504,
-      "Score": "39%",
-      "AverageOpponentElo": 1889.0,
-      "Draws": "14%"
-    },
-    {
-      "Version": "1.6a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1813,
+      "Elo": 1818,
       "Range": 36,
       "Matches": 368,
       "Score": "39%",
-      "AverageOpponentElo": 1986.0,
+      "AverageOpponentElo": 1990.0,
       "Draws": "11%"
     },
     {
@@ -106,6 +95,17 @@
       "Score": "55%",
       "AverageOpponentElo": 2446.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.6a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1716,
+      "Range": 30,
+      "Matches": 504,
+      "Score": "39%",
+      "AverageOpponentElo": 1890.0,
+      "Draws": "14%"
     }
   ],
   "TestConditions": {
