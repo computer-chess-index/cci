@@ -3,7 +3,7 @@
     "Name": "Beast",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/beast",
-    "Generated": "2026-12-24 05:45:29",
+    "Generated": "2026-12-25 05:45:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast+<version>&body=###%20Engine%20name%0ABeast%0A%0A###%20Version%0A3.3.3",
     "description": null,
     "descriptionShort": null,
@@ -163,17 +163,6 @@
     {
       "Version": "3.3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 963,
-      "Range": 32,
-      "Matches": 430,
-      "Score": "49%",
-      "AverageOpponentElo": 1014.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "3.3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 988,
       "Range": 41,
@@ -190,8 +179,30 @@
       "Range": 35,
       "Matches": 336,
       "Score": "45%",
-      "AverageOpponentElo": 1081.0,
+      "AverageOpponentElo": 1083.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 963,
+      "Range": 32,
+      "Matches": 430,
+      "Score": "49%",
+      "AverageOpponentElo": 1014.0,
+      "Draws": "19%"
+    },
+    {
+      "Version": "3.3.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 865,
+      "Range": 36,
+      "Matches": 348,
+      "Score": "42%",
+      "AverageOpponentElo": 1089.0,
+      "Draws": "16%"
     },
     {
       "Version": "3.3.3",
@@ -217,13 +228,13 @@
     },
     {
       "Version": "3.3.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 865,
-      "Range": 36,
-      "Matches": 348,
-      "Score": "42%",
-      "AverageOpponentElo": 1088.0,
+      "Elo": 657,
+      "Range": 41,
+      "Matches": 260,
+      "Score": "45%",
+      "AverageOpponentElo": 825.0,
       "Draws": "16%"
     },
     {
@@ -246,17 +257,6 @@
       "Matches": 132,
       "Score": "53%",
       "AverageOpponentElo": 662.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "3.3.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 657,
-      "Range": 41,
-      "Matches": 260,
-      "Score": "45%",
-      "AverageOpponentElo": 825.0,
       "Draws": "16%"
     }
   ],
