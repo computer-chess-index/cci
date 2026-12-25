@@ -3,7 +3,7 @@
     "Name": "Sargon",
     "Author": "D. Spracklen, K. Spracklen, B. Forster",
     "Home": "https://github.com/billforsternz/retro-sargon",
-    "Generated": "2026-12-24 07:09:21",
+    "Generated": "2026-12-25 07:04:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c",
     "description": null,
     "descriptionShort": null,
@@ -54,8 +54,8 @@
           "Version": "1.01c",
           "Published": "2026-12-02",
           "STC": 872,
-          "LTC": 1139,
-          "VLTC": 1287,
+          "LTC": 1141,
+          "VLTC": 1288,
           "Comment": null
         }
       ]
@@ -68,8 +68,8 @@
           "Version": "1.01c",
           "Published": "2026-12-02",
           "STC": 1045,
-          "LTC": 1119,
-          "VLTC": 1150,
+          "LTC": 1122,
+          "VLTC": 1152,
           "Comment": null
         }
       ]
@@ -84,19 +84,8 @@
     {
       "Version": "1.01c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1150,
-      "Range": 124,
-      "Matches": 36,
-      "Score": "19%",
-      "AverageOpponentElo": 1635.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.01c",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1287,
+      "Elo": 1288,
       "Range": 58,
       "Matches": 116,
       "Score": "39%",
@@ -105,25 +94,36 @@
     },
     {
       "Version": "1.01c",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1119,
-      "Range": 265,
-      "Matches": 16,
-      "Score": "6%",
-      "AverageOpponentElo": 1864.0,
-      "Draws": "0%"
+      "Elo": 1152,
+      "Range": 124,
+      "Matches": 36,
+      "Score": "19%",
+      "AverageOpponentElo": 1636.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.01c",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1139,
+      "Elo": 1141,
       "Range": 62,
       "Matches": 110,
       "Score": "38%",
-      "AverageOpponentElo": 1354.0,
+      "AverageOpponentElo": 1355.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.01c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1122,
+      "Range": 266,
+      "Matches": 16,
+      "Score": "6%",
+      "AverageOpponentElo": 1868.0,
+      "Draws": "0%"
     },
     {
       "Version": "1.01c",
@@ -133,7 +133,7 @@
       "Range": 68,
       "Matches": 96,
       "Score": "34%",
-      "AverageOpponentElo": 1291.0,
+      "AverageOpponentElo": 1292.0,
       "Draws": "15%"
     },
     {
@@ -144,7 +144,7 @@
       "Range": 68,
       "Matches": 98,
       "Score": "37%",
-      "AverageOpponentElo": 1161.0,
+      "AverageOpponentElo": 1162.0,
       "Draws": "20%"
     }
   ],
