@@ -3,7 +3,7 @@
     "Name": "Magpie",
     "Author": "George Bland",
     "Home": "https://github.com/mrgwbland/Magpie",
-    "Generated": "2026-12-24 06:40:17",
+    "Generated": "2026-12-25 06:37:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Magpie+<version>&body=###%20Engine%20name%0AMagpie%0A%0A###%20Version%0A0.3",
     "description": null,
     "descriptionShort": null,
@@ -75,7 +75,7 @@
           "Published": "2026-08-07",
           "STC": 425,
           "LTC": 547,
-          "VLTC": 501,
+          "VLTC": 502,
           "Comment": null
         }
       ]
@@ -123,7 +123,7 @@
       "Range": 55,
       "Matches": 160,
       "Score": "38%",
-      "AverageOpponentElo": 1075.0,
+      "AverageOpponentElo": 1076.0,
       "Draws": "23%"
     },
     {
@@ -156,7 +156,7 @@
       "Range": 53,
       "Matches": 140,
       "Score": "53%",
-      "AverageOpponentElo": 764.0,
+      "AverageOpponentElo": 765.0,
       "Draws": "26%"
     },
     {
@@ -169,17 +169,6 @@
       "Score": "47%",
       "AverageOpponentElo": 740.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "0.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 589,
-      "Range": 44,
-      "Matches": 220,
-      "Score": "47%",
-      "AverageOpponentElo": 648.0,
-      "Draws": "16%"
     },
     {
       "Version": "0.3",
@@ -204,15 +193,15 @@
       "Draws": "18%"
     },
     {
-      "Version": "0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 501,
-      "Range": 114,
-      "Matches": 60,
-      "Score": "13%",
-      "AverageOpponentElo": 1553.0,
-      "Draws": "18%"
+      "Version": "0.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 589,
+      "Range": 44,
+      "Matches": 220,
+      "Score": "47%",
+      "AverageOpponentElo": 648.0,
+      "Draws": "16%"
     },
     {
       "Version": "0.2",
@@ -222,7 +211,7 @@
       "Range": 77,
       "Matches": 84,
       "Score": "22%",
-      "AverageOpponentElo": 1187.0,
+      "AverageOpponentElo": 1188.0,
       "Draws": "30%"
     },
     {
@@ -238,13 +227,35 @@
     },
     {
       "Version": "0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 502,
+      "Range": 114,
+      "Matches": 60,
+      "Score": "13%",
+      "AverageOpponentElo": 1555.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 440,
+      "Range": 46,
+      "Matches": 192,
+      "Score": "36%",
+      "AverageOpponentElo": 645.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 547,
       "Range": 106,
       "Matches": 56,
       "Score": "18%",
-      "AverageOpponentElo": 1257.0,
+      "AverageOpponentElo": 1258.0,
       "Draws": "18%"
     },
     {
@@ -260,14 +271,14 @@
     },
     {
       "Version": "0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 440,
+      "Elo": 423,
       "Range": 46,
-      "Matches": 192,
-      "Score": "36%",
-      "AverageOpponentElo": 645.0,
-      "Draws": "38%"
+      "Matches": 188,
+      "Score": "37%",
+      "AverageOpponentElo": 598.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.2",
@@ -277,7 +288,7 @@
       "Range": 87,
       "Matches": 60,
       "Score": "26%",
-      "AverageOpponentElo": 1008.0,
+      "AverageOpponentElo": 1010.0,
       "Draws": "32%"
     },
     {
@@ -290,17 +301,6 @@
       "Score": "21%",
       "AverageOpponentElo": 1156.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 423,
-      "Range": 46,
-      "Matches": 188,
-      "Score": "37%",
-      "AverageOpponentElo": 598.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
@@ -358,7 +358,7 @@
           649
         ],
         "VLTC": [
-          501,
+          502,
           570
         ]
       }
