@@ -3,7 +3,7 @@
     "Name": "Houdini",
     "Author": "Robert Houdart",
     "Home": "https://github.com/crossopterygian/Houdini_6",
-    "Generated": "2026-12-24 06:25:54",
+    "Generated": "2026-12-25 06:23:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Houdini+<version>&body=###%20Engine%20name%0AHoudini%0A%0A###%20Version%0A1.5a",
     "description": "https://stockfishchess.org/blog/2022/chessbase-stockfish-agreement/",
     "descriptionShort": null,
@@ -77,23 +77,12 @@
     {
       "Version": "1.5a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1678,
-      "Range": 31,
-      "Matches": 474,
-      "Score": "39%",
-      "AverageOpponentElo": 1874.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.5a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1851,
+      "Elo": 1855,
       "Range": 37,
       "Matches": 320,
       "Score": "41%",
-      "AverageOpponentElo": 1983.0,
+      "AverageOpponentElo": 1987.0,
       "Draws": "14%"
     },
     {
@@ -106,6 +95,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2448.0,
       "Draws": "16%"
+    },
+    {
+      "Version": "1.5a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1679,
+      "Range": 31,
+      "Matches": 474,
+      "Score": "39%",
+      "AverageOpponentElo": 1875.0,
+      "Draws": "17%"
     }
   ],
   "TestConditions": {
