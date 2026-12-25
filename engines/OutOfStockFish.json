@@ -3,7 +3,7 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-24 06:52:50",
+    "Generated": "2026-12-25 06:48:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -34,8 +34,8 @@
           "Version": "1.0",
           "Published": "2026-09-08",
           "STC": 1368,
-          "LTC": 1628,
-          "VLTC": 1710,
+          "LTC": 1629,
+          "VLTC": 1712,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "1.0",
           "Published": "2026-09-08",
-          "STC": 1422,
-          "LTC": 1713,
-          "VLTC": 1790,
+          "STC": 1430,
+          "LTC": 1719,
+          "VLTC": 1794,
           "Comment": null
         }
       ]
@@ -73,6 +73,17 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1712,
+      "Range": 41,
+      "Matches": 224,
+      "Score": "55%",
+      "AverageOpponentElo": 1650.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1814,
       "Range": 64,
@@ -85,44 +96,22 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1790,
+      "Elo": 1794,
       "Range": 62,
       "Matches": 104,
       "Score": "48%",
-      "AverageOpponentElo": 1814.0,
+      "AverageOpponentElo": 1818.0,
       "Draws": "17%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1710,
-      "Range": 41,
-      "Matches": 224,
-      "Score": "55%",
-      "AverageOpponentElo": 1650.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1713,
-      "Range": 58,
-      "Matches": 116,
-      "Score": "47%",
-      "AverageOpponentElo": 1797.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1628,
+      "Elo": 1629,
       "Range": 42,
       "Matches": 236,
       "Score": "51%",
-      "AverageOpponentElo": 1612.0,
+      "AverageOpponentElo": 1613.0,
       "Draws": "15%"
     },
     {
@@ -138,25 +127,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1422,
-      "Range": 61,
-      "Matches": 114,
-      "Score": "41%",
-      "AverageOpponentElo": 1573.0,
-      "Draws": "13%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1368,
-      "Range": 45,
-      "Matches": 186,
-      "Score": "45%",
-      "AverageOpponentElo": 1478.0,
-      "Draws": "22%"
+      "Elo": 1719,
+      "Range": 58,
+      "Matches": 116,
+      "Score": "47%",
+      "AverageOpponentElo": 1802.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.0",
@@ -167,6 +145,28 @@
       "Matches": 106,
       "Score": "47%",
       "AverageOpponentElo": 1399.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1430,
+      "Range": 59,
+      "Matches": 122,
+      "Score": "42%",
+      "AverageOpponentElo": 1562.0,
+      "Draws": "14%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1368,
+      "Range": 45,
+      "Matches": 186,
+      "Score": "45%",
+      "AverageOpponentElo": 1478.0,
       "Draws": "22%"
     }
   ],
