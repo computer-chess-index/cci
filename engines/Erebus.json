@@ -1,10 +1,10 @@
 {
   "Engine": {
     "Name": "Erebus",
-    "Author": null,
+    "Author": "Joshua Shriver",
     "Home": "https://github.com/jshriver/Erebus",
-    "Generated": "2026-12-24 06:12:19",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erebus+<version>&body=###%20Engine%20name%0AErebus%0A%0A###%20Version%0A",
+    "Generated": "2026-12-25 06:11:00",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erebus+<version>&body=###%20Engine%20name%0AErebus%0A%0A###%20Version%0A2.2.7",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -29,12 +29,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "2.2.7",
+          "Published": "2026-12-13",
+          "STC": 2892,
+          "LTC": 3283,
+          "VLTC": 3290,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "2.2.7",
+          "Published": "2026-12-13",
+          "STC": 3082,
+          "LTC": 3291,
+          "VLTC": 3347,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -42,7 +60,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "2.2.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3347,
+      "Range": 101,
+      "Matches": 44,
+      "Score": "83%",
+      "AverageOpponentElo": 2940.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3290,
+      "Range": 43,
+      "Matches": 144,
+      "Score": "59%",
+      "AverageOpponentElo": 3193.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3291,
+      "Range": 81,
+      "Matches": 44,
+      "Score": "66%",
+      "AverageOpponentElo": 3116.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3283,
+      "Range": 78,
+      "Matches": 52,
+      "Score": "64%",
+      "AverageOpponentElo": 3094.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3082,
+      "Range": 45,
+      "Matches": 132,
+      "Score": "50%",
+      "AverageOpponentElo": 3071.0,
+      "Draws": "64%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2892,
+      "Range": 37,
+      "Matches": 194,
+      "Score": "53%",
+      "AverageOpponentElo": 2863.0,
+      "Draws": "62%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
