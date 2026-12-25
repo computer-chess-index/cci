@@ -3,7 +3,7 @@
     "Name": "Eeyore",
     "Author": "Anton Maydell",
     "Home": null,
-    "Generated": "2026-12-24 06:10:24",
+    "Generated": "2026-12-25 06:09:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eeyore+<version>&body=###%20Engine%20name%0AEeyore%0A%0A###%20Version%0A1.52",
     "description": null,
     "descriptionShort": null,
@@ -77,6 +77,28 @@
     {
       "Version": "1.52",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1962,
+      "Range": 37,
+      "Matches": 258,
+      "Score": "49%",
+      "AverageOpponentElo": 1998.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.52",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1890,
+      "Range": 30,
+      "Matches": 424,
+      "Score": "49%",
+      "AverageOpponentElo": 1909.0,
+      "Draws": "19%"
+    },
+    {
+      "Version": "1.52",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1995,
       "Range": 13,
@@ -84,28 +106,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2014.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "1.52",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1889,
-      "Range": 30,
-      "Matches": 424,
-      "Score": "49%",
-      "AverageOpponentElo": 1908.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "1.52",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1958,
-      "Range": 37,
-      "Matches": 258,
-      "Score": "49%",
-      "AverageOpponentElo": 1994.0,
-      "Draws": "24%"
     }
   ],
   "TestConditions": {
