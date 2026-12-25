@@ -3,7 +3,7 @@
     "Name": "Uralochka",
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-24 07:27:22",
+    "Generated": "2026-12-25 07:21:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a",
     "description": null,
     "descriptionShort": null,
@@ -39,8 +39,8 @@
           "Version": "3.41a",
           "Published": "2024-05-04",
           "STC": null,
-          "LTC": 3420,
-          "VLTC": 3482,
+          "LTC": 3421,
+          "VLTC": 3483,
           "Comment": null
         }
       ]
@@ -53,8 +53,8 @@
           "Version": "3.41a",
           "Published": "2024-05-04",
           "STC": null,
-          "LTC": 3492,
-          "VLTC": 3556,
+          "LTC": 3497,
+          "VLTC": 3559,
           "Comment": null
         }
       ]
@@ -79,11 +79,11 @@
       "Version": "3.41a",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3482,
+      "Elo": 3483,
       "Range": 27,
       "Matches": 318,
       "Score": "49%",
-      "AverageOpponentElo": 3491.0,
+      "AverageOpponentElo": 3494.0,
       "Draws": "78%"
     },
     {
@@ -101,22 +101,33 @@
       "Version": "3.41a",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3556,
+      "Elo": 3559,
       "Range": 34,
       "Matches": 202,
       "Score": "50%",
-      "AverageOpponentElo": 3556.0,
+      "AverageOpponentElo": 3560.0,
       "Draws": "83%"
     },
     {
       "Version": "3.41a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3421,
+      "Range": 25,
+      "Matches": 406,
+      "Score": "51%",
+      "AverageOpponentElo": 3410.0,
+      "Draws": "73%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3492,
+      "Elo": 3497,
       "Range": 28,
       "Matches": 296,
       "Score": "50%",
-      "AverageOpponentElo": 3490.0,
+      "AverageOpponentElo": 3494.0,
       "Draws": "81%"
     },
     {
@@ -129,17 +140,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3453.0,
       "Draws": "81%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3420,
-      "Range": 25,
-      "Matches": 406,
-      "Score": "51%",
-      "AverageOpponentElo": 3409.0,
-      "Draws": "73%"
     },
     {
       "Version": "3.41a",
