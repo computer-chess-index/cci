@@ -3,7 +3,7 @@
     "Name": "Mite",
     "Author": "Viraj Ravani",
     "Home": "https://github.com/v3ravani/mite-chess-engine",
-    "Generated": "2026-12-25 06:40:59",
+    "Generated": "2026-12-26 06:40:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mite+<version>&body=###%20Engine%20name%0AMite%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -34,7 +34,7 @@
           "Version": "1.0.0",
           "Published": "2026-10-12",
           "STC": 1631,
-          "LTC": 1931,
+          "LTC": 1929,
           "VLTC": 2060,
           "Comment": null
         }
@@ -64,35 +64,24 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2060,
-      "Range": 30,
-      "Matches": 416,
-      "Score": "47%",
-      "AverageOpponentElo": 2124.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2106,
       "Range": 38,
       "Matches": 272,
       "Score": "49%",
-      "AverageOpponentElo": 2125.0,
+      "AverageOpponentElo": 2126.0,
       "Draws": "19%"
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1931,
-      "Range": 31,
-      "Matches": 398,
-      "Score": "50%",
-      "AverageOpponentElo": 1928.0,
-      "Draws": "15%"
+      "Elo": 2060,
+      "Range": 30,
+      "Matches": 416,
+      "Score": "47%",
+      "AverageOpponentElo": 2125.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.0.0",
@@ -107,13 +96,24 @@
     },
     {
       "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1929,
+      "Range": 31,
+      "Matches": 402,
+      "Score": "50%",
+      "AverageOpponentElo": 1928.0,
+      "Draws": "15%"
+    },
+    {
+      "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1697,
       "Range": 37,
       "Matches": 288,
       "Score": "53%",
-      "AverageOpponentElo": 1652.0,
+      "AverageOpponentElo": 1654.0,
       "Draws": "16%"
     },
     {
@@ -124,7 +124,7 @@
       "Range": 31,
       "Matches": 392,
       "Score": "54%",
-      "AverageOpponentElo": 1566.0,
+      "AverageOpponentElo": 1567.0,
       "Draws": "18%"
     }
   ],
