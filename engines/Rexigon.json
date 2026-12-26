@@ -3,7 +3,7 @@
     "Name": "Rexigon",
     "Author": null,
     "Home": "https://github.com/silentshark-uk/rexigon",
-    "Generated": "2026-12-25 07:00:12",
+    "Generated": "2026-12-26 07:00:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rexigon+<version>&body=###%20Engine%20name%0ARexigon%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2025-11-30",
           "STC": 1895,
           "LTC": 2240,
-          "VLTC": 2357,
+          "VLTC": 2358,
           "Comment": null
         }
       ]
@@ -49,7 +49,7 @@
           "Published": "2025-11-30",
           "STC": 1994,
           "LTC": 2269,
-          "VLTC": 2388,
+          "VLTC": 2390,
           "Comment": null
         }
       ]
@@ -73,17 +73,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2357,
-      "Range": 31,
-      "Matches": 388,
-      "Score": "50%",
-      "AverageOpponentElo": 2375.0,
-      "Draws": "17%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2444,
       "Range": 26,
@@ -96,23 +85,23 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2388,
+      "Elo": 2390,
       "Range": 38,
       "Matches": 276,
       "Score": "52%",
-      "AverageOpponentElo": 2375.0,
+      "AverageOpponentElo": 2377.0,
       "Draws": "17%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2240,
-      "Range": 29,
-      "Matches": 454,
-      "Score": "55%",
-      "AverageOpponentElo": 2186.0,
-      "Draws": "19%"
+      "Elo": 2358,
+      "Range": 31,
+      "Matches": 388,
+      "Score": "50%",
+      "AverageOpponentElo": 2375.0,
+      "Draws": "17%"
     },
     {
       "Version": "1.0",
@@ -133,8 +122,19 @@
       "Range": 35,
       "Matches": 306,
       "Score": "50%",
-      "AverageOpponentElo": 2269.0,
+      "AverageOpponentElo": 2271.0,
       "Draws": "15%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2240,
+      "Range": 29,
+      "Matches": 454,
+      "Score": "55%",
+      "AverageOpponentElo": 2186.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.0",
@@ -155,7 +155,7 @@
       "Range": 35,
       "Matches": 312,
       "Score": "49%",
-      "AverageOpponentElo": 2009.0,
+      "AverageOpponentElo": 2010.0,
       "Draws": "15%"
     },
     {
