@@ -3,7 +3,7 @@
     "Name": "Oxide",
     "Author": "Miguel Angel De la Vega Rodríguez",
     "Home": "https://github.com/Miguevrgo/Oxide",
-    "Generated": "2026-12-25 06:49:14",
+    "Generated": "2026-12-26 06:49:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oxide+<version>&body=###%20Engine%20name%0AOxide%0A%0A###%20Version%0A3.0.0",
     "description": null,
     "descriptionShort": null,
@@ -63,7 +63,7 @@
         {
           "Version": "3.0.0",
           "Published": "2026-08-31",
-          "STC": 2997,
+          "STC": 2998,
           "LTC": 3270,
           "VLTC": 3359,
           "Comment": null
@@ -77,9 +77,9 @@
         {
           "Version": "3.0.0",
           "Published": "2026-08-31",
-          "STC": 3152,
-          "LTC": 3390,
-          "VLTC": 3443,
+          "STC": 3154,
+          "LTC": 3393,
+          "VLTC": 3444,
           "Comment": null
         }
       ]
@@ -115,11 +115,11 @@
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3443,
+      "Elo": 3444,
       "Range": 30,
       "Matches": 262,
       "Score": "51%",
-      "AverageOpponentElo": 3437.0,
+      "AverageOpponentElo": 3438.0,
       "Draws": "77%"
     },
     {
@@ -148,12 +148,12 @@
       "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3390,
+      "Elo": 3393,
       "Range": 24,
-      "Matches": 436,
+      "Matches": 440,
       "Score": "50%",
-      "AverageOpponentElo": 3393.0,
-      "Draws": "73%"
+      "AverageOpponentElo": 3394.0,
+      "Draws": "74%"
     },
     {
       "Version": "3.0.0",
@@ -161,7 +161,7 @@
       "Variant": "E1",
       "Elo": 3270,
       "Range": 22,
-      "Matches": 540,
+      "Matches": 544,
       "Score": "49%",
       "AverageOpponentElo": 3278.0,
       "Draws": "67%"
@@ -181,20 +181,20 @@
       "Version": "3.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3152,
+      "Elo": 3154,
       "Range": 26,
       "Matches": 418,
       "Score": "47%",
-      "AverageOpponentElo": 3174.0,
+      "AverageOpponentElo": 3177.0,
       "Draws": "55%"
     },
     {
       "Version": "3.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2997,
+      "Elo": 2998,
       "Range": 22,
-      "Matches": 600,
+      "Matches": 604,
       "Score": "46%",
       "AverageOpponentElo": 3031.0,
       "Draws": "52%"
