@@ -3,7 +3,7 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-25 06:18:28",
+    "Generated": "2026-12-26 06:18:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08",
     "description": null,
     "descriptionShort": null,
@@ -35,7 +35,7 @@
           "Published": "2026-02-08",
           "STC": 1307,
           "LTC": 1451,
-          "VLTC": 1519,
+          "VLTC": 1520,
           "Comment": null
         }
       ]
@@ -96,23 +96,12 @@
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1519,
+      "Elo": 1520,
       "Range": 27,
-      "Matches": 466,
+      "Matches": 470,
       "Score": "52%",
       "AverageOpponentElo": 1530.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1563,
-      "Range": 22,
-      "Matches": 652,
-      "Score": "49%",
-      "AverageOpponentElo": 1578.0,
-      "Draws": "37%"
     },
     {
       "Version": "2026.02.08",
@@ -138,14 +127,14 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1372,
-      "Range": 26,
-      "Matches": 552,
-      "Score": "56%",
-      "AverageOpponentElo": 1283.0,
-      "Draws": "33%"
+      "Elo": 1563,
+      "Range": 22,
+      "Matches": 652,
+      "Score": "49%",
+      "AverageOpponentElo": 1578.0,
+      "Draws": "37%"
     },
     {
       "Version": "2026.02.08",
@@ -168,6 +157,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1304.0,
       "Draws": "36%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1372,
+      "Range": 26,
+      "Matches": 552,
+      "Score": "56%",
+      "AverageOpponentElo": 1283.0,
+      "Draws": "33%"
     }
   ],
   "TestConditions": {
