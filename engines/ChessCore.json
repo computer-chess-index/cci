@@ -3,7 +3,7 @@
     "Name": "ChessCore",
     "Author": "Adam Berent",
     "Home": "https://github.com/3583Bytes/ChessCore",
-    "Generated": "2026-12-25 05:56:24",
+    "Generated": "2026-12-26 05:56:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessCore+<version>&body=###%20Engine%20name%0AChessCore%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
@@ -60,7 +60,7 @@
           "Published": "2026-06-24",
           "STC": 1345,
           "LTC": 1683,
-          "VLTC": 1806,
+          "VLTC": 1808,
           "Comment": null
         },
         {
@@ -146,19 +146,8 @@
     {
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1878,
-      "Range": 34,
-      "Matches": 292,
-      "Score": "45%",
-      "AverageOpponentElo": 1955.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1806,
+      "Elo": 1808,
       "Range": 28,
       "Matches": 424,
       "Score": "49%",
@@ -178,14 +167,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1759,
+      "Elo": 1878,
       "Range": 34,
-      "Matches": 284,
-      "Score": "47%",
-      "AverageOpponentElo": 1798.0,
-      "Draws": "34%"
+      "Matches": 292,
+      "Score": "45%",
+      "AverageOpponentElo": 1955.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.2.0",
@@ -195,7 +184,7 @@
       "Range": 28,
       "Matches": 412,
       "Score": "49%",
-      "AverageOpponentElo": 1706.0,
+      "AverageOpponentElo": 1708.0,
       "Draws": "40%"
     },
     {
@@ -211,14 +200,14 @@
     },
     {
       "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1345,
-      "Range": 28,
-      "Matches": 420,
-      "Score": "51%",
-      "AverageOpponentElo": 1358.0,
-      "Draws": "35%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1759,
+      "Range": 34,
+      "Matches": 284,
+      "Score": "47%",
+      "AverageOpponentElo": 1798.0,
+      "Draws": "34%"
     },
     {
       "Version": "1.2.0",
@@ -239,8 +228,19 @@
       "Range": 35,
       "Matches": 268,
       "Score": "49%",
-      "AverageOpponentElo": 1436.0,
+      "AverageOpponentElo": 1438.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1345,
+      "Range": 28,
+      "Matches": 420,
+      "Score": "51%",
+      "AverageOpponentElo": 1358.0,
+      "Draws": "35%"
     },
     {
       "Version": "1.1.5",
@@ -483,7 +483,7 @@
         ],
         "VLTC": [
           1067,
-          1806
+          1808
         ]
       },
       "P1": {
