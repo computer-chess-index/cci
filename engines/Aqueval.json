@@ -3,7 +3,7 @@
     "Name": "Aqueval",
     "Author": "Deniz",
     "Home": "https://github.com/scarcities/aqueval-chess",
-    "Generated": "2026-12-25 05:40:57",
+    "Generated": "2026-12-26 05:40:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aqueval+<version>&body=###%20Engine%20name%0AAqueval%0A%0A###%20Version%0A1.1.0",
     "description": null,
     "descriptionShort": null,
@@ -39,8 +39,8 @@
           "Version": "1.1.0",
           "Published": "2026-11-08",
           "STC": 2801,
-          "LTC": 3025,
-          "VLTC": 3144,
+          "LTC": 3028,
+          "VLTC": 3147,
           "Comment": null
         }
       ]
@@ -52,9 +52,9 @@
         {
           "Version": "1.1.0",
           "Published": "2026-11-08",
-          "STC": 2880,
-          "LTC": 3144,
-          "VLTC": 3217,
+          "STC": 2881,
+          "LTC": 3147,
+          "VLTC": 3220,
           "Comment": null
         }
       ]
@@ -70,55 +70,55 @@
       "Version": "1.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3217,
+      "Elo": 3220,
       "Range": 38,
       "Matches": 208,
       "Score": "55%",
-      "AverageOpponentElo": 3160.0,
+      "AverageOpponentElo": 3163.0,
       "Draws": "47%"
     },
     {
       "Version": "1.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3144,
+      "Elo": 3147,
       "Range": 29,
-      "Matches": 366,
+      "Matches": 370,
       "Score": "57%",
-      "AverageOpponentElo": 3074.0,
-      "Draws": "47%"
+      "AverageOpponentElo": 3075.0,
+      "Draws": "48%"
     },
     {
       "Version": "1.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3144,
+      "Elo": 3147,
       "Range": 33,
       "Matches": 276,
       "Score": "56%",
-      "AverageOpponentElo": 3079.0,
+      "AverageOpponentElo": 3082.0,
       "Draws": "48%"
     },
     {
       "Version": "1.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3025,
-      "Range": 28,
-      "Matches": 392,
+      "Elo": 3028,
+      "Range": 27,
+      "Matches": 396,
       "Score": "53%",
-      "AverageOpponentElo": 2989.0,
+      "AverageOpponentElo": 2990.0,
       "Draws": "47%"
     },
     {
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2880,
+      "Elo": 2881,
       "Range": 39,
       "Matches": 208,
       "Score": "54%",
-      "AverageOpponentElo": 2839.0,
+      "AverageOpponentElo": 2840.0,
       "Draws": "38%"
     },
     {
