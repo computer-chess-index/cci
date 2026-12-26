@@ -3,7 +3,7 @@
     "Name": "Chess-rs",
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-25 05:55:15",
+    "Generated": "2026-12-26 05:55:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-rs+<version>&body=###%20Engine%20name%0AChess-rs%0A%0A###%20Version%0A0.7.0",
     "description": null,
     "descriptionShort": null,
@@ -83,16 +83,16 @@
         {
           "Version": "0.7.0",
           "Published": "2025-12-31",
-          "STC": 1607,
-          "LTC": 1833,
-          "VLTC": 1891,
+          "STC": 1608,
+          "LTC": 1835,
+          "VLTC": 1893,
           "Comment": null
         },
         {
           "Version": "0.6.0",
           "Published": "2025-11-11",
           "STC": 1584,
-          "LTC": 1806,
+          "LTC": 1808,
           "VLTC": 1858,
           "Comment": null
         }
@@ -107,7 +107,7 @@
           "Published": "2025-12-31",
           "STC": 1651,
           "LTC": 1918,
-          "VLTC": 1972,
+          "VLTC": 1974,
           "Comment": null
         },
         {
@@ -155,17 +155,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1891,
-      "Range": 32,
-      "Matches": 363,
-      "Score": "51%",
-      "AverageOpponentElo": 1902.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2028,
       "Range": 24,
@@ -178,12 +167,23 @@
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1972,
+      "Elo": 1974,
       "Range": 38,
       "Matches": 256,
       "Score": "47%",
       "AverageOpponentElo": 2041.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1893,
+      "Range": 32,
+      "Matches": 363,
+      "Score": "51%",
+      "AverageOpponentElo": 1902.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.7.0",
@@ -211,11 +211,11 @@
       "Version": "0.7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1833,
+      "Elo": 1835,
       "Range": 29,
       "Matches": 422,
       "Score": "51%",
-      "AverageOpponentElo": 1839.0,
+      "AverageOpponentElo": 1840.0,
       "Draws": "23%"
     },
     {
@@ -237,14 +237,14 @@
       "Range": 35,
       "Matches": 292,
       "Score": "49%",
-      "AverageOpponentElo": 1678.0,
+      "AverageOpponentElo": 1679.0,
       "Draws": "20%"
     },
     {
       "Version": "0.7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1607,
+      "Elo": 1608,
       "Range": 30,
       "Matches": 402,
       "Score": "49%",
@@ -270,7 +270,7 @@
       "Range": 52,
       "Matches": 148,
       "Score": "37%",
-      "AverageOpponentElo": 2122.0,
+      "AverageOpponentElo": 2124.0,
       "Draws": "21%"
     },
     {
@@ -310,11 +310,11 @@
       "Version": "0.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1806,
+      "Elo": 1808,
       "Range": 41,
       "Matches": 218,
       "Score": "46%",
-      "AverageOpponentElo": 1856.0,
+      "AverageOpponentElo": 1858.0,
       "Draws": "19%"
     },
     {
@@ -336,7 +336,7 @@
       "Range": 54,
       "Matches": 146,
       "Score": "39%",
-      "AverageOpponentElo": 1818.0,
+      "AverageOpponentElo": 1820.0,
       "Draws": "14%"
     },
     {
@@ -418,15 +418,15 @@
       "E1": {
         "STC": [
           1584,
-          1607
+          1608
         ],
         "LTC": [
-          1806,
-          1833
+          1808,
+          1835
         ],
         "VLTC": [
           1858,
-          1891
+          1893
         ]
       },
       "P1": {
@@ -440,7 +440,7 @@
         ],
         "VLTC": [
           1924,
-          1972
+          1974
         ]
       }
     },
