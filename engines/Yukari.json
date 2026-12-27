@@ -3,7 +3,7 @@
     "Name": "Yukari",
     "Author": "Yukari Chess",
     "Home": "https://github.com/yukarichess/yukari",
-    "Generated": "2026-12-26 07:25:44",
+    "Generated": "2026-12-27 07:25:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukari+<version>&body=###%20Engine%20name%0AYukari%0A%0A###%20Version%0A2025.11.1",
     "description": null,
     "descriptionShort": null,
@@ -67,9 +67,9 @@
         {
           "Version": "2025.11.1",
           "Published": "2025-10-31",
-          "STC": 3150,
-          "LTC": 3371,
-          "VLTC": 3451,
+          "STC": 3151,
+          "LTC": 3372,
+          "VLTC": 3452,
           "Comment": null
         }
       ]
@@ -90,17 +90,6 @@
     }
   },
   "DetailedEvaluationResults": [
-    {
-      "Version": "2025.11.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3451,
-      "Range": 30,
-      "Matches": 284,
-      "Score": "53%",
-      "AverageOpponentElo": 3413.0,
-      "Draws": "74%"
-    },
     {
       "Version": "2025.11.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
@@ -125,14 +114,14 @@
     },
     {
       "Version": "2025.11.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3256,
-      "Range": 21,
-      "Matches": 598,
-      "Score": "55%",
-      "AverageOpponentElo": 3189.0,
-      "Draws": "63%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3452,
+      "Range": 30,
+      "Matches": 284,
+      "Score": "53%",
+      "AverageOpponentElo": 3414.0,
+      "Draws": "74%"
     },
     {
       "Version": "2025.11.1",
@@ -149,23 +138,23 @@
       "Version": "2025.11.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3371,
+      "Elo": 3372,
       "Range": 21,
       "Matches": 576,
       "Score": "54%",
-      "AverageOpponentElo": 3326.0,
+      "AverageOpponentElo": 3328.0,
       "Draws": "70%"
     },
     {
       "Version": "2025.11.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3028,
-      "Range": 22,
-      "Matches": 558,
-      "Score": "47%",
-      "AverageOpponentElo": 3054.0,
-      "Draws": "60%"
+      "Elo": 3256,
+      "Range": 21,
+      "Matches": 598,
+      "Score": "55%",
+      "AverageOpponentElo": 3189.0,
+      "Draws": "63%"
     },
     {
       "Version": "2025.11.1",
@@ -182,12 +171,23 @@
       "Version": "2025.11.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3150,
+      "Elo": 3151,
       "Range": 27,
-      "Matches": 362,
-      "Score": "48%",
-      "AverageOpponentElo": 3160.0,
+      "Matches": 370,
+      "Score": "49%",
+      "AverageOpponentElo": 3162.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "2025.11.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3028,
+      "Range": 22,
+      "Matches": 558,
+      "Score": "47%",
+      "AverageOpponentElo": 3055.0,
+      "Draws": "60%"
     }
   ],
   "TestConditions": {
