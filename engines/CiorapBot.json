@@ -3,7 +3,7 @@
     "Name": "CiorapBot",
     "Author": "Vlad Ciocoiu",
     "Home": "https://github.com/vladciocoiu/ciorap-bot",
-    "Generated": "2026-12-26 05:59:14",
+    "Generated": "2026-12-27 05:59:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CiorapBot+<version>&body=###%20Engine%20name%0ACiorapBot%0A%0A###%20Version%0A0.4",
     "description": null,
     "descriptionShort": null,
@@ -48,8 +48,8 @@
         {
           "Version": "0.4",
           "Published": "2026-11-06",
-          "STC": 1883,
-          "LTC": 2183,
+          "STC": 1885,
+          "LTC": 2184,
           "VLTC": 2236,
           "Comment": null
         }
@@ -106,18 +106,18 @@
       "Range": 35,
       "Matches": 284,
       "Score": "52%",
-      "AverageOpponentElo": 2215.0,
+      "AverageOpponentElo": 2217.0,
       "Draws": "21%"
     },
     {
       "Version": "0.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2183,
+      "Elo": 2184,
       "Range": 31,
-      "Matches": 352,
+      "Matches": 356,
       "Score": "53%",
-      "AverageOpponentElo": 2147.0,
+      "AverageOpponentElo": 2148.0,
       "Draws": "26%"
     },
     {
@@ -135,11 +135,11 @@
       "Version": "0.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1883,
+      "Elo": 1885,
       "Range": 31,
       "Matches": 392,
       "Score": "54%",
-      "AverageOpponentElo": 1827.0,
+      "AverageOpponentElo": 1828.0,
       "Draws": "19%"
     }
   ],
