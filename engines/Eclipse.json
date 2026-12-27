@@ -3,7 +3,7 @@
     "Name": "Eclipse",
     "Author": null,
     "Home": "https://github.com/SimbaE1/eclipse-chess-engine",
-    "Generated": "2026-12-26 06:08:49",
+    "Generated": "2026-12-27 06:09:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eclipse+<version>&body=###%20Engine%20name%0AEclipse%0A%0A###%20Version%0A1.3.1",
     "description": null,
     "descriptionShort": null,
@@ -98,9 +98,9 @@
         {
           "Version": "1.3.1",
           "Published": "2026-12-06",
-          "STC": 1218,
-          "LTC": 1521,
-          "VLTC": 1575,
+          "STC": 1219,
+          "LTC": 1520,
+          "VLTC": 1570,
           "Comment": null
         }
       ]
@@ -112,7 +112,7 @@
         {
           "Version": "1.3.1",
           "Published": "2026-12-06",
-          "STC": 1296,
+          "STC": 1284,
           "LTC": 1697,
           "VLTC": 1683,
           "Comment": null
@@ -141,12 +141,12 @@
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1575,
+      "Elo": 1570,
       "Range": 46,
-      "Matches": 178,
+      "Matches": 182,
       "Score": "43%",
-      "AverageOpponentElo": 1662.0,
-      "Draws": "20%"
+      "AverageOpponentElo": 1661.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.3.1",
@@ -163,34 +163,34 @@
       "Version": "1.3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1521,
-      "Range": 44,
-      "Matches": 194,
+      "Elo": 1520,
+      "Range": 42,
+      "Matches": 208,
       "Score": "48%",
-      "AverageOpponentElo": 1567.0,
-      "Draws": "23%"
+      "AverageOpponentElo": 1566.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1296,
-      "Range": 56,
-      "Matches": 124,
-      "Score": "44%",
-      "AverageOpponentElo": 1395.0,
+      "Elo": 1284,
+      "Range": 55,
+      "Matches": 128,
+      "Score": "43%",
+      "AverageOpponentElo": 1392.0,
       "Draws": "17%"
     },
     {
       "Version": "1.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1218,
-      "Range": 43,
-      "Matches": 196,
+      "Elo": 1219,
+      "Range": 42,
+      "Matches": 204,
       "Score": "45%",
-      "AverageOpponentElo": 1295.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 1291.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
