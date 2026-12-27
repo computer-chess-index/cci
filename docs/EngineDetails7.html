@@ -536,6 +536,43 @@
             box-shadow: 0 12px 26px rgba(98,85,216,.22);
         }
         .rbreadme-button:hover { background: var(--accent-bright); }
+        .rbreadme-clipboard-button {
+            min-height: 44px;
+            border: 1px solid var(--accent);
+            border-radius: 12px;
+            padding: 10px 16px;
+            background: #fff;
+            color: var(--accent);
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .rbreadme-clipboard-button:hover { background: #f0efff; }
+        .rbreadme-paste-panel {
+            width: min(900px, calc(100% - 24px));
+            margin: 12px auto 0;
+            padding: 16px;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: #fff;
+        }
+        .rbreadme-paste-panel textarea {
+            width: 100%;
+            min-height: 180px;
+            resize: vertical;
+            box-sizing: border-box;
+            padding: 10px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            font: inherit;
+        }
+        .rbreadme-paste-actions { display: flex; gap: 8px; margin-top: 10px; }
+        .rbreadme-paste-actions button {
+            min-height: 38px;
+            border-radius: 10px;
+            padding: 8px 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
         [hidden] { display: none !important; }
         .heading-mark span {
             font-size: 1.08rem;
@@ -698,11 +735,21 @@
         </div>
         <div class="heading-actions">
             <a id="rbreadmeButton" class="rbreadme-button" hidden target="_blank" rel="noopener noreferrer"></a>
+            <button id="rbreadmeClipboardButton" type="button" class="rbreadme-clipboard-button">RBreadme aus Zwischenablage</button>
             <div class="heading-mark" aria-hidden="true">
                 <span>CCI</span>
             </div>
         </div>
     </header>
+    <section id="rbreadmePastePanel" class="rbreadme-paste-panel" hidden>
+        <h2>RBreadme-Ergebnis einfügen</h2>
+        <p class="meta">Die Zwischenablage konnte nicht automatisch gelesen werden. Hier das kopierte Ergebnis einfügen:</p>
+        <textarea id="rbreadmePasteText" aria-label="RBreadme-Ergebnis"></textarea>
+        <div class="rbreadme-paste-actions">
+            <button id="rbreadmePasteApply" type="button" class="rbreadme-clipboard-button">Ergebnis anzeigen</button>
+            <button id="rbreadmePasteCancel" type="button">Abbrechen</button>
+        </div>
+    </section>
     <div class="toolbar" aria-label="Engine selection">
         <div class="toolbar-title">
             <span class="toolbar-kicker">Explore</span>
@@ -726,6 +773,9 @@
     let engineEntries = [];
     let activeLoadController = null;
     let loadGeneration = 0;
+    let rbreadmePastedText = "";
+    let currentEngineData = null;
+    let currentCciRating = null;
 
     function showStatus(message, isError = false, retry = null) {
         statusBox.replaceChildren();
@@ -864,6 +914,100 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
         section.append(list);
         return section;
     }
+
+    function cleanRBreadmeField(value) {
+        return String(value).trim().replace(/^[*`]+|[*`]+$/g, "").trim();
+    }
+
+    function renderRBreadmeText(text) {
+        const normalized = String(text || "").trim();
+        if (!normalized) return null;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", "Eingefügtes RBreadme-Ergebnis"));
+        section.append(element("p", "Aus der Zwischenablage eingefügt.", "meta rbreadme-note"));
+
+        const parsed = [];
+        normalized.split(/\r?\n/).map(line => line.trim()).filter(Boolean).forEach(line => {
+            if (/^https?:\/\//i.test(line)) {
+                parsed.push({ label: "Repository", value: line });
+                return;
+            }
+            const separator = line.indexOf(":");
+            if (separator < 0) return;
+            parsed.push({
+                label: cleanRBreadmeField(line.slice(0, separator).replace(/^[-*]\s*/, "")),
+                value: cleanRBreadmeField(line.slice(separator + 1))
+            });
+        });
+
+        if (!parsed.length) {
+            const pre = element("pre");
+            pre.textContent = normalized;
+            section.append(pre);
+            return section;
+        }
+
+        const list = element("dl", null, "rbreadme-example");
+        parsed.forEach(({ label, value }) => {
+            if (!label || !value) return;
+            const item = element("div");
+            item.append(element("dt", label));
+            const dd = element("dd");
+            if (/^https?:\/\//i.test(value)) safeLink(value, value, dd);
+            else dd.textContent = value;
+            item.append(dd);
+            list.append(item);
+        });
+        section.append(list);
+        return section;
+    }
+
+    function showRBreadmePastePanel() {
+        const panel = document.getElementById("rbreadmePastePanel");
+        panel.hidden = false;
+        document.getElementById("rbreadmePasteText").focus();
+    }
+
+    async function loadRBreadmeFromClipboard() {
+        try {
+            if (!navigator.clipboard || typeof navigator.clipboard.readText !== "function") {
+                showRBreadmePastePanel();
+                showStatus("Die Zwischenablage kann von diesem Browser nicht automatisch gelesen werden.");
+                return;
+            }
+            const text = await navigator.clipboard.readText();
+            if (!text || !text.trim()) {
+                showRBreadmePastePanel();
+                showStatus("Die Zwischenablage ist leer.");
+                return;
+            }
+            rbreadmePastedText = text;
+            showStatus("");
+            document.getElementById("rbreadmePastePanel").hidden = true;
+            if (currentEngineData) renderEngine(currentEngineData, currentCciRating);
+        } catch {
+            showRBreadmePastePanel();
+            showStatus("Zugriff auf die Zwischenablage nicht erlaubt. Bitte Ergebnis unten einfügen.");
+        }
+    }
+
+    document.getElementById("rbreadmeClipboardButton").addEventListener("click", loadRBreadmeFromClipboard);
+    document.getElementById("rbreadmePasteApply").addEventListener("click", () => {
+        const text = document.getElementById("rbreadmePasteText").value;
+        if (!text.trim()) {
+            showStatus("Bitte ein RBreadme-Ergebnis einfügen.", true);
+            return;
+        }
+        rbreadmePastedText = text;
+        document.getElementById("rbreadmePastePanel").hidden = true;
+        showStatus("");
+        if (currentEngineData) renderEngine(currentEngineData, currentCciRating);
+    });
+    document.getElementById("rbreadmePasteCancel").addEventListener("click", () => {
+        document.getElementById("rbreadmePastePanel").hidden = true;
+        showStatus("");
+    });
 
     function renderAuthor(value, parent) {
         if (!value) return;
@@ -1222,6 +1366,8 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
     }
 
     function renderEngine(data, cciRating = null) {
+        currentEngineData = data;
+        currentCciRating = cciRating;
         const engine = data.Engine || {};
         document.title = `CCI Engine: ${engine.Name || "Details"}`;
         document.getElementById("pageTitle").textContent = engine.Name || "CCI Engine Details";
@@ -1290,8 +1436,12 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             overview.append(submit);
         }
         details.append(overview);
-        const rbreadmeExample = renderRBreadmeExample(engine.Home);
-        if (rbreadmeExample) details.append(rbreadmeExample);
+        const importedRBreadme = rbreadmePastedText ? renderRBreadmeText(rbreadmePastedText) : null;
+        if (importedRBreadme) details.append(importedRBreadme);
+        else {
+            const rbreadmeExample = renderRBreadmeExample(engine.Home);
+            if (rbreadmeExample) details.append(rbreadmeExample);
+        }
 
         const versionsSection = element("section", null, "card");
         versionsSection.append(element("h2", "Versions"));
