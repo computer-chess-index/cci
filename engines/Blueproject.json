@@ -3,8 +3,8 @@
     "Name": "Blueproject",
     "Author": "Đặng Ngọc Phướ",
     "Home": "https://github.com/TheUser5056/BlueProject",
-    "Generated": "2026-12-26 05:48:09",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blueproject+<version>&body=###%20Engine%20name%0ABlueproject%0A%0A###%20Version%0A",
+    "Generated": "2026-12-27 05:48:09",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blueproject+<version>&body=###%20Engine%20name%0ABlueproject%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -29,12 +29,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.0",
+          "Published": "2026-12-22",
+          "STC": 1854,
+          "LTC": 2152,
+          "VLTC": 2314,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.0",
+          "Published": "2026-12-22",
+          "STC": 2036,
+          "LTC": 2236,
+          "VLTC": 2461,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -42,7 +60,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2461,
+      "Range": 92,
+      "Matches": 40,
+      "Score": "54%",
+      "AverageOpponentElo": 2430.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2314,
+      "Range": 49,
+      "Matches": 146,
+      "Score": "56%",
+      "AverageOpponentElo": 2255.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2236,
+      "Range": 75,
+      "Matches": 60,
+      "Score": "48%",
+      "AverageOpponentElo": 2252.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2152,
+      "Range": 61,
+      "Matches": 100,
+      "Score": "39%",
+      "AverageOpponentElo": 2264.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2036,
+      "Range": 70,
+      "Matches": 68,
+      "Score": "48%",
+      "AverageOpponentElo": 2066.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1854,
+      "Range": 65,
+      "Matches": 88,
+      "Score": "44%",
+      "AverageOpponentElo": 1914.0,
+      "Draws": "16%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
