@@ -3,7 +3,7 @@
     "Name": "Latrunculi",
     "Author": null,
     "Home": "https://github.com/zm-bm/latrunculi",
-    "Generated": "2026-12-26 06:32:51",
+    "Generated": "2026-12-27 06:33:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Latrunculi+<version>&body=###%20Engine%20name%0ALatrunculi%0A%0A###%20Version%0A2.0.1",
     "description": null,
     "descriptionShort": null,
@@ -58,7 +58,7 @@
         {
           "Version": "2.0.1",
           "Published": "2026-12-05",
-          "STC": 2776,
+          "STC": 2774,
           "LTC": 3100,
           "VLTC": 3205,
           "Comment": null
@@ -72,7 +72,7 @@
         {
           "Version": "2.0.1",
           "Published": "2026-12-05",
-          "STC": 2930,
+          "STC": 2931,
           "LTC": 3233,
           "VLTC": 3295,
           "Comment": null
@@ -89,6 +89,17 @@
     {
       "Version": "2.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3205,
+      "Range": 26,
+      "Matches": 416,
+      "Score": "54%",
+      "AverageOpponentElo": 3160.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3295,
       "Range": 41,
@@ -96,28 +107,6 @@
       "Score": "55%",
       "AverageOpponentElo": 3233.0,
       "Draws": "57%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3205,
-      "Range": 26,
-      "Matches": 410,
-      "Score": "54%",
-      "AverageOpponentElo": 3159.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3233,
-      "Range": 36,
-      "Matches": 222,
-      "Score": "52%",
-      "AverageOpponentElo": 3205.0,
-      "Draws": "53%"
     },
     {
       "Version": "2.0.1",
@@ -132,25 +121,36 @@
     },
     {
       "Version": "2.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3233,
+      "Range": 36,
+      "Matches": 222,
+      "Score": "52%",
+      "AverageOpponentElo": 3205.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "2.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2930,
+      "Elo": 2931,
       "Range": 36,
       "Matches": 232,
       "Score": "54%",
-      "AverageOpponentElo": 2894.0,
+      "AverageOpponentElo": 2896.0,
       "Draws": "41%"
     },
     {
       "Version": "2.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2776,
+      "Elo": 2774,
       "Range": 25,
-      "Matches": 492,
+      "Matches": 496,
       "Score": "55%",
       "AverageOpponentElo": 2731.0,
-      "Draws": "40%"
+      "Draws": "41%"
     }
   ],
   "TestConditions": {
