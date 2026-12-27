@@ -3,7 +3,7 @@
     "Name": "CeeChess",
     "Author": "Tom Reinitz",
     "Home": "https://github.com/bctboi23/CeeChess",
-    "Generated": "2026-12-26 05:52:33",
+    "Generated": "2026-12-27 05:52:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CeeChess+<version>&body=###%20Engine%20name%0ACeeChess%0A%0A###%20Version%0A2.2",
     "description": null,
     "descriptionShort": null,
@@ -93,8 +93,8 @@
         {
           "Version": "2.2",
           "Published": "2025-11-05",
-          "STC": 2056,
-          "LTC": 2354,
+          "STC": 2060,
+          "LTC": 2352,
           "VLTC": 2445,
           "Comment": null
         }
@@ -108,7 +108,7 @@
           "Version": "2.2",
           "Published": "2025-11-05",
           "STC": 2125,
-          "LTC": 2426,
+          "LTC": 2427,
           "VLTC": 2533,
           "Comment": null
         }
@@ -178,23 +178,23 @@
       "Version": "2.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2426,
+      "Elo": 2427,
       "Range": 32,
       "Matches": 352,
       "Score": "48%",
-      "AverageOpponentElo": 2439.0,
+      "AverageOpponentElo": 2441.0,
       "Draws": "23%"
     },
     {
       "Version": "2.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2354,
+      "Elo": 2352,
       "Range": 30,
-      "Matches": 400,
+      "Matches": 404,
       "Score": "53%",
       "AverageOpponentElo": 2319.0,
-      "Draws": "24%"
+      "Draws": "25%"
     },
     {
       "Version": "2.2",
@@ -222,9 +222,9 @@
       "Version": "2.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2056,
+      "Elo": 2060,
       "Range": 29,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "48%",
       "AverageOpponentElo": 2079.0,
       "Draws": "27%"
