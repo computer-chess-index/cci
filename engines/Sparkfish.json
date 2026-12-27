@@ -3,7 +3,7 @@
     "Name": "Sparkfish",
     "Author": "Charles Everett",
     "Home": "https://github.com/Lester-chess/SparkFish-NNUE-Chess-Engine",
-    "Generated": "2026-12-26 07:11:33",
+    "Generated": "2026-12-27 07:11:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sparkfish+<version>&body=###%20Engine%20name%0ASparkfish%0A%0A###%20Version%0A4.0",
     "description": null,
     "descriptionShort": null,
@@ -77,9 +77,9 @@
         {
           "Version": "4.0",
           "Published": "2026-11-25",
-          "STC": 3032,
-          "LTC": 3340,
-          "VLTC": 3407,
+          "STC": 3033,
+          "LTC": 3341,
+          "VLTC": 3409,
           "Comment": null
         }
       ]
@@ -95,11 +95,11 @@
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3407,
+      "Elo": 3409,
       "Range": 34,
       "Matches": 232,
       "Score": "52%",
-      "AverageOpponentElo": 3367.0,
+      "AverageOpponentElo": 3368.0,
       "Draws": "68%"
     },
     {
@@ -108,20 +108,20 @@
       "Variant": "E1",
       "Elo": 3312,
       "Range": 25,
-      "Matches": 404,
+      "Matches": 408,
       "Score": "53%",
-      "AverageOpponentElo": 3272.0,
+      "AverageOpponentElo": 3274.0,
       "Draws": "68%"
     },
     {
       "Version": "4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3340,
+      "Elo": 3341,
       "Range": 28,
       "Matches": 340,
       "Score": "56%",
-      "AverageOpponentElo": 3266.0,
+      "AverageOpponentElo": 3267.0,
       "Draws": "64%"
     },
     {
@@ -130,20 +130,20 @@
       "Variant": "E1",
       "Elo": 3225,
       "Range": 25,
-      "Matches": 432,
+      "Matches": 436,
       "Score": "53%",
-      "AverageOpponentElo": 3187.0,
+      "AverageOpponentElo": 3189.0,
       "Draws": "58%"
     },
     {
       "Version": "4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3032,
+      "Elo": 3033,
       "Range": 30,
-      "Matches": 322,
+      "Matches": 326,
       "Score": "53%",
-      "AverageOpponentElo": 3000.0,
+      "AverageOpponentElo": 3004.0,
       "Draws": "49%"
     },
     {
@@ -152,9 +152,9 @@
       "Variant": "E1",
       "Elo": 2911,
       "Range": 25,
-      "Matches": 472,
+      "Matches": 476,
       "Score": "54%",
-      "AverageOpponentElo": 2866.0,
+      "AverageOpponentElo": 2867.0,
       "Draws": "44%"
     }
   ],
