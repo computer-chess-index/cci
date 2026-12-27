@@ -3,7 +3,7 @@
     "Name": "Rustduck",
     "Author": "Andreas Holley",
     "Home": "https://github.com/dukky/rustduck",
-    "Generated": "2026-12-26 07:03:07",
+    "Generated": "2026-12-27 07:03:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustduck+<version>&body=###%20Engine%20name%0ARustduck%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -34,8 +34,8 @@
           "Version": "1.0",
           "Published": "2026-12-13",
           "STC": 3267,
-          "LTC": 3478,
-          "VLTC": 3498,
+          "LTC": 3479,
+          "VLTC": 3499,
           "Comment": null
         }
       ]
@@ -48,8 +48,8 @@
           "Version": "1.0",
           "Published": "2026-12-13",
           "STC": 3421,
-          "LTC": 3560,
-          "VLTC": 3569,
+          "LTC": 3563,
+          "VLTC": 3571,
           "Comment": null
         }
       ]
@@ -64,41 +64,41 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3569,
-      "Range": 48,
-      "Matches": 118,
+      "Variant": "E1",
+      "Elo": 3499,
+      "Range": 28,
+      "Matches": 334,
       "Score": "60%",
-      "AverageOpponentElo": 3420.0,
-      "Draws": "74%"
+      "AverageOpponentElo": 3367.0,
+      "Draws": "73%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3498,
-      "Range": 28,
-      "Matches": 334,
+      "Variant": "P1",
+      "Elo": 3571,
+      "Range": 48,
+      "Matches": 118,
       "Score": "60%",
-      "AverageOpponentElo": 3366.0,
-      "Draws": "73%"
+      "AverageOpponentElo": 3422.0,
+      "Draws": "74%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3560,
+      "Elo": 3563,
       "Range": 48,
       "Matches": 128,
       "Score": "61%",
-      "AverageOpponentElo": 3391.0,
+      "AverageOpponentElo": 3394.0,
       "Draws": "62%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3478,
+      "Elo": 3479,
       "Range": 28,
       "Matches": 344,
       "Score": "59%",
@@ -110,10 +110,10 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3421,
-      "Range": 35,
-      "Matches": 208,
-      "Score": "53%",
-      "AverageOpponentElo": 3383.0,
+      "Range": 34,
+      "Matches": 212,
+      "Score": "52%",
+      "AverageOpponentElo": 3384.0,
       "Draws": "74%"
     },
     {
