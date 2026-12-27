@@ -3,7 +3,7 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-26 06:34:22",
+    "Generated": "2026-12-27 06:34:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
     "description": null,
     "descriptionShort": null,
@@ -56,7 +56,7 @@
         {
           "Version": "11.0",
           "Published": "2026-10-29",
-          "STC": 2061,
+          "STC": 2063,
           "LTC": 2361,
           "VLTC": 2408,
           "Comment": null
@@ -71,8 +71,8 @@
           "Version": "11.13",
           "Published": "2026-11-19",
           "STC": 2223,
-          "LTC": 2448,
-          "VLTC": 2541,
+          "LTC": 2449,
+          "VLTC": 2542,
           "Comment": null
         },
         {
@@ -80,7 +80,7 @@
           "Published": "2026-10-29",
           "STC": 2169,
           "LTC": 2381,
-          "VLTC": 2511,
+          "VLTC": 2512,
           "Comment": null
         }
       ]
@@ -95,17 +95,6 @@
     {
       "Version": "11.13",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2541,
-      "Range": 48,
-      "Matches": 142,
-      "Score": "51%",
-      "AverageOpponentElo": 2529.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "11.13",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2507,
       "Range": 33,
@@ -116,14 +105,14 @@
     },
     {
       "Version": "11.13",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2448,
+      "Elo": 2542,
       "Range": 48,
-      "Matches": 150,
-      "Score": "53%",
-      "AverageOpponentElo": 2417.0,
-      "Draws": "27%"
+      "Matches": 142,
+      "Score": "51%",
+      "AverageOpponentElo": 2530.0,
+      "Draws": "30%"
     },
     {
       "Version": "11.13",
@@ -138,6 +127,28 @@
     },
     {
       "Version": "11.13",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2449,
+      "Range": 48,
+      "Matches": 150,
+      "Score": "53%",
+      "AverageOpponentElo": 2418.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "11.13",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2043,
+      "Range": 36,
+      "Matches": 264,
+      "Score": "52%",
+      "AverageOpponentElo": 2029.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "11.13",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2223,
@@ -148,25 +159,14 @@
       "Draws": "21%"
     },
     {
-      "Version": "11.13",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2043,
-      "Range": 36,
-      "Matches": 260,
-      "Score": "52%",
-      "AverageOpponentElo": 2029.0,
-      "Draws": "23%"
-    },
-    {
       "Version": "11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2511,
+      "Elo": 2512,
       "Range": 44,
       "Matches": 184,
       "Score": "54%",
-      "AverageOpponentElo": 2476.0,
+      "AverageOpponentElo": 2477.0,
       "Draws": "20%"
     },
     {
@@ -217,11 +217,11 @@
       "Version": "11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2061,
+      "Elo": 2063,
       "Range": 30,
       "Matches": 418,
       "Score": "54%",
-      "AverageOpponentElo": 2014.0,
+      "AverageOpponentElo": 2016.0,
       "Draws": "15%"
     }
   ],
@@ -258,7 +258,7 @@
       ],
       "E1": {
         "STC": [
-          2061,
+          2063,
           2043
         ],
         "LTC": [
@@ -277,11 +277,11 @@
         ],
         "LTC": [
           2381,
-          2448
+          2449
         ],
         "VLTC": [
-          2511,
-          2541
+          2512,
+          2542
         ]
       }
     }
