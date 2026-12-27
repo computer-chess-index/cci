@@ -3,7 +3,7 @@
     "Name": "Arasan",
     "Author": "Jon Dart",
     "Home": "https://github.com/jdart1/arasan-chess",
-    "Generated": "2026-12-26 05:41:14",
+    "Generated": "2026-12-27 05:41:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arasan+<version>&body=###%20Engine%20name%0AArasan%0A%0A###%20Version%0A26.0",
     "description": null,
     "descriptionShort": null,
@@ -71,11 +71,19 @@
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
       "Entries": [
         {
+          "Version": "27.0",
+          "Published": "2026-12-20",
+          "STC": 3150,
+          "LTC": 3413,
+          "VLTC": 3507,
+          "Comment": null
+        },
+        {
           "Version": "26.0",
           "Published": "2026-07-24",
           "STC": 3168,
           "LTC": 3428,
-          "VLTC": 3461,
+          "VLTC": 3463,
           "Comment": null
         }
       ]
@@ -85,11 +93,19 @@
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
       "Entries": [
         {
+          "Version": "27.0",
+          "Published": "2026-12-20",
+          "STC": 3444,
+          "LTC": null,
+          "VLTC": 3548,
+          "Comment": null
+        },
+        {
           "Version": "26.0",
           "Published": "2026-07-24",
-          "STC": 3316,
-          "LTC": 3499,
-          "VLTC": 3546,
+          "STC": 3317,
+          "LTC": 3501,
+          "VLTC": 3548,
           "Comment": null
         }
       ]
@@ -127,26 +143,59 @@
   },
   "DetailedEvaluationResults": [
     {
-      "Version": "26.0",
+      "Version": "27.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3546,
-      "Range": 32,
-      "Matches": 224,
-      "Score": "49%",
-      "AverageOpponentElo": 3555.0,
-      "Draws": "82%"
+      "Elo": 3548,
+      "Range": 83,
+      "Matches": 36,
+      "Score": "54%",
+      "AverageOpponentElo": 3518.0,
+      "Draws": "69%"
     },
     {
-      "Version": "26.0",
+      "Version": "27.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3461,
-      "Range": 24,
-      "Matches": 404,
-      "Score": "49%",
-      "AverageOpponentElo": 3470.0,
-      "Draws": "78%"
+      "Elo": 3507,
+      "Range": 108,
+      "Matches": 20,
+      "Score": "53%",
+      "AverageOpponentElo": 3488.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "27.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3413,
+      "Range": 52,
+      "Matches": 88,
+      "Score": "50%",
+      "AverageOpponentElo": 3411.0,
+      "Draws": "80%"
+    },
+    {
+      "Version": "27.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3444,
+      "Range": 99,
+      "Matches": 24,
+      "Score": "54%",
+      "AverageOpponentElo": 3410.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "27.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3150,
+      "Range": 50,
+      "Matches": 104,
+      "Score": "50%",
+      "AverageOpponentElo": 3152.0,
+      "Draws": "66%"
     },
     {
       "Version": "26.0",
@@ -161,25 +210,25 @@
     },
     {
       "Version": "26.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3499,
-      "Range": 27,
-      "Matches": 318,
-      "Score": "48%",
-      "AverageOpponentElo": 3511.0,
-      "Draws": "79%"
+      "Elo": 3548,
+      "Range": 32,
+      "Matches": 224,
+      "Score": "49%",
+      "AverageOpponentElo": 3556.0,
+      "Draws": "82%"
     },
     {
       "Version": "26.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3428,
-      "Range": 23,
-      "Matches": 460,
+      "Elo": 3463,
+      "Range": 24,
+      "Matches": 404,
       "Score": "49%",
-      "AverageOpponentElo": 3434.0,
-      "Draws": "77%"
+      "AverageOpponentElo": 3470.0,
+      "Draws": "78%"
     },
     {
       "Version": "26.0",
@@ -194,25 +243,25 @@
     },
     {
       "Version": "26.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3316,
-      "Range": 24,
-      "Matches": 426,
-      "Score": "49%",
-      "AverageOpponentElo": 3326.0,
-      "Draws": "68%"
+      "Elo": 3501,
+      "Range": 27,
+      "Matches": 318,
+      "Score": "48%",
+      "AverageOpponentElo": 3513.0,
+      "Draws": "79%"
     },
     {
       "Version": "26.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3168,
-      "Range": 22,
-      "Matches": 580,
+      "Elo": 3428,
+      "Range": 23,
+      "Matches": 460,
       "Score": "49%",
-      "AverageOpponentElo": 3175.0,
-      "Draws": "61%"
+      "AverageOpponentElo": 3436.0,
+      "Draws": "77%"
     },
     {
       "Version": "26.0",
@@ -224,6 +273,28 @@
       "Score": "49%",
       "AverageOpponentElo": 3264.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "26.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3317,
+      "Range": 24,
+      "Matches": 426,
+      "Score": "49%",
+      "AverageOpponentElo": 3328.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "26.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3168,
+      "Range": 21,
+      "Matches": 584,
+      "Score": "49%",
+      "AverageOpponentElo": 3175.0,
+      "Draws": "61%"
     },
     {
       "Version": "25.4",
@@ -311,6 +382,44 @@
     "RatingsListUrl": "https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv"
   },
   "Charts": {
+    "E1P1": {
+      "Versions": [
+        "26.0",
+        "27.0"
+      ],
+      "YAxisMin": 3100.0,
+      "YAxisMax": 3600.0,
+      "SeriesColors": [
+        "#a3a3a3",
+        "#222221",
+        "#faa371"
+      ],
+      "E1": {
+        "STC": [
+          3168,
+          3150
+        ],
+        "LTC": [
+          3428,
+          3413
+        ],
+        "VLTC": [
+          3463,
+          3507
+        ]
+      },
+      "P1": {
+        "STC": [
+          3317
+        ],
+        "LTC": [
+          3501
+        ],
+        "VLTC": [
+          3548
+        ]
+      }
+    },
     "T1": {
       "Versions": [
         "25.3",
