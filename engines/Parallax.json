@@ -3,8 +3,8 @@
     "Name": "Parallax",
     "Author": "Akhil Enjapoori",
     "Home": "https://github.com/mynameisname3033/Parallax",
-    "Generated": "2026-12-26 06:49:44",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Parallax+<version>&body=###%20Engine%20name%0AParallax%0A%0A###%20Version%0A",
+    "Generated": "2026-12-27 06:50:06",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Parallax+<version>&body=###%20Engine%20name%0AParallax%0A%0A###%20Version%0A1.0.2",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -19,6 +19,16 @@
     "NeuralNetwork": "?"
   },
   "Versions": [
+    {
+      "Version": "1.1.1",
+      "Published": "2026-12-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.1.0",
+      "Published": "2026-12-26",
+      "Comment": null
+    },
     {
       "Version": "1.0.2",
       "Published": "2026-12-19",
@@ -39,12 +49,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.0.2",
+          "Published": "2026-12-19",
+          "STC": 2566,
+          "LTC": 2944,
+          "VLTC": 2982,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.0.2",
+          "Published": "2026-12-19",
+          "STC": 2631,
+          "LTC": 3141,
+          "VLTC": 3155,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -52,7 +80,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "1.0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3155,
+      "Range": 51,
+      "Matches": 116,
+      "Score": "57%",
+      "AverageOpponentElo": 3074.0,
+      "Draws": "48%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2982,
+      "Range": 39,
+      "Matches": 198,
+      "Score": "56%",
+      "AverageOpponentElo": 2927.0,
+      "Draws": "47%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3141,
+      "Range": 71,
+      "Matches": 60,
+      "Score": "58%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2944,
+      "Range": 47,
+      "Matches": 142,
+      "Score": "61%",
+      "AverageOpponentElo": 2842.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2631,
+      "Range": 94,
+      "Matches": 36,
+      "Score": "61%",
+      "AverageOpponentElo": 2533.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2566,
+      "Range": 80,
+      "Matches": 48,
+      "Score": "50%",
+      "AverageOpponentElo": 2566.0,
+      "Draws": "33%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
