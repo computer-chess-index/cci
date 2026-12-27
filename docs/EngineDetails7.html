@@ -415,6 +415,30 @@
         .chart-key {
             box-shadow: 0 0 0 3px rgba(98,85,216,.08);
         }
+        .rbreadme-example {
+            display: grid;
+            grid-template-columns: minmax(170px, .65fr) minmax(0, 1.35fr);
+            margin: 0;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+        .rbreadme-example > div {
+            display: contents;
+        }
+        .rbreadme-example dt, .rbreadme-example dd {
+            margin: 0;
+            padding: 10px 12px;
+            border-top: 1px solid var(--line);
+        }
+        .rbreadme-example dt {
+            color: var(--muted);
+            font-weight: 700;
+        }
+        .rbreadme-example dd { overflow-wrap: anywhere; }
+        .rbreadme-example > div:first-child dt,
+        .rbreadme-example > div:first-child dd { border-top: 0; }
+        .rbreadme-note { margin: 0 0 14px; }
         @media (max-width: 720px) {
             main { width: calc(100% - 24px); margin-top: 22px; }
             .page-heading { align-items: center; }
@@ -770,8 +794,7 @@
     function updateRBreadmeLink(home) {
         const button = document.getElementById("rbreadmeButton");
         const repository = githubRepository(home);
-        const allowedOwners = ["computer-chess-index", "tissatussa"];
-        if (!repository || !allowedOwners.includes(repository.owner.toLowerCase())) {
+        if (!repository) {
             button.hidden = true;
             button.removeAttribute("href");
             button.textContent = "";
@@ -780,6 +803,66 @@
         button.href = `https://imoma.eu/projects/RBreadme/#${repository.owner}/${repository.repo}`;
         button.textContent = `${repository.repo} - RBreadme`;
         button.hidden = false;
+    }
+
+    const RBREADME_SKADI_EXAMPLE = `https://github.com/naj4you/Skadi
+View: Latest release v1.1.0 (published 2026-12-25)
+README language: English
+Description: Skadi is a free UCI chess engine written in C++ by Jan Nyström, Sweden. It evaluates positions with its own small neural network, trained only on games that its development engine, Hel, has played against itself. (from README  ·  mentions: UCI, multi-threaded, MultiPV, ponder)
+Rating: CCRL Blitz: 3559 (v1.0.1) (from the newer development README  ·  not for the newest version (v1.1.0))
+Latest version: v1.1.0 (GitHub release, 2026-12-25)
+Author: Jan Nystrom  (@naj4you) (name from the source (id author)  ·  README: Jan Nyström)
+Platforms (OS): Windows, Linux, Android (downloads: Windows, Linux  ·  README: Windows, Linux, Android  ·  automatic builds: Windows, Linux  ·  build files: Windows)
+LiChess bot: none given (no link to a LiChess account in the README or on GitHub)
+Prebuilt binaries: Yes (Windows, Linux  ·  5 files, release “v1.1.0”)
+Chess variants: standard chess only - 95% certain (no variant in the README or the source files that were read)
+Protocol: UCI (from the source: UCI)
+Program language: C++: source code: 24 files in 4 folders, 268 KB, C++: 22 files, 254 KB; Python: 2 files, 13 KB (training, tests, tools) (main language according to GitHub)
+Engine is HCE: No (derived: it has an NN and no current HCE was found)
+Engine is NN / NNUE: Yes (direct evidence)
+Evaluation: NN only (NN code in the source, and no HCE code)
+Network format: ChessBucketsMirrored: (768 -> 512) x 2 -> 16 -> 32 -> 1, 768 piece-squares, no king buckets, mirrored (from the source, include/skadi/nnue.hpp line 5  ·  file: skadi-1.bin (header “HELNNUE1”))
+NN(UE) size: 1.3 MB (file size of skadi-1.bin, from this repo  ·  ≈ 390,000 weights)
+Personalities: No - 90% certain (no such option in the source, and nothing in the README)
+Experience (learning): No - 90% certain (no such option in the source, and nothing in the README)
+Endgame tablebases: Yes, external files - 85% certain (README line 44)
+Opening book: No - 90% certain (README line 14 names one, but not as a part of the engine)
+Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stockfish - 85% certain (README line 24  ·  README line 14  ·  README line 21)`;
+
+    function renderRBreadmeExample(home) {
+        const repository = githubRepository(home);
+        if (!repository ||
+            repository.owner.toLowerCase() !== "naj4you" ||
+            repository.repo.toLowerCase() !== "skadi") return null;
+
+        const section = element("section", null, "card");
+        section.append(element("h2", "RBreadme-Ergebnis"));
+        section.append(element("p", "Statisches Beispiel-Ergebnis; die RBreadme-Auswertung wird später automatisch integriert.", "meta rbreadme-note"));
+
+        const list = element("dl", null, "rbreadme-example");
+        RBREADME_SKADI_EXAMPLE.split(/\r?\n/).forEach(line => {
+            if (!line.trim()) return;
+            let label;
+            let value;
+            if (/^https?:\/\//i.test(line)) {
+                label = "Repository";
+                value = line;
+            } else {
+                const separator = line.indexOf(":");
+                if (separator < 0) return;
+                label = line.slice(0, separator);
+                value = line.slice(separator + 1).trim();
+            }
+            const item = element("div");
+            item.append(element("dt", label));
+            const dd = element("dd");
+            if (/^https?:\/\//i.test(value)) safeLink(value, value, dd);
+            else dd.textContent = value;
+            item.append(dd);
+            list.append(item);
+        });
+        section.append(list);
+        return section;
     }
 
     function renderAuthor(value, parent) {
@@ -1207,6 +1290,8 @@
             overview.append(submit);
         }
         details.append(overview);
+        const rbreadmeExample = renderRBreadmeExample(engine.Home);
+        if (rbreadmeExample) details.append(rbreadmeExample);
 
         const versionsSection = element("section", null, "card");
         versionsSection.append(element("h2", "Versions"));
