@@ -423,6 +423,9 @@
             border-radius: 14px;
             overflow: hidden;
         }
+        .rbreadme-example-sources {
+            grid-template-columns: minmax(150px, .55fr) minmax(0, 1fr) minmax(180px, .7fr);
+        }
         .rbreadme-example > div {
             display: contents;
         }
@@ -436,6 +439,14 @@
             font-weight: 700;
         }
         .rbreadme-example dd { overflow-wrap: anywhere; }
+        .rbreadme-example-source { color: var(--muted); }
+        .rbreadme-example-header dt,
+        .rbreadme-example-header dd {
+            border-top: 0;
+            background: #f7f7fc;
+            color: var(--muted);
+            font-weight: 800;
+        }
         .rbreadme-example > div:first-child dt,
         .rbreadme-example > div:first-child dd { border-top: 0; }
         .rbreadme-note { margin: 0 0 14px; }
@@ -449,6 +460,8 @@
             .toolbar input { grid-column: 1; }
             .toolbar select { grid-column: 2; }
             .card { padding: 20px 14px; border-radius: 18px; }
+            .rbreadme-example-sources { grid-template-columns: minmax(120px, .55fr) minmax(0, 1fr); }
+            .rbreadme-example-sources dd:last-child { grid-column: 1 / -1; }
         }
         /* V5 premium refinements */
         body::before {
@@ -523,6 +536,12 @@
             margin-right: 30px;
         }
         .heading-actions .heading-mark { margin-right: 0; }
+        .property-page-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 12px;
+        }
         .rbreadme-button {
             display: inline-flex;
             align-items: center;
@@ -548,12 +567,13 @@
         }
         .rbreadme-clipboard-button:hover { background: #f0efff; }
         .rbreadme-paste-panel {
-            width: min(900px, calc(100% - 24px));
-            margin: 12px auto 0;
+            width: 100%;
+            margin: 12px 0 0;
             padding: 16px;
             border: 1px solid var(--line);
             border-radius: 16px;
             background: #fff;
+            box-sizing: border-box;
         }
         .rbreadme-paste-panel textarea {
             width: 100%;
@@ -734,22 +754,11 @@
             <p class="page-subtitle">Engine profiles, release history and rating evolution in one focused view.</p>
         </div>
         <div class="heading-actions">
-            <a id="rbreadmeButton" class="rbreadme-button" hidden target="_blank" rel="noopener noreferrer"></a>
-            <button id="rbreadmeClipboardButton" type="button" class="rbreadme-clipboard-button">RBreadme aus Zwischenablage</button>
             <div class="heading-mark" aria-hidden="true">
                 <span>CCI</span>
             </div>
         </div>
     </header>
-    <section id="rbreadmePastePanel" class="rbreadme-paste-panel" hidden>
-        <h2>RBreadme-Ergebnis einfügen</h2>
-        <p class="meta">Die Zwischenablage konnte nicht automatisch gelesen werden. Hier das kopierte Ergebnis einfügen:</p>
-        <textarea id="rbreadmePasteText" aria-label="RBreadme-Ergebnis"></textarea>
-        <div class="rbreadme-paste-actions">
-            <button id="rbreadmePasteApply" type="button" class="rbreadme-clipboard-button">Ergebnis anzeigen</button>
-            <button id="rbreadmePasteCancel" type="button">Abbrechen</button>
-        </div>
-    </section>
     <div class="toolbar" aria-label="Engine selection">
         <div class="toolbar-title">
             <span class="toolbar-kicker">Explore</span>
@@ -763,7 +772,19 @@
         </select>
     </div>
     <div id="status" class="status" role="status" aria-live="polite">Loading engine list …</div>
-    <div id="details" hidden></div>
+    <div id="details" hidden>
+        <a id="rbreadmeButton" class="rbreadme-button" hidden target="_blank" rel="noopener noreferrer"></a>
+        <button id="rbreadmeClipboardButton" type="button" class="rbreadme-clipboard-button">CCI Engine Property Page from clipboard</button>
+        <section id="rbreadmePastePanel" class="rbreadme-paste-panel" hidden>
+            <h2>Paste CCI Engine Property Page result</h2>
+            <p class="meta">The clipboard could not be read automatically. Paste the copied result here:</p>
+            <textarea id="rbreadmePasteText" aria-label="CCI Engine Property Page result"></textarea>
+            <div class="rbreadme-paste-actions">
+                <button id="rbreadmePasteApply" type="button" class="rbreadme-clipboard-button">Show result</button>
+                <button id="rbreadmePasteCancel" type="button">Cancel</button>
+            </div>
+        </section>
+    </div>
 </main>
 <script>
     const select = document.getElementById("engineSelect");
@@ -841,6 +862,32 @@
         return { owner, repo };
     }
 
+    function repositoryFromRBreadmeText(text) {
+        const normalized = String(text || "");
+        const githubUrlPattern = /https?:\/\/(?:www\.)?github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+/gi;
+        const urlMatches = normalized.match(githubUrlPattern) || [];
+        for (const url of urlMatches) {
+            const repository = githubRepository(url);
+            if (repository) return repository;
+        }
+
+        for (const line of normalized.split(/\r?\n/)) {
+            const repositoryMatch = line.match(/^[*`-]*\s*Repository\s*:?\s*([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+)/i);
+            if (!repositoryMatch) continue;
+            const parts = repositoryMatch[1].replace(/[.,;)\]}]+$/, "").split("/");
+            if (parts.length === 2 && parts[0] && parts[1]) {
+                return { owner: parts[0], repo: parts[1].replace(/\.git$/i, "") };
+            }
+        }
+        return null;
+    }
+
+    function repositoriesMatch(left, right) {
+        return Boolean(left && right &&
+            left.owner.toLowerCase() === right.owner.toLowerCase() &&
+            left.repo.toLowerCase() === right.repo.toLowerCase());
+    }
+
     function updateRBreadmeLink(home) {
         const button = document.getElementById("rbreadmeButton");
         const repository = githubRepository(home);
@@ -851,7 +898,7 @@
             return;
         }
         button.href = `https://imoma.eu/projects/RBreadme/#${repository.owner}/${repository.repo}`;
-        button.textContent = `${repository.repo} - RBreadme`;
+        button.textContent = "Open CCI Engine Property Page";
         button.hidden = false;
     }
 
@@ -886,8 +933,8 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             repository.repo.toLowerCase() !== "skadi") return null;
 
         const section = element("section", null, "card");
-        section.append(element("h2", "RBreadme-Ergebnis"));
-        section.append(element("p", "Statisches Beispiel-Ergebnis; die RBreadme-Auswertung wird später automatisch integriert.", "meta rbreadme-note"));
+        section.append(element("h2", "CCI Engine Property Page result"));
+        section.append(element("p", "Static example result; CCI Engine Property Page evaluation will be integrated automatically later.", "meta rbreadme-note"));
 
         const list = element("dl", null, "rbreadme-example");
         RBREADME_SKADI_EXAMPLE.split(/\r?\n/).forEach(line => {
@@ -919,25 +966,45 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
         return String(value).trim().replace(/^[*`]+|[*`]+$/g, "").trim();
     }
 
+    function splitRBreadmeSource(value) {
+        const cleaned = cleanRBreadmeField(value);
+        const certaintyMatch = cleaned.match(/-\s*\d+(?:\.\d+)?%\s+certain/i);
+        if (certaintyMatch) {
+            const certaintyIndex = certaintyMatch.index;
+            return {
+                value: cleanRBreadmeField(cleaned.slice(0, certaintyIndex)),
+                source: cleanRBreadmeField(cleaned.slice(certaintyIndex).replace(/^-\s*/, ""))
+            };
+        }
+        const sourceMatch = cleaned.match(/^(.*?)(\s+\([^()]*\))\s*$/);
+        if (!sourceMatch) return { value: cleaned, source: "" };
+        return {
+            value: cleanRBreadmeField(sourceMatch[1]),
+            source: cleanRBreadmeField(sourceMatch[2].replace(/^\s*\(|\)\s*$/g, ""))
+        };
+    }
+
     function renderRBreadmeText(text) {
         const normalized = String(text || "").trim();
         if (!normalized) return null;
 
         const section = element("section", null, "card");
-        section.append(element("h2", "Eingefügtes RBreadme-Ergebnis"));
-        section.append(element("p", "Aus der Zwischenablage eingefügt.", "meta rbreadme-note"));
+        section.append(element("h2", "Pasted CCI Engine Property Page result"));
+        section.append(element("p", "Pasted from the clipboard.", "meta rbreadme-note"));
 
         const parsed = [];
         normalized.split(/\r?\n/).map(line => line.trim()).filter(Boolean).forEach(line => {
             if (/^https?:\/\//i.test(line)) {
-                parsed.push({ label: "Repository", value: line });
+                parsed.push({ label: "Repository", value: line, source: "" });
                 return;
             }
             const separator = line.indexOf(":");
             if (separator < 0) return;
+            const fields = splitRBreadmeSource(line.slice(separator + 1));
             parsed.push({
                 label: cleanRBreadmeField(line.slice(0, separator).replace(/^[-*]\s*/, "")),
-                value: cleanRBreadmeField(line.slice(separator + 1))
+                value: fields.value,
+                source: fields.source
             });
         });
 
@@ -948,15 +1015,19 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             return section;
         }
 
-        const list = element("dl", null, "rbreadme-example");
-        parsed.forEach(({ label, value }) => {
+        const list = element("dl", null, "rbreadme-example rbreadme-example-sources");
+        const header = element("div", null, "rbreadme-example-header");
+        header.append(element("dt", "Property"), element("dd", "Value"), element("dd", "Sources"));
+        list.append(header);
+        parsed.forEach(({ label, value, source }) => {
             if (!label || !value) return;
             const item = element("div");
             item.append(element("dt", label));
             const dd = element("dd");
             if (/^https?:\/\//i.test(value)) safeLink(value, value, dd);
             else dd.textContent = value;
-            item.append(dd);
+            const sourceDd = element("dd", source || "", "rbreadme-example-source");
+            item.append(dd, sourceDd);
             list.append(item);
         });
         section.append(list);
@@ -973,13 +1044,13 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
         try {
             if (!navigator.clipboard || typeof navigator.clipboard.readText !== "function") {
                 showRBreadmePastePanel();
-                showStatus("Die Zwischenablage kann von diesem Browser nicht automatisch gelesen werden.");
+                showStatus("The clipboard cannot be read automatically by this browser.");
                 return;
             }
             const text = await navigator.clipboard.readText();
             if (!text || !text.trim()) {
                 showRBreadmePastePanel();
-                showStatus("Die Zwischenablage ist leer.");
+                showStatus("The clipboard is empty.");
                 return;
             }
             rbreadmePastedText = text;
@@ -988,7 +1059,7 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             if (currentEngineData) renderEngine(currentEngineData, currentCciRating);
         } catch {
             showRBreadmePastePanel();
-            showStatus("Zugriff auf die Zwischenablage nicht erlaubt. Bitte Ergebnis unten einfügen.");
+            showStatus("Access to the clipboard is not allowed. Please paste the result below.");
         }
     }
 
@@ -996,7 +1067,7 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
     document.getElementById("rbreadmePasteApply").addEventListener("click", () => {
         const text = document.getElementById("rbreadmePasteText").value;
         if (!text.trim()) {
-            showStatus("Bitte ein RBreadme-Ergebnis einfügen.", true);
+            showStatus("Please paste a CCI Engine Property Page result.", true);
             return;
         }
         rbreadmePastedText = text;
@@ -1371,6 +1442,9 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
         const engine = data.Engine || {};
         document.title = `CCI Engine: ${engine.Name || "Details"}`;
         document.getElementById("pageTitle").textContent = engine.Name || "CCI Engine Details";
+        const rbreadmeButton = document.getElementById("rbreadmeButton");
+        const rbreadmeClipboardButton = document.getElementById("rbreadmeClipboardButton");
+        const rbreadmePastePanel = document.getElementById("rbreadmePastePanel");
         updateRBreadmeLink(engine.Home);
         details.replaceChildren();
 
@@ -1436,8 +1510,36 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             overview.append(submit);
         }
         details.append(overview);
-        const importedRBreadme = rbreadmePastedText ? renderRBreadmeText(rbreadmePastedText) : null;
+
+        const propertyPage = element("section", null, "card");
+        propertyPage.append(element("h2", "CCI Engine Property Page"));
+        const propertyPageActions = element("div", null, "property-page-actions");
+        propertyPageActions.append(
+            rbreadmeButton,
+            rbreadmeClipboardButton
+        );
+        propertyPage.append(propertyPageActions);
+        propertyPage.append(rbreadmePastePanel);
+        details.append(propertyPage);
+
+        const engineRepository = githubRepository(engine.Home);
+        const pastedRepository = rbreadmePastedText ? repositoryFromRBreadmeText(rbreadmePastedText) : null;
+        const importedRBreadme = rbreadmePastedText &&
+            engineRepository &&
+            pastedRepository &&
+            repositoriesMatch(engineRepository, pastedRepository)
+            ? renderRBreadmeText(rbreadmePastedText)
+            : null;
         if (importedRBreadme) details.append(importedRBreadme);
+        else if (rbreadmePastedText) {
+            if (!pastedRepository) {
+                showStatus("CCI Engine Property Page result not displayed: No GitHub repository found in the clipboard.");
+            } else if (!engineRepository) {
+                showStatus("CCI Engine Property Page result not displayed: No GitHub repository is stored for this engine.");
+            } else if (!repositoriesMatch(engineRepository, pastedRepository)) {
+                showStatus(`CCI Engine Property Page result not displayed: Repository mismatch (clipboard: ${pastedRepository.owner}/${pastedRepository.repo}; engine: ${engineRepository.owner}/${engineRepository.repo}).`);
+            }
+        }
         else {
             const rbreadmeExample = renderRBreadmeExample(engine.Home);
             if (rbreadmeExample) details.append(rbreadmeExample);
@@ -1732,7 +1834,15 @@ Stockfish relation: trained with Stockfish data - 95% certain, inspired by Stock
             if (requestGeneration !== loadGeneration || signal.aborted) return;
             renderEngine(data, cciRating);
             details.hidden = false;
-            showStatus("");
+            if (rbreadmePastedText) {
+                const engineRepository = githubRepository(data.Engine?.Home);
+                const pastedRepository = repositoryFromRBreadmeText(rbreadmePastedText);
+                if (engineRepository && pastedRepository && repositoriesMatch(engineRepository, pastedRepository)) {
+                    showStatus("");
+                }
+            } else {
+                showStatus("");
+            }
             try {
                 localStorage.setItem("cci-last-engine", entry.Path);
             } catch {
