@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CCI Ratings – C0 Punktwolke</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #f7f8fc;
+            color: #172033;
+            font-family: Arial, sans-serif;
+        }
+        main {
+            width: min(1400px, calc(100% - 32px));
+            margin: 24px auto;
+        }
+        h1 {
+            margin: 0 0 18px;
+            font-size: 1.35rem;
+        }
+        #chart {
+            display: block;
+            width: 100%;
+            height: auto;
+            background: #fff;
+            border: 1px solid #dde1ec;
+            border-radius: 12px;
+        }
+        .grid { stroke: #e8ebf3; stroke-width: 1; }
+        .axis { stroke: #7c8497; stroke-width: 1; }
+        .axis-label { fill: #626b80; font-size: 12px; }
+        .point {
+            fill: #6558d9;
+            fill-opacity: .68;
+            stroke: #fff;
+            stroke-width: .5;
+            cursor: crosshair;
+        }
+        .point:hover { fill: #e36f47; fill-opacity: 1; stroke-width: 1.2; }
+        #tooltip {
+            position: fixed;
+            z-index: 10;
+            display: none;
+            max-width: 260px;
+            pointer-events: none;
+            padding: 8px 10px;
+            border-radius: 8px;
+            background: rgba(23,32,51,.96);
+            color: #fff;
+            font-size: 12px;
+            line-height: 1.35;
+            box-shadow: 0 8px 24px rgba(23,32,51,.22);
+        }
+        #fileFallback {
+            margin-top: 14px;
+            color: #697386;
+            font-size: .9rem;
+        }
+        #fileFallback[hidden] { display: none; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>CCI Ratings – C0 nach Veröffentlichungsdatum</h1>
+    <p style="color:#697386;font-size:.85rem;margin:0 0 14px">
+        Datenquelle:
+        <a href="https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.json" target="_blank" rel="noopener noreferrer">
+            computer-chess-index/cci – lists/CCIRatings.json
+        </a>
+    </p>
+    <svg id="chart" viewBox="0 0 1200 680" role="img" aria-label="Punktwolke der C0-Elowerte nach Veröffentlichungsdatum"></svg>
+    <div id="fileFallback" hidden>
+        Diese Seite konnte die JSON-Datei nicht direkt laden. Bitte CCIRatings.json auswählen:
+        <input id="fileInput" type="file" accept=".json,application/json">
+    </div>
+</main>
+<div id="tooltip" role="tooltip"></div>
+<script>
+    const svg = document.getElementById("chart");
+    const tooltip = document.getElementById("tooltip");
+    const NS = "http://www.w3.org/2000/svg";
+
+    function svgNode(tag, attributes = {}) {
+        const node = document.createElementNS(NS, tag);
+        Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, String(value)));
+        return node;
+    }
+
+    function textNode(text, attributes) {
+        const node = svgNode("text", attributes);
+        node.textContent = text;
+        return node;
+    }
+
+    function parseData(raw) {
+        if (typeof raw === "string") raw = JSON.parse(raw);
+        return raw.filter(row =>
+            row &&
+            Number.isFinite(Number(row.C0)) &&
+            /^\d{4}-\d{2}-\d{2}$/.test(String(row.Published || "")) &&
+            !Number.isNaN(Date.parse(`${row.Published}T00:00:00Z`))
+        ).map(row => ({
+            engine: String(row.Engine || ""),
+            version: String(row.Version || ""),
+            published: String(row.Published),
+            c0: Number(row.C0),
+            time: Date.parse(`${row.Published}T00:00:00Z`)
+        }));
+    }
+
+    function render(rows) {
+        if (!rows.length) throw new Error("Keine verwertbaren Datensätze gefunden.");
+
+        svg.replaceChildren();
+        const width = 1200;
+        const height = 680;
+        const margin = { top: 28, right: 28, bottom: 58, left: 72 };
+        const plotWidth = width - margin.left - margin.right;
+        const plotHeight = height - margin.top - margin.bottom;
+        const minTime = Math.min(...rows.map(row => row.time));
+        const maxTime = Math.max(...rows.map(row => row.time));
+        const timeSpan = maxTime > minTime ? maxTime - minTime : 1;
+        const rawMinC0 = Math.min(...rows.map(row => row.c0));
+        const rawMaxC0 = Math.max(...rows.map(row => row.c0));
+        const minC0 = Math.floor(rawMinC0 / 100) * 100;
+        const maxC0 = Math.ceil(rawMaxC0 / 100) * 100;
+        const c0Span = maxC0 > minC0 ? maxC0 - minC0 : 1;
+        const x = time => margin.left + ((time - minTime) / timeSpan) * plotWidth;
+        const y = value => margin.top + plotHeight - ((value - minC0) / c0Span) * plotHeight;
+
+        const yTickCount = 10;
+        for (let index = 0; index <= yTickCount; index++) {
+            const value = minC0 + (c0Span * index / yTickCount);
+            const position = y(value);
+            svg.append(svgNode("line", {
+                x1: margin.left, y1: position, x2: width - margin.right, y2: position, class: "grid"
+            }));
+            svg.append(textNode(String(Math.round(value)), {
+                x: margin.left - 12, y: position + 4, "text-anchor": "end", class: "axis-label"
+            }));
+        }
+
+        const timeTicks = 8;
+        for (let index = 0; index <= timeTicks; index++) {
+            const time = minTime + timeSpan * index / timeTicks;
+            const position = x(time);
+            svg.append(svgNode("line", {
+                x1: position, y1: margin.top, x2: position, y2: height - margin.bottom, class: "grid"
+            }));
+            svg.append(textNode(new Date(time).toISOString().slice(0, 10), {
+                x: position, y: height - margin.bottom + 22, "text-anchor": "middle", class: "axis-label"
+            }));
+        }
+
+        svg.append(svgNode("line", {
+            x1: margin.left, y1: height - margin.bottom,
+            x2: width - margin.right, y2: height - margin.bottom, class: "axis"
+        }));
+        svg.append(svgNode("line", {
+            x1: margin.left, y1: margin.top,
+            x2: margin.left, y2: height - margin.bottom, class: "axis"
+        }));
+        svg.append(textNode("Veröffentlichungsdatum", {
+            x: margin.left + plotWidth / 2, y: height - 10,
+            "text-anchor": "middle", class: "axis-label"
+        }));
+        const yTitle = textNode("C0 Elo", {
+            x: 18, y: margin.top + plotHeight / 2,
+            "text-anchor": "middle", class: "axis-label"
+        });
+        yTitle.setAttribute("transform", `rotate(-90 18 ${margin.top + plotHeight / 2})`);
+        svg.append(yTitle);
+
+        rows.forEach(row => {
+            const point = svgNode("circle", {
+                cx: x(row.time),
+                cy: y(row.c0),
+                r: 3.2,
+                class: "point",
+                tabindex: "0",
+                "aria-label": `${row.engine} ${row.version}, C0 ${row.c0}, veröffentlicht ${row.published}`
+            });
+            const show = event => {
+                tooltip.innerHTML =
+                    `<strong>${escapeHtml(row.engine)} ${escapeHtml(row.version)}</strong><br>` +
+                    `C0: ${row.c0}<br>Veröffentlicht: ${row.published}`;
+                tooltip.style.display = "block";
+                move(event);
+            };
+            const move = event => {
+                const source = event.touches ? event.touches[0] : event;
+                const left = Math.min(window.innerWidth - tooltip.offsetWidth - 12,
+                    Math.max(12, (source.clientX || 0) + 14));
+                const top = Math.min(window.innerHeight - tooltip.offsetHeight - 12,
+                    Math.max(12, (source.clientY || 0) + 14));
+                tooltip.style.left = `${left}px`;
+                tooltip.style.top = `${top}px`;
+            };
+            point.addEventListener("mouseenter", show);
+            point.addEventListener("mousemove", move);
+            point.addEventListener("mouseleave", () => { tooltip.style.display = "none"; });
+            point.addEventListener("focus", show);
+            point.addEventListener("blur", () => { tooltip.style.display = "none"; });
+            svg.append(point);
+        });
+    }
+
+    function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, character => ({
+            "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        })[character]);
+    }
+
+    async function loadDefault() {
+        try {
+            const response = await fetch("https://raw.githubusercontent.com/computer-chess-index/cci/main/lists/CCIRatings.json");
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            render(parseData(await response.json()));
+        } catch (error) {
+            document.getElementById("fileFallback").hidden = false;
+            svg.replaceChildren(textNode("JSON-Datei konnte nicht geladen werden.", {
+                x: 600, y: 330, "text-anchor": "middle", class: "axis-label"
+            }));
+        }
+    }
+
+    document.getElementById("fileInput").addEventListener("change", event => {
+        const file = event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+            try {
+                render(parseData(String(reader.result)));
+                document.getElementById("fileFallback").hidden = true;
+            } catch (error) {
+                alert(error.message);
+            }
+        };
+        reader.readAsText(file);
+    });
+
+    loadDefault();
+</script>
+</body>
+</html>
