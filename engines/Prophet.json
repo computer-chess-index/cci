@@ -3,7 +3,7 @@
     "Name": "Prophet",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/prophet",
-    "Generated": "2026-12-27 06:55:34",
+    "Generated": "2026-12-28 06:57:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prophet+<version>&body=###%20Engine%20name%0AProphet%0A%0A###%20Version%0A5.2",
     "description": null,
     "descriptionShort": null,
@@ -19,6 +19,11 @@
     "NeuralNetwork": "?"
   },
   "Versions": [
+    {
+      "Version": "5.3",
+      "Published": "2026-12-27",
+      "Comment": null
+    },
     {
       "Version": "5.2",
       "Published": "2026-05-16",
@@ -70,7 +75,7 @@
           "Published": "2026-05-16",
           "STC": 2024,
           "LTC": 2353,
-          "VLTC": 2385,
+          "VLTC": 2387,
           "Comment": null
         },
         {
@@ -155,7 +160,7 @@
       "Version": "5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2385,
+      "Elo": 2387,
       "Range": 31,
       "Matches": 350,
       "Score": "48%",
@@ -198,6 +203,17 @@
     {
       "Version": "5.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2132,
+      "Range": 30,
+      "Matches": 404,
+      "Score": "52%",
+      "AverageOpponentElo": 2113.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "5.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2122,
       "Range": 34,
@@ -214,18 +230,18 @@
       "Range": 29,
       "Matches": 422,
       "Score": "49%",
-      "AverageOpponentElo": 2036.0,
+      "AverageOpponentElo": 2037.0,
       "Draws": "23%"
     },
     {
-      "Version": "5.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2132,
-      "Range": 30,
-      "Matches": 404,
-      "Score": "52%",
-      "AverageOpponentElo": 2113.0,
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2500,
+      "Range": 46,
+      "Matches": 176,
+      "Score": "49%",
+      "AverageOpponentElo": 2498.0,
       "Draws": "22%"
     },
     {
@@ -252,24 +268,13 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2500,
-      "Range": 46,
-      "Matches": 176,
-      "Score": "49%",
-      "AverageOpponentElo": 2496.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2336,
       "Range": 46,
       "Matches": 174,
       "Score": "52%",
-      "AverageOpponentElo": 2330.0,
+      "AverageOpponentElo": 2331.0,
       "Draws": "18%"
     },
     {
@@ -297,6 +302,17 @@
     {
       "Version": "5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2049,
+      "Range": 35,
+      "Matches": 288,
+      "Score": "50%",
+      "AverageOpponentElo": 2071.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2171,
       "Range": 27,
@@ -315,17 +331,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2160.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2049,
-      "Range": 35,
-      "Matches": 288,
-      "Score": "50%",
-      "AverageOpponentElo": 2070.0,
-      "Draws": "26%"
     }
   ],
   "TestConditions": {
@@ -370,7 +375,7 @@
         ],
         "VLTC": [
           2446,
-          2385
+          2387
         ]
       },
       "P1": {
