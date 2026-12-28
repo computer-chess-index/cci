@@ -3,7 +3,7 @@
     "Name": "Morumori",
     "Author": "D. Kováč, A. H. Štefkov",
     "Home": "https://github.com/damiankovac0-pixel/MoruMori-1-releases",
-    "Generated": "2026-12-27 06:42:33",
+    "Generated": "2026-12-28 06:43:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Morumori+<version>&body=###%20Engine%20name%0AMorumori%0A%0A###%20Version%0A0.2.3",
     "description": null,
     "descriptionShort": null,
@@ -34,8 +34,8 @@
           "Version": "0.2.3",
           "Published": "2026-12-14",
           "STC": 3062,
-          "LTC": 3316,
-          "VLTC": 3384,
+          "LTC": 3317,
+          "VLTC": 3387,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "0.2.3",
           "Published": "2026-12-14",
-          "STC": 3205,
-          "LTC": 3401,
-          "VLTC": 3476,
+          "STC": 3209,
+          "LTC": 3402,
+          "VLTC": 3478,
           "Comment": null
         }
       ]
@@ -64,30 +64,30 @@
     {
       "Version": "0.2.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3384,
-      "Range": 35,
-      "Matches": 224,
-      "Score": "56%",
-      "AverageOpponentElo": 3309.0,
-      "Draws": "60%"
+      "Variant": "P1",
+      "Elo": 3478,
+      "Range": 54,
+      "Matches": 96,
+      "Score": "58%",
+      "AverageOpponentElo": 3371.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.2.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3476,
-      "Range": 54,
-      "Matches": 96,
-      "Score": "58%",
-      "AverageOpponentElo": 3370.0,
-      "Draws": "63%"
+      "Variant": "E1",
+      "Elo": 3387,
+      "Range": 34,
+      "Matches": 244,
+      "Score": "56%",
+      "AverageOpponentElo": 3316.0,
+      "Draws": "62%"
     },
     {
       "Version": "0.2.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3316,
+      "Elo": 3317,
       "Range": 34,
       "Matches": 236,
       "Score": "53%",
@@ -98,34 +98,34 @@
       "Version": "0.2.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3401,
+      "Elo": 3402,
       "Range": 37,
       "Matches": 196,
       "Score": "54%",
-      "AverageOpponentElo": 3349.0,
+      "AverageOpponentElo": 3351.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "0.2.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3205,
-      "Range": 38,
-      "Matches": 202,
-      "Score": "50%",
-      "AverageOpponentElo": 3182.0,
-      "Draws": "51%"
     },
     {
       "Version": "0.2.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3062,
-      "Range": 37,
-      "Matches": 216,
-      "Score": "53%",
-      "AverageOpponentElo": 3028.0,
+      "Range": 36,
+      "Matches": 224,
+      "Score": "52%",
+      "AverageOpponentElo": 3031.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3209,
+      "Range": 37,
+      "Matches": 214,
+      "Score": "50%",
+      "AverageOpponentElo": 3186.0,
+      "Draws": "51%"
     }
   ],
   "TestConditions": {
