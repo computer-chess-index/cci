@@ -3,7 +3,7 @@
     "Name": "Tuna",
     "Author": "Bill Chow",
     "Home": "https://github.com/billchow98/chess",
-    "Generated": "2026-12-27 07:19:47",
+    "Generated": "2026-12-28 07:22:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tuna+<version>&body=###%20Engine%20name%0ATuna%0A%0A###%20Version%0A1.0.0",
     "description": null,
     "descriptionShort": null,
@@ -34,7 +34,7 @@
           "Version": "1.0.0",
           "Published": "2025-09-28",
           "STC": 2013,
-          "LTC": 2373,
+          "LTC": 2372,
           "VLTC": 2457,
           "Comment": null
         }
@@ -48,7 +48,7 @@
           "Version": "1.0.0",
           "Published": "2025-09-28",
           "STC": 2074,
-          "LTC": 2418,
+          "LTC": 2421,
           "VLTC": 2537,
           "Comment": null
         }
@@ -73,17 +73,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2457,
-      "Range": 28,
-      "Matches": 456,
-      "Score": "46%",
-      "AverageOpponentElo": 2514.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2512,
       "Range": 27,
@@ -105,14 +94,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2373,
-      "Range": 29,
-      "Matches": 434,
-      "Score": "49%",
-      "AverageOpponentElo": 2368.0,
-      "Draws": "26%"
+      "Elo": 2457,
+      "Range": 28,
+      "Matches": 456,
+      "Score": "46%",
+      "AverageOpponentElo": 2514.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.0.0",
@@ -129,12 +118,23 @@
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2418,
+      "Elo": 2421,
       "Range": 32,
-      "Matches": 332,
+      "Matches": 336,
       "Score": "51%",
       "AverageOpponentElo": 2417.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2372,
+      "Range": 28,
+      "Matches": 438,
+      "Score": "49%",
+      "AverageOpponentElo": 2369.0,
+      "Draws": "26%"
     },
     {
       "Version": "1.0.0",
@@ -155,7 +155,7 @@
       "Range": 34,
       "Matches": 308,
       "Score": "50%",
-      "AverageOpponentElo": 2064.0,
+      "AverageOpponentElo": 2066.0,
       "Draws": "28%"
     },
     {
