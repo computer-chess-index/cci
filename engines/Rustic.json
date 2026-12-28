@@ -3,7 +3,7 @@
     "Name": "Rustic",
     "Author": "Marcel Vanthoor",
     "Home": "https://github.com/mvanthoor/rustic",
-    "Generated": "2026-12-27 07:03:18",
+    "Generated": "2026-12-28 07:05:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustic+<version>&body=###%20Engine%20name%0ARustic%0A%0A###%20Version%0A3.0.6",
     "description": null,
     "descriptionShort": null,
@@ -33,9 +33,9 @@
         {
           "Version": "3.0.6",
           "Published": "2025-09-24",
-          "STC": 1535,
-          "LTC": 1731,
-          "VLTC": 1821,
+          "STC": 1538,
+          "LTC": 1733,
+          "VLTC": 1824,
           "Comment": null
         }
       ]
@@ -73,17 +73,6 @@
     {
       "Version": "3.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1821,
-      "Range": 30,
-      "Matches": 404,
-      "Score": "52%",
-      "AverageOpponentElo": 1812.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "3.0.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1906,
       "Range": 23,
@@ -105,14 +94,14 @@
     },
     {
       "Version": "3.0.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1731,
-      "Range": 29,
-      "Matches": 470,
-      "Score": "46%",
-      "AverageOpponentElo": 1794.0,
-      "Draws": "18%"
+      "Elo": 1824,
+      "Range": 30,
+      "Matches": 404,
+      "Score": "52%",
+      "AverageOpponentElo": 1814.0,
+      "Draws": "24%"
     },
     {
       "Version": "3.0.6",
@@ -135,6 +124,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1825.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1733,
+      "Range": 29,
+      "Matches": 470,
+      "Score": "46%",
+      "AverageOpponentElo": 1797.0,
+      "Draws": "18%"
     },
     {
       "Version": "3.0.6",
@@ -162,11 +162,11 @@
       "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1535,
+      "Elo": 1538,
       "Range": 28,
       "Matches": 448,
       "Score": "49%",
-      "AverageOpponentElo": 1539.0,
+      "AverageOpponentElo": 1542.0,
       "Draws": "22%"
     }
   ],
