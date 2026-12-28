@@ -3,7 +3,7 @@
     "Name": "Chelo",
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-27 05:54:00",
+    "Generated": "2026-12-28 05:54:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -86,6 +86,17 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 603,
+      "Range": 41,
+      "Matches": 244,
+      "Score": "39%",
+      "AverageOpponentElo": 859.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 470,
       "Range": 73,
@@ -96,13 +107,13 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 603,
-      "Range": 41,
+      "Elo": 487,
+      "Range": 42,
       "Matches": 244,
-      "Score": "39%",
-      "AverageOpponentElo": 857.0,
+      "Score": "32%",
+      "AverageOpponentElo": 795.0,
       "Draws": "33%"
     },
     {
@@ -115,17 +126,6 @@
       "Score": "30%",
       "AverageOpponentElo": 730.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 487,
-      "Range": 42,
-      "Matches": 244,
-      "Score": "32%",
-      "AverageOpponentElo": 795.0,
-      "Draws": "33%"
     }
   ],
   "TestConditions": {
