@@ -3,7 +3,7 @@
     "Name": "Saherator",
     "Author": "Đorđe",
     "Home": "https://github.com/43zao/saherator-1.0",
-    "Generated": "2026-12-27 07:04:16",
+    "Generated": "2026-12-28 07:06:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Saherator+<version>&body=###%20Engine%20name%0ASaherator%0A%0A###%20Version%0A1.6.0",
     "description": null,
     "descriptionShort": null,
@@ -58,9 +58,9 @@
         {
           "Version": "1.6.0",
           "Published": "2026-12-23",
-          "STC": 2306,
-          "LTC": 2715,
-          "VLTC": 2696,
+          "STC": 2314,
+          "LTC": 2678,
+          "VLTC": 2697,
           "Comment": null
         }
       ]
@@ -72,9 +72,9 @@
         {
           "Version": "1.6.0",
           "Published": "2026-12-23",
-          "STC": 2433,
-          "LTC": 2770,
-          "VLTC": 2777,
+          "STC": 2457,
+          "LTC": 2772,
+          "VLTC": 2746,
           "Comment": null
         }
       ]
@@ -90,67 +90,67 @@
       "Version": "1.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2777,
-      "Range": 78,
-      "Matches": 48,
-      "Score": "57%",
-      "AverageOpponentElo": 2714.0,
-      "Draws": "44%"
+      "Elo": 2746,
+      "Range": 58,
+      "Matches": 96,
+      "Score": "52%",
+      "AverageOpponentElo": 2731.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2696,
+      "Elo": 2697,
       "Range": 39,
       "Matches": 214,
       "Score": "52%",
-      "AverageOpponentElo": 2674.0,
+      "AverageOpponentElo": 2676.0,
       "Draws": "28%"
     },
     {
       "Version": "1.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2770,
-      "Range": 96,
-      "Matches": 36,
+      "Elo": 2772,
+      "Range": 91,
+      "Matches": 40,
       "Score": "58%",
-      "AverageOpponentElo": 2699.0,
-      "Draws": "28%"
+      "AverageOpponentElo": 2707.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2715,
-      "Range": 90,
-      "Matches": 38,
-      "Score": "55%",
-      "AverageOpponentElo": 2672.0,
-      "Draws": "37%"
+      "Elo": 2678,
+      "Range": 67,
+      "Matches": 72,
+      "Score": "49%",
+      "AverageOpponentElo": 2693.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2433,
-      "Range": 66,
-      "Matches": 68,
-      "Score": "47%",
-      "AverageOpponentElo": 2457.0,
+      "Elo": 2457,
+      "Range": 58,
+      "Matches": 88,
+      "Score": "50%",
+      "AverageOpponentElo": 2460.0,
       "Draws": "41%"
     },
     {
       "Version": "1.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2306,
-      "Range": 70,
-      "Matches": 68,
-      "Score": "46%",
-      "AverageOpponentElo": 2336.0,
-      "Draws": "28%"
+      "Elo": 2314,
+      "Range": 64,
+      "Matches": 80,
+      "Score": "48%",
+      "AverageOpponentElo": 2333.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
