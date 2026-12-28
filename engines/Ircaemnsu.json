@@ -3,7 +3,7 @@
     "Name": "Ircaemnsu",
     "Author": "Geralt Of Rivia",
     "Home": "https://github.com/GeOfRi0/ircaemnsu",
-    "Generated": "2026-12-27 06:26:11",
+    "Generated": "2026-12-28 06:26:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ircaemnsu+<version>&body=###%20Engine%20name%0AIrcaemnsu%0A%0A###%20Version%0A0.11.0",
     "description": null,
     "descriptionShort": null,
@@ -38,9 +38,9 @@
         {
           "Version": "0.11.0",
           "Published": "2026-12-20",
-          "STC": 3119,
-          "LTC": 3368,
-          "VLTC": 3463,
+          "STC": 3141,
+          "LTC": 3380,
+          "VLTC": 3482,
           "Comment": null
         }
       ]
@@ -52,9 +52,9 @@
         {
           "Version": "0.11.0",
           "Published": "2026-12-20",
-          "STC": 3227,
-          "LTC": 3526,
-          "VLTC": 3528,
+          "STC": 3252,
+          "LTC": 3494,
+          "VLTC": 3530,
           "Comment": null
         }
       ]
@@ -69,68 +69,68 @@
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3528,
-      "Range": 70,
-      "Matches": 60,
-      "Score": "64%",
-      "AverageOpponentElo": 3344.0,
-      "Draws": "62%"
+      "Variant": "E1",
+      "Elo": 3482,
+      "Range": 76,
+      "Matches": 52,
+      "Score": "63%",
+      "AverageOpponentElo": 3285.0,
+      "Draws": "58%"
     },
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3463,
-      "Range": 83,
-      "Matches": 44,
-      "Score": "64%",
-      "AverageOpponentElo": 3251.0,
-      "Draws": "59%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3526,
-      "Range": 91,
-      "Matches": 40,
-      "Score": "68%",
-      "AverageOpponentElo": 3302.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3368,
-      "Range": 40,
-      "Matches": 166,
-      "Score": "54%",
-      "AverageOpponentElo": 3322.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3227,
+      "Elo": 3530,
       "Range": 57,
-      "Matches": 92,
-      "Score": "57%",
-      "AverageOpponentElo": 3151.0,
-      "Draws": "47%"
+      "Matches": 84,
+      "Score": "60%",
+      "AverageOpponentElo": 3399.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3380,
+      "Range": 32,
+      "Matches": 250,
+      "Score": "54%",
+      "AverageOpponentElo": 3341.0,
+      "Draws": "67%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3494,
+      "Range": 41,
+      "Matches": 156,
+      "Score": "51%",
+      "AverageOpponentElo": 3460.0,
+      "Draws": "68%"
     },
     {
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3119,
-      "Range": 90,
-      "Matches": 36,
-      "Score": "58%",
-      "AverageOpponentElo": 3019.0,
-      "Draws": "50%"
+      "Elo": 3141,
+      "Range": 40,
+      "Matches": 170,
+      "Score": "50%",
+      "AverageOpponentElo": 3133.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3252,
+      "Range": 44,
+      "Matches": 152,
+      "Score": "57%",
+      "AverageOpponentElo": 3186.0,
+      "Draws": "51%"
     }
   ],
   "TestConditions": {
