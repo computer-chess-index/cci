@@ -3,7 +3,7 @@
     "Name": "Triumviratus",
     "Author": "Francesco Torsello",
     "Home": "https://github.com/Tors3/Triumviratus",
-    "Generated": "2026-12-27 07:19:21",
+    "Generated": "2026-12-28 07:22:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Triumviratus+<version>&body=###%20Engine%20name%0ATriumviratus%0A%0A###%20Version%0A8.0",
     "description": null,
     "descriptionShort": null,
@@ -103,7 +103,7 @@
         {
           "Version": "8.0",
           "Published": "2026-09-30",
-          "STC": 3494,
+          "STC": 3495,
           "LTC": 3626,
           "VLTC": 3645,
           "Comment": null
@@ -117,9 +117,9 @@
         {
           "Version": "8.0",
           "Published": "2026-09-30",
-          "STC": 3580,
-          "LTC": 3738,
-          "VLTC": 3753,
+          "STC": 3583,
+          "LTC": 3741,
+          "VLTC": 3754,
           "Comment": null
         }
       ]
@@ -135,11 +135,11 @@
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3753,
+      "Elo": 3754,
       "Range": 32,
       "Matches": 250,
       "Score": "60%",
-      "AverageOpponentElo": 3595.0,
+      "AverageOpponentElo": 3596.0,
       "Draws": "76%"
     },
     {
@@ -150,18 +150,18 @@
       "Range": 18,
       "Matches": 740,
       "Score": "55%",
-      "AverageOpponentElo": 3572.0,
+      "AverageOpponentElo": 3573.0,
       "Draws": "86%"
     },
     {
       "Version": "8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3738,
+      "Elo": 3741,
       "Range": 32,
       "Matches": 266,
       "Score": "61%",
-      "AverageOpponentElo": 3448.0,
+      "AverageOpponentElo": 3449.0,
       "Draws": "74%"
     },
     {
@@ -179,22 +179,22 @@
       "Version": "8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3580,
+      "Elo": 3583,
       "Range": 33,
       "Matches": 276,
       "Score": "63%",
-      "AverageOpponentElo": 3168.0,
+      "AverageOpponentElo": 3170.0,
       "Draws": "64%"
     },
     {
       "Version": "8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3494,
+      "Elo": 3495,
       "Range": 25,
       "Matches": 458,
       "Score": "60%",
-      "AverageOpponentElo": 3183.0,
+      "AverageOpponentElo": 3185.0,
       "Draws": "67%"
     }
   ],
