@@ -3,8 +3,10 @@
     "Name": "Peripheral",
     "Author": "Loek Vissers",
     "Home": "https://github.com/Loev06/Peripheral",
-    "Generated": "2026-12-29 18:01:09",
+    "Generated": "2026-12-29 23:50:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Peripheral+<version>&body=###%20Engine%20name%0APeripheral%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/LoevBot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A UCI chess engine made in Rust.",
     "descriptionShort": "A UCI chess engine made in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
