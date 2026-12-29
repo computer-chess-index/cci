@@ -3,10 +3,11 @@
     "Name": "Tacturn",
     "Author": "Mohammad Umar Khan",
     "Home": "https://github.com/umarzo/tacturn",
-    "Generated": "2026-12-29 07:17:00",
+    "Generated": "2026-12-29 18:28:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tacturn+<version>&body=###%20Engine%20name%0ATacturn%0A%0A###%20Version%0A1.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "TacTurn is a headless UCI engine — it has no board or window of its own. Load the .exe in a chess GUI (Cute Chess, Arena, Banksia, En Croissant, …) via Engines → Add engine.",
+    "descriptionShort": "TacTurn is a headless UCI engine — it has no board or window of its own. Load the .exe in a chess GUI (Cute Chess, Arena, Banksia, En Croissant, …) via Engines → Add engine.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -118,17 +119,6 @@
     {
       "Version": "1.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2213,
-      "Range": 32,
-      "Matches": 392,
-      "Score": "54%",
-      "AverageOpponentElo": 2114.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2290,
       "Range": 39,
@@ -136,6 +126,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2156.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2213,
+      "Range": 32,
+      "Matches": 392,
+      "Score": "54%",
+      "AverageOpponentElo": 2114.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
