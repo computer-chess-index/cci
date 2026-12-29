@@ -3,8 +3,10 @@
     "Name": "Dual",
     "Author": "Tomasz Stawowy",
     "Home": "https://github.com/DSTGU/Dual",
-    "Generated": "2026-12-29 17:11:30",
+    "Generated": "2026-12-29 23:04:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dual+<version>&body=###%20Engine%20name%0ADual%0A%0A###%20Version%0A0.4.3",
+    "LichessBot": "https://lichess.org/@/Dual-bot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "An amateur UCI chess engine written in Rust.",
     "descriptionShort": "An amateur UCI chess engine written in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -231,17 +233,6 @@
     {
       "Version": "0.4.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3150,
-      "Range": 23,
-      "Matches": 520,
-      "Score": "49%",
-      "AverageOpponentElo": 3160.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "0.4.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3164,
       "Range": 32,
@@ -263,14 +254,14 @@
     },
     {
       "Version": "0.4.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3073,
-      "Range": 21,
-      "Matches": 572,
+      "Elo": 3150,
+      "Range": 23,
+      "Matches": 520,
       "Score": "49%",
-      "AverageOpponentElo": 3077.0,
-      "Draws": "63%"
+      "AverageOpponentElo": 3160.0,
+      "Draws": "58%"
     },
     {
       "Version": "0.4.3",
@@ -296,14 +287,14 @@
     },
     {
       "Version": "0.4.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2772,
-      "Range": 22,
-      "Matches": 640,
-      "Score": "47%",
-      "AverageOpponentElo": 2795.0,
-      "Draws": "42%"
+      "Elo": 3073,
+      "Range": 21,
+      "Matches": 572,
+      "Score": "49%",
+      "AverageOpponentElo": 3077.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.4.3",
@@ -326,6 +317,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2903.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "0.4.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2772,
+      "Range": 22,
+      "Matches": 640,
+      "Score": "47%",
+      "AverageOpponentElo": 2795.0,
+      "Draws": "42%"
     },
     {
       "Version": "0.4.2",
