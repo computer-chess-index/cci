@@ -3,7 +3,7 @@
     "Name": "ChessCore",
     "Author": "Adam Berent",
     "Home": "https://github.com/3583Bytes/ChessCore",
-    "Generated": "2026-12-29 17:26:43",
+    "Generated": "2026-12-29 16:58:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessCore+<version>&body=###%20Engine%20name%0AChessCore%0A%0A###%20Version%0A1.2.0",
     "Logo": null,
     "description": null,
@@ -180,17 +180,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1686,
-      "Range": 28,
-      "Matches": 412,
-      "Score": "49%",
-      "AverageOpponentElo": 1710.0,
-      "Draws": "40%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 1817,
       "Range": 31,
@@ -209,6 +198,17 @@
       "Score": "47%",
       "AverageOpponentElo": 1798.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1686,
+      "Range": 28,
+      "Matches": 412,
+      "Score": "49%",
+      "AverageOpponentElo": 1710.0,
+      "Draws": "40%"
     },
     {
       "Version": "1.2.0",
