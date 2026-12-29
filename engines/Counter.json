@@ -3,8 +3,10 @@
     "Name": "Counter",
     "Author": "Vadim Chizhov",
     "Home": "https://github.com/ChizhovVadim/CounterGo",
-    "Generated": "2026-12-29 17:04:15",
+    "Generated": "2026-12-29 22:58:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Counter+<version>&body=###%20Engine%20name%0ACounter%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ChizhovVadim/CounterGo/master/logo.png",
     "description": "Counter is a chess engine.",
     "descriptionShort": "Counter is a chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
