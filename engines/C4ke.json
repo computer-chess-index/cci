@@ -3,7 +3,7 @@
     "Name": "C4ke",
     "Author": null,
     "Home": "https://github.com/citrus610/c4ke",
-    "Generated": "2026-12-29 17:19:55",
+    "Generated": "2026-12-29 16:51:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+C4ke+<version>&body=###%20Engine%20name%0AC4ke%0A%0A###%20Version%0A3.0",
     "Logo": "https://raw.githubusercontent.com/citrus610/c4ke/main/logo.png",
     "description": "chess 4k engine",
@@ -89,17 +89,6 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3097,
-      "Range": 25,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 3073.0,
-      "Draws": "46%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3150,
       "Range": 24,
@@ -118,6 +107,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3124.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3097,
+      "Range": 25,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 3073.0,
+      "Draws": "46%"
     },
     {
       "Version": "3.0",
