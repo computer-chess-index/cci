@@ -1,9 +1,9 @@
 {
   "Engine": {
     "Name": "Blueproject",
-    "Author": "Đặng Ngọc Phước",
+    "Author": "Đặng Ngọc Phướ",
     "Home": "https://github.com/TheUser5056/BlueProject",
-    "Generated": "2026-12-29 17:17:07",
+    "Generated": "2026-12-29 16:49:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blueproject+<version>&body=###%20Engine%20name%0ABlueproject%0A%0A###%20Version%0A1.0",
     "Logo": null,
     "description": "BlueProject is an original, open-source UCI chess engine written from scratch in C++17 by TheUser5056.",
@@ -109,17 +109,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1844,
-      "Range": 49,
-      "Matches": 150,
-      "Score": "46%",
-      "AverageOpponentElo": 1883.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2045,
       "Range": 53,
@@ -127,6 +116,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2059.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1844,
+      "Range": 49,
+      "Matches": 150,
+      "Score": "46%",
+      "AverageOpponentElo": 1883.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
