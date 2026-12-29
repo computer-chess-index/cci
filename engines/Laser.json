@@ -3,10 +3,11 @@
     "Name": "Laser",
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-29 06:34:06",
+    "Generated": "2026-12-29 17:39:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/jeffreyan11/laser-chess-engine/master/logos/laser_logo_small.png",
+    "description": "Laser is a UCI-compliant chess engine written in C++11 by Jeffrey An and Michael An.",
+    "descriptionShort": "Laser is a UCI-compliant chess engine written in C++11 by Jeffrey An and Michael An.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -156,6 +157,17 @@
     {
       "Version": "1.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3070,
+      "Range": 12,
+      "Matches": 1966,
+      "Score": "51%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3106,
       "Range": 27,
@@ -177,14 +189,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3070,
+      "Elo": 2795,
       "Range": 12,
-      "Matches": 1966,
-      "Score": "51%",
-      "AverageOpponentElo": 3059.0,
-      "Draws": "44%"
+      "Matches": 2070,
+      "Score": "50%",
+      "AverageOpponentElo": 2800.0,
+      "Draws": "35%"
     },
     {
       "Version": "1.7",
@@ -207,17 +219,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2730.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2795,
-      "Range": 12,
-      "Matches": 2070,
-      "Score": "50%",
-      "AverageOpponentElo": 2800.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
