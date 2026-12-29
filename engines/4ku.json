@@ -3,8 +3,9 @@
     "Name": "4ku",
     "Author": "Robert Taylor, Gediminas Masaitis, Gian-Carlo Pascutto, Goh CJ",
     "Home": "https://github.com/kz04px/4ku",
-    "Generated": "2026-12-29 16:35:32",
+    "Generated": "2026-12-29 22:29:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+4ku+<version>&body=###%20Engine%20name%0A4ku%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "A chess engine written in C++ designed to fit into 4,096 bytes. There are two versions of the engine: 4ku, and 4ku-mini.",
     "descriptionShort": "A chess engine written in C++ designed to fit into 4,096 bytes. There are two versions of the engine: 4ku, and 4ku-mini.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
