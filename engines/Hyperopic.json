@@ -3,8 +3,10 @@
     "Name": "Hyperopic",
     "Author": null,
     "Home": "https://github.com/th0masb/hyperopic",
-    "Generated": "2026-12-29 17:29:49",
+    "Generated": "2026-12-29 23:21:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hyperopic+<version>&body=###%20Engine%20name%0AHyperopic%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/th0masb/hyperopic/master/assets/hyperopic-256.png",
     "description": "Serverless chess engine deployed on AWS and playable via the Lichess website",
     "descriptionShort": "Serverless chess engine deployed on AWS and playable via the Lichess website",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
