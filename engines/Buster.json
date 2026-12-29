@@ -3,7 +3,7 @@
     "Name": "Buster",
     "Author": "Anders Carlsson",
     "Home": "https://github.com/andersrcarlsson-stack/Buster-Chess",
-    "Generated": "2026-12-29 17:19:15",
+    "Generated": "2026-12-29 16:51:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Buster+<version>&body=###%20Engine%20name%0ABuster%0A%0A###%20Version%0A7.0.4",
     "Logo": null,
     "description": "A UCI chess engine in C++, by Anders R Carlsson.",
@@ -195,17 +195,6 @@
     {
       "Version": "7.0.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2553,
-      "Range": 42,
-      "Matches": 208,
-      "Score": "57%",
-      "AverageOpponentElo": 2437.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "7.0.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2481,
       "Range": 29,
@@ -213,6 +202,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2396.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "7.0.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2553,
+      "Range": 42,
+      "Matches": 208,
+      "Score": "57%",
+      "AverageOpponentElo": 2437.0,
+      "Draws": "28%"
     },
     {
       "Version": "7.0.3",
