@@ -3,10 +3,11 @@
     "Name": "Ethereal",
     "Author": "Andrew Grant",
     "Home": "https://github.com/AndyGrant/Ethereal",
-    "Generated": "2026-12-29 06:11:54",
+    "Generated": "2026-12-29 17:15:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ethereal+<version>&body=###%20Engine%20name%0AEthereal%0A%0A###%20Version%0A13.07",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/AndyGrant/Ethereal/master/logo.png",
+    "description": "Ethereal is a UCI-compliant chess engine operating under the alpha-beta framework, paired with a Neural Network for positional evaluations.",
+    "descriptionShort": "Ethereal is a UCI-compliant chess engine operating under the alpha-beta framework, paired with a Neural Network for positional evaluations.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -236,6 +237,17 @@
     {
       "Version": "13.07",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3254,
+      "Range": 23,
+      "Matches": 532,
+      "Score": "53%",
+      "AverageOpponentElo": 3225.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "13.07",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3160,
       "Range": 22,
@@ -254,17 +266,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3218.0,
       "Draws": "54%"
-    },
-    {
-      "Version": "13.07",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3254,
-      "Range": 23,
-      "Matches": 532,
-      "Score": "53%",
-      "AverageOpponentElo": 3225.0,
-      "Draws": "53%"
     },
     {
       "Version": "13.07",
