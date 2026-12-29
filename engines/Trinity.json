@@ -3,7 +3,7 @@
     "Name": "Trinity",
     "Author": "Ayman Mikhail",
     "Home": "https://github.com/ayman803/trinity",
-    "Generated": "2026-12-28 07:21:58",
+    "Generated": "2026-12-29 07:21:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Trinity+<version>&body=###%20Engine%20name%0ATrinity%0A%0A###%20Version%0A1.2.0",
     "description": null,
     "descriptionShort": null,
@@ -38,7 +38,7 @@
         {
           "Version": "1.2.0",
           "Published": "2026-12-03",
-          "STC": 3220,
+          "STC": 3218,
           "LTC": 3434,
           "VLTC": 3465,
           "Comment": null
@@ -46,7 +46,7 @@
         {
           "Version": "1.0.0",
           "Published": "2026-10-13",
-          "STC": 3046,
+          "STC": 3044,
           "LTC": 3351,
           "VLTC": 3422,
           "Comment": null
@@ -90,7 +90,7 @@
       "Range": 55,
       "Matches": 76,
       "Score": "52%",
-      "AverageOpponentElo": 3529.0,
+      "AverageOpponentElo": 3528.0,
       "Draws": "83%"
     },
     {
@@ -101,7 +101,7 @@
       "Range": 41,
       "Matches": 136,
       "Score": "51%",
-      "AverageOpponentElo": 3460.0,
+      "AverageOpponentElo": 3459.0,
       "Draws": "83%"
     },
     {
@@ -112,7 +112,7 @@
       "Range": 35,
       "Matches": 196,
       "Score": "52%",
-      "AverageOpponentElo": 3495.0,
+      "AverageOpponentElo": 3494.0,
       "Draws": "80%"
     },
     {
@@ -121,21 +121,10 @@
       "Variant": "E1",
       "Elo": 3434,
       "Range": 28,
-      "Matches": 300,
+      "Matches": 304,
       "Score": "51%",
       "AverageOpponentElo": 3428.0,
       "Draws": "77%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3220,
-      "Range": 29,
-      "Matches": 324,
-      "Score": "51%",
-      "AverageOpponentElo": 3212.0,
-      "Draws": "59%"
     },
     {
       "Version": "1.2.0",
@@ -145,19 +134,19 @@
       "Range": 29,
       "Matches": 294,
       "Score": "51%",
-      "AverageOpponentElo": 3357.0,
+      "AverageOpponentElo": 3356.0,
       "Draws": "69%"
     },
     {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3507,
+      "Version": "1.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3218,
       "Range": 29,
-      "Matches": 300,
-      "Score": "56%",
-      "AverageOpponentElo": 3445.0,
-      "Draws": "72%"
+      "Matches": 328,
+      "Score": "51%",
+      "AverageOpponentElo": 3212.0,
+      "Draws": "59%"
     },
     {
       "Version": "1.0.0",
@@ -165,10 +154,21 @@
       "Variant": "E1",
       "Elo": 3422,
       "Range": 28,
-      "Matches": 326,
+      "Matches": 334,
       "Score": "51%",
       "AverageOpponentElo": 3387.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3507,
+      "Range": 29,
+      "Matches": 304,
+      "Score": "56%",
+      "AverageOpponentElo": 3445.0,
+      "Draws": "72%"
     },
     {
       "Version": "1.0.0",
@@ -178,7 +178,7 @@
       "Range": 32,
       "Matches": 264,
       "Score": "56%",
-      "AverageOpponentElo": 3357.0,
+      "AverageOpponentElo": 3356.0,
       "Draws": "69%"
     },
     {
@@ -187,10 +187,10 @@
       "Variant": "E1",
       "Elo": 3351,
       "Range": 27,
-      "Matches": 372,
+      "Matches": 376,
       "Score": "55%",
-      "AverageOpponentElo": 3294.0,
-      "Draws": "64%"
+      "AverageOpponentElo": 3295.0,
+      "Draws": "65%"
     },
     {
       "Version": "1.0.0",
@@ -198,16 +198,16 @@
       "Variant": "P1",
       "Elo": 3210,
       "Range": 30,
-      "Matches": 316,
+      "Matches": 320,
       "Score": "54%",
       "AverageOpponentElo": 3168.0,
-      "Draws": "53%"
+      "Draws": "52%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3046,
+      "Elo": 3044,
       "Range": 31,
       "Matches": 304,
       "Score": "52%",
@@ -248,8 +248,8 @@
       ],
       "E1": {
         "STC": [
-          3046,
-          3220
+          3044,
+          3218
         ],
         "LTC": [
           3351,
