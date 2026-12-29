@@ -3,8 +3,10 @@
     "Name": "FabChess",
     "Author": "Fabian von der Warth",
     "Home": "https://github.com/fabianvdW/FabChess",
-    "Generated": "2026-12-29 17:16:15",
+    "Generated": "2026-12-29 23:09:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FabChess+<version>&body=###%20Engine%20name%0AFabChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "UCI compliant chess engine in Rust.",
     "descriptionShort": "UCI compliant chess engine in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "BSD-3-Clause",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
