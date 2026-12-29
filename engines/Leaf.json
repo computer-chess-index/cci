@@ -3,10 +3,11 @@
     "Name": "Leaf",
     "Author": null,
     "Home": "https://github.com/taperihn0/Leaf-Engine",
-    "Generated": "2026-12-29 06:34:33",
+    "Generated": "2026-12-29 17:40:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leaf+<version>&body=###%20Engine%20name%0ALeaf%0A%0A###%20Version%0A1.0.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://github.com/user-attachments/assets/67c17d0c-b990-48a0-a0a3-74f4bcbc80b0",
+    "description": "Leaf Chess Engine, so far supporting only UCI protocol. Written fully in C++.",
+    "descriptionShort": "Leaf Chess Engine, so far supporting only UCI protocol. Written fully in C++.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -111,17 +112,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2858,
-      "Range": 30,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 2853.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2846,
       "Range": 31,
@@ -139,6 +129,17 @@
       "Matches": 558,
       "Score": "48%",
       "AverageOpponentElo": 2795.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2858,
+      "Range": 30,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 2853.0,
       "Draws": "35%"
     },
     {
