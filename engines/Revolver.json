@@ -3,10 +3,11 @@
     "Name": "Revolver",
     "Author": "Deshawn Mohan-Smith",
     "Home": "https://github.com/GoldenRare/Revolver",
-    "Generated": "2026-12-29 07:01:40",
+    "Generated": "2026-12-29 18:10:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Revolver+<version>&body=###%20Engine%20name%0ARevolver%0A%0A###%20Version%0A2.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Chess engine in C with a neural network",
+    "descriptionShort": "Chess engine in C with a neural network",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -102,6 +103,17 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2795,
+      "Range": 27,
+      "Matches": 446,
+      "Score": "52%",
+      "AverageOpponentElo": 2753.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2836,
       "Range": 25,
@@ -123,14 +135,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2795,
-      "Range": 27,
-      "Matches": 446,
-      "Score": "52%",
-      "AverageOpponentElo": 2753.0,
-      "Draws": "38%"
+      "Elo": 2697,
+      "Range": 25,
+      "Matches": 502,
+      "Score": "49%",
+      "AverageOpponentElo": 2703.0,
+      "Draws": "37%"
     },
     {
       "Version": "2.0",
@@ -153,17 +165,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2739.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2697,
-      "Range": 25,
-      "Matches": 502,
-      "Score": "49%",
-      "AverageOpponentElo": 2703.0,
-      "Draws": "37%"
     },
     {
       "Version": "2.0",
@@ -267,6 +268,17 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2264,
+      "Range": 26,
+      "Matches": 516,
+      "Score": "51%",
+      "AverageOpponentElo": 2252.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2188,
       "Range": 48,
@@ -285,17 +297,6 @@
       "Score": "54%",
       "AverageOpponentElo": 2061.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2264,
-      "Range": 26,
-      "Matches": 516,
-      "Score": "51%",
-      "AverageOpponentElo": 2252.0,
-      "Draws": "29%"
     }
   ],
   "TestConditions": {
