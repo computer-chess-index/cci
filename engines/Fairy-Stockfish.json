@@ -3,10 +3,11 @@
     "Name": "Fairy-Stockfish",
     "Author": null,
     "Home": "https://github.com/fairy-stockfish/Fairy-Stockfish",
-    "Generated": "2026-12-29 06:13:17",
+    "Generated": "2026-12-29 17:16:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fairy-Stockfish+<version>&body=###%20Engine%20name%0AFairy-Stockfish%0A%0A###%20Version%0A14",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Fairy-Stockfish is a chess variant engine derived from Stockfish designed for the support of fairy chess variants and easy extensibility with more games.",
+    "descriptionShort": "Fairy-Stockfish is a chess variant engine derived from Stockfish designed for the support of fairy chess variants and easy extensibility with more games.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -123,6 +124,17 @@
     {
       "Version": "14",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3325,
+      "Range": 11,
+      "Matches": 2040,
+      "Score": "51%",
+      "AverageOpponentElo": 3320.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "14",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3308,
       "Range": 22,
@@ -141,17 +153,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3349.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "14",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3325,
-      "Range": 11,
-      "Matches": 2040,
-      "Score": "51%",
-      "AverageOpponentElo": 3320.0,
-      "Draws": "60%"
     },
     {
       "Version": "14",
