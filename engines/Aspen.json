@@ -3,8 +3,9 @@
     "Name": "Aspen",
     "Author": "A. Theofanis",
     "Home": "https://github.com/ATheofanis/aspen-chess",
-    "Generated": "2026-12-29 16:43:16",
+    "Generated": "2026-12-29 22:37:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aspen+<version>&body=###%20Engine%20name%0AAspen%0A%0A###%20Version%0A2.2.0",
+    "LichessBot": "https://lichess.org/@/AspenBot",
     "Logo": "https://raw.githubusercontent.com/ATheofanis/aspen-chess/master/Aspen-Logo3.png",
     "description": "Aspen is a UCI chess engine written in C++ that evaluates positions using a custom NNUE.",
     "descriptionShort": "Aspen is a UCI chess engine written in C++ that evaluates positions using a custom NNUE.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -207,6 +208,17 @@
     {
       "Version": "2.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3098,
+      "Range": 23,
+      "Matches": 540,
+      "Score": "48%",
+      "AverageOpponentElo": 3110.0,
+      "Draws": "49%"
+    },
+    {
+      "Version": "2.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2965,
       "Range": 22,
@@ -228,14 +240,14 @@
     },
     {
       "Version": "2.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3098,
-      "Range": 23,
-      "Matches": 540,
-      "Score": "48%",
-      "AverageOpponentElo": 3110.0,
-      "Draws": "49%"
+      "Elo": 2731,
+      "Range": 31,
+      "Matches": 336,
+      "Score": "47%",
+      "AverageOpponentElo": 2758.0,
+      "Draws": "39%"
     },
     {
       "Version": "2.2.0",
@@ -258,17 +270,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2709.0,
       "Draws": "40%"
-    },
-    {
-      "Version": "2.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2731,
-      "Range": 31,
-      "Matches": 336,
-      "Score": "47%",
-      "AverageOpponentElo": 2758.0,
-      "Draws": "39%"
     },
     {
       "Version": "2.1.0",
