@@ -3,10 +3,11 @@
     "Name": "Motor",
     "Author": "Martin Novák",
     "Home": "https://github.com/martinnovaak/motor",
-    "Generated": "2026-12-29 06:43:44",
+    "Generated": "2026-12-29 17:50:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Motor+<version>&body=###%20Engine%20name%0AMotor%0A%0A###%20Version%0A0.9.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "UCI chess engine written in C++ 20 with (768 x 8 -> 1536) x 2 -> 1 NNUE trained with bullet. Previous nets were trained with custom trainer forge.",
+    "descriptionShort": "UCI chess engine written in C++ 20 with (768 x 8 -> 1536) x 2 -> 1 NNUE trained with bullet. Previous nets were trained with custom trainer forge.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -178,6 +179,17 @@
     {
       "Version": "0.9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3510,
+      "Range": 22,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 3509.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3590,
       "Range": 32,
@@ -199,14 +211,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3510,
-      "Range": 22,
-      "Matches": 500,
+      "Elo": 3349,
+      "Range": 20,
+      "Matches": 644,
       "Score": "50%",
-      "AverageOpponentElo": 3509.0,
-      "Draws": "83%"
+      "AverageOpponentElo": 3347.0,
+      "Draws": "72%"
     },
     {
       "Version": "0.9.0",
@@ -231,15 +243,15 @@
       "Draws": "67%"
     },
     {
-      "Version": "0.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3349,
-      "Range": 20,
-      "Matches": 644,
-      "Score": "50%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "72%"
+      "Version": "0.8.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3555,
+      "Range": 73,
+      "Matches": 52,
+      "Score": "63%",
+      "AverageOpponentElo": 3345.0,
+      "Draws": "69%"
     },
     {
       "Version": "0.8.0",
@@ -265,28 +277,6 @@
     },
     {
       "Version": "0.8.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3555,
-      "Range": 73,
-      "Matches": 52,
-      "Score": "63%",
-      "AverageOpponentElo": 3345.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "0.8.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3490,
-      "Range": 13,
-      "Matches": 1484,
-      "Score": "50%",
-      "AverageOpponentElo": 3488.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "0.8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3538,
@@ -309,14 +299,14 @@
     },
     {
       "Version": "0.8.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3335,
+      "Elo": 3490,
       "Range": 13,
-      "Matches": 1460,
-      "Score": "49%",
-      "AverageOpponentElo": 3340.0,
-      "Draws": "71%"
+      "Matches": 1484,
+      "Score": "50%",
+      "AverageOpponentElo": 3488.0,
+      "Draws": "83%"
     },
     {
       "Version": "0.8.0",
@@ -339,6 +329,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3282.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "0.8.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3335,
+      "Range": 13,
+      "Matches": 1460,
+      "Score": "49%",
+      "AverageOpponentElo": 3340.0,
+      "Draws": "71%"
     },
     {
       "Version": "0.60",
