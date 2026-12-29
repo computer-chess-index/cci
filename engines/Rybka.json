@@ -3,7 +3,7 @@
     "Name": "Rybka",
     "Author": "Vasik Rajlich",
     "Home": null,
-    "Generated": "2026-12-28 07:05:42",
+    "Generated": "2026-12-29 07:05:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rybka+<version>&body=###%20Engine%20name%0ARybka%0A%0A###%20Version%0A2.3.2a",
     "description": null,
     "descriptionShort": null,
@@ -66,17 +66,6 @@
     {
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2811,
-      "Range": 13,
-      "Matches": 1884,
-      "Score": "50%",
-      "AverageOpponentElo": 2807.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "2.3.2a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2747,
       "Range": 26,
@@ -89,23 +78,23 @@
       "Version": "2.3.2a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2795,
+      "Elo": 2792,
       "Range": 32,
-      "Matches": 328,
+      "Matches": 332,
       "Score": "54%",
-      "AverageOpponentElo": 2682.0,
+      "AverageOpponentElo": 2684.0,
       "Draws": "31%"
     },
     {
       "Version": "2.3.2a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1980,
-      "Range": 28,
-      "Matches": 480,
-      "Score": "43%",
-      "AverageOpponentElo": 2052.0,
-      "Draws": "20%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2811,
+      "Range": 13,
+      "Matches": 1884,
+      "Score": "50%",
+      "AverageOpponentElo": 2807.0,
+      "Draws": "34%"
     },
     {
       "Version": "2.3.2a",
@@ -128,6 +117,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2368.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "2.3.2a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1980,
+      "Range": 28,
+      "Matches": 480,
+      "Score": "43%",
+      "AverageOpponentElo": 2052.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
