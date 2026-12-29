@@ -3,10 +3,11 @@
     "Name": "Maelstrom",
     "Author": "Saigautam Bonam",
     "Home": "https://github.com/saisree27/Maelstrom",
-    "Generated": "2026-12-29 06:38:07",
+    "Generated": "2026-12-29 17:44:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maelstrom+<version>&body=###%20Engine%20name%0AMaelstrom%0A%0A###%20Version%0A3.3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/saisree27/Maelstrom/main/maelstrom-logo.png",
+    "description": "a UCI-compliant chess engine made in Go",
+    "descriptionShort": "a UCI-compliant chess engine made in Go",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -146,17 +147,6 @@
     {
       "Version": "3.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3073,
-      "Range": 23,
-      "Matches": 538,
-      "Score": "51%",
-      "AverageOpponentElo": 3058.0,
-      "Draws": "54%"
-    },
-    {
-      "Version": "3.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3127,
       "Range": 27,
@@ -175,6 +165,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3029.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "3.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3073,
+      "Range": 23,
+      "Matches": 538,
+      "Score": "51%",
+      "AverageOpponentElo": 3058.0,
+      "Draws": "54%"
     },
     {
       "Version": "3.3.0",
