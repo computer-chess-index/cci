@@ -3,10 +3,11 @@
     "Name": "Grandroque",
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-29 06:20:32",
+    "Generated": "2026-12-29 17:24:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "GrandRoque is a UCI chess engine written in C++, with its own NNUE network trained with bullet.",
+    "descriptionShort": "GrandRoque is a UCI chess engine written in C++, with its own NNUE network trained with bullet.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -77,11 +78,11 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3491,
-      "Range": 43,
-      "Matches": 148,
+      "Range": 42,
+      "Matches": 152,
       "Score": "58%",
-      "AverageOpponentElo": 3376.0,
-      "Draws": "69%"
+      "AverageOpponentElo": 3379.0,
+      "Draws": "70%"
     },
     {
       "Version": "8.4",
@@ -99,11 +100,11 @@
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3422,
-      "Range": 43,
-      "Matches": 140,
+      "Range": 42,
+      "Matches": 144,
       "Score": "56%",
-      "AverageOpponentElo": 3352.0,
-      "Draws": "73%"
+      "AverageOpponentElo": 3353.0,
+      "Draws": "74%"
     },
     {
       "Version": "8.4",
