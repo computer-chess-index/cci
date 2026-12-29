@@ -3,10 +3,11 @@
     "Name": "Cicada",
     "Author": "Mohammad Kayali",
     "Home": "https://github.com/mkyl/cicada",
-    "Generated": "2026-12-29 05:59:27",
+    "Generated": "2026-12-29 17:30:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cicada+<version>&body=###%20Engine%20name%0ACicada%0A%0A###%20Version%0A0.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "♟♕♞♔ engine",
+    "descriptionShort": "♟♕♞♔ engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -73,17 +74,6 @@
     {
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1484,
-      "Range": 30,
-      "Matches": 402,
-      "Score": "48%",
-      "AverageOpponentElo": 1511.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1543,
       "Range": 31,
@@ -105,14 +95,14 @@
     },
     {
       "Version": "0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1378,
+      "Elo": 1484,
       "Range": 30,
-      "Matches": 392,
-      "Score": "49%",
-      "AverageOpponentElo": 1395.0,
-      "Draws": "24%"
+      "Matches": 402,
+      "Score": "48%",
+      "AverageOpponentElo": 1511.0,
+      "Draws": "23%"
     },
     {
       "Version": "0.1",
@@ -135,6 +125,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1489.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1378,
+      "Range": 30,
+      "Matches": 392,
+      "Score": "49%",
+      "AverageOpponentElo": 1395.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.1",
