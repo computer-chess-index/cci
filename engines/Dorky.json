@@ -3,10 +3,11 @@
     "Name": "Dorky",
     "Author": "Matt KcKnight",
     "Home": "https://github.com/matt-dot-net/dorky-release",
-    "Generated": "2026-12-29 06:07:26",
+    "Generated": "2026-12-29 17:10:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dorky+<version>&body=###%20Engine%20name%0ADorky%0A%0A###%20Version%0A5.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Release of Dorky Chess Engine",
+    "descriptionShort": "Release of Dorky Chess Engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -260,6 +261,17 @@
     {
       "Version": "5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2747,
+      "Range": 31,
+      "Matches": 322,
+      "Score": "51%",
+      "AverageOpponentElo": 2736.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2741,
       "Range": 34,
@@ -278,17 +290,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2751.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2747,
-      "Range": 31,
-      "Matches": 322,
-      "Score": "51%",
-      "AverageOpponentElo": 2736.0,
-      "Draws": "37%"
     },
     {
       "Version": "5.1",
@@ -326,6 +327,17 @@
     {
       "Version": "5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2315,
+      "Range": 36,
+      "Matches": 262,
+      "Score": "48%",
+      "AverageOpponentElo": 2344.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2182,
       "Range": 33,
@@ -344,17 +356,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2310.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2315,
-      "Range": 36,
-      "Matches": 262,
-      "Score": "48%",
-      "AverageOpponentElo": 2344.0,
-      "Draws": "26%"
     },
     {
       "Version": "5.0",
