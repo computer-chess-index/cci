@@ -3,10 +3,11 @@
     "Name": "Ursus",
     "Author": "Zander Chown",
     "Home": "https://github.com/zchown/Ursus",
-    "Generated": "2026-12-29 07:23:22",
+    "Generated": "2026-12-29 18:35:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ursus+<version>&body=###%20Engine%20name%0AUrsus%0A%0A###%20Version%0A1.1.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Ursus is a UCI-compatible chess engine written in Zig. It supports standard, fisher random and double fisher random chess!",
+    "descriptionShort": "Ursus is a UCI-compatible chess engine written in Zig. It supports standard, fisher random and double fisher random chess!",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -186,17 +187,6 @@
     {
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3101,
-      "Range": 35,
-      "Matches": 220,
-      "Score": "48%",
-      "AverageOpponentElo": 3121.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3163,
       "Range": 31,
@@ -215,6 +205,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2961.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3101,
+      "Range": 35,
+      "Matches": 220,
+      "Score": "48%",
+      "AverageOpponentElo": 3121.0,
+      "Draws": "57%"
     },
     {
       "Version": "1.0.1",
@@ -252,17 +253,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3282,
-      "Range": 37,
-      "Matches": 184,
-      "Score": "49%",
-      "AverageOpponentElo": 3285.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3344,
       "Range": 45,
@@ -284,14 +274,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3078,
-      "Range": 46,
-      "Matches": 132,
-      "Score": "52%",
-      "AverageOpponentElo": 3066.0,
-      "Draws": "52%"
+      "Elo": 3282,
+      "Range": 37,
+      "Matches": 184,
+      "Score": "49%",
+      "AverageOpponentElo": 3285.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0.1",
@@ -314,6 +304,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2940.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3078,
+      "Range": 46,
+      "Matches": 132,
+      "Score": "52%",
+      "AverageOpponentElo": 3066.0,
+      "Draws": "52%"
     },
     {
       "Version": "1.0.0",
