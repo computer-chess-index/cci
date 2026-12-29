@@ -3,8 +3,10 @@
     "Name": "Miguedrez",
     "Author": "Manuel Felipe Gamallo Rivero",
     "Home": "https://github.com/arturoiochoam/Miguedrez-UCI",
-    "Generated": "2026-12-29 17:47:39",
+    "Generated": "2026-12-29 23:37:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Miguedrez+<version>&body=###%20Engine%20name%0AMiguedrez%0A%0A###%20Version%0A0.95.11.5",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Miguedrez is a procedural Common Lisp chess engine by Manuel Felipe Gamallo Rivero. The 2026 line adds a Universal Chess Interface (UCI) front end, Windows release builds, stricter chess-rule handling, and a deeper search core.",
     "descriptionShort": "Miguedrez is a procedural Common Lisp chess engine by Manuel Felipe Gamallo Rivero. The 2026 line adds a Universal Chess Interface (UCI) front end, Windows release builds, stricter chess-rule handling, and a deeper search core.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Common Lisp",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -107,6 +109,17 @@
     {
       "Version": "0.95.11.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 986,
+      "Range": 34,
+      "Matches": 312,
+      "Score": "48%",
+      "AverageOpponentElo": 1014.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "0.95.11.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1065,
       "Range": 35,
@@ -128,14 +141,14 @@
     },
     {
       "Version": "0.95.11.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 986,
-      "Range": 34,
-      "Matches": 312,
-      "Score": "48%",
-      "AverageOpponentElo": 1014.0,
-      "Draws": "29%"
+      "Elo": 814,
+      "Range": 38,
+      "Matches": 264,
+      "Score": "50%",
+      "AverageOpponentElo": 818.0,
+      "Draws": "30%"
     },
     {
       "Version": "0.95.11.5",
@@ -158,17 +171,6 @@
       "Score": "51%",
       "AverageOpponentElo": 806.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "0.95.11.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 814,
-      "Range": 38,
-      "Matches": 264,
-      "Score": "50%",
-      "AverageOpponentElo": 818.0,
-      "Draws": "30%"
     }
   ],
   "TestConditions": {
