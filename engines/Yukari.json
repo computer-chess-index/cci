@@ -3,7 +3,7 @@
     "Name": "Yukari",
     "Author": "Yukari Chess",
     "Home": "https://github.com/yukarichess/yukari",
-    "Generated": "2026-12-28 07:28:37",
+    "Generated": "2026-12-29 07:28:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukari+<version>&body=###%20Engine%20name%0AYukari%0A%0A###%20Version%0A2025.11.1",
     "description": null,
     "descriptionShort": null,
@@ -53,7 +53,7 @@
         {
           "Version": "2025.11.1",
           "Published": "2025-10-31",
-          "STC": 3031,
+          "STC": 3029,
           "LTC": 3258,
           "VLTC": 3357,
           "Comment": null
@@ -67,7 +67,7 @@
         {
           "Version": "2025.11.1",
           "Published": "2025-10-31",
-          "STC": 3152,
+          "STC": 3155,
           "LTC": 3374,
           "VLTC": 3453,
           "Comment": null
@@ -93,6 +93,17 @@
     {
       "Version": "2025.11.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3357,
+      "Range": 23,
+      "Matches": 522,
+      "Score": "56%",
+      "AverageOpponentElo": 3255.0,
+      "Draws": "65%"
+    },
+    {
+      "Version": "2025.11.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3383,
       "Range": 22,
@@ -107,21 +118,10 @@
       "Variant": "P1",
       "Elo": 3453,
       "Range": 30,
-      "Matches": 284,
+      "Matches": 288,
       "Score": "53%",
       "AverageOpponentElo": 3416.0,
-      "Draws": "74%"
-    },
-    {
-      "Version": "2025.11.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3357,
-      "Range": 23,
-      "Matches": 518,
-      "Score": "56%",
-      "AverageOpponentElo": 3255.0,
-      "Draws": "65%"
+      "Draws": "75%"
     },
     {
       "Version": "2025.11.1",
@@ -171,9 +171,9 @@
       "Version": "2025.11.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3152,
+      "Elo": 3155,
       "Range": 27,
-      "Matches": 370,
+      "Matches": 374,
       "Score": "49%",
       "AverageOpponentElo": 3163.0,
       "Draws": "62%"
@@ -182,12 +182,12 @@
       "Version": "2025.11.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3031,
+      "Elo": 3029,
       "Range": 22,
-      "Matches": 562,
+      "Matches": 566,
       "Score": "47%",
       "AverageOpponentElo": 3055.0,
-      "Draws": "60%"
+      "Draws": "59%"
     }
   ],
   "TestConditions": {
