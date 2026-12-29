@@ -3,10 +3,11 @@
     "Name": "Havoc",
     "Author": "Michael Glatzmaier",
     "Home": "https://github.com/mjglatzmaier/haVoc",
-    "Generated": "2026-12-29 06:22:38",
+    "Generated": "2026-12-29 17:27:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Havoc+<version>&body=###%20Engine%20name%0AHavoc%0A%0A###%20Version%0A2.3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/mjglatzmaier/haVoc/main/resources/havoc.png",
+    "description": "A UCI chess engine in C++20: magic bitboards, alpha-beta search, and — since v2.3 — an NNUE evaluation trained on the engine's own self-play.",
+    "descriptionShort": "A UCI chess engine in C++20: magic bitboards, alpha-beta search, and — since v2.3 — an NNUE evaluation trained on the engine's own self-play.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -164,6 +165,17 @@
     {
       "Version": "2.3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2138,
+      "Range": 32,
+      "Matches": 362,
+      "Score": "47%",
+      "AverageOpponentElo": 2168.0,
+      "Draws": "14%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2041,
       "Range": 33,
@@ -182,17 +194,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2010.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2138,
-      "Range": 32,
-      "Matches": 362,
-      "Score": "47%",
-      "AverageOpponentElo": 2168.0,
-      "Draws": "14%"
     }
   ],
   "TestConditions": {
