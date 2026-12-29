@@ -3,8 +3,9 @@
     "Name": "Askaig",
     "Author": "Nguyen Van Thang",
     "Home": "https://github.com/sophiathedev/askaig",
-    "Generated": "2026-12-29 16:43:08",
+    "Generated": "2026-12-29 22:37:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Askaig+<version>&body=###%20Engine%20name%0AAskaig%0A%0A###%20Version%0A20260811",
+    "LichessBot": null,
     "Logo": null,
     "description": "Askaig is a UCI chess engine in C++26 — magic bitboards for move generation, an NNUE evaluation, and a heavily-pruned alpha-beta search parallelised with lazy SMP.",
     "descriptionShort": "Askaig is a UCI chess engine in C++26 — magic bitboards for move generation, an NNUE evaluation, and a heavily-pruned alpha-beta search parallelised with lazy SMP.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
