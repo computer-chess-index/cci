@@ -3,8 +3,10 @@
     "Name": "Eclipse",
     "Author": null,
     "Home": "https://github.com/SimbaE1/eclipse-chess-engine",
-    "Generated": "2026-12-29 17:12:34",
+    "Generated": "2026-12-29 23:05:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eclipse+<version>&body=###%20Engine%20name%0AEclipse%0A%0A###%20Version%0A1.3.1",
+    "LichessBot": "https://lichess.org/@/EclipseBOT",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Eclipse is a free, open-source UCI chess engine.",
     "descriptionShort": "Eclipse is a free, open-source UCI chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
