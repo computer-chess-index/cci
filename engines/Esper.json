@@ -3,8 +3,10 @@
     "Name": "Esper",
     "Author": "Peter Tran",
     "Home": "https://github.com/proc/Esper",
-    "Generated": "2026-12-29 17:14:56",
+    "Generated": "2026-12-29 23:08:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Esper+<version>&body=###%20Engine%20name%0AEsper%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/proc/Esper/main/esper.svg",
     "description": "Esper is a UCI chess engine written in Rust.",
     "descriptionShort": "Esper is a UCI chess engine written in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
