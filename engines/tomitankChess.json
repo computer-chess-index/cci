@@ -3,10 +3,11 @@
     "Name": "tomitankChess",
     "Author": "Tamas Kuzmics",
     "Home": "https://github.com/tomitank/tomitankChess",
-    "Generated": "2026-12-29 07:20:21",
+    "Generated": "2026-12-29 18:32:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+tomitankChess+<version>&body=###%20Engine%20name%0AtomitankChess%0A%0A###%20Version%0A7.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/tomitank/tomitankChess/master/logo.png",
+    "description": "tomitankChess 2.0 was the first full BitBoard JavaScript chess engine on the World!",
+    "descriptionShort": "tomitankChess 2.0 was the first full BitBoard JavaScript chess engine on the World!",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -155,6 +156,17 @@
     {
       "Version": "7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2916,
+      "Range": 27,
+      "Matches": 412,
+      "Score": "51%",
+      "AverageOpponentElo": 2904.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2946,
       "Range": 28,
@@ -176,14 +188,14 @@
     },
     {
       "Version": "7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2916,
+      "Elo": 2853,
       "Range": 27,
-      "Matches": 412,
+      "Matches": 406,
       "Score": "51%",
-      "AverageOpponentElo": 2904.0,
-      "Draws": "45%"
+      "AverageOpponentElo": 2847.0,
+      "Draws": "44%"
     },
     {
       "Version": "7.0",
@@ -209,14 +221,14 @@
     },
     {
       "Version": "7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2853,
-      "Range": 27,
-      "Matches": 406,
-      "Score": "51%",
-      "AverageOpponentElo": 2847.0,
-      "Draws": "44%"
+      "Elo": 2537,
+      "Range": 29,
+      "Matches": 388,
+      "Score": "48%",
+      "AverageOpponentElo": 2554.0,
+      "Draws": "27%"
     },
     {
       "Version": "7.0",
@@ -239,17 +251,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2484.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2537,
-      "Range": 29,
-      "Matches": 388,
-      "Score": "48%",
-      "AverageOpponentElo": 2554.0,
-      "Draws": "27%"
     },
     {
       "Version": "6.0",
@@ -320,17 +321,6 @@
     {
       "Version": "6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2488,
-      "Range": 26,
-      "Matches": 476,
-      "Score": "48%",
-      "AverageOpponentElo": 2507.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2504,
       "Range": 44,
@@ -349,6 +339,17 @@
       "Score": "45%",
       "AverageOpponentElo": 2458.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2488,
+      "Range": 26,
+      "Matches": 476,
+      "Score": "48%",
+      "AverageOpponentElo": 2507.0,
+      "Draws": "35%"
     },
     {
       "Version": "5.3",
