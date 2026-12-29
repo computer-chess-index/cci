@@ -3,10 +3,11 @@
     "Name": "Ankax",
     "Author": "Amrou Anka",
     "Home": "https://github.com/amrouanka/ankax-chess",
-    "Generated": "2026-12-29 05:40:05",
+    "Generated": "2026-12-29 17:07:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ankax+<version>&body=###%20Engine%20name%0AAnkax%0A%0A###%20Version%0A1.1.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "A bitboard chess engine written in C#. Speaks UCI.",
+    "descriptionShort": "A bitboard chess engine written in C#. Speaks UCI.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -90,7 +91,7 @@
           "Published": "2026-11-17",
           "STC": 2118,
           "LTC": 2410,
-          "VLTC": 2475,
+          "VLTC": 2473,
           "Comment": null
         },
         {
@@ -163,7 +164,7 @@
       "Version": "1.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2475,
+      "Elo": 2473,
       "Range": 32,
       "Matches": 328,
       "Score": "49%",
@@ -393,7 +394,7 @@
         "VLTC": [
           2406,
           2481,
-          2475
+          2473
         ]
       },
       "P1": {
