@@ -3,10 +3,11 @@
     "Name": "Erinn",
     "Author": "Elias Niemann",
     "Home": "https://github.com/NichtElias/Erinn",
-    "Generated": "2026-12-29 06:11:38",
+    "Generated": "2026-12-29 17:14:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erinn+<version>&body=###%20Engine%20name%0AErinn%0A%0A###%20Version%0A1.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Erinn is a UCI chess engine written in Kotlin. It is built for version 21 of the JVM.",
+    "descriptionShort": "Erinn is a UCI chess engine written in Kotlin. It is built for version 21 of the JVM.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -214,6 +215,17 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2736,
+      "Range": 31,
+      "Matches": 302,
+      "Score": "50%",
+      "AverageOpponentElo": 2736.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2692,
       "Range": 36,
@@ -232,17 +244,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2581.0,
       "Draws": "42%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2736,
-      "Range": 31,
-      "Matches": 302,
-      "Score": "50%",
-      "AverageOpponentElo": 2736.0,
-      "Draws": "52%"
     },
     {
       "Version": "1.1",
@@ -280,6 +281,17 @@
     {
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1970,
+      "Range": 34,
+      "Matches": 314,
+      "Score": "55%",
+      "AverageOpponentElo": 1926.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1667,
       "Range": 39,
@@ -298,17 +310,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2404.0,
       "Draws": "40%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 1970,
-      "Range": 34,
-      "Matches": 314,
-      "Score": "55%",
-      "AverageOpponentElo": 1926.0,
-      "Draws": "20%"
     },
     {
       "Version": "1.0",
