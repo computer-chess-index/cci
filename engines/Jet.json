@@ -3,8 +3,10 @@
     "Name": "Jet",
     "Author": "Rafid Ahsan",
     "Home": "https://github.com/rafid-dev/jet",
-    "Generated": "2026-12-29 17:33:57",
+    "Generated": "2026-12-29 23:25:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Jet+<version>&body=###%20Engine%20name%0AJet%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Jet is a cutting-edge chess engine renowned for its highly intelligent chess playing capabilities. With its ultra-fast move generator, advanced search algorithms, and neural network-based evaluation system, Jet pushes the boundaries of chess engine development.",
     "descriptionShort": "Jet is a cutting-edge chess engine renowned for its highly intelligent chess playing capabilities. With its ultra-fast move generator, advanced search algorithms, and neural network-based evaluation system, Jet pushes the boundaries of chess engine development.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
