@@ -3,7 +3,7 @@
     "Name": "Crownd",
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-28 06:02:42",
+    "Generated": "2026-12-29 06:02:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0",
     "description": null,
     "descriptionShort": null,
@@ -47,8 +47,8 @@
         {
           "Version": "1.0",
           "Published": "2026-11-17",
-          "STC": 3509,
-          "LTC": 3646,
+          "STC": 3507,
+          "LTC": 3645,
           "VLTC": 3687,
           "Comment": null
         }
@@ -87,11 +87,11 @@
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3646,
+      "Elo": 3645,
       "Range": 36,
       "Matches": 208,
       "Score": "62%",
-      "AverageOpponentElo": 3463.0,
+      "AverageOpponentElo": 3461.0,
       "Draws": "74%"
     },
     {
@@ -109,11 +109,11 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3509,
+      "Elo": 3507,
       "Range": 33,
       "Matches": 242,
       "Score": "58%",
-      "AverageOpponentElo": 3387.0,
+      "AverageOpponentElo": 3386.0,
       "Draws": "75%"
     },
     {
@@ -122,10 +122,10 @@
       "Variant": "E1",
       "Elo": 3378,
       "Range": 21,
-      "Matches": 620,
+      "Matches": 630,
       "Score": "58%",
-      "AverageOpponentElo": 3239.0,
-      "Draws": "65%"
+      "AverageOpponentElo": 3240.0,
+      "Draws": "66%"
     }
   ],
   "TestConditions": {
