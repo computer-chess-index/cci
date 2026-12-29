@@ -3,8 +3,9 @@
     "Name": "Ankax",
     "Author": "Amrou Anka",
     "Home": "https://github.com/amrouanka/ankax-chess",
-    "Generated": "2026-12-29 16:40:28",
+    "Generated": "2026-12-29 22:34:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ankax+<version>&body=###%20Engine%20name%0AAnkax%0A%0A###%20Version%0A1.1.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "A bitboard chess engine written in C#. Speaks UCI.",
     "descriptionShort": "A bitboard chess engine written in C#. Speaks UCI.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -218,17 +219,6 @@
     {
       "Version": "1.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2579,
-      "Range": 47,
-      "Matches": 152,
-      "Score": "44%",
-      "AverageOpponentElo": 2642.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "1.0.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2481,
       "Range": 42,
@@ -236,6 +226,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2472.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "1.0.6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2579,
+      "Range": 47,
+      "Matches": 152,
+      "Score": "44%",
+      "AverageOpponentElo": 2642.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0.6",
