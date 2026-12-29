@@ -3,8 +3,10 @@
     "Name": "FrankyCPP",
     "Author": "Frank Kopp",
     "Home": "https://github.com/frankkopp/FrankyCPP",
-    "Generated": "2026-12-29 17:19:27",
+    "Generated": "2026-12-29 23:12:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FrankyCPP+<version>&body=###%20Engine%20name%0AFrankyCPP%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Modern C++20 UCI Chess Engine",
     "descriptionShort": "Modern C++20 UCI Chess Engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
