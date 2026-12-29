@@ -3,8 +3,10 @@
     "Name": "Hakkapeliitta",
     "Author": "Mikko Aarnos",
     "Home": "https://github.com/mAarnos/Hakkapeliitta",
-    "Generated": "2026-12-29 17:26:37",
+    "Generated": "2026-12-29 23:18:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hakkapeliitta+<version>&body=###%20Engine%20name%0AHakkapeliitta%0A%0A###%20Version%0A3.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/mAarnos/Hakkapeliitta/master/bin/hakkapeliitta.png",
     "description": "Hakkapeliitta is an UCI chess engine written in C++11/14 with support for Syzygy tablebases. Version 3.0 has a rating of around 2950 at CCRL and 2820 at CEGT, making it approximately the 20th strongest chess engine in the world on a single thread.",
     "descriptionShort": "Hakkapeliitta is an UCI chess engine written in C++11/14 with support for Syzygy tablebases. Version 3.0 has a rating of around 2950 at CCRL and 2820 at CEGT, making it approximately the 20th strongest chess engine in the world on a single thread.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -78,17 +80,6 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2846,
-      "Range": 29,
-      "Matches": 412,
-      "Score": "55%",
-      "AverageOpponentElo": 2790.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2715,
       "Range": 26,
@@ -96,6 +87,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2715.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2846,
+      "Range": 29,
+      "Matches": 412,
+      "Score": "55%",
+      "AverageOpponentElo": 2790.0,
+      "Draws": "29%"
     },
     {
       "Version": "3.0",
@@ -111,17 +113,6 @@
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2542,
-      "Range": 33,
-      "Matches": 334,
-      "Score": "48%",
-      "AverageOpponentElo": 2576.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2437,
       "Range": 27,
@@ -129,6 +120,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2431.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2542,
+      "Range": 33,
+      "Matches": 334,
+      "Score": "48%",
+      "AverageOpponentElo": 2576.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
