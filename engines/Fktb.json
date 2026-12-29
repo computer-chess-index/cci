@@ -3,10 +3,11 @@
     "Name": "Fktb",
     "Author": "Landon Peng",
     "Home": "https://github.com/lunbun/fktb",
-    "Generated": "2026-12-29 06:14:50",
+    "Generated": "2026-12-29 17:18:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fktb+<version>&body=###%20Engine%20name%0AFktb%0A%0A###%20Version%0A0.0.77",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "fktb is a Universal Chess Interface (UCI) chess engine.",
+    "descriptionShort": "fktb is a Universal Chess Interface (UCI) chess engine.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -102,6 +103,17 @@
     {
       "Version": "0.0.77",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2110,
+      "Range": 28,
+      "Matches": 446,
+      "Score": "51%",
+      "AverageOpponentElo": 2107.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "0.0.77",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2241,
       "Range": 24,
@@ -120,17 +132,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2217.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "0.0.77",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2110,
-      "Range": 28,
-      "Matches": 446,
-      "Score": "51%",
-      "AverageOpponentElo": 2107.0,
-      "Draws": "27%"
     },
     {
       "Version": "0.0.77",
@@ -267,6 +268,17 @@
     {
       "Version": "0.0.76",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1920,
+      "Range": 49,
+      "Matches": 140,
+      "Score": "48%",
+      "AverageOpponentElo": 1939.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "0.0.76",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1825,
       "Range": 47,
@@ -285,17 +297,6 @@
       "Score": "45%",
       "AverageOpponentElo": 1775.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "0.0.76",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1920,
-      "Range": 49,
-      "Matches": 140,
-      "Score": "48%",
-      "AverageOpponentElo": 1939.0,
-      "Draws": "27%"
     }
   ],
   "TestConditions": {
