@@ -3,8 +3,10 @@
     "Name": "Gunborg",
     "Author": "Torbjorn Nilsson",
     "Home": "https://github.com/torgnil/gunborg",
-    "Generated": "2026-12-29 17:26:04",
+    "Generated": "2026-12-29 23:17:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gunborg+<version>&body=###%20Engine%20name%0AGunborg%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Gunborg is a free 64-bit UCI chess engine.",
     "descriptionShort": "Gunborg is a free 64-bit UCI chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
