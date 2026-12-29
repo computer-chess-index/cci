@@ -3,10 +3,11 @@
     "Name": "KnightStalker",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker",
-    "Generated": "2026-12-29 06:32:06",
+    "Generated": "2026-12-29 17:37:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+KnightStalker+<version>&body=###%20Engine%20name%0AKnightStalker%0A%0A###%20Version%0A3.0.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Standalone 64-bit UCI chess engines for Linux (KnightStalkerUCI, x86_64 ELF) and Windows (KnightStalkerUCI.exe, x86_64 PE32+), wrapping Frans Morsch's 1991 16-bit MS-DOS KnightStalker / Fritz 1.00 engine (FRITZ.BIN) and opening book (FRITZ.FBK).",
+    "descriptionShort": "Standalone 64-bit UCI chess engines for Linux (KnightStalkerUCI, x86_64 ELF) and Windows (KnightStalkerUCI.exe, x86_64 PE32+), wrapping Frans Morsch's 1991 16-bit MS-DOS KnightStalker / Fritz 1.00 engine (FRITZ.BIN) and opening book (FRITZ.FBK).",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -182,17 +183,6 @@
     {
       "Version": "2.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2134,
-      "Range": 52,
-      "Matches": 124,
-      "Score": "53%",
-      "AverageOpponentElo": 2106.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2036,
       "Range": 37,
@@ -203,14 +193,14 @@
     },
     {
       "Version": "2.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1999,
-      "Range": 50,
-      "Matches": 144,
-      "Score": "51%",
-      "AverageOpponentElo": 1990.0,
-      "Draws": "20%"
+      "Elo": 2134,
+      "Range": 52,
+      "Matches": 124,
+      "Score": "53%",
+      "AverageOpponentElo": 2106.0,
+      "Draws": "30%"
     },
     {
       "Version": "2.5.0",
@@ -225,14 +215,14 @@
     },
     {
       "Version": "2.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1831,
-      "Range": 54,
-      "Matches": 130,
-      "Score": "54%",
-      "AverageOpponentElo": 1789.0,
-      "Draws": "15%"
+      "Elo": 1999,
+      "Range": 50,
+      "Matches": 144,
+      "Score": "51%",
+      "AverageOpponentElo": 1990.0,
+      "Draws": "20%"
     },
     {
       "Version": "2.5.0",
@@ -244,6 +234,17 @@
       "Score": "47%",
       "AverageOpponentElo": 1760.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "2.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1831,
+      "Range": 54,
+      "Matches": 130,
+      "Score": "54%",
+      "AverageOpponentElo": 1789.0,
+      "Draws": "15%"
     },
     {
       "Version": "1.1.0",
