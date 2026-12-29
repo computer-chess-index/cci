@@ -3,8 +3,10 @@
     "Name": "Inanis",
     "Author": "Pawel Osikowski",
     "Home": "https://github.com/Tearth/Inanis",
-    "Generated": "2026-12-29 17:30:53",
+    "Generated": "2026-12-29 23:22:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Inanis+<version>&body=###%20Engine%20name%0AInanis%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/InanisBot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Tearth/Inanis/master/misc/inanis.bmp",
     "description": "UCI chess engine written in Rust, the successor of Proxima b, Proxima b 2.0 and Cosette. The project is written after hours, with the goal to reach a strength of 3000 Elo.",
     "descriptionShort": "UCI chess engine written in Rust, the successor of Proxima b, Proxima b 2.0 and Cosette. The project is written after hours, with the goal to reach a strength of 3000 Elo.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
