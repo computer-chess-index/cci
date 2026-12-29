@@ -3,8 +3,10 @@
     "Name": "Prelude",
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Prelude",
-    "Generated": "2026-12-29 18:04:59",
+    "Generated": "2026-12-29 23:53:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prelude+<version>&body=###%20Engine%20name%0APrelude%0A%0A###%20Version%0A2.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Prelude is a UCI-compatible chess engine utilizing advanced search* algorithms and a neural network (NNUE) for evaluation.",
     "descriptionShort": "Prelude is a UCI-compatible chess engine utilizing advanced search* algorithms and a neural network (NNUE) for evaluation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -84,17 +86,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3314,
-      "Range": 23,
-      "Matches": 496,
-      "Score": "51%",
-      "AverageOpponentElo": 3302.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3371,
       "Range": 27,
@@ -116,13 +107,13 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3275,
+      "Elo": 3314,
       "Range": 23,
-      "Matches": 514,
-      "Score": "53%",
-      "AverageOpponentElo": 3243.0,
+      "Matches": 496,
+      "Score": "51%",
+      "AverageOpponentElo": 3302.0,
       "Draws": "63%"
     },
     {
@@ -149,6 +140,28 @@
     },
     {
       "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3275,
+      "Range": 23,
+      "Matches": 514,
+      "Score": "53%",
+      "AverageOpponentElo": 3243.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2917,
+      "Range": 22,
+      "Matches": 624,
+      "Score": "47%",
+      "AverageOpponentElo": 2939.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3048,
@@ -168,17 +181,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3096.0,
       "Draws": "54%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2917,
-      "Range": 22,
-      "Matches": 624,
-      "Score": "47%",
-      "AverageOpponentElo": 2939.0,
-      "Draws": "46%"
     }
   ],
   "TestConditions": {
