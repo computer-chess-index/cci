@@ -3,10 +3,11 @@
     "Name": "Prometheus",
     "Author": "Gisi Alex",
     "Home": "https://github.com/AlexGisi/prometheus-chess",
-    "Generated": "2026-12-29 06:56:48",
+    "Generated": "2026-12-29 18:05:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prometheus+<version>&body=###%20Engine%20name%0APrometheus%0A%0A###%20Version%0A0.2.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Prometheus is a conventional chess engine.",
+    "descriptionShort": "Prometheus is a conventional chess engine.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -149,6 +150,17 @@
     {
       "Version": "0.2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1393,
+      "Range": 27,
+      "Matches": 572,
+      "Score": "51%",
+      "AverageOpponentElo": 1382.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "0.2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1384,
       "Range": 38,
@@ -167,17 +179,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1353.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "0.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1393,
-      "Range": 27,
-      "Matches": 572,
-      "Score": "51%",
-      "AverageOpponentElo": 1382.0,
-      "Draws": "18%"
     }
   ],
   "TestConditions": {
