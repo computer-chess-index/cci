@@ -3,10 +3,11 @@
     "Name": "Scoria",
     "Author": "Ian Nathan Kusmiantoro",
     "Home": "https://github.com/iannathan-k/scoria",
-    "Generated": "2026-12-29 07:07:01",
+    "Generated": "2026-12-29 18:17:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scoria+<version>&body=###%20Engine%20name%0AScoria%0A%0A###%20Version%0A4.4.7",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "An Open Source UCI Java Chess Engine",
+    "descriptionShort": "An Open Source UCI Java Chess Engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -244,6 +245,17 @@
     {
       "Version": "3.8.51",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1530,
+      "Range": 26,
+      "Matches": 498,
+      "Score": "49%",
+      "AverageOpponentElo": 1566.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "3.8.51",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1494,
       "Range": 46,
@@ -262,17 +274,6 @@
       "Score": "46%",
       "AverageOpponentElo": 1661.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "3.8.51",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1530,
-      "Range": 26,
-      "Matches": 498,
-      "Score": "49%",
-      "AverageOpponentElo": 1566.0,
-      "Draws": "38%"
     },
     {
       "Version": "3.8.51",
