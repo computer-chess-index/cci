@@ -3,8 +3,9 @@
     "Name": "Bread",
     "Author": null,
     "Home": "https://github.com/Nonlinear2/Bread-Engine",
-    "Generated": "2026-12-29 16:50:17",
+    "Generated": "2026-12-29 22:44:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bread+<version>&body=###%20Engine%20name%0ABread%0A%0A###%20Version%0A3.0.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "Bread is a chess engine rated around 3550 elo on the computer chess rating lists.",
     "descriptionShort": "Bread is a chess engine rated around 3550 elo on the computer chess rating lists.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -276,6 +277,17 @@
     {
       "Version": "4.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3283,
+      "Range": 30,
+      "Matches": 306,
+      "Score": "50%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3124,
       "Range": 24,
@@ -285,15 +297,15 @@
       "Draws": "56%"
     },
     {
-      "Version": "4.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3283,
-      "Range": 30,
-      "Matches": 306,
+      "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3397,
+      "Range": 22,
+      "Matches": 500,
       "Score": "50%",
-      "AverageOpponentElo": 3282.0,
-      "Draws": "58%"
+      "AverageOpponentElo": 3399.0,
+      "Draws": "75%"
     },
     {
       "Version": "3.0.0",
@@ -319,14 +331,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3397,
-      "Range": 22,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 3399.0,
-      "Draws": "75%"
+      "Elo": 3321,
+      "Range": 24,
+      "Matches": 436,
+      "Score": "51%",
+      "AverageOpponentElo": 3314.0,
+      "Draws": "72%"
     },
     {
       "Version": "3.0.0",
@@ -352,14 +364,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3321,
-      "Range": 24,
-      "Matches": 436,
-      "Score": "51%",
-      "AverageOpponentElo": 3314.0,
-      "Draws": "72%"
+      "Elo": 3114,
+      "Range": 22,
+      "Matches": 588,
+      "Score": "50%",
+      "AverageOpponentElo": 3112.0,
+      "Draws": "57%"
     },
     {
       "Version": "3.0.0",
@@ -382,17 +394,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3055.0,
       "Draws": "55%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3114,
-      "Range": 22,
-      "Matches": 588,
-      "Score": "50%",
-      "AverageOpponentElo": 3112.0,
-      "Draws": "57%"
     },
     {
       "Version": "2.1.1",
