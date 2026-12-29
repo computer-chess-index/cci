@@ -3,8 +3,9 @@
     "Name": "Abc",
     "Author": "Maksym Korzh",
     "Home": "https://github.com/maksimKorzh/abc",
-    "Generated": "2026-12-29 16:35:50",
+    "Generated": "2026-12-29 22:30:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Abc+<version>&body=###%20Engine%20name%0AAbc%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "ABC (Array Based Chess) is a small, didactic chess engine written in C — but this repository is a book repository first, and an engine repository second.",
     "descriptionShort": "ABC (Array Based Chess) is a small, didactic chess engine written in C — but this repository is a book repository first, and an engine repository second.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "HTML",
     "LicenseType": "LGPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
