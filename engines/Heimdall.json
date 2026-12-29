@@ -3,10 +3,11 @@
     "Name": "Heimdall",
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-29 06:22:56",
+    "Generated": "2026-12-29 17:27:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/nocturn9x/heimdall/master/Heimdall_logo_v2.png",
+    "description": "Heimdall is a strong chess engine written in Nim. As far as I know, this is the strongest Nim engine that has ever been tested, sitting around the top 40 rank globally.",
+    "descriptionShort": "Heimdall is a strong chess engine written in Nim. As far as I know, this is the strongest Nim engine that has ever been tested, sitting around the top 40 rank globally.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -106,6 +107,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3378,
+      "Range": 24,
+      "Matches": 448,
+      "Score": "51%",
+      "AverageOpponentElo": 3366.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3440,
       "Range": 29,
@@ -127,14 +139,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3378,
-      "Range": 24,
-      "Matches": 448,
+      "Elo": 3129,
+      "Range": 21,
+      "Matches": 654,
       "Score": "51%",
-      "AverageOpponentElo": 3366.0,
-      "Draws": "70%"
+      "AverageOpponentElo": 3120.0,
+      "Draws": "56%"
     },
     {
       "Version": "1.4.2",
@@ -157,17 +169,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3067.0,
       "Draws": "49%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3129,
-      "Range": 21,
-      "Matches": 654,
-      "Score": "51%",
-      "AverageOpponentElo": 3120.0,
-      "Draws": "56%"
     }
   ],
   "TestConditions": {
