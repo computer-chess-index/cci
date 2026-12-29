@@ -3,8 +3,9 @@
     "Name": "Ruffian",
     "Author": "Per-Ola Valfridsson",
     "Home": null,
-    "Generated": "2026-12-29 07:04:23",
+    "Generated": "2026-12-29 18:13:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruffian+<version>&body=###%20Engine%20name%0ARuffian%0A%0A###%20Version%0A2.1.0",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -112,17 +113,6 @@
     {
       "Version": "2.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2175,
-      "Range": 34,
-      "Matches": 292,
-      "Score": "51%",
-      "AverageOpponentElo": 2165.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2161,
       "Range": 23,
@@ -141,6 +131,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2113.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2175,
+      "Range": 34,
+      "Matches": 292,
+      "Score": "51%",
+      "AverageOpponentElo": 2165.0,
+      "Draws": "26%"
     },
     {
       "Version": "1.0.5",
@@ -189,17 +190,6 @@
     {
       "Version": "1.0.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2152,
-      "Range": 47,
-      "Matches": 164,
-      "Score": "49%",
-      "AverageOpponentElo": 2171.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2149,
       "Range": 16,
@@ -218,6 +208,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2115.0,
       "Draws": "21%"
+    },
+    {
+      "Version": "1.0.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2152,
+      "Range": 47,
+      "Matches": 164,
+      "Score": "49%",
+      "AverageOpponentElo": 2171.0,
+      "Draws": "24%"
     }
   ],
   "TestConditions": {
