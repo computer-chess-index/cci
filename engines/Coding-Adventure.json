@@ -3,8 +3,10 @@
     "Name": "Coding-Adventure",
     "Author": "Lague Sebastian",
     "Home": "https://github.com/SebLague/Chess-Coding-Adventure",
-    "Generated": "2026-12-29 17:03:19",
+    "Generated": "2026-12-29 22:57:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coding-Adventure+<version>&body=###%20Engine%20name%0ACoding-Adventure%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/CodingAdventureBot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A work-in-progress chess bot written in C#",
     "descriptionShort": "A work-in-progress chess bot written in C#",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
