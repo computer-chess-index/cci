@@ -3,10 +3,11 @@
     "Name": "Belette",
     "Author": "Vincent Bab",
     "Home": "https://github.com/vincentbab/Belette",
-    "Generated": "2026-12-29 05:45:40",
+    "Generated": "2026-12-29 17:14:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Belette+<version>&body=###%20Engine%20name%0ABelette%0A%0A###%20Version%0A4.0.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/vincentbab/Belette/main/belette.png",
+    "description": "Another UCI-compatible chess engine written in C++.",
+    "descriptionShort": "Another UCI-compatible chess engine written in C++.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -79,17 +80,6 @@
     {
       "Version": "4.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3189,
-      "Range": 25,
-      "Matches": 454,
-      "Score": "53%",
-      "AverageOpponentElo": 3155.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3302,
       "Range": 31,
@@ -100,14 +90,14 @@
     },
     {
       "Version": "4.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3060,
-      "Range": 26,
-      "Matches": 436,
-      "Score": "55%",
-      "AverageOpponentElo": 2997.0,
-      "Draws": "50%"
+      "Elo": 3189,
+      "Range": 25,
+      "Matches": 454,
+      "Score": "53%",
+      "AverageOpponentElo": 3155.0,
+      "Draws": "52%"
     },
     {
       "Version": "4.0.0",
@@ -119,6 +109,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3177.0,
       "Draws": "54%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3060,
+      "Range": 26,
+      "Matches": 436,
+      "Score": "55%",
+      "AverageOpponentElo": 2997.0,
+      "Draws": "50%"
     },
     {
       "Version": "4.0.0",
