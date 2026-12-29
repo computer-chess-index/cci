@@ -3,8 +3,10 @@
     "Name": "Chess-rs",
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-29 16:57:14",
+    "Generated": "2026-12-29 22:51:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-rs+<version>&body=###%20Engine%20name%0AChess-rs%0A%0A###%20Version%0A0.7.0",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": "https://raw.githubusercontent.com/tomcant/chess-rs/main/anodos.png",
     "description": null,
     "descriptionShort": null,
@@ -255,17 +257,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1989,
-      "Range": 44,
-      "Matches": 184,
-      "Score": "49%",
-      "AverageOpponentElo": 1998.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1925,
       "Range": 52,
@@ -287,13 +278,13 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 1866,
-      "Range": 50,
-      "Matches": 146,
-      "Score": "50%",
-      "AverageOpponentElo": 1868.0,
+      "Elo": 1989,
+      "Range": 44,
+      "Matches": 184,
+      "Score": "49%",
+      "AverageOpponentElo": 1998.0,
       "Draws": "21%"
     },
     {
@@ -320,14 +311,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1685,
-      "Range": 54,
-      "Matches": 124,
+      "Elo": 1866,
+      "Range": 50,
+      "Matches": 146,
       "Score": "50%",
-      "AverageOpponentElo": 1683.0,
-      "Draws": "18%"
+      "AverageOpponentElo": 1868.0,
+      "Draws": "21%"
     },
     {
       "Version": "0.6.0",
@@ -350,6 +341,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1548.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1685,
+      "Range": 54,
+      "Matches": 124,
+      "Score": "50%",
+      "AverageOpponentElo": 1683.0,
+      "Draws": "18%"
     },
     {
       "Version": "0.5.0",
