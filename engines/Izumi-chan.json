@@ -3,8 +3,10 @@
     "Name": "Izumi-chan",
     "Author": "Tomasz Jaworski",
     "Home": "https://github.com/TomaszJaworski777/Izumi-chan",
-    "Generated": "2026-12-29 17:32:28",
+    "Generated": "2026-12-29 23:23:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Izumi-chan+<version>&body=###%20Engine%20name%0AIzumi-chan%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/TomaszJaworski777/Izumi-chan/main/.readme/logo_300x300.png",
     "description": "Chess engine in C# with a hand-crafted evaluation",
     "descriptionShort": "Chess engine in C# with a hand-crafted evaluation",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
