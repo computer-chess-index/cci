@@ -3,8 +3,10 @@
     "Name": "Natto",
     "Author": null,
     "Home": "https://github.com/rglenister/natto",
-    "Generated": "2026-12-29 17:53:19",
+    "Generated": "2026-12-29 23:42:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Natto+<version>&body=###%20Engine%20name%0ANatto%0A%0A###%20Version%0A0.1.9",
+    "LichessBot": "https://lichess.org/@/natto-bot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Natto is a chess engine designed for strong positional and tactical play, supporting advanced features like transposition tables, iterative deepening, and move ordering.",
     "descriptionShort": "Natto is a chess engine designed for strong positional and tactical play, supporting advanced features like transposition tables, iterative deepening, and move ordering.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -170,17 +172,6 @@
     {
       "Version": "0.1.9",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1601,
-      "Range": 23,
-      "Matches": 652,
-      "Score": "46%",
-      "AverageOpponentElo": 1648.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "0.1.9",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1635,
       "Range": 34,
@@ -199,6 +190,17 @@
       "Score": "48%",
       "AverageOpponentElo": 1581.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "0.1.9",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1601,
+      "Range": 23,
+      "Matches": 652,
+      "Score": "46%",
+      "AverageOpponentElo": 1648.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
