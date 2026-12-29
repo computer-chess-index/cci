@@ -3,8 +3,10 @@
     "Name": "Funcomp",
     "Author": "James Coit",
     "Home": "https://github.com/Moxnar/FunComp",
-    "Generated": "2026-12-29 17:20:38",
+    "Generated": "2026-12-29 23:13:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Funcomp+<version>&body=###%20Engine%20name%0AFuncomp%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": null,
     "description": null,
     "descriptionShort": null,
@@ -205,17 +207,6 @@
     {
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3479,
-      "Range": 28,
-      "Matches": 294,
-      "Score": "50%",
-      "AverageOpponentElo": 3479.0,
-      "Draws": "82%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3582,
       "Range": 35,
@@ -223,6 +214,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3568.0,
       "Draws": "84%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3479,
+      "Range": 28,
+      "Matches": 294,
+      "Score": "50%",
+      "AverageOpponentElo": 3479.0,
+      "Draws": "82%"
     },
     {
       "Version": "3.1",
@@ -359,17 +361,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3092,
-      "Range": 40,
-      "Matches": 212,
-      "Score": "61%",
-      "AverageOpponentElo": 2884.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3063,
       "Range": 35,
@@ -377,6 +368,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2984.0,
       "Draws": "39%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3092,
+      "Range": 40,
+      "Matches": 212,
+      "Score": "61%",
+      "AverageOpponentElo": 2884.0,
+      "Draws": "43%"
     },
     {
       "Version": "2.0",
