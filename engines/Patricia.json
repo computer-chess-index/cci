@@ -3,10 +3,11 @@
     "Name": "Patricia",
     "Author": "Adam Kulju",
     "Home": "https://github.com/Adam-Kulju/Patricia",
-    "Generated": "2026-12-29 06:51:33",
+    "Generated": "2026-12-29 17:59:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Patricia+<version>&body=###%20Engine%20name%0APatricia%0A%0A###%20Version%0A5.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/Adam-Kulju/Patricia/main/Patricia_logo.png",
+    "description": "A killer bunny who will not hesitate to ram as many pieces as possible down your throat, Patricia is the most aggressive chess engine the world has ever seen.",
+    "descriptionShort": "A killer bunny who will not hesitate to ram as many pieces as possible down your throat, Patricia is the most aggressive chess engine the world has ever seen.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -174,17 +175,6 @@
     {
       "Version": "5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3213,
-      "Range": 32,
-      "Matches": 280,
-      "Score": "51%",
-      "AverageOpponentElo": 3174.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3227,
       "Range": 24,
@@ -203,6 +193,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3125.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3213,
+      "Range": 32,
+      "Matches": 280,
+      "Score": "51%",
+      "AverageOpponentElo": 3174.0,
+      "Draws": "56%"
     }
   ],
   "TestConditions": {
