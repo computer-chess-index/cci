@@ -3,7 +3,7 @@
     "Name": "Erebus",
     "Author": "Joshua Shriver",
     "Home": "https://github.com/jshriver/Erebus",
-    "Generated": "2026-12-28 06:11:30",
+    "Generated": "2026-12-29 06:11:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erebus+<version>&body=###%20Engine%20name%0AErebus%0A%0A###%20Version%0A2.2.7",
     "description": null,
     "descriptionShort": null,
@@ -47,9 +47,9 @@
         {
           "Version": "2.2.7",
           "Published": "2026-12-13",
-          "STC": 3075,
-          "LTC": 3317,
-          "VLTC": 3351,
+          "STC": 3073,
+          "LTC": 3313,
+          "VLTC": 3349,
           "Comment": null
         }
       ]
@@ -64,24 +64,35 @@
     {
       "Version": "2.2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3298,
-      "Range": 33,
-      "Matches": 240,
-      "Score": "56%",
-      "AverageOpponentElo": 3236.0,
-      "Draws": "68%"
+      "Variant": "P1",
+      "Elo": 3349,
+      "Range": 101,
+      "Matches": 44,
+      "Score": "83%",
+      "AverageOpponentElo": 2943.0,
+      "Draws": "34%"
     },
     {
       "Version": "2.2.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3298,
+      "Range": 32,
+      "Matches": 252,
+      "Score": "56%",
+      "AverageOpponentElo": 3239.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "2.2.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3351,
-      "Range": 101,
-      "Matches": 44,
-      "Score": "83%",
-      "AverageOpponentElo": 2944.0,
-      "Draws": "34%"
+      "Elo": 3313,
+      "Range": 35,
+      "Matches": 212,
+      "Score": "54%",
+      "AverageOpponentElo": 3267.0,
+      "Draws": "65%"
     },
     {
       "Version": "2.2.7",
@@ -96,23 +107,12 @@
     },
     {
       "Version": "2.2.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3317,
-      "Range": 36,
-      "Matches": 208,
-      "Score": "55%",
-      "AverageOpponentElo": 3267.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "2.2.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3075,
+      "Elo": 3073,
       "Range": 34,
-      "Matches": 220,
-      "Score": "49%",
+      "Matches": 224,
+      "Score": "48%",
       "AverageOpponentElo": 3077.0,
       "Draws": "67%"
     },
