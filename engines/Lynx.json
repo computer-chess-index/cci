@@ -3,10 +3,11 @@
     "Name": "Lynx",
     "Author": "Eduardo Caceres",
     "Home": "https://github.com/lynx-chess/Lynx",
-    "Generated": "2026-12-29 06:37:34",
+    "Generated": "2026-12-29 17:43:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lynx+<version>&body=###%20Engine%20name%0ALynx%0A%0A###%20Version%0A1.11.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/lynx-chess/Lynx/main/resources/lynx.png",
+    "description": "Lynx is a chess engine developed by @eduherminio.",
+    "descriptionShort": "Lynx is a chess engine developed by @eduherminio.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -321,6 +322,17 @@
     {
       "Version": "1.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3150,
+      "Range": 22,
+      "Matches": 574,
+      "Score": "52%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "55%"
+    },
+    {
+      "Version": "1.11.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3205,
       "Range": 26,
@@ -342,14 +354,14 @@
     },
     {
       "Version": "1.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3150,
-      "Range": 22,
-      "Matches": 574,
-      "Score": "52%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "55%"
+      "Elo": 2836,
+      "Range": 19,
+      "Matches": 828,
+      "Score": "50%",
+      "AverageOpponentElo": 2832.0,
+      "Draws": "40%"
     },
     {
       "Version": "1.11.0",
@@ -372,17 +384,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2704.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "1.11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2836,
-      "Range": 19,
-      "Matches": 828,
-      "Score": "50%",
-      "AverageOpponentElo": 2832.0,
-      "Draws": "40%"
     }
   ],
   "TestConditions": {
