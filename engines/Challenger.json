@@ -3,8 +3,9 @@
     "Name": "Challenger",
     "Author": "Simjanovski Nikola",
     "Home": "https://github.com/SimjanovskiNikola/FRI_Challenger",
-    "Generated": "2026-12-29 16:55:19",
+    "Generated": "2026-12-29 22:49:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Challenger+<version>&body=###%20Engine%20name%0AChallenger%0A%0A###%20Version%0A0.6.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "A chess engine written in Rust.",
     "descriptionShort": "A chess engine written in Rust.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -104,17 +105,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2481,
-      "Range": 27,
-      "Matches": 468,
-      "Score": "47%",
-      "AverageOpponentElo": 2511.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2534,
       "Range": 36,
@@ -136,14 +126,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2369,
-      "Range": 24,
-      "Matches": 586,
-      "Score": "49%",
-      "AverageOpponentElo": 2377.0,
-      "Draws": "27%"
+      "Elo": 2481,
+      "Range": 27,
+      "Matches": 468,
+      "Score": "47%",
+      "AverageOpponentElo": 2511.0,
+      "Draws": "29%"
     },
     {
       "Version": "0.6.0",
@@ -169,14 +159,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2060,
-      "Range": 22,
-      "Matches": 774,
+      "Elo": 2369,
+      "Range": 24,
+      "Matches": 586,
       "Score": "49%",
-      "AverageOpponentElo": 2063.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2377.0,
+      "Draws": "27%"
     },
     {
       "Version": "0.6.0",
@@ -199,6 +189,17 @@
       "Score": "47%",
       "AverageOpponentElo": 1914.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2060,
+      "Range": 22,
+      "Matches": 774,
+      "Score": "49%",
+      "AverageOpponentElo": 2063.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
