@@ -3,10 +3,11 @@
     "Name": "Yukari",
     "Author": "Yukari Chess",
     "Home": "https://github.com/yukarichess/yukari",
-    "Generated": "2026-12-29 07:28:03",
+    "Generated": "2026-12-29 18:40:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukari+<version>&body=###%20Engine%20name%0AYukari%0A%0A###%20Version%0A2025.11.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Yukari is a primarily xboard-protocol chess program.",
+    "descriptionShort": "Yukari is a primarily xboard-protocol chess program.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -93,17 +94,6 @@
     {
       "Version": "2025.11.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3357,
-      "Range": 23,
-      "Matches": 522,
-      "Score": "56%",
-      "AverageOpponentElo": 3255.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "2025.11.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3383,
       "Range": 22,
@@ -122,6 +112,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3416.0,
       "Draws": "75%"
+    },
+    {
+      "Version": "2025.11.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3357,
+      "Range": 23,
+      "Matches": 522,
+      "Score": "56%",
+      "AverageOpponentElo": 3255.0,
+      "Draws": "65%"
     },
     {
       "Version": "2025.11.1",
