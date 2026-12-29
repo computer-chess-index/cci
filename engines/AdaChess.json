@@ -3,8 +3,9 @@
     "Name": "AdaChess",
     "Author": "Alessandro Iavicoli",
     "Home": "https://github.com/adachess/AdaChess",
-    "Generated": "2026-12-29 16:36:35",
+    "Generated": "2026-12-29 22:30:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AdaChess+<version>&body=###%20Engine%20name%0AAdaChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "AdaChess is an open source chess engine written entirely in the Ada programming language. The official page of the engine, with more detailed information, can be found in the Chess Programming Wiki.",
     "descriptionShort": "AdaChess is an open source chess engine written entirely in the Ada programming language. The official page of the engine, with more detailed information, can be found in the Chess Programming Wiki.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Ada",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
