@@ -3,8 +3,10 @@
     "Name": "Phina",
     "Author": "Christian Ezekiel Carvajal",
     "Home": "https://github.com/Christian-Carvajal/Phina",
-    "Generated": "2026-12-29 18:02:01",
+    "Generated": "2026-12-29 23:50:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Phina+<version>&body=###%20Engine%20name%0APhina%0A%0A###%20Version%0A1.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Christian-Carvajal/Phina/main/assets/phina.png",
     "description": "Phina is a clean-room, open-source Rust chess engine engineered from first principles for Standard Chess, Chess960 (Fischer Random Chess / FRC), and Double Fischer Random Chess (DFRC).",
     "descriptionShort": "Phina is a clean-room, open-source Rust chess engine engineered from first principles for Standard Chess, Chess960 (Fischer Random Chess / FRC), and Double Fischer Random Chess (DFRC).",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
