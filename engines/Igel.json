@@ -3,8 +3,10 @@
     "Name": "Igel",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/igel",
-    "Generated": "2026-12-29 17:30:29",
+    "Generated": "2026-12-29 23:22:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Igel+<version>&body=###%20Engine%20name%0AIgel%0A%0A###%20Version%0A3.7.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/vshcherbyna/igel/master/igel.bmp",
     "description": "Igel is a free UCI chess engine from Ukraine. It is not a complete chess program: it needs a UCI-compatible GUI to be used.",
     "descriptionShort": "Igel is a free UCI chess engine from Ukraine. It is not a complete chess program: it needs a UCI-compatible GUI to be used.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by build flag PURE_HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -517,17 +519,6 @@
     {
       "Version": "3.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3538,
-      "Range": 28,
-      "Matches": 282,
-      "Score": "51%",
-      "AverageOpponentElo": 3529.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "3.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3627,
       "Range": 38,
@@ -546,6 +537,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3540.0,
       "Draws": "86%"
+    },
+    {
+      "Version": "3.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3538,
+      "Range": 28,
+      "Matches": 282,
+      "Score": "51%",
+      "AverageOpponentElo": 3529.0,
+      "Draws": "87%"
     },
     {
       "Version": "3.7.0",
@@ -583,17 +585,6 @@
     {
       "Version": "3.7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3355,
-      "Range": 32,
-      "Matches": 246,
-      "Score": "50%",
-      "AverageOpponentElo": 3355.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "3.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3212,
       "Range": 26,
@@ -611,6 +602,17 @@
       "Matches": 248,
       "Score": "50%",
       "AverageOpponentElo": 3298.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "3.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3355,
+      "Range": 32,
+      "Matches": 246,
+      "Score": "50%",
+      "AverageOpponentElo": 3355.0,
       "Draws": "71%"
     },
     {
