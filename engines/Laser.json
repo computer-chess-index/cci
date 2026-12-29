@@ -3,8 +3,10 @@
     "Name": "Laser",
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-29 17:39:44",
+    "Generated": "2026-12-29 23:30:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/jeffreyan11/laser-chess-engine/master/logos/laser_logo_small.png",
     "description": "Laser is a UCI-compliant chess engine written in C++11 by Jeffrey An and Michael An.",
     "descriptionShort": "Laser is a UCI-compliant chess engine written in C++11 by Jeffrey An and Michael An.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -124,17 +126,6 @@
     {
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3132,
-      "Range": 12,
-      "Matches": 1930,
-      "Score": "50%",
-      "AverageOpponentElo": 3131.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3162,
       "Range": 33,
@@ -156,14 +147,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3070,
+      "Elo": 3132,
       "Range": 12,
-      "Matches": 1966,
-      "Score": "51%",
-      "AverageOpponentElo": 3059.0,
-      "Draws": "44%"
+      "Matches": 1930,
+      "Score": "50%",
+      "AverageOpponentElo": 3131.0,
+      "Draws": "48%"
     },
     {
       "Version": "1.7",
@@ -189,14 +180,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2795,
+      "Elo": 3070,
       "Range": 12,
-      "Matches": 2070,
-      "Score": "50%",
-      "AverageOpponentElo": 2800.0,
-      "Draws": "35%"
+      "Matches": 1966,
+      "Score": "51%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "44%"
     },
     {
       "Version": "1.7",
@@ -219,6 +210,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2730.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2795,
+      "Range": 12,
+      "Matches": 2070,
+      "Score": "50%",
+      "AverageOpponentElo": 2800.0,
+      "Draws": "35%"
     }
   ],
   "TestConditions": {
