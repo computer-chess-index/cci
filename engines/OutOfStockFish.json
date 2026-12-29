@@ -3,10 +3,11 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-29 06:50:26",
+    "Generated": "2026-12-29 17:58:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Chess engine in Rust with a neural network",
+    "descriptionShort": "Chess engine in Rust with a neural network",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -139,6 +140,17 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1349,
+      "Range": 60,
+      "Matches": 106,
+      "Score": "47%",
+      "AverageOpponentElo": 1399.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1428,
       "Range": 59,
@@ -156,17 +168,6 @@
       "Matches": 186,
       "Score": "45%",
       "AverageOpponentElo": 1480.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1349,
-      "Range": 60,
-      "Matches": 106,
-      "Score": "47%",
-      "AverageOpponentElo": 1399.0,
       "Draws": "22%"
     }
   ],
