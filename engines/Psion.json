@@ -3,8 +3,10 @@
     "Name": "Psion",
     "Author": "Michel",
     "Home": "https://github.com/vdbergh/psion-chess",
-    "Generated": "2026-12-29 18:06:07",
+    "Generated": "2026-12-29 23:54:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Psion+<version>&body=###%20Engine%20name%0APsion%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "The earlier emulator based engine lives on at the branch psion-uci in the psion-chess-c repo.",
     "descriptionShort": "The earlier emulator based engine lives on at the branch psion-uci in the psion-chess-c repo.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-2.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
