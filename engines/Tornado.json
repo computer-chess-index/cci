@@ -3,7 +3,7 @@
     "Name": "Tornado",
     "Author": "Engin Ustun",
     "Home": null,
-    "Generated": "2026-12-28 07:21:17",
+    "Generated": "2026-12-29 07:20:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0",
     "description": null,
     "descriptionShort": null,
@@ -34,7 +34,7 @@
           "Version": "9.0",
           "Published": "2020-12-15",
           "STC": null,
-          "LTC": 2921,
+          "LTC": 2920,
           "VLTC": 3031,
           "Comment": null
         }
@@ -48,7 +48,7 @@
           "Version": "9.0",
           "Published": "2020-12-15",
           "STC": null,
-          "LTC": 3031,
+          "LTC": 3029,
           "VLTC": 3162,
           "Comment": null
         }
@@ -76,10 +76,10 @@
       "Variant": "E1",
       "Elo": 3031,
       "Range": 24,
-      "Matches": 492,
+      "Matches": 500,
       "Score": "52%",
-      "AverageOpponentElo": 2998.0,
-      "Draws": "51%"
+      "AverageOpponentElo": 3000.0,
+      "Draws": "50%"
     },
     {
       "Version": "9.0",
@@ -107,7 +107,7 @@
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2921,
+      "Elo": 2920,
       "Range": 23,
       "Matches": 604,
       "Score": "53%",
@@ -129,7 +129,7 @@
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3031,
+      "Elo": 3029,
       "Range": 25,
       "Matches": 476,
       "Score": "48%",
