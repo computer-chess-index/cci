@@ -3,8 +3,10 @@
     "Name": "Nates Chessbot",
     "Author": "Macdonald Nathan",
     "Home": "https://github.com/Nateml/ChessBot",
-    "Generated": "2026-12-29 17:53:15",
+    "Generated": "2026-12-29 23:42:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nates Chessbot+<version>&body=###%20Engine%20name%0ANates Chessbot%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/NatesBot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A chess engine I coded in C# as a personal project. It's still a work in progress, but I've managed to make significant improvements over the Python and Java based engines I tried creating in the past.",
     "descriptionShort": "A chess engine I coded in C# as a personal project. It's still a work in progress, but I've managed to make significant improvements over the Python and Java based engines I tried creating in the past.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": null,
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
