@@ -3,8 +3,9 @@
     "Name": "Catto",
     "Author": "Nguyen Phu Minh",
     "Home": "https://github.com/nguyenphuminh/Catto",
-    "Generated": "2026-12-29 16:53:52",
+    "Generated": "2026-12-29 22:48:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Catto+<version>&body=###%20Engine%20name%0ACatto%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/CattoNPM",
     "Logo": "https://raw.githubusercontent.com/nguyenphuminh/Catto/main/assets/logo.png?",
     "description": "The Catto Chess Engine",
     "descriptionShort": "The Catto Chess Engine",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "TypeScript",
     "LicenseType": "Apache-2.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
