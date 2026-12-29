@@ -3,10 +3,11 @@
     "Name": "Annie",
     "Author": "Jost Triller",
     "Home": "https://github.com/tsoj/Annie",
-    "Generated": "2026-12-29 05:40:17",
+    "Generated": "2026-12-29 17:07:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Annie+<version>&body=###%20Engine%20name%0AAnnie%0A%0A###%20Version%0A1.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Annie is based on the chess engine Nalwald.",
+    "descriptionShort": "Annie is based on the chess engine Nalwald.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -78,17 +79,6 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1457,
-      "Range": 30,
-      "Matches": 426,
-      "Score": "45%",
-      "AverageOpponentElo": 1542.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1542,
       "Range": 26,
@@ -110,14 +100,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1391,
-      "Range": 31,
-      "Matches": 410,
-      "Score": "49%",
-      "AverageOpponentElo": 1435.0,
-      "Draws": "15%"
+      "Elo": 1457,
+      "Range": 30,
+      "Matches": 426,
+      "Score": "45%",
+      "AverageOpponentElo": 1542.0,
+      "Draws": "16%"
     },
     {
       "Version": "1.2",
@@ -140,6 +130,17 @@
       "Score": "48%",
       "AverageOpponentElo": 1473.0,
       "Draws": "16%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1391,
+      "Range": 31,
+      "Matches": 410,
+      "Score": "49%",
+      "AverageOpponentElo": 1435.0,
+      "Draws": "15%"
     },
     {
       "Version": "1.2",
