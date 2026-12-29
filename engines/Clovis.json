@@ -3,8 +3,10 @@
     "Name": "Clovis",
     "Author": "Jonathan McDermid",
     "Home": "https://github.com/jonathanmcdermid/Clovis",
-    "Generated": "2026-12-29 17:02:32",
+    "Generated": "2026-12-29 22:56:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clovis+<version>&body=###%20Engine%20name%0AClovis%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/jonathanmcdermid/Clovis/main/img/ClovisBanner.png",
     "description": "Named after the first king of the Franks and the paleoamerican mammoth slayers, Clovis is a powerful UCI chess engine written in C++.",
     "descriptionShort": "Named after the first king of the Franks and the paleoamerican mammoth slayers, Clovis is a powerful UCI chess engine written in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
