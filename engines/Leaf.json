@@ -3,8 +3,10 @@
     "Name": "Leaf",
     "Author": null,
     "Home": "https://github.com/taperihn0/Leaf-Engine",
-    "Generated": "2026-12-29 17:40:14",
+    "Generated": "2026-12-29 23:30:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leaf+<version>&body=###%20Engine%20name%0ALeaf%0A%0A###%20Version%0A1.0.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://github.com/user-attachments/assets/67c17d0c-b990-48a0-a0a3-74f4bcbc80b0",
     "description": "Leaf Chess Engine, so far supporting only UCI protocol. Written fully in C++.",
     "descriptionShort": "Leaf Chess Engine, so far supporting only UCI protocol. Written fully in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -112,6 +114,17 @@
     {
       "Version": "1.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2858,
+      "Range": 30,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 2853.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2846,
       "Range": 31,
@@ -133,14 +146,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2858,
+      "Elo": 2668,
       "Range": 30,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 2853.0,
-      "Draws": "35%"
+      "Matches": 362,
+      "Score": "51%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0.1",
@@ -163,17 +176,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2561.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2668,
-      "Range": 30,
-      "Matches": 362,
-      "Score": "51%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "31%"
     }
   ],
   "TestConditions": {
