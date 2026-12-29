@@ -3,8 +3,9 @@
     "Name": "Belette",
     "Author": "Vincent Bab",
     "Home": "https://github.com/vincentbab/Belette",
-    "Generated": "2026-12-29 16:46:23",
+    "Generated": "2026-12-29 22:40:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Belette+<version>&body=###%20Engine%20name%0ABelette%0A%0A###%20Version%0A4.0.0",
+    "LichessBot": "https://lichess.org/@/Belette-Bot",
     "Logo": "https://raw.githubusercontent.com/vincentbab/Belette/main/belette.png",
     "description": "Another UCI-compatible chess engine written in C++.",
     "descriptionShort": "Another UCI-compatible chess engine written in C++.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
