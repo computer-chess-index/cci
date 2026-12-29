@@ -3,8 +3,10 @@
     "Name": "Latrunculi",
     "Author": null,
     "Home": "https://github.com/zm-bm/latrunculi",
-    "Generated": "2026-12-29 17:39:48",
+    "Generated": "2026-12-29 23:30:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Latrunculi+<version>&body=###%20Engine%20name%0ALatrunculi%0A%0A###%20Version%0A2.0.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Latrunculi is a free and open-source UCI chess engine written in C++23. It uses bitboards, multithreaded principal variation search, and HalfKP NNUE evaluation with pretrained weights from Stockfish 12.",
     "descriptionShort": "Latrunculi is a free and open-source UCI chess engine written in C++23. It uses bitboards, multithreaded principal variation search, and HalfKP NNUE evaluation with pretrained weights from Stockfish 12.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -134,17 +136,6 @@
     {
       "Version": "2.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2932,
-      "Range": 36,
-      "Matches": 236,
-      "Score": "54%",
-      "AverageOpponentElo": 2897.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2776,
       "Range": 25,
@@ -152,6 +143,17 @@
       "Score": "55%",
       "AverageOpponentElo": 2732.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2932,
+      "Range": 36,
+      "Matches": 236,
+      "Score": "54%",
+      "AverageOpponentElo": 2897.0,
+      "Draws": "42%"
     }
   ],
   "TestConditions": {
