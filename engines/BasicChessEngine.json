@@ -3,8 +3,9 @@
     "Name": "BasicChessEngine",
     "Author": "Wimmer Alexander",
     "Home": "https://github.com/Checkmate6659/basic-chess-engine",
-    "Generated": "2026-12-29 16:45:40",
+    "Generated": "2026-12-29 22:39:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BasicChessEngine+<version>&body=###%20Engine%20name%0ABasicChessEngine%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "This is a chess engine I made that I want to be as simple and bug-free as possible. It can be used as a base for other engines, to experiment with things like pruning/extensions, evaluation, or parallel search.",
     "descriptionShort": "This is a chess engine I made that I want to be as simple and bug-free as possible. It can be used as a base for other engines, to experiment with things like pruning/extensions, evaluation, or parallel search.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
