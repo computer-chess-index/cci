@@ -3,8 +3,9 @@
     "Name": "Austerlitz",
     "Author": "Szymon Belz",
     "Home": "https://github.com/taperihn0/Austerlitz-Engine",
-    "Generated": "2026-12-29 16:44:06",
+    "Generated": "2026-12-29 22:38:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Austerlitz+<version>&body=###%20Engine%20name%0AAusterlitz%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/AusterlitzEngine",
     "Logo": null,
     "description": "Austerlitz is a mediocre Polish chess engine written from scratch fully in C++ language for about 6 months, since July 2023.",
     "descriptionShort": "Austerlitz is a mediocre Polish chess engine written from scratch fully in C++ language for about 6 months, since July 2023.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
