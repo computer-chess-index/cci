@@ -3,8 +3,10 @@
     "Name": "Parallax",
     "Author": "Akhil Enjapoori",
     "Home": "https://github.com/mynameisname3033/Parallax",
-    "Generated": "2026-12-29 17:59:26",
+    "Generated": "2026-12-29 23:48:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Parallax+<version>&body=###%20Engine%20name%0AParallax%0A%0A###%20Version%0A1.0.2",
+    "LichessBot": "https://lichess.org/@/ParallaxEngine",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Parallax is an independently developed, UCI-compatible chess engine written in C++ by me, a US-based high schooler.",
     "descriptionShort": "Parallax is an independently developed, UCI-compatible chess engine written in C++ by me, a US-based high schooler.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -134,17 +136,6 @@
     {
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2589,
-      "Range": 55,
-      "Matches": 112,
-      "Score": "51%",
-      "AverageOpponentElo": 2576.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2727,
       "Range": 54,
@@ -152,6 +143,17 @@
       "Score": "58%",
       "AverageOpponentElo": 2654.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2589,
+      "Range": 55,
+      "Matches": 112,
+      "Score": "51%",
+      "AverageOpponentElo": 2576.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
