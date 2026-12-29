@@ -3,7 +3,7 @@
     "Name": "Uralochka",
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-28 07:23:52",
+    "Generated": "2026-12-29 07:23:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a",
     "description": null,
     "descriptionShort": null,
@@ -53,7 +53,7 @@
           "Version": "3.41a",
           "Published": "2024-05-04",
           "STC": null,
-          "LTC": 3502,
+          "LTC": 3499,
           "VLTC": 3564,
           "Comment": null
         }
@@ -78,17 +78,6 @@
     {
       "Version": "3.41a",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3564,
-      "Range": 34,
-      "Matches": 202,
-      "Score": "50%",
-      "AverageOpponentElo": 3565.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3486,
       "Range": 27,
@@ -107,6 +96,28 @@
       "Score": "49%",
       "AverageOpponentElo": 3501.0,
       "Draws": "83%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3564,
+      "Range": 34,
+      "Matches": 202,
+      "Score": "50%",
+      "AverageOpponentElo": 3565.0,
+      "Draws": "83%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3499,
+      "Range": 28,
+      "Matches": 312,
+      "Score": "50%",
+      "AverageOpponentElo": 3498.0,
+      "Draws": "80%"
     },
     {
       "Version": "3.41a",
@@ -129,17 +140,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3413.0,
       "Draws": "74%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3502,
-      "Range": 28,
-      "Matches": 300,
-      "Score": "51%",
-      "AverageOpponentElo": 3499.0,
-      "Draws": "81%"
     },
     {
       "Version": "3.41a",
