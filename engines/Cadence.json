@@ -3,8 +3,9 @@
     "Name": "Cadence",
     "Author": "Michael Grounds",
     "Home": "https://github.com/grounzero/cadence",
-    "Generated": "2026-12-29 16:52:11",
+    "Generated": "2026-12-29 22:46:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadence+<version>&body=###%20Engine%20name%0ACadence%0A%0A###%20Version%0A0.7.2",
+    "LichessBot": "https://lichess.org/@/Mithandros",
     "Logo": null,
     "description": "Cadence is a Rust chess engine that plays standard chess, Chess960 and double Chess960 (DFRC). Play it on Lichess as Mithandros, where it also chats about its games.",
     "descriptionShort": "Cadence is a Rust chess engine that plays standard chess, Chess960 and double Chess960 (DFRC). Play it on Lichess as Mithandros, where it also chats about its games.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -128,6 +129,17 @@
     {
       "Version": "0.7.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3497,
+      "Range": 137,
+      "Matches": 12,
+      "Score": "54%",
+      "AverageOpponentElo": 3465.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "0.7.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3375,
       "Range": 38,
@@ -138,13 +150,13 @@
     },
     {
       "Version": "0.7.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3497,
-      "Range": 137,
-      "Matches": 12,
-      "Score": "54%",
-      "AverageOpponentElo": 3465.0,
+      "Elo": 3366,
+      "Range": 51,
+      "Matches": 92,
+      "Score": "48%",
+      "AverageOpponentElo": 3378.0,
       "Draws": "75%"
     },
     {
@@ -157,17 +169,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3314.0,
       "Draws": "71%"
-    },
-    {
-      "Version": "0.7.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3366,
-      "Range": 51,
-      "Matches": 92,
-      "Score": "48%",
-      "AverageOpponentElo": 3378.0,
-      "Draws": "75%"
     },
     {
       "Version": "0.7.2",
@@ -260,17 +261,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3282,
-      "Range": 26,
-      "Matches": 382,
-      "Score": "50%",
-      "AverageOpponentElo": 3272.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3356,
       "Range": 34,
@@ -281,14 +271,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3152,
-      "Range": 28,
-      "Matches": 364,
-      "Score": "55%",
-      "AverageOpponentElo": 3102.0,
-      "Draws": "56%"
+      "Elo": 3282,
+      "Range": 26,
+      "Matches": 382,
+      "Score": "50%",
+      "AverageOpponentElo": 3272.0,
+      "Draws": "65%"
     },
     {
       "Version": "0.7.0",
@@ -300,6 +290,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3197.0,
       "Draws": "57%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3152,
+      "Range": 28,
+      "Matches": 364,
+      "Score": "55%",
+      "AverageOpponentElo": 3102.0,
+      "Draws": "56%"
     },
     {
       "Version": "0.7.0",
