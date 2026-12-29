@@ -3,8 +3,10 @@
     "Name": "Incipit",
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/incipit",
-    "Generated": "2026-12-29 17:30:58",
+    "Generated": "2026-12-29 23:22:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Incipit+<version>&body=###%20Engine%20name%0AIncipit%0A%0A###%20Version%0A0.7.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Incipit is an experimental chess engine by Adam Twiss, author of Coda. Coda, and its predecessor GoChess, were some of the first chess engines developed entirely using AI coding agents.",
     "descriptionShort": "Incipit is an experimental chess engine by Adam Twiss, author of Coda. Coda, and its predecessor GoChess, were some of the first chess engines developed entirely using AI coding agents.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -217,17 +219,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3401,
-      "Range": 26,
-      "Matches": 362,
-      "Score": "50%",
-      "AverageOpponentElo": 3402.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3517,
       "Range": 33,
@@ -235,6 +226,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3509.0,
       "Draws": "78%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3401,
+      "Range": 26,
+      "Matches": 362,
+      "Score": "50%",
+      "AverageOpponentElo": 3402.0,
+      "Draws": "73%"
     },
     {
       "Version": "0.5.0",
