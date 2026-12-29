@@ -3,7 +3,7 @@
     "Name": "Chess3",
     "Author": "Paul Sonkoly",
     "Home": "https://github.com/paulsonkoly/chess-3",
-    "Generated": "2026-12-29 17:25:44",
+    "Generated": "2026-12-29 16:57:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess3+<version>&body=###%20Engine%20name%0AChess3%0A%0A###%20Version%0A4.0",
     "Logo": null,
     "description": "chess-3 is a UCI-compatible chess engine. It is a successor of chess2 and chess.",
@@ -113,6 +113,17 @@
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2849,
+      "Range": 23,
+      "Matches": 600,
+      "Score": "49%",
+      "AverageOpponentElo": 2853.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2894,
       "Range": 23,
@@ -134,14 +145,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2849,
-      "Range": 23,
-      "Matches": 600,
-      "Score": "49%",
-      "AverageOpponentElo": 2853.0,
-      "Draws": "38%"
+      "Elo": 2763,
+      "Range": 24,
+      "Matches": 568,
+      "Score": "50%",
+      "AverageOpponentElo": 2749.0,
+      "Draws": "33%"
     },
     {
       "Version": "4.0",
@@ -164,17 +175,6 @@
       "Score": "55%",
       "AverageOpponentElo": 2719.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2763,
-      "Range": 24,
-      "Matches": 568,
-      "Score": "50%",
-      "AverageOpponentElo": 2749.0,
-      "Draws": "33%"
     },
     {
       "Version": "4.0",
@@ -212,6 +212,17 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2808,
+      "Range": 32,
+      "Matches": 316,
+      "Score": "49%",
+      "AverageOpponentElo": 2820.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2861,
       "Range": 47,
@@ -233,14 +244,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2808,
+      "Elo": 2762,
       "Range": 32,
-      "Matches": 316,
-      "Score": "49%",
-      "AverageOpponentElo": 2820.0,
-      "Draws": "34%"
+      "Matches": 320,
+      "Score": "50%",
+      "AverageOpponentElo": 2758.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.0",
@@ -266,28 +277,6 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2762,
-      "Range": 32,
-      "Matches": 320,
-      "Score": "50%",
-      "AverageOpponentElo": 2758.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2372,
-      "Range": 39,
-      "Matches": 236,
-      "Score": "50%",
-      "AverageOpponentElo": 2373.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2476,
@@ -307,6 +296,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2313.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2372,
+      "Range": 39,
+      "Matches": 236,
+      "Score": "50%",
+      "AverageOpponentElo": 2373.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
