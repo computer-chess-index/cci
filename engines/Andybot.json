@@ -3,7 +3,7 @@
     "Name": "Andybot",
     "Author": "Hyeonung Cho",
     "Home": "https://github.com/hc2985/AndyBot",
-    "Generated": "2026-12-29 17:07:20",
+    "Generated": "2026-12-29 16:40:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Andybot+<version>&body=###%20Engine%20name%0AAndybot%0A%0A###%20Version%0A1.1",
     "Logo": null,
     "description": "AndyBot is a UCI chess engine written in C++. It combines an alpha-beta search with an NNUE evaluation network.",
@@ -108,17 +108,6 @@
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3561,
-      "Range": 40,
-      "Matches": 140,
-      "Score": "50%",
-      "AverageOpponentElo": 3561.0,
-      "Draws": "89%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3606,
       "Range": 68,
@@ -129,14 +118,14 @@
     },
     {
       "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3375,
-      "Range": 25,
-      "Matches": 398,
+      "Elo": 3561,
+      "Range": 40,
+      "Matches": 140,
       "Score": "50%",
-      "AverageOpponentElo": 3375.0,
-      "Draws": "75%"
+      "AverageOpponentElo": 3561.0,
+      "Draws": "89%"
     },
     {
       "Version": "1.1",
@@ -150,15 +139,15 @@
       "Draws": "84%"
     },
     {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3696,
-      "Range": 42,
-      "Matches": 148,
-      "Score": "55%",
-      "AverageOpponentElo": 3573.0,
-      "Draws": "76%"
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3375,
+      "Range": 25,
+      "Matches": 398,
+      "Score": "50%",
+      "AverageOpponentElo": 3375.0,
+      "Draws": "75%"
     },
     {
       "Version": "1.0",
@@ -170,6 +159,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3519.0,
       "Draws": "82%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3696,
+      "Range": 42,
+      "Matches": 148,
+      "Score": "55%",
+      "AverageOpponentElo": 3573.0,
+      "Draws": "76%"
     },
     {
       "Version": "1.0",
