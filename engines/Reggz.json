@@ -3,8 +3,10 @@
     "Name": "Reggz",
     "Author": "Salonen Tomi",
     "Home": "https://github.com/tailow/reggz",
-    "Generated": "2026-12-29 18:10:13",
+    "Generated": "2026-12-29 23:58:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Reggz+<version>&body=###%20Engine%20name%0AReggz%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Reggz",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Reggz is a UCI chess engine developed with Rust",
     "descriptionShort": "Reggz is a UCI chess engine developed with Rust",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
