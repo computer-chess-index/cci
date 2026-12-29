@@ -3,8 +3,10 @@
     "Name": "Ravager",
     "Author": "Abhinav Tiwari",
     "Home": "https://github.com/erensh27/Ravager",
-    "Generated": "2026-12-29 18:09:16",
+    "Generated": "2026-12-29 23:57:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ravager+<version>&body=###%20Engine%20name%0ARavager%0A%0A###%20Version%0A2.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/erensh27/Ravager/main/assets/ravager.png",
     "description": "A UCI chess engine written in C11, pairing a modern alpha-beta search with an embedded NNUE and a tuned handcrafted evaluation fallback.",
     "descriptionShort": "A UCI chess engine written in C11, pairing a modern alpha-beta search with an embedded NNUE and a tuned handcrafted evaluation fallback.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -147,17 +149,6 @@
     {
       "Version": "4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3598,
-      "Range": 27,
-      "Matches": 314,
-      "Score": "51%",
-      "AverageOpponentElo": 3586.0,
-      "Draws": "83%"
-    },
-    {
-      "Version": "4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3664,
       "Range": 99,
@@ -165,6 +156,17 @@
       "Score": "60%",
       "AverageOpponentElo": 3584.0,
       "Draws": "79%"
+    },
+    {
+      "Version": "4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3598,
+      "Range": 27,
+      "Matches": 314,
+      "Score": "51%",
+      "AverageOpponentElo": 3586.0,
+      "Draws": "83%"
     },
     {
       "Version": "4",
@@ -378,6 +380,17 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3109,
+      "Range": 30,
+      "Matches": 302,
+      "Score": "50%",
+      "AverageOpponentElo": 3109.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3123,
       "Range": 39,
@@ -399,14 +412,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3109,
-      "Range": 30,
-      "Matches": 302,
-      "Score": "50%",
-      "AverageOpponentElo": 3109.0,
-      "Draws": "57%"
+      "Elo": 2757,
+      "Range": 35,
+      "Matches": 256,
+      "Score": "49%",
+      "AverageOpponentElo": 2761.0,
+      "Draws": "38%"
     },
     {
       "Version": "2.0",
@@ -429,17 +442,6 @@
       "Score": "39%",
       "AverageOpponentElo": 2600.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2757,
-      "Range": 35,
-      "Matches": 256,
-      "Score": "49%",
-      "AverageOpponentElo": 2761.0,
-      "Draws": "38%"
     }
   ],
   "TestConditions": {
