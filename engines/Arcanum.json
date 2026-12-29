@@ -3,10 +3,11 @@
     "Name": "Arcanum",
     "Author": "Lars Aurud",
     "Home": "https://github.com/LarsAur/Arcanum",
-    "Generated": "2026-12-29 05:41:33",
+    "Generated": "2026-12-29 17:09:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arcanum+<version>&body=###%20Engine%20name%0AArcanum%0A%0A###%20Version%0A2.8",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Arcanum is a free UCI chess engine under the GPL-3.0 license. Arcanum v2.6 has a rating of 3331 Elo in blitz on CCRL.",
+    "descriptionShort": "Arcanum is a free UCI chess engine under the GPL-3.0 license. Arcanum v2.6 has a rating of 3331 Elo in blitz on CCRL.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -162,6 +163,17 @@
     {
       "Version": "2.8",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3208,
+      "Range": 24,
+      "Matches": 476,
+      "Score": "51%",
+      "AverageOpponentElo": 3178.0,
+      "Draws": "62%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3293,
       "Range": 24,
@@ -180,17 +192,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3301.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3208,
-      "Range": 24,
-      "Matches": 476,
-      "Score": "51%",
-      "AverageOpponentElo": 3178.0,
-      "Draws": "62%"
     },
     {
       "Version": "2.8",
@@ -228,6 +229,17 @@
     {
       "Version": "2.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2915,
+      "Range": 24,
+      "Matches": 504,
+      "Score": "49%",
+      "AverageOpponentElo": 2928.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2943,
       "Range": 28,
@@ -246,28 +258,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2811.0,
       "Draws": "48%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2915,
-      "Range": 24,
-      "Matches": 504,
-      "Score": "49%",
-      "AverageOpponentElo": 2928.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3171,
-      "Range": 42,
-      "Matches": 162,
-      "Score": "54%",
-      "AverageOpponentElo": 3127.0,
-      "Draws": "54%"
     },
     {
       "Version": "2.7",
@@ -290,6 +280,17 @@
       "Score": "68%",
       "AverageOpponentElo": 3139.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3171,
+      "Range": 42,
+      "Matches": 162,
+      "Score": "54%",
+      "AverageOpponentElo": 3127.0,
+      "Draws": "54%"
     },
     {
       "Version": "2.7",
@@ -318,11 +319,11 @@
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3070,
-      "Range": 47,
-      "Matches": 126,
+      "Range": 46,
+      "Matches": 130,
       "Score": "51%",
       "AverageOpponentElo": 3059.0,
-      "Draws": "56%"
+      "Draws": "55%"
     },
     {
       "Version": "2.7",
