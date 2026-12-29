@@ -3,8 +3,10 @@
     "Name": "Gecko",
     "Author": "Bingwen Yang",
     "Home": "https://github.com/sgtqwq/Gecko",
-    "Generated": "2026-12-29 17:21:52",
+    "Generated": "2026-12-29 23:14:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gecko+<version>&body=###%20Engine%20name%0AGecko%0A%0A###%20Version%0A0.40",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Chess engine in C++ with a neural network",
     "descriptionShort": "Chess engine in C++ with a neural network",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -221,6 +223,17 @@
     {
       "Version": "0.40",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2552,
+      "Range": 25,
+      "Matches": 554,
+      "Score": "48%",
+      "AverageOpponentElo": 2573.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "0.40",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2676,
       "Range": 26,
@@ -239,17 +252,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2700.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "0.40",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2552,
-      "Range": 25,
-      "Matches": 554,
-      "Score": "48%",
-      "AverageOpponentElo": 2573.0,
-      "Draws": "23%"
     },
     {
       "Version": "0.35",
