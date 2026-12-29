@@ -3,8 +3,9 @@
     "Name": "AlanjgChess",
     "Author": null,
     "Home": "https://github.com/alanjg/Chess",
-    "Generated": "2026-12-29 16:37:48",
+    "Generated": "2026-12-29 22:31:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AlanjgChess+<version>&body=###%20Engine%20name%0AAlanjgChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "UCI chess engine",
     "descriptionShort": "UCI chess engine",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
