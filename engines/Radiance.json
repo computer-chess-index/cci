@@ -3,8 +3,10 @@
     "Name": "Radiance",
     "Author": "Paul-Elie Pipelin",
     "Home": "https://github.com/ppipelin/radiance",
-    "Generated": "2026-12-29 18:08:14",
+    "Generated": "2026-12-29 23:56:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Radiance+<version>&body=###%20Engine%20name%0ARadiance%0A%0A###%20Version%0A4.4",
+    "LichessBot": "https://lichess.org/@/radianceengine",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ppipelin/radiance/main/dcu2Wsn.png",
     "description": "UCI Chess Engine written in Zig",
     "descriptionShort": "UCI Chess Engine written in Zig",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -268,17 +270,6 @@
     {
       "Version": "4.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1709,
-      "Range": 26,
-      "Matches": 576,
-      "Score": "48%",
-      "AverageOpponentElo": 1721.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "4.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1710,
       "Range": 60,
@@ -297,6 +288,17 @@
       "Score": "44%",
       "AverageOpponentElo": 1588.0,
       "Draws": "17%"
+    },
+    {
+      "Version": "4.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1709,
+      "Range": 26,
+      "Matches": 576,
+      "Score": "48%",
+      "AverageOpponentElo": 1721.0,
+      "Draws": "19%"
     },
     {
       "Version": "4.3",
