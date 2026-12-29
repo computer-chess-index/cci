@@ -3,10 +3,11 @@
     "Name": "Saherator",
     "Author": "Đorđe",
     "Home": "https://github.com/43zao/saherator",
-    "Generated": "2026-12-29 07:05:43",
+    "Generated": "2026-12-29 18:15:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Saherator+<version>&body=###%20Engine%20name%0ASaherator%0A%0A###%20Version%0A1.6.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Djole's c++ chess engine.",
+    "descriptionShort": "Djole's c++ chess engine.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -116,17 +117,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2631,
-      "Range": 34,
-      "Matches": 278,
-      "Score": "47%",
-      "AverageOpponentElo": 2660.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2769,
       "Range": 68,
@@ -137,14 +127,14 @@
     },
     {
       "Version": "1.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2310,
-      "Range": 57,
-      "Matches": 100,
-      "Score": "48%",
-      "AverageOpponentElo": 2331.0,
-      "Draws": "29%"
+      "Elo": 2631,
+      "Range": 34,
+      "Matches": 278,
+      "Score": "47%",
+      "AverageOpponentElo": 2660.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.6.0",
@@ -156,6 +146,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2461.0,
       "Draws": "39%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2310,
+      "Range": 57,
+      "Matches": 100,
+      "Score": "48%",
+      "AverageOpponentElo": 2331.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
