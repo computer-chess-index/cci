@@ -3,8 +3,10 @@
     "Name": "Knightstalker2026",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker-2026",
-    "Generated": "2026-12-29 17:37:40",
+    "Generated": "2026-12-29 23:28:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Knightstalker2026+<version>&body=###%20Engine%20name%0AKnightstalker2026%0A%0A###%20Version%0A2026.12",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/tedsummers/KnightStalker-2026/main/assets/knightstalker-logo.png",
     "description": "A fast, standalone pure 64-square magic-bitboard ISO C23 UCI chess engine for Linux (64/32-bit), Windows (64/32-bit), macOS (Apple Silicon & Intel), and Android (Open Exchange / OEX APK).",
     "descriptionShort": "A fast, standalone pure 64-square magic-bitboard ISO C23 UCI chess engine for Linux (64/32-bit), Windows (64/32-bit), macOS (Apple Silicon & Intel), and Android (Open Exchange / OEX APK).",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "Android, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
