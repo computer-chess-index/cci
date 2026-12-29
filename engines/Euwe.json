@@ -3,8 +3,10 @@
     "Name": "Euwe",
     "Author": "Joost Houben",
     "Home": "https://github.com/JoostHouben/Euwe-chess-engine",
-    "Generated": "2026-12-29 17:15:23",
+    "Generated": "2026-12-29 23:08:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Euwe+<version>&body=###%20Engine%20name%0AEuwe%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Euwe-chess-engine",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Euwe is a UCI chess engine written in modern C++. It is named after Max Euwe, a Dutch chess player, mathematician, former FIDE president, and the fifth World Chess Champion.",
     "descriptionShort": "Euwe is a UCI chess engine written in modern C++. It is named after Max Euwe, a Dutch chess player, mathematician, former FIDE president, and the fifth World Chess Champion.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "Apache-2.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
