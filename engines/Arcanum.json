@@ -3,8 +3,9 @@
     "Name": "Arcanum",
     "Author": "Lars Aurud",
     "Home": "https://github.com/LarsAur/Arcanum",
-    "Generated": "2026-12-29 16:42:02",
+    "Generated": "2026-12-29 22:36:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arcanum+<version>&body=###%20Engine%20name%0AArcanum%0A%0A###%20Version%0A2.8",
+    "LichessBot": "https://lichess.org/@/ArcanumBot",
     "Logo": null,
     "description": "Arcanum is a free UCI chess engine under the GPL-3.0 license. Arcanum v2.6 has a rating of 3331 Elo in blitz on CCRL.",
     "descriptionShort": "Arcanum is a free UCI chess engine under the GPL-3.0 license. Arcanum v2.6 has a rating of 3331 Elo in blitz on CCRL.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
