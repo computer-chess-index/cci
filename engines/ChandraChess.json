@@ -3,8 +3,9 @@
     "Name": "ChandraChess",
     "Author": "Chandra Aditya",
     "Home": "https://github.com/AdityaChandra316/ChandraChess",
-    "Generated": "2026-12-29 16:55:27",
+    "Generated": "2026-12-29 22:49:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChandraChess+<version>&body=###%20Engine%20name%0AChandraChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "Github repo for my Chess Engine!",
     "descriptionShort": "Github repo for my Chess Engine!",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
