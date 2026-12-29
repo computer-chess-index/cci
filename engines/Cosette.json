@@ -3,8 +3,10 @@
     "Name": "Cosette",
     "Author": "Pawel Osikowski",
     "Home": "https://github.com/Tearth/Cosette",
-    "Generated": "2026-12-29 17:04:11",
+    "Generated": "2026-12-29 22:58:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cosette+<version>&body=###%20Engine%20name%0ACosette%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/CosetteBot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "An UCI-compliant chess engine written in C# for .NET platform, with an official profile on CCRL (Computer Chess Rating Lists) where you can check the best strength estimation.",
     "descriptionShort": "An UCI-compliant chess engine written in C# for .NET platform, with an official profile on CCRL (Computer Chess Rating Lists) where you can check the best strength estimation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
