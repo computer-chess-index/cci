@@ -3,7 +3,7 @@
     "Name": "Cadabra",
     "Author": "Joachim Enggard Nebel",
     "Home": "https://github.com/JENebel/Cadabra",
-    "Generated": "2026-12-28 05:50:39",
+    "Generated": "2026-12-29 05:50:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadabra+<version>&body=###%20Engine%20name%0ACadabra%0A%0A###%20Version%0A",
     "description": null,
     "descriptionShort": null,
@@ -62,7 +62,30 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "3.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2608,
+      "Range": 173,
+      "Matches": 8,
+      "Score": "69%",
+      "AverageOpponentElo": 2498.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2372,
+      "Range": 250,
+      "Matches": 4,
+      "Score": "38%",
+      "AverageOpponentElo": 2464.0,
+      "Draws": "25%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
