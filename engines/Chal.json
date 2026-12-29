@@ -3,7 +3,7 @@
     "Name": "Chal",
     "Author": "Naman Thanki",
     "Home": "https://github.com/namanthanki/chal",
-    "Generated": "2026-12-29 17:23:20",
+    "Generated": "2026-12-29 16:55:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chal+<version>&body=###%20Engine%20name%0AChal%0A%0A###%20Version%0A2.0.0",
     "Logo": "https://raw.githubusercontent.com/namanthanki/chal/main/logo.png",
     "description": "Chal is a complete, FIDE-rules-compliant chess engine in under 999 lines of C99. It follows all FIDE rules, lives in a single source file, embeds its neural network, and has zero external dependencies.",
@@ -315,17 +315,6 @@
     {
       "Version": "1.4.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2595,
-      "Range": 45,
-      "Matches": 172,
-      "Score": "52%",
-      "AverageOpponentElo": 2570.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.4.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2466,
       "Range": 40,
@@ -347,14 +336,14 @@
     },
     {
       "Version": "1.4.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2309,
-      "Range": 43,
-      "Matches": 188,
-      "Score": "53%",
-      "AverageOpponentElo": 2282.0,
-      "Draws": "31%"
+      "Elo": 2595,
+      "Range": 45,
+      "Matches": 172,
+      "Score": "52%",
+      "AverageOpponentElo": 2570.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.4.1",
@@ -377,6 +366,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2314.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "1.4.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2309,
+      "Range": 43,
+      "Matches": 188,
+      "Score": "53%",
+      "AverageOpponentElo": 2282.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.4.0",
