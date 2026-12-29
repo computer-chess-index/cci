@@ -3,8 +3,9 @@
     "Name": "8Chess",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/EightChess-Team/8chess",
-    "Generated": "2026-12-29 16:35:37",
+    "Generated": "2026-12-29 22:29:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+8Chess+<version>&body=###%20Engine%20name%0A8Chess%0A%0A###%20Version%0A2",
+    "LichessBot": null,
     "Logo": null,
     "description": "8Chess is an experimental 1024-wide NNUE chess engine derived from Reckless. It remains a single self-contained Rust binary: the network is embedded at build time and there are no runtime model files.",
     "descriptionShort": "8Chess is an experimental 1024-wide NNUE chess engine derived from Reckless. It remains a single self-contained Rust binary: the network is embedded at build time and there are no runtime model files.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Jupyter Notebook",
     "LicenseType": "Other",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -206,17 +207,6 @@
     {
       "Version": "1.0.10",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3411,
-      "Range": 27,
-      "Matches": 332,
-      "Score": "49%",
-      "AverageOpponentElo": 3420.0,
-      "Draws": "77%"
-    },
-    {
-      "Version": "1.0.10",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3569,
       "Range": 42,
@@ -224,6 +214,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3561.0,
       "Draws": "76%"
+    },
+    {
+      "Version": "1.0.10",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3411,
+      "Range": 27,
+      "Matches": 332,
+      "Score": "49%",
+      "AverageOpponentElo": 3420.0,
+      "Draws": "77%"
     }
   ],
   "TestConditions": {
