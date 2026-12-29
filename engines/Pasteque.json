@@ -3,10 +3,11 @@
     "Name": "Pasteque",
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/pasteque",
-    "Generated": "2026-12-29 06:51:29",
+    "Generated": "2026-12-29 17:59:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pasteque+<version>&body=###%20Engine%20name%0APasteque%0A%0A###%20Version%0A0.0.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/vshcherbyna/pasteque/master/pasteque.png",
+    "description": "Pastèque is a free UCI chess engine from Ukraine. It is not a complete chess program: it needs a UCI-compatible GUI to be used.",
+    "descriptionShort": "Pastèque is a free UCI chess engine from Ukraine. It is not a complete chess program: it needs a UCI-compatible GUI to be used.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -106,6 +107,17 @@
     {
       "Version": "0.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 311,
+      "Range": 55,
+      "Matches": 152,
+      "Score": "29%",
+      "AverageOpponentElo": 953.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "0.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 262,
       "Range": 57,
@@ -127,14 +139,14 @@
     },
     {
       "Version": "0.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 311,
+      "Elo": 290,
       "Range": 55,
-      "Matches": 152,
+      "Matches": 144,
       "Score": "29%",
-      "AverageOpponentElo": 953.0,
-      "Draws": "36%"
+      "AverageOpponentElo": 798.0,
+      "Draws": "40%"
     },
     {
       "Version": "0.0.0",
@@ -157,17 +169,6 @@
       "Score": "43%",
       "AverageOpponentElo": 424.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "0.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 290,
-      "Range": 55,
-      "Matches": 144,
-      "Score": "29%",
-      "AverageOpponentElo": 798.0,
-      "Draws": "40%"
     }
   ],
   "TestConditions": {
