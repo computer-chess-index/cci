@@ -3,7 +3,7 @@
     "Name": "Bitchess",
     "Author": "Jason Đỗ",
     "Home": "https://github.com/JasonFoster0809/ChessAI4F",
-    "Generated": "2026-12-29 17:15:46",
+    "Generated": "2026-12-29 16:48:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitchess+<version>&body=###%20Engine%20name%0ABitchess%0A%0A###%20Version%0A1.0.1",
     "Logo": null,
     "description": "BitChess is a C++17 UCI chess engine featuring SIMD-accelerated NNUE evaluation (LCNNUE01 / LCNNUE02), Fathom Syzygy tablebase probing, Lazy SMP search, and SPSA-tuned heuristics.",
@@ -242,17 +242,6 @@
     {
       "Version": "0.9.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2921,
-      "Range": 30,
-      "Matches": 332,
-      "Score": "50%",
-      "AverageOpponentElo": 2920.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "0.9.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3082,
       "Range": 34,
@@ -260,6 +249,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3055.0,
       "Draws": "52%"
+    },
+    {
+      "Version": "0.9.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2921,
+      "Range": 30,
+      "Matches": 332,
+      "Score": "50%",
+      "AverageOpponentElo": 2920.0,
+      "Draws": "41%"
     },
     {
       "Version": "0.9.4",
