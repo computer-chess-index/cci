@@ -3,7 +3,7 @@
     "Name": "Morumori",
     "Author": "D. Kováč, A. H. Štefkov",
     "Home": "https://github.com/damiankovac0-pixel/MoruMori-1-releases",
-    "Generated": "2026-12-28 06:43:40",
+    "Generated": "2026-12-29 06:43:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Morumori+<version>&body=###%20Engine%20name%0AMorumori%0A%0A###%20Version%0A0.2.3",
     "description": null,
     "descriptionShort": null,
@@ -33,7 +33,7 @@
         {
           "Version": "0.2.3",
           "Published": "2026-12-14",
-          "STC": 3062,
+          "STC": 3059,
           "LTC": 3317,
           "VLTC": 3387,
           "Comment": null
@@ -47,8 +47,8 @@
         {
           "Version": "0.2.3",
           "Published": "2026-12-14",
-          "STC": 3209,
-          "LTC": 3402,
+          "STC": 3208,
+          "LTC": 3399,
           "VLTC": 3478,
           "Comment": null
         }
@@ -86,6 +86,17 @@
     {
       "Version": "0.2.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3399,
+      "Range": 36,
+      "Matches": 204,
+      "Score": "54%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "66%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3317,
       "Range": 34,
@@ -96,35 +107,24 @@
     },
     {
       "Version": "0.2.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3402,
-      "Range": 37,
-      "Matches": 196,
-      "Score": "54%",
-      "AverageOpponentElo": 3351.0,
-      "Draws": "65%"
+      "Elo": 3208,
+      "Range": 36,
+      "Matches": 222,
+      "Score": "50%",
+      "AverageOpponentElo": 3185.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.2.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3062,
-      "Range": 36,
-      "Matches": 224,
+      "Elo": 3059,
+      "Range": 34,
+      "Matches": 252,
       "Score": "52%",
-      "AverageOpponentElo": 3031.0,
-      "Draws": "53%"
-    },
-    {
-      "Version": "0.2.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3209,
-      "Range": 37,
-      "Matches": 214,
-      "Score": "50%",
-      "AverageOpponentElo": 3186.0,
+      "AverageOpponentElo": 3032.0,
       "Draws": "51%"
     }
   ],
