@@ -3,8 +3,10 @@
     "Name": "Rexigon",
     "Author": null,
     "Home": "https://github.com/silentshark-uk/rexigon",
-    "Generated": "2026-12-29 18:11:00",
+    "Generated": "2026-12-29 23:59:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rexigon+<version>&body=###%20Engine%20name%0ARexigon%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "Rexigon is a Winboard chess playing program. It was co-written by a human and Kiro, Amazon's clever AI augmented IDE",
     "descriptionShort": "Rexigon is a Winboard chess playing program. It was co-written by a human and Kiro, Amazon's clever AI augmented IDE",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -74,17 +76,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2444,
-      "Range": 26,
-      "Matches": 562,
-      "Score": "50%",
-      "AverageOpponentElo": 2445.0,
-      "Draws": "18%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2390,
       "Range": 38,
@@ -103,6 +94,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2376.0,
       "Draws": "17%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2444,
+      "Range": 26,
+      "Matches": 562,
+      "Score": "50%",
+      "AverageOpponentElo": 2445.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.0",
