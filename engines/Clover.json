@@ -3,10 +3,11 @@
     "Name": "Clover",
     "Author": "Luca Metehau",
     "Home": "https://github.com/lucametehau/CloverEngine",
-    "Generated": "2026-12-29 06:00:18",
+    "Generated": "2026-12-29 17:31:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clover+<version>&body=###%20Engine%20name%0AClover%0A%0A###%20Version%0A9.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/lucametehau/CloverEngine/master/src/logos/Clover_Logo_Square.jpg",
+    "description": "Clover is a chess engine, written in C++, inspired by my favorite plant. Since the 2020 lockdown, I got bored and decided to combine the 2 things I love the most: chess and programing, into making a program that can beat me.",
+    "descriptionShort": "Clover is a chess engine, written in C++, inspired by my favorite plant. Since the 2020 lockdown, I got bored and decided to combine the 2 things I love the most: chess and programing, into making a program that can beat me.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -278,17 +279,6 @@
     {
       "Version": "9.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3636,
-      "Range": 34,
-      "Matches": 204,
-      "Score": "53%",
-      "AverageOpponentElo": 3613.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "9.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3586,
       "Range": 26,
@@ -310,14 +300,25 @@
     },
     {
       "Version": "9.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3636,
+      "Range": 34,
+      "Matches": 204,
+      "Score": "53%",
+      "AverageOpponentElo": 3613.0,
+      "Draws": "84%"
+    },
+    {
+      "Version": "9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3548,
-      "Range": 21,
-      "Matches": 524,
-      "Score": "50%",
-      "AverageOpponentElo": 3548.0,
-      "Draws": "89%"
+      "Variant": "P1",
+      "Elo": 3603,
+      "Range": 31,
+      "Matches": 240,
+      "Score": "53%",
+      "AverageOpponentElo": 3584.0,
+      "Draws": "85%"
     },
     {
       "Version": "9.1",
@@ -333,24 +334,24 @@
     {
       "Version": "9.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3603,
-      "Range": 31,
-      "Matches": 240,
-      "Score": "53%",
-      "AverageOpponentElo": 3584.0,
-      "Draws": "85%"
+      "Variant": "T1",
+      "Elo": 3548,
+      "Range": 21,
+      "Matches": 524,
+      "Score": "50%",
+      "AverageOpponentElo": 3548.0,
+      "Draws": "89%"
     },
     {
       "Version": "9.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3399,
-      "Range": 18,
-      "Matches": 736,
-      "Score": "51%",
-      "AverageOpponentElo": 3394.0,
-      "Draws": "75%"
+      "Variant": "P1",
+      "Elo": 3440,
+      "Range": 28,
+      "Matches": 320,
+      "Score": "52%",
+      "AverageOpponentElo": 3430.0,
+      "Draws": "71%"
     },
     {
       "Version": "9.1",
@@ -366,13 +367,24 @@
     {
       "Version": "9.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3399,
+      "Range": 18,
+      "Matches": 736,
+      "Score": "51%",
+      "AverageOpponentElo": 3394.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "8.2.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3440,
-      "Range": 28,
-      "Matches": 320,
-      "Score": "52%",
-      "AverageOpponentElo": 3430.0,
-      "Draws": "71%"
+      "Elo": 3582,
+      "Range": 85,
+      "Matches": 48,
+      "Score": "72%",
+      "AverageOpponentElo": 3248.0,
+      "Draws": "48%"
     },
     {
       "Version": "8.2.5",
@@ -395,17 +407,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3526.0,
       "Draws": "91%"
-    },
-    {
-      "Version": "8.2.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3582,
-      "Range": 85,
-      "Matches": 48,
-      "Score": "72%",
-      "AverageOpponentElo": 3248.0,
-      "Draws": "48%"
     },
     {
       "Version": "8.2.5",
