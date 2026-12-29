@@ -3,8 +3,9 @@
     "Name": "Aurora",
     "Author": "Winston Cai",
     "Home": "https://github.com/kjljixx/Aurora-Chess-Engine",
-    "Generated": "2026-12-29 16:44:02",
+    "Generated": "2026-12-29 22:38:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aurora+<version>&body=###%20Engine%20name%0AAurora%0A%0A###%20Version%0A1.28.0",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/kjljixx/Aurora-Chess-Engine/main/aurora-logo.svg",
     "description": "An open-source chess engine with an MCTS-Minimax hybrid search and an NNUE evaluation",
     "descriptionShort": "An open-source chess engine with an MCTS-Minimax hybrid search and an NNUE evaluation",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -298,6 +299,17 @@
     {
       "Version": "1.28.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2709,
+      "Range": 32,
+      "Matches": 304,
+      "Score": "49%",
+      "AverageOpponentElo": 2720.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "1.28.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2789,
       "Range": 34,
@@ -319,14 +331,14 @@
     },
     {
       "Version": "1.28.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2709,
-      "Range": 32,
-      "Matches": 304,
-      "Score": "49%",
-      "AverageOpponentElo": 2720.0,
-      "Draws": "36%"
+      "Elo": 2398,
+      "Range": 38,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 2396.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.28.0",
@@ -349,17 +361,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2481.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "1.28.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2398,
-      "Range": 38,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 2396.0,
-      "Draws": "18%"
     },
     {
       "Version": "1.27.0timehotfix",
