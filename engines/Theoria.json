@@ -3,7 +3,7 @@
     "Name": "Theoria",
     "Author": null,
     "Home": "https://www.theoriachess.org/",
-    "Generated": "2026-12-28 07:19:16",
+    "Generated": "2026-12-29 07:18:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Theoria+<version>&body=###%20Engine%20name%0ATheoria%0A%0A###%20Version%0A0.2",
     "description": null,
     "descriptionShort": null,
@@ -46,7 +46,7 @@
         {
           "Version": "0.1",
           "Published": "2026-01-27",
-          "STC": 3372,
+          "STC": 3374,
           "LTC": 3571,
           "VLTC": 3590,
           "Comment": null
@@ -62,15 +62,15 @@
           "Published": "2026-02-21",
           "STC": 3321,
           "LTC": 3328,
-          "VLTC": 3357,
+          "VLTC": 3359,
           "Comment": null
         },
         {
           "Version": "0.1",
           "Published": "2026-01-27",
           "STC": 3513,
-          "LTC": 3649,
-          "VLTC": 3649,
+          "LTC": 3648,
+          "VLTC": 3648,
           "Comment": null
         }
       ]
@@ -114,12 +114,12 @@
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3357,
+      "Elo": 3359,
       "Range": 25,
-      "Matches": 420,
-      "Score": "51%",
+      "Matches": 424,
+      "Score": "52%",
       "AverageOpponentElo": 3337.0,
-      "Draws": "69%"
+      "Draws": "68%"
     },
     {
       "Version": "0.2",
@@ -168,17 +168,6 @@
     {
       "Version": "0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3262,
-      "Range": 22,
-      "Matches": 542,
-      "Score": "49%",
-      "AverageOpponentElo": 3270.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3321,
       "Range": 25,
@@ -199,15 +188,15 @@
       "Draws": "63%"
     },
     {
-      "Version": "0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3649,
-      "Range": 87,
-      "Matches": 40,
-      "Score": "70%",
-      "AverageOpponentElo": 3395.0,
-      "Draws": "60%"
+      "Version": "0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3262,
+      "Range": 22,
+      "Matches": 542,
+      "Score": "49%",
+      "AverageOpponentElo": 3270.0,
+      "Draws": "65%"
     },
     {
       "Version": "0.1",
@@ -230,6 +219,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3564.0,
       "Draws": "89%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3648,
+      "Range": 87,
+      "Matches": 40,
+      "Score": "70%",
+      "AverageOpponentElo": 3394.0,
+      "Draws": "60%"
     },
     {
       "Version": "0.1",
@@ -257,23 +257,12 @@
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3649,
+      "Elo": 3648,
       "Range": 98,
       "Matches": 36,
       "Score": "75%",
-      "AverageOpponentElo": 3318.0,
+      "AverageOpponentElo": 3317.0,
       "Draws": "50%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3372,
-      "Range": 29,
-      "Matches": 316,
-      "Score": "56%",
-      "AverageOpponentElo": 3324.0,
-      "Draws": "63%"
     },
     {
       "Version": "0.1",
@@ -296,6 +285,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3441.0,
       "Draws": "71%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3374,
+      "Range": 29,
+      "Matches": 328,
+      "Score": "56%",
+      "AverageOpponentElo": 3325.0,
+      "Draws": "64%"
     }
   ],
   "TestConditions": {
@@ -331,7 +331,7 @@
       ],
       "E1": {
         "STC": [
-          3372,
+          3374,
           3252
         ],
         "LTC": [
@@ -349,12 +349,12 @@
           3321
         ],
         "LTC": [
-          3649,
+          3648,
           3328
         ],
         "VLTC": [
-          3649,
-          3357
+          3648,
+          3359
         ]
       }
     },
