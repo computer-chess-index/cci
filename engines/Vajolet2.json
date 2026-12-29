@@ -3,10 +3,11 @@
     "Name": "Vajolet2",
     "Author": "Marco Belli",
     "Home": "https://github.com/elcabesa/vajolet",
-    "Generated": "2026-12-29 07:23:42",
+    "Generated": "2026-12-29 18:36:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Vajolet2+<version>&body=###%20Engine%20name%0AVajolet2%0A%0A###%20Version%0A3.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Vajolet is a free UCI chess engine.",
+    "descriptionShort": "Vajolet is a free UCI chess engine.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -155,17 +156,6 @@
     {
       "Version": "3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3152,
-      "Range": 24,
-      "Matches": 531,
-      "Score": "53%",
-      "AverageOpponentElo": 3114.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3186,
       "Range": 27,
@@ -184,6 +174,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3240.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "3.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3152,
+      "Range": 24,
+      "Matches": 531,
+      "Score": "53%",
+      "AverageOpponentElo": 3114.0,
+      "Draws": "47%"
     },
     {
       "Version": "3.2",
