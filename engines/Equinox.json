@@ -3,8 +3,9 @@
     "Name": "Equinox",
     "Author": "Claudio del la Corte, Stefano Rocchi",
     "Home": null,
-    "Generated": "2026-12-29 06:11:27",
+    "Generated": "2026-12-29 17:14:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Equinox+<version>&body=###%20Engine%20name%0AEquinox%0A%0A###%20Version%0A3.30",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -66,13 +67,13 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2977,
-      "Range": 13,
-      "Matches": 1858,
-      "Score": "50%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "40%"
+      "Variant": "P1",
+      "Elo": 2994,
+      "Range": 28,
+      "Matches": 404,
+      "Score": "52%",
+      "AverageOpponentElo": 2943.0,
+      "Draws": "37%"
     },
     {
       "Version": "3.30",
@@ -88,24 +89,24 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2994,
-      "Range": 28,
-      "Matches": 404,
-      "Score": "52%",
-      "AverageOpponentElo": 2943.0,
-      "Draws": "37%"
+      "Variant": "T1",
+      "Elo": 2977,
+      "Range": 13,
+      "Matches": 1858,
+      "Score": "50%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "40%"
     },
     {
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2718,
-      "Range": 13,
-      "Matches": 2034,
-      "Score": "52%",
-      "AverageOpponentElo": 2701.0,
-      "Draws": "30%"
+      "Variant": "P1",
+      "Elo": 2730,
+      "Range": 29,
+      "Matches": 382,
+      "Score": "50%",
+      "AverageOpponentElo": 2739.0,
+      "Draws": "33%"
     },
     {
       "Version": "3.30",
@@ -121,13 +122,13 @@
     {
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2730,
-      "Range": 29,
-      "Matches": 382,
-      "Score": "50%",
-      "AverageOpponentElo": 2739.0,
-      "Draws": "33%"
+      "Variant": "T1",
+      "Elo": 2718,
+      "Range": 13,
+      "Matches": 2034,
+      "Score": "52%",
+      "AverageOpponentElo": 2701.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
