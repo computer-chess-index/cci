@@ -3,7 +3,7 @@
     "Name": "Uiagbot",
     "Author": "Jakob Maisch",
     "Home": "https://github.com/uiag/uiagBot",
-    "Generated": "2026-12-28 07:23:38",
+    "Generated": "2026-12-29 07:23:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uiagbot+<version>&body=###%20Engine%20name%0AUiagbot%0A%0A###%20Version%0A1.5",
     "description": null,
     "descriptionShort": null,
@@ -34,8 +34,8 @@
           "Version": "1.5",
           "Published": "2026-12-17",
           "STC": 3058,
-          "LTC": 3321,
-          "VLTC": 3382,
+          "LTC": 3318,
+          "VLTC": 3380,
           "Comment": null
         }
       ]
@@ -47,7 +47,7 @@
         {
           "Version": "1.5",
           "Published": "2026-12-17",
-          "STC": 3200,
+          "STC": 3204,
           "LTC": 3390,
           "VLTC": 3492,
           "Comment": null
@@ -64,24 +64,35 @@
     {
       "Version": "1.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3380,
+      "Range": 32,
+      "Matches": 274,
+      "Score": "53%",
+      "AverageOpponentElo": 3336.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3492,
       "Range": 96,
       "Matches": 32,
       "Score": "64%",
-      "AverageOpponentElo": 3276.0,
+      "AverageOpponentElo": 3275.0,
       "Draws": "59%"
     },
     {
       "Version": "1.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3382,
-      "Range": 32,
-      "Matches": 266,
-      "Score": "53%",
-      "AverageOpponentElo": 3336.0,
-      "Draws": "58%"
+      "Elo": 3318,
+      "Range": 30,
+      "Matches": 320,
+      "Score": "52%",
+      "AverageOpponentElo": 3285.0,
+      "Draws": "55%"
     },
     {
       "Version": "1.5",
@@ -96,25 +107,14 @@
     },
     {
       "Version": "1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3321,
-      "Range": 31,
-      "Matches": 304,
-      "Score": "52%",
-      "AverageOpponentElo": 3283.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "1.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3200,
-      "Range": 47,
-      "Matches": 136,
-      "Score": "57%",
-      "AverageOpponentElo": 3132.0,
-      "Draws": "49%"
+      "Elo": 3204,
+      "Range": 44,
+      "Matches": 156,
+      "Score": "56%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "47%"
     },
     {
       "Version": "1.5",
