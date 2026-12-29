@@ -3,10 +3,11 @@
     "Name": "RodentV",
     "Author": "Pawel Koziol",
     "Home": "https://github.com/nescitus/Rodent-V",
-    "Generated": "2026-12-29 07:03:17",
+    "Generated": "2026-12-29 18:12:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RodentV+<version>&body=###%20Engine%20name%0ARodentV%0A%0A###%20Version%0A1.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/nescitus/Rodent-V/main/logo.png",
+    "description": "A UCI chess engine written in Go by Naman Thanki and Pawel Koziol.",
+    "descriptionShort": "A UCI chess engine written in Go by Naman Thanki and Pawel Koziol.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -272,6 +273,17 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2942,
+      "Range": 37,
+      "Matches": 224,
+      "Score": "53%",
+      "AverageOpponentElo": 2913.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2931,
       "Range": 38,
@@ -290,17 +302,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2782.0,
       "Draws": "39%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2942,
-      "Range": 37,
-      "Matches": 224,
-      "Score": "53%",
-      "AverageOpponentElo": 2913.0,
-      "Draws": "43%"
     }
   ],
   "TestConditions": {
