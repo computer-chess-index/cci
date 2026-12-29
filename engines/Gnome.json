@@ -3,10 +3,11 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-29 06:19:15",
+    "Generated": "2026-12-29 17:23:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/Thibor/Gnome/master/Resources/gnome.png",
+    "description": "Small uci chess engine 1700 elo.",
+    "descriptionShort": "Small uci chess engine 1700 elo.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -106,6 +107,17 @@
     {
       "Version": "2026.02.08",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1563,
+      "Range": 22,
+      "Matches": 652,
+      "Score": "49%",
+      "AverageOpponentElo": 1578.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1558,
       "Range": 32,
@@ -127,14 +139,14 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1563,
-      "Range": 22,
-      "Matches": 652,
-      "Score": "49%",
-      "AverageOpponentElo": 1578.0,
-      "Draws": "37%"
+      "Elo": 1372,
+      "Range": 26,
+      "Matches": 552,
+      "Score": "56%",
+      "AverageOpponentElo": 1283.0,
+      "Draws": "33%"
     },
     {
       "Version": "2026.02.08",
@@ -157,17 +169,6 @@
       "Score": "50%",
       "AverageOpponentElo": 1305.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1372,
-      "Range": 26,
-      "Matches": 552,
-      "Score": "56%",
-      "AverageOpponentElo": 1283.0,
-      "Draws": "33%"
     }
   ],
   "TestConditions": {
