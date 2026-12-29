@@ -3,7 +3,7 @@
     "Name": "Ruffian",
     "Author": "Per-Ola Valfridsson",
     "Home": null,
-    "Generated": "2026-12-28 07:04:46",
+    "Generated": "2026-12-29 07:04:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruffian+<version>&body=###%20Engine%20name%0ARuffian%0A%0A###%20Version%0A2.1.0",
     "description": null,
     "descriptionShort": null,
@@ -79,6 +79,17 @@
     {
       "Version": "2.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2503,
+      "Range": 34,
+      "Matches": 324,
+      "Score": "49%",
+      "AverageOpponentElo": 2520.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2457,
       "Range": 28,
@@ -95,30 +106,8 @@
       "Range": 31,
       "Matches": 388,
       "Score": "49%",
-      "AverageOpponentElo": 2387.0,
+      "AverageOpponentElo": 2385.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2503,
-      "Range": 34,
-      "Matches": 324,
-      "Score": "49%",
-      "AverageOpponentElo": 2520.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "2.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2067,
-      "Range": 29,
-      "Matches": 456,
-      "Score": "49%",
-      "AverageOpponentElo": 2111.0,
-      "Draws": "20%"
     },
     {
       "Version": "2.1.0",
@@ -143,6 +132,17 @@
       "Draws": "21%"
     },
     {
+      "Version": "2.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2067,
+      "Range": 29,
+      "Matches": 456,
+      "Score": "49%",
+      "AverageOpponentElo": 2113.0,
+      "Draws": "20%"
+    },
+    {
       "Version": "1.0.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
@@ -152,17 +152,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2512.0,
       "Draws": "22%"
-    },
-    {
-      "Version": "1.0.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2369,
-      "Range": 39,
-      "Matches": 224,
-      "Score": "47%",
-      "AverageOpponentElo": 2417.0,
-      "Draws": "28%"
     },
     {
       "Version": "1.0.5",
@@ -188,14 +177,14 @@
     },
     {
       "Version": "1.0.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2086,
-      "Range": 41,
-      "Matches": 212,
-      "Score": "49%",
-      "AverageOpponentElo": 2115.0,
-      "Draws": "21%"
+      "Elo": 2369,
+      "Range": 39,
+      "Matches": 224,
+      "Score": "47%",
+      "AverageOpponentElo": 2417.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.0.5",
@@ -218,6 +207,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2210.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.0.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2086,
+      "Range": 41,
+      "Matches": 212,
+      "Score": "49%",
+      "AverageOpponentElo": 2115.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
