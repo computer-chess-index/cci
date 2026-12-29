@@ -3,10 +3,11 @@
     "Name": "Prelude",
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Prelude",
-    "Generated": "2026-12-29 06:56:14",
+    "Generated": "2026-12-29 18:04:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prelude+<version>&body=###%20Engine%20name%0APrelude%0A%0A###%20Version%0A2.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Prelude is a UCI-compatible chess engine utilizing advanced search* algorithms and a neural network (NNUE) for evaluation.",
+    "descriptionShort": "Prelude is a UCI-compatible chess engine utilizing advanced search* algorithms and a neural network (NNUE) for evaluation.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -116,6 +117,17 @@
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3275,
+      "Range": 23,
+      "Matches": 514,
+      "Score": "53%",
+      "AverageOpponentElo": 3243.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3321,
       "Range": 25,
@@ -137,14 +149,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3275,
-      "Range": 23,
-      "Matches": 514,
-      "Score": "53%",
-      "AverageOpponentElo": 3243.0,
-      "Draws": "63%"
+      "Elo": 3048,
+      "Range": 20,
+      "Matches": 700,
+      "Score": "50%",
+      "AverageOpponentElo": 3036.0,
+      "Draws": "48%"
     },
     {
       "Version": "2.1",
@@ -167,17 +179,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2939.0,
       "Draws": "46%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3048,
-      "Range": 20,
-      "Matches": 700,
-      "Score": "50%",
-      "AverageOpponentElo": 3036.0,
-      "Draws": "48%"
     }
   ],
   "TestConditions": {
