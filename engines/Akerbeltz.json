@@ -3,8 +3,9 @@
     "Name": "Akerbeltz",
     "Author": "Julen Aristondo",
     "Home": "https://github.com/neluj/Akerbeltz",
-    "Generated": "2026-12-29 16:37:29",
+    "Generated": "2026-12-29 22:31:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Akerbeltz+<version>&body=###%20Engine%20name%0AAkerbeltz%0A%0A###%20Version%0A1.1.0",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/neluj/Akerbeltz/main/img/akerbeltz-black.svg",
     "description": "Akerbeltz is a UCI chess engine written in C++23. This project started out of interest in putting key techniques into practice in a chess engine: performance, efficiency, and strategy.",
     "descriptionShort": "Akerbeltz is a UCI chess engine written in C++23. This project started out of interest in putting key techniques into practice in a chess engine: performance, efficiency, and strategy.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -153,6 +154,17 @@
     {
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1941,
+      "Range": 25,
+      "Matches": 588,
+      "Score": "48%",
+      "AverageOpponentElo": 1967.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1912,
       "Range": 37,
@@ -170,17 +182,6 @@
       "Matches": 382,
       "Score": "47%",
       "AverageOpponentElo": 1893.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1941,
-      "Range": 25,
-      "Matches": 588,
-      "Score": "48%",
-      "AverageOpponentElo": 1967.0,
       "Draws": "21%"
     },
     {
