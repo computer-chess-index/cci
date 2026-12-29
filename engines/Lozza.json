@@ -3,8 +3,10 @@
     "Name": "Lozza",
     "Author": "Colin Jenkins",
     "Home": "https://github.com/op12no2/lozza",
-    "Generated": "2026-12-29 17:42:38",
+    "Generated": "2026-12-29 23:33:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lozza+<version>&body=###%20Engine%20name%0ALozza%0A%0A###%20Version%0A10",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/op12no2/lozza/main/lozza.png",
     "description": "A popular Javascript UCI chess engine.",
     "descriptionShort": "A popular Javascript UCI chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": "Other",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -98,6 +100,156 @@
     {
       "Version": "2.5",
       "Published": "2023-02-10",
+      "Comment": null
+    },
+    {
+      "Version": "2.4",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.1",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.5",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.1",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.2",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.2",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.3",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.3",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.4",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "2.4",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.5",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "5.1",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.6",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "7.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.7",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "8.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "3.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.8",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "9.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "0.9",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "4.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "1.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "1.1",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "5.0",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "1.11",
+      "Published": "",
+      "Comment": null
+    },
+    {
+      "Version": "1.12",
+      "Published": "",
       "Comment": null
     },
     {
@@ -229,156 +381,6 @@
       "Version": "2.3",
       "Published": "",
       "Comment": null
-    },
-    {
-      "Version": "2.4",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.1",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.5",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.2",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "3.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.1",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.3",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "4.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.2",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.4",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "5.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.3",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.5",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "5.1",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "2.4",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.6",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "7.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.7",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "8.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.8",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "9.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "3.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "0.9",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "4.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "1.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "1.1",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "5.0",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "1.11",
-      "Published": "",
-      "Comment": null
-    },
-    {
-      "Version": "1.12",
-      "Published": "",
-      "Comment": null
     }
   ],
   "Ratings": {
@@ -493,17 +495,6 @@
     {
       "Version": "12.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3252,
-      "Range": 38,
-      "Matches": 176,
-      "Score": "49%",
-      "AverageOpponentElo": 3260.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "12.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3136,
       "Range": 29,
@@ -514,14 +505,14 @@
     },
     {
       "Version": "12.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3194,
-      "Range": 32,
-      "Matches": 260,
+      "Elo": 3252,
+      "Range": 38,
+      "Matches": 176,
       "Score": "49%",
-      "AverageOpponentElo": 3202.0,
-      "Draws": "60%"
+      "AverageOpponentElo": 3260.0,
+      "Draws": "71%"
     },
     {
       "Version": "12.0",
@@ -536,14 +527,14 @@
     },
     {
       "Version": "12.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2996,
-      "Range": 41,
-      "Matches": 176,
-      "Score": "52%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "48%"
+      "Elo": 3194,
+      "Range": 32,
+      "Matches": 260,
+      "Score": "49%",
+      "AverageOpponentElo": 3202.0,
+      "Draws": "60%"
     },
     {
       "Version": "12.0",
@@ -555,6 +546,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2897.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "12.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2996,
+      "Range": 41,
+      "Matches": 176,
+      "Score": "52%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "48%"
     },
     {
       "Version": "11.0",
@@ -691,6 +693,17 @@
     {
       "Version": "10",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3127,
+      "Range": 24,
+      "Matches": 512,
+      "Score": "50%",
+      "AverageOpponentElo": 3123.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "10",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3117,
       "Range": 39,
@@ -712,14 +725,14 @@
     },
     {
       "Version": "10",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3127,
-      "Range": 24,
-      "Matches": 512,
-      "Score": "50%",
-      "AverageOpponentElo": 3123.0,
-      "Draws": "50%"
+      "Elo": 3089,
+      "Range": 23,
+      "Matches": 536,
+      "Score": "51%",
+      "AverageOpponentElo": 3071.0,
+      "Draws": "52%"
     },
     {
       "Version": "10",
@@ -745,28 +758,6 @@
     },
     {
       "Version": "10",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3089,
-      "Range": 23,
-      "Matches": 536,
-      "Score": "51%",
-      "AverageOpponentElo": 3071.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "10",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2693,
-      "Range": 33,
-      "Matches": 282,
-      "Score": "46%",
-      "AverageOpponentElo": 2731.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "10",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2853,
@@ -786,6 +777,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2885.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "10",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2693,
+      "Range": 33,
+      "Matches": 282,
+      "Score": "46%",
+      "AverageOpponentElo": 2731.0,
+      "Draws": "43%"
     },
     {
       "Version": "9",
