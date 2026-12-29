@@ -3,8 +3,10 @@
     "Name": "MorphyChess",
     "Author": "Dominic C Marcello",
     "Home": "https://github.com/dmarce1/MorphyChess",
-    "Generated": "2026-12-29 17:50:31",
+    "Generated": "2026-12-29 23:40:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MorphyChess+<version>&body=###%20Engine%20name%0AMorphyChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "This C program uses pthreads and state of the art chess engine algorithms to play chess on a Linux XBoard. Compiles with GCC or Intel C++ on a Linux machine.",
     "descriptionShort": "This C program uses pthreads and state of the art chess engine algorithms to play chess on a Linux XBoard. Compiles with GCC or Intel C++ on a Linux machine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
