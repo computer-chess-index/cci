@@ -3,7 +3,7 @@
     "Name": "Midge",
     "Author": "Ryan Chen",
     "Home": "https://github.com/rc397/mayfly-chess",
-    "Generated": "2026-12-28 06:41:00",
+    "Generated": "2026-12-29 06:41:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Midge+<version>&body=###%20Engine%20name%0AMidge%0A%0A###%20Version%0A0.2",
     "description": null,
     "descriptionShort": null,
@@ -54,7 +54,7 @@
           "Version": "0.2",
           "Published": "2026-11-17",
           "STC": 1890,
-          "LTC": 2176,
+          "LTC": 2178,
           "VLTC": 2275,
           "Comment": null
         }
@@ -84,17 +84,6 @@
     {
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2275,
-      "Range": 38,
-      "Matches": 252,
-      "Score": "51%",
-      "AverageOpponentElo": 2269.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2279,
       "Range": 44,
@@ -105,14 +94,14 @@
     },
     {
       "Version": "0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2176,
-      "Range": 30,
-      "Matches": 392,
-      "Score": "53%",
-      "AverageOpponentElo": 2151.0,
-      "Draws": "18%"
+      "Elo": 2275,
+      "Range": 38,
+      "Matches": 252,
+      "Score": "51%",
+      "AverageOpponentElo": 2269.0,
+      "Draws": "21%"
     },
     {
       "Version": "0.2",
@@ -127,14 +116,14 @@
     },
     {
       "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1890,
-      "Range": 36,
-      "Matches": 272,
-      "Score": "48%",
-      "AverageOpponentElo": 1908.0,
-      "Draws": "19%"
+      "Elo": 2178,
+      "Range": 30,
+      "Matches": 392,
+      "Score": "53%",
+      "AverageOpponentElo": 2152.0,
+      "Draws": "18%"
     },
     {
       "Version": "0.2",
@@ -146,6 +135,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2005.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1890,
+      "Range": 36,
+      "Matches": 272,
+      "Score": "48%",
+      "AverageOpponentElo": 1909.0,
+      "Draws": "19%"
     }
   ],
   "TestConditions": {
