@@ -3,10 +3,11 @@
     "Name": "RustyPigeon",
     "Author": "Scarinci Daniele",
     "Home": "https://github.com/TrinTragula/rusty-pigeon",
-    "Generated": "2026-12-29 07:04:53",
+    "Generated": "2026-12-29 18:14:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RustyPigeon+<version>&body=###%20Engine%20name%0ARustyPigeon%0A%0A###%20Version%0A1.2.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Another UCI chess engine written in Rust. This time it should be able to beat you up consistently and without afterthoughts.",
+    "descriptionShort": "Another UCI chess engine written in Rust. This time it should be able to beat you up consistently and without afterthoughts.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -74,17 +75,6 @@
     {
       "Version": "1.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 1737,
-      "Range": 49,
-      "Matches": 152,
-      "Score": "51%",
-      "AverageOpponentElo": 1733.0,
-      "Draws": "18%"
-    },
-    {
-      "Version": "1.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1715,
       "Range": 33,
@@ -92,6 +82,17 @@
       "Score": "43%",
       "AverageOpponentElo": 1794.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1737,
+      "Range": 49,
+      "Matches": 152,
+      "Score": "51%",
+      "AverageOpponentElo": 1733.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.2.0",
