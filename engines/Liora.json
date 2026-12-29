@@ -3,8 +3,10 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-29 17:41:32",
+    "Generated": "2026-12-29 23:32:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Liora is a high-performance, open-source chess engine written in C. It supports the standard Universal Chess Interface (UCI) protocol and can be integrated with popular chess GUIs such as Cutechess, Arena, BanksiaGUI, and Nibbler.",
     "descriptionShort": "Liora is a high-performance, open-source chess engine written in C. It supports the standard Universal Chess Interface (UCI) protocol and can be integrated with popular chess GUIs such as Cutechess, Arena, BanksiaGUI, and Nibbler.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by a setting or build flag",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -96,17 +98,6 @@
     {
       "Version": "11.13",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2507,
-      "Range": 33,
-      "Matches": 340,
-      "Score": "53%",
-      "AverageOpponentElo": 2475.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "11.13",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2542,
       "Range": 48,
@@ -117,14 +108,14 @@
     },
     {
       "Version": "11.13",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2377,
+      "Elo": 2507,
       "Range": 33,
-      "Matches": 318,
-      "Score": "51%",
-      "AverageOpponentElo": 2363.0,
-      "Draws": "23%"
+      "Matches": 340,
+      "Score": "53%",
+      "AverageOpponentElo": 2475.0,
+      "Draws": "22%"
     },
     {
       "Version": "11.13",
@@ -136,6 +127,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2418.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "11.13",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2377,
+      "Range": 33,
+      "Matches": 318,
+      "Score": "51%",
+      "AverageOpponentElo": 2363.0,
+      "Draws": "23%"
     },
     {
       "Version": "11.13",
@@ -184,17 +186,6 @@
     {
       "Version": "11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2381,
-      "Range": 48,
-      "Matches": 168,
-      "Score": "50%",
-      "AverageOpponentElo": 2383.0,
-      "Draws": "11%"
-    },
-    {
-      "Version": "11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2367,
       "Range": 32,
@@ -205,14 +196,14 @@
     },
     {
       "Version": "11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2169,
-      "Range": 49,
-      "Matches": 156,
+      "Elo": 2381,
+      "Range": 48,
+      "Matches": 168,
       "Score": "50%",
-      "AverageOpponentElo": 2165.0,
-      "Draws": "15%"
+      "AverageOpponentElo": 2383.0,
+      "Draws": "11%"
     },
     {
       "Version": "11.0",
@@ -223,6 +214,17 @@
       "Matches": 418,
       "Score": "54%",
       "AverageOpponentElo": 2017.0,
+      "Draws": "15%"
+    },
+    {
+      "Version": "11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2169,
+      "Range": 49,
+      "Matches": 156,
+      "Score": "50%",
+      "AverageOpponentElo": 2165.0,
       "Draws": "15%"
     }
   ],
