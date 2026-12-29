@@ -3,8 +3,9 @@
     "Name": "Bitleandor",
     "Author": null,
     "Home": "https://github.com/OliverLeenders/BitLeandor",
-    "Generated": "2026-12-29 16:48:16",
+    "Generated": "2026-12-29 22:42:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitleandor+<version>&body=###%20Engine%20name%0ABitleandor%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "This is a rewrite to my old chess engine which can be found here.",
     "descriptionShort": "This is a rewrite to my old chess engine which can be found here.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
