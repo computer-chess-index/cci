@@ -3,7 +3,7 @@
     "Name": "Stro4k",
     "Author": null,
     "Home": "https://github.com/ONE-RANDOM-HUMAN/STRO4K",
-    "Generated": "2026-12-28 07:15:56",
+    "Generated": "2026-12-29 07:15:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stro4k+<version>&body=###%20Engine%20name%0AStro4k%0A%0A###%20Version%0A",
     "description": null,
     "descriptionShort": null,
@@ -72,7 +72,30 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2630,
+      "Range": 185,
+      "Matches": 8,
+      "Score": "69%",
+      "AverageOpponentElo": 2498.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2319,
+      "Range": 189,
+      "Matches": 8,
+      "Score": "50%",
+      "AverageOpponentElo": 2323.0,
+      "Draws": "25%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
