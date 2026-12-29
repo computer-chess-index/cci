@@ -3,8 +3,10 @@
     "Name": "Clarity",
     "Author": "Joseph Pasfield",
     "Home": "https://github.com/Vast342/Clarity",
-    "Generated": "2026-12-29 17:01:58",
+    "Generated": "2026-12-29 22:56:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clarity+<version>&body=###%20Engine%20name%0AClarity%0A%0A###%20Version%0A8.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Vast342/Clarity/main/assets/Clarity%20Logo.png",
     "description": "> UCI chess engine with NNUE evaluation",
     "descriptionShort": "> UCI chess engine with NNUE evaluation",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
