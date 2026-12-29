@@ -69,7 +69,7 @@
         .card { margin-top: 18px; padding: 26px; }
         .stats-grid, .info-grid, .version-grid {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 12px;
         }
         .info-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 20px; }
@@ -95,6 +95,33 @@
         .tile-value { display: block; margin-top: 8px; font-size: .92rem; line-height: 1.45; overflow-wrap: anywhere; }
         .tile-wide { grid-column: 1 / -1; }
         .tile-description { background: #fff; }
+        .engine-summary {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 180px;
+            align-items: center;
+            gap: 24px;
+            margin: 18px 0 20px;
+            padding: 18px;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: #fff;
+        }
+        .engine-description { min-width: 0; }
+        .engine-description .tile-value {
+            margin-top: 6px;
+            font-size: 1rem;
+            line-height: 1.55;
+        }
+        .engine-logo {
+            display: block;
+            width: 180px;
+            height: 120px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: #f8f8fc;
+            object-fit: contain;
+            padding: 10px;
+        }
         .version-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
         .version-card { position: relative; padding: 18px; }
         .version-card.current { border-color: rgba(101,88,217,.45); background: var(--accent-soft); }
@@ -244,6 +271,8 @@
             .toolbar { grid-template-columns: 1fr; gap: 9px; }
             .card { padding: 18px 14px; border-radius: 14px; }
             .stats-grid, .info-grid, .version-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .engine-summary { grid-template-columns: 1fr; }
+            .engine-logo { width: 160px; height: 106px; margin-inline: auto; }
             .comparison-controls label { width: 100%; min-width: 0; }
             .table-wrap th:first-child, .table-wrap td:first-child {
                 position: sticky; left: 0; z-index: 1; background: #fff;
@@ -533,6 +562,15 @@
             margin-bottom: 24px;
             font-size: 1.32rem;
         }
+        .section-meta {
+            margin-left: auto;
+            color: var(--muted);
+            font-family: "DM Sans", Arial, sans-serif;
+            font-size: .78rem;
+            font-weight: 500;
+            letter-spacing: 0;
+            text-transform: none;
+        }
         .stats-grid {
             gap: 14px;
         }
@@ -545,6 +583,16 @@
         }
         .stat-value {
             font-size: 1.58rem;
+        }
+        .stat-detail {
+            display: block;
+            margin-top: 6px;
+            color: var(--muted);
+            font-size: .78rem;
+            line-height: 1.2;
+        }
+        .stat-card.accent .stat-detail {
+            color: rgba(255,255,255,.76);
         }
         .info-grid {
             gap: 14px;
@@ -781,10 +829,11 @@
         return wrap;
     }
 
-    function statCard(label, value, accent = false) {
+    function statCard(label, value, accent = false, detail = null) {
         const card = element("article", null, `stat-card${accent ? " accent" : ""}`);
         card.append(element("span", label, "stat-label"));
         card.append(element("strong", value ?? "—", "stat-value"));
+        if (detail) card.append(element("span", detail, "stat-detail"));
         return card;
     }
 
@@ -1098,14 +1147,62 @@
             ? cciRating
             : "?";
         const overview = element("section", null, "card");
-        overview.append(element("h2", "General Engine Information"));
+        const overviewHeading = element("h2", "General Engine Information");
+        if (engine.Generated) {
+            overviewHeading.append(element("span", `Generated: ${engine.Generated}`, "section-meta"));
+        }
+        overview.append(overviewHeading);
+
+        const engineSummary = element("div", null, "engine-summary");
+        const description = element("div", null, "engine-description");
+        description.append(element("span", "Description", "tile-label"));
+        description.append(element("div", engine.description || "—", "tile-value"));
+
+        const fallbackLogo = "https://github.com/user-attachments/assets/e0aabc97-5a9e-41ca-881a-87245c99bea3";
+        const embeddedFallbackLogo = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+            '<svg xmlns="http://www.w3.org/2000/svg" width="180" height="120" viewBox="0 0 180 120">' +
+            '<rect width="180" height="120" rx="12" fill="#eeecff"/>' +
+            '<path d="M52 87V33h76v54z" fill="#fff" stroke="#6558d9" stroke-width="6"/>' +
+            '<path d="M67 72l23-25 23 25M90 47v25" fill="none" stroke="#6558d9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '</svg>'
+        );
+        const configuredLogo = [engine.Logo, engine.LogoUrl, engine.logo, engine.image, engine.Image]
+            .find(value => typeof value === "string" && value.trim());
+        let logoUrl = configuredLogo ? configuredLogo.trim() : fallbackLogo;
+        try {
+            const parsedLogoUrl = new URL(logoUrl);
+            if (!["http:", "https:"].includes(parsedLogoUrl.protocol)) logoUrl = fallbackLogo;
+        } catch {
+            logoUrl = fallbackLogo;
+        }
+        const logo = element("img", null, "engine-logo");
+        logo.alt = `${engine.Name || "Engine"} logo`;
+        logo.loading = "lazy";
+        logo.referrerPolicy = "no-referrer";
+        logo.dataset.fallback = logoUrl === fallbackLogo ? "url" : "none";
+        logo.addEventListener("load", () => {
+            if (logo.src !== embeddedFallbackLogo) logo.dataset.fallback = "none";
+        });
+        logo.addEventListener("error", () => {
+            if (logo.dataset.fallback === "embedded") return;
+            if (logo.dataset.fallback === "none") {
+                logo.dataset.fallback = "url";
+                logo.src = fallbackLogo;
+                return;
+            }
+            logo.dataset.fallback = "embedded";
+            logo.src = embeddedFallbackLogo;
+        });
+        logo.src = logoUrl;
+
+        engineSummary.append(description, logo);
+        overview.append(engineSummary);
 
         const stats = element("div", null, "stats-grid");
         stats.append(
             statCard("CCI Rating", ratingValue, true),
-            statCard("Current Release", currentReleaseVersion),
-            statCard("Known Releases", versions.length),
-            statCard("Latest Release", latestRelease)
+            statCard("Current Release", currentReleaseVersion, false, latestRelease === "—" ? null : latestRelease),
+            statCard("Known Releases", versions.length)
         );
         overview.append(stats);
 
@@ -1114,9 +1211,15 @@
         renderAuthor(engine.Author, author);
         const home = element("div", null, "tile-value");
         safeLink(engine.Home || "Homepage", engine.Home, home);
+        const lichessBot = element("div", null, "tile-value");
+        safeLink("Open Lichess profile", engine.LichessBot, lichessBot);
+        const protocol = element("div", null, "tile-value");
+        protocol.textContent = engine.Protocol || "Unknown";
         infoGrid.append(
             infoTile("Author", author),
             infoTile("Homepage", home),
+            ...(engine.LichessBot ? [infoTile("LiChess Bot", lichessBot)] : []),
+            infoTile("Protocol", protocol),
             infoTile("Open Source", engine.OpenSource),
             infoTile("Programming Languages", engine.ProgrammingLanguages),
             infoTile("License", engine.LicenseType),
@@ -1127,11 +1230,8 @@
             infoTile("Neural Network", engine.NeuralNetwork),
             infoTile("AI Usage", engine.AIUsage),
             infoTile("Origins", engine.Origins),
-            infoTile("First Release", firstRelease),
-            infoTile("Generated", engine.Generated)
+            infoTile("First Release", firstRelease)
         );
-        if (engine.descriptionShort) infoGrid.append(infoTile("Short Description", engine.descriptionShort, true));
-        if (engine.description) infoGrid.append(infoTile("Description", engine.description, true));
         overview.append(infoGrid);
 
         if (engine.SubmitVersionUrl) {
