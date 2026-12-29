@@ -3,8 +3,10 @@
     "Name": "Mittens",
     "Author": null,
     "Home": "https://github.com/MotoresAjedrez/mittens",
-    "Generated": "2026-12-29 17:49:10",
+    "Generated": "2026-12-29 23:38:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mittens+<version>&body=###%20Engine%20name%0AMittens%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/MotoresAjedrez/mittens/main/logo.png",
     "description": "Try Legion",
     "descriptionShort": "Try Legion",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by a setting or build flag",
     "NeuralNetwork": "?"
   },
   "Versions": [
