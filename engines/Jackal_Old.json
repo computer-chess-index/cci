@@ -3,8 +3,10 @@
     "Name": "Jackal_Old",
     "Author": null,
     "Home": "https://github.com/TomaszJaworski777/Jackal_old",
-    "Generated": "2026-12-29 17:32:44",
+    "Generated": "2026-12-29 23:24:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Jackal_Old+<version>&body=###%20Engine%20name%0AJackal_Old%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/TomaszJaworski777/Jackal_old/main/.readme/logos/logo_circle.png",
     "description": "New jackal repo has been moved to this link: https://github.com/TomaszJaworski777/Jackal",
     "descriptionShort": "New jackal repo has been moved to this link: https://github.com/TomaszJaworski777/Jackal",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
