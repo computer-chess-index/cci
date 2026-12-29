@@ -3,8 +3,10 @@
     "Name": "Raphael",
     "Author": "Rei Meguro",
     "Home": "https://github.com/Orbital-Web/Raphael",
-    "Generated": "2026-12-29 18:08:43",
+    "Generated": "2026-12-29 23:57:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Raphael+<version>&body=###%20Engine%20name%0ARaphael%0A%0A###%20Version%0A4.2.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Orbital-Web/Raphael/main/src/assets/logo/Raphael_Logo_HL_NoBG.png",
     "description": "Raphael is a superhuman UCI Chess Engine built using C++. It also comes with a GUI built using SFML.",
     "descriptionShort": "Raphael is a superhuman UCI Chess Engine built using C++. It also comes with a GUI built using SFML.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by build flag EVAL_HCE / EVAL_NNUE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -313,6 +315,17 @@
     {
       "Version": "4.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3555,
+      "Range": 23,
+      "Matches": 438,
+      "Score": "51%",
+      "AverageOpponentElo": 3546.0,
+      "Draws": "84%"
+    },
+    {
+      "Version": "4.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3626,
       "Range": 35,
@@ -334,14 +347,14 @@
     },
     {
       "Version": "4.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3555,
-      "Range": 23,
-      "Matches": 438,
-      "Score": "51%",
-      "AverageOpponentElo": 3546.0,
-      "Draws": "84%"
+      "Elo": 3405,
+      "Range": 26,
+      "Matches": 364,
+      "Score": "49%",
+      "AverageOpponentElo": 3410.0,
+      "Draws": "72%"
     },
     {
       "Version": "4.2.0",
@@ -364,28 +377,6 @@
       "Score": "48%",
       "AverageOpponentElo": 3340.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "4.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3405,
-      "Range": 26,
-      "Matches": 364,
-      "Score": "49%",
-      "AverageOpponentElo": 3410.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "4.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3576,
-      "Range": 43,
-      "Matches": 124,
-      "Score": "54%",
-      "AverageOpponentElo": 3528.0,
-      "Draws": "85%"
     },
     {
       "Version": "4.1.0",
@@ -411,14 +402,14 @@
     },
     {
       "Version": "4.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3517,
-      "Range": 38,
-      "Matches": 172,
+      "Elo": 3576,
+      "Range": 43,
+      "Matches": 124,
       "Score": "54%",
-      "AverageOpponentElo": 3470.0,
-      "Draws": "75%"
+      "AverageOpponentElo": 3528.0,
+      "Draws": "85%"
     },
     {
       "Version": "4.1.0",
@@ -444,14 +435,14 @@
     },
     {
       "Version": "4.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3322,
-      "Range": 29,
-      "Matches": 324,
-      "Score": "51%",
-      "AverageOpponentElo": 3278.0,
-      "Draws": "65%"
+      "Elo": 3517,
+      "Range": 38,
+      "Matches": 172,
+      "Score": "54%",
+      "AverageOpponentElo": 3470.0,
+      "Draws": "75%"
     },
     {
       "Version": "4.1.0",
@@ -474,6 +465,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3360.0,
       "Draws": "60%"
+    },
+    {
+      "Version": "4.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3322,
+      "Range": 29,
+      "Matches": 324,
+      "Score": "51%",
+      "AverageOpponentElo": 3278.0,
+      "Draws": "65%"
     },
     {
       "Version": "4.0.0",
