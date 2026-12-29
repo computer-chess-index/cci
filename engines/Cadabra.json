@@ -3,8 +3,9 @@
     "Name": "Cadabra",
     "Author": "Joachim Enggard Nebel",
     "Home": "https://github.com/JENebel/Cadabra",
-    "Generated": "2026-12-29 16:52:07",
+    "Generated": "2026-12-29 22:46:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadabra+<version>&body=###%20Engine%20name%0ACadabra%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/CadabraBot",
     "Logo": null,
     "description": "Cadabra is a chess engine writen entirely in rust, and is the successor to my first engine JENCE.",
     "descriptionShort": "Cadabra is a chess engine writen entirely in rust, and is the successor to my first engine JENCE.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "BSD-2-Clause",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
