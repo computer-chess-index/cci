@@ -3,8 +3,10 @@
     "Name": "Megalodon",
     "Author": "Patrick Huang, Arjun Sahlot",
     "Home": "https://github.com/megalodon-chess/megalodon",
-    "Generated": "2026-12-29 17:46:40",
+    "Generated": "2026-12-29 23:36:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Megalodon+<version>&body=###%20Engine%20name%0AMegalodon%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/megalodon-chess",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/megalodon-chess/megalodon/main/logo/logo_widescreen_light.png",
     "description": "Chess engine with the UCI protocol",
     "descriptionShort": "Chess engine with the UCI protocol",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
