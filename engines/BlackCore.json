@@ -3,8 +3,9 @@
     "Name": "BlackCore",
     "Author": "Szil Balazs",
     "Home": "https://github.com/SzilBalazs/BlackCore",
-    "Generated": "2026-12-29 16:48:32",
+    "Generated": "2026-12-29 22:42:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BlackCore+<version>&body=###%20Engine%20name%0ABlackCore%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/SzilBalazs/BlackCore/master/logo.png",
     "description": "BlackCore is a neural network based chess engine developed from scratch. Its alpha beta search uses various pruning techniques, powered by blazing fast move generator.",
     "descriptionShort": "BlackCore is a neural network based chess engine developed from scratch. Its alpha beta search uses various pruning techniques, powered by blazing fast move generator.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
