@@ -3,8 +3,10 @@
     "Name": "MaiaChess",
     "Author": null,
     "Home": "https://github.com/CSSLab/maia-chess",
-    "Generated": "2026-12-29 17:44:44",
+    "Generated": "2026-12-29 23:35:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MaiaChess+<version>&body=###%20Engine%20name%0AMaiaChess%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/maia1,%20https://lichess.org/@/maia5,%20https://lichess.org/@/maia9",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Maia is a human-like neural network chess engine trained on millions of human games.",
     "descriptionShort": "Maia is a human-like neural network chess engine trained on millions of human games.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
