@@ -3,7 +3,7 @@
     "Name": "Cadence",
     "Author": "Michael Grounds",
     "Home": "https://github.com/grounzero/cadence",
-    "Generated": "2026-12-29 17:20:09",
+    "Generated": "2026-12-29 16:52:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadence+<version>&body=###%20Engine%20name%0ACadence%0A%0A###%20Version%0A0.7.2",
     "Logo": null,
     "description": "Cadence is a Rust chess engine that plays standard chess, Chess960 and double Chess960 (DFRC). Play it on Lichess as Mithandros, where it also chats about its games.",
@@ -128,17 +128,6 @@
     {
       "Version": "0.7.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3497,
-      "Range": 137,
-      "Matches": 12,
-      "Score": "54%",
-      "AverageOpponentElo": 3465.0,
-      "Draws": "75%"
-    },
-    {
-      "Version": "0.7.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3375,
       "Range": 38,
@@ -146,6 +135,17 @@
       "Score": "46%",
       "AverageOpponentElo": 3405.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "0.7.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3497,
+      "Range": 137,
+      "Matches": 12,
+      "Score": "54%",
+      "AverageOpponentElo": 3465.0,
+      "Draws": "75%"
     },
     {
       "Version": "0.7.2",
@@ -260,17 +260,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3356,
-      "Range": 34,
-      "Matches": 240,
-      "Score": "52%",
-      "AverageOpponentElo": 3335.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3282,
       "Range": 26,
@@ -278,6 +267,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3272.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3356,
+      "Range": 34,
+      "Matches": 240,
+      "Score": "52%",
+      "AverageOpponentElo": 3335.0,
+      "Draws": "60%"
     },
     {
       "Version": "0.7.0",
