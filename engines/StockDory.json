@@ -3,10 +3,11 @@
     "Name": "StockDory",
     "Author": "Shaheryar Sohail",
     "Home": "https://github.com/TheBlackPlague/StockDory",
-    "Generated": "2026-12-29 07:14:30",
+    "Generated": "2026-12-29 18:26:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+StockDory+<version>&body=###%20Engine%20name%0AStockDory%0A%0A###%20Version%0A0.5",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/TheBlackPlague/StockDory/master/.readme/Logo.png",
+    "description": "StockDory is a modern C++ chess engine combining neural-network evaluation with a deeply optimized tree search.",
+    "descriptionShort": "StockDory is a modern C++ chess engine combining neural-network evaluation with a deeply optimized tree search.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -439,17 +440,6 @@
     {
       "Version": "0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3243,
-      "Range": 44,
-      "Matches": 134,
-      "Score": "43%",
-      "AverageOpponentElo": 3291.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3263,
       "Range": 60,
@@ -457,6 +447,17 @@
       "Score": "42%",
       "AverageOpponentElo": 3320.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3243,
+      "Range": 44,
+      "Matches": 134,
+      "Score": "43%",
+      "AverageOpponentElo": 3291.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.2",
