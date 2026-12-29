@@ -3,8 +3,10 @@
     "Name": "Emerald",
     "Author": "Zhongle Qu",
     "Home": "https://github.com/UndefinedCpp/EmeraldChessEngine",
-    "Generated": "2026-12-29 17:13:43",
+    "Generated": "2026-12-29 23:06:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Emerald+<version>&body=###%20Engine%20name%0AEmerald%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "This is a toy chess engine I developed over two weeks as part of my winter break project. It is UCI-compatible, and plays at the level of 2395 Elo on CCRL.",
     "descriptionShort": "This is a toy chess engine I developed over two weeks as part of my winter break project. It is UCI-compatible, and plays at the level of 2395 Elo on CCRL.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
