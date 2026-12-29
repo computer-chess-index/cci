@@ -3,7 +3,7 @@
     "Name": "Akimbo",
     "Author": "Jamie Whiting",
     "Home": "https://github.com/jw1912/akimbo",
-    "Generated": "2026-12-29 17:04:42",
+    "Generated": "2026-12-29 16:37:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Akimbo+<version>&body=###%20Engine%20name%0AAkimbo%0A%0A###%20Version%0A1.0.0",
     "Logo": null,
     "description": "A strong UCI Chess and Chess960 engine written in Rust.",
@@ -124,17 +124,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3366,
-      "Range": 22,
-      "Matches": 532,
-      "Score": "48%",
-      "AverageOpponentElo": 3379.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3406,
       "Range": 11,
@@ -153,6 +142,28 @@
       "Score": "49%",
       "AverageOpponentElo": 3459.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3366,
+      "Range": 22,
+      "Matches": 532,
+      "Score": "48%",
+      "AverageOpponentElo": 3379.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3395,
+      "Range": 25,
+      "Matches": 418,
+      "Score": "52%",
+      "AverageOpponentElo": 3378.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0.0",
@@ -178,14 +189,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3395,
-      "Range": 25,
-      "Matches": 418,
-      "Score": "52%",
-      "AverageOpponentElo": 3378.0,
-      "Draws": "66%"
+      "Elo": 3235,
+      "Range": 23,
+      "Matches": 494,
+      "Score": "48%",
+      "AverageOpponentElo": 3248.0,
+      "Draws": "58%"
     },
     {
       "Version": "1.0.0",
@@ -207,17 +218,6 @@
       "Matches": 2082,
       "Score": "50%",
       "AverageOpponentElo": 3175.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3235,
-      "Range": 23,
-      "Matches": 494,
-      "Score": "48%",
-      "AverageOpponentElo": 3248.0,
       "Draws": "58%"
     }
   ],
