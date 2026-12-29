@@ -3,7 +3,7 @@
     "Name": "rofChade",
     "Author": "Ronald Friederich",
     "Home": "https://rofchade.nl/",
-    "Generated": "2026-12-28 07:03:57",
+    "Generated": "2026-12-29 07:03:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+rofChade+<version>&body=###%20Engine%20name%0ArofChade%0A%0A###%20Version%0A3.1",
     "description": null,
     "descriptionShort": null,
@@ -33,8 +33,8 @@
         {
           "Version": "3.1",
           "Published": "2023-10-01",
-          "STC": 3147,
-          "LTC": 3389,
+          "STC": 3146,
+          "LTC": 3387,
           "VLTC": 3472,
           "Comment": null
         }
@@ -47,9 +47,9 @@
         {
           "Version": "3.1",
           "Published": "2023-10-01",
-          "STC": 3248,
-          "LTC": 3461,
-          "VLTC": 3515,
+          "STC": 3247,
+          "LTC": 3460,
+          "VLTC": 3514,
           "Comment": null
         }
       ]
@@ -73,6 +73,17 @@
     {
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3514,
+      "Range": 33,
+      "Matches": 228,
+      "Score": "50%",
+      "AverageOpponentElo": 3511.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3474,
       "Range": 11,
@@ -89,19 +100,8 @@
       "Range": 27,
       "Matches": 322,
       "Score": "49%",
-      "AverageOpponentElo": 3479.0,
+      "AverageOpponentElo": 3478.0,
       "Draws": "77%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3515,
-      "Range": 33,
-      "Matches": 228,
-      "Score": "50%",
-      "AverageOpponentElo": 3511.0,
-      "Draws": "75%"
     },
     {
       "Version": "3.1",
@@ -117,24 +117,24 @@
     {
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3461,
-      "Range": 26,
-      "Matches": 368,
+      "Variant": "E1",
+      "Elo": 3387,
+      "Range": 22,
+      "Matches": 508,
       "Score": "51%",
-      "AverageOpponentElo": 3456.0,
-      "Draws": "72%"
+      "AverageOpponentElo": 3376.0,
+      "Draws": "70%"
     },
     {
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3389,
-      "Range": 22,
-      "Matches": 504,
+      "Variant": "P1",
+      "Elo": 3460,
+      "Range": 26,
+      "Matches": 372,
       "Score": "51%",
-      "AverageOpponentElo": 3376.0,
-      "Draws": "70%"
+      "AverageOpponentElo": 3456.0,
+      "Draws": "72%"
     },
     {
       "Version": "3.1",
@@ -150,24 +150,24 @@
     {
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3248,
-      "Range": 24,
-      "Matches": 480,
-      "Score": "49%",
-      "AverageOpponentElo": 3254.0,
-      "Draws": "58%"
+      "Variant": "E1",
+      "Elo": 3146,
+      "Range": 21,
+      "Matches": 588,
+      "Score": "48%",
+      "AverageOpponentElo": 3160.0,
+      "Draws": "61%"
     },
     {
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3147,
-      "Range": 22,
-      "Matches": 576,
-      "Score": "48%",
-      "AverageOpponentElo": 3160.0,
-      "Draws": "61%"
+      "Variant": "P1",
+      "Elo": 3247,
+      "Range": 24,
+      "Matches": 484,
+      "Score": "49%",
+      "AverageOpponentElo": 3252.0,
+      "Draws": "58%"
     }
   ],
   "TestConditions": {
