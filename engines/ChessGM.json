@@ -3,8 +3,10 @@
     "Name": "ChessGM",
     "Author": "Ilyin Yegor",
     "Home": "https://github.com/CoreJust/ChessGM",
-    "Generated": "2026-12-29 16:59:14",
+    "Generated": "2026-12-29 22:53:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGM+<version>&body=###%20Engine%20name%0AChessGM%0A%0A###%20Version%0A0.9.0",
+    "LichessBot": null,
+    "Protocol": "UCI, XBoard",
     "Logo": null,
     "description": "ChessGM is a chess engine written in C++. It supports both Winboard and UCI and has its own console interface.",
     "descriptionShort": "ChessGM is a chess engine written in C++. It supports both Winboard and UCI and has its own console interface.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -101,17 +103,6 @@
     {
       "Version": "0.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3119,
-      "Range": 29,
-      "Matches": 344,
-      "Score": "47%",
-      "AverageOpponentElo": 3136.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3174,
       "Range": 40,
@@ -122,14 +113,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3029,
-      "Range": 34,
-      "Matches": 260,
-      "Score": "54%",
-      "AverageOpponentElo": 2988.0,
-      "Draws": "49%"
+      "Elo": 3119,
+      "Range": 29,
+      "Matches": 344,
+      "Score": "47%",
+      "AverageOpponentElo": 3136.0,
+      "Draws": "52%"
     },
     {
       "Version": "0.9.0",
@@ -141,6 +132,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3075.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3029,
+      "Range": 34,
+      "Matches": 260,
+      "Score": "54%",
+      "AverageOpponentElo": 2988.0,
+      "Draws": "49%"
     },
     {
       "Version": "0.9.0",
