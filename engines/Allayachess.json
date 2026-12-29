@@ -3,8 +3,9 @@
     "Name": "Allayachess",
     "Author": null,
     "Home": "https://github.com/Dawidgda/AllayaChess",
-    "Generated": "2026-12-29 16:38:54",
+    "Generated": "2026-12-29 22:33:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Allayachess+<version>&body=###%20Engine%20name%0AAllayachess%0A%0A###%20Version%0A2.1",
+    "LichessBot": null,
     "Logo": null,
     "description": "AllayaChess is a chess engine written in Python for Windows. This repository includes the engine files, including AllayaChess.exe and book.bin. The book.bin file is an optional opening book and is not required to use the engine, but an external GUI is needed to run the engine.…",
     "descriptionShort": "AllayaChess is a chess engine written in Python for Windows. This repository includes the engine files, including AllayaChess.exe and book.bin. The book.bin file is an optional opening book and is not required to use the engine, but an external GUI is needed to run the engine.…",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -115,17 +116,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2599,
-      "Range": 42,
-      "Matches": 182,
-      "Score": "52%",
-      "AverageOpponentElo": 2579.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2546,
       "Range": 27,
@@ -136,14 +126,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2510,
-      "Range": 32,
-      "Matches": 312,
-      "Score": "54%",
-      "AverageOpponentElo": 2468.0,
-      "Draws": "33%"
+      "Elo": 2599,
+      "Range": 42,
+      "Matches": 182,
+      "Score": "52%",
+      "AverageOpponentElo": 2579.0,
+      "Draws": "32%"
     },
     {
       "Version": "2.1",
@@ -155,6 +145,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2410.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2510,
+      "Range": 32,
+      "Matches": 312,
+      "Score": "54%",
+      "AverageOpponentElo": 2468.0,
+      "Draws": "33%"
     },
     {
       "Version": "2.1",
