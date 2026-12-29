@@ -3,8 +3,10 @@
     "Name": "Chess.Cpp",
     "Author": "Masaitis Gediminas",
     "Home": "https://github.com/GediminasMasaitis/chess-dot-cpp",
-    "Generated": "2026-12-29 16:57:19",
+    "Generated": "2026-12-29 22:51:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess.Cpp+<version>&body=###%20Engine%20name%0AChess.Cpp%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Chess.cpp is a C++ chess engine made from scratch. It uses a lot of common chess engine tecniques used many other engines, with a little bit of original ideas sprinkled in.",
     "descriptionShort": "Chess.cpp is a C++ chess engine made from scratch. It uses a lot of common chess engine tecniques used many other engines, with a little bit of original ideas sprinkled in.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by build flag NNUE",
     "NeuralNetwork": "?"
   },
   "Versions": [
