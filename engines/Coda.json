@@ -3,10 +3,11 @@
     "Name": "Coda",
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/coda",
-    "Generated": "2026-12-29 06:00:59",
+    "Generated": "2026-12-29 17:32:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coda+<version>&body=###%20Engine%20name%0ACoda%0A%0A###%20Version%0A0.9.4",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/adamtwiss/coda/main/assets/coda-logo-wide-light.png",
+    "description": "Coda is a strong UCI chess engine, developed entirely through human-AI collaboration: every line of code was written by Claude Code, with direction, testing and review by a human.",
+    "descriptionShort": "Coda is a strong UCI chess engine, developed entirely through human-AI collaboration: every line of code was written by Claude Code, with direction, testing and review by a human.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -265,17 +266,6 @@
     {
       "Version": "0.9.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3494,
-      "Range": 27,
-      "Matches": 318,
-      "Score": "51%",
-      "AverageOpponentElo": 3488.0,
-      "Draws": "85%"
-    },
-    {
-      "Version": "0.9.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3528,
       "Range": 32,
@@ -294,6 +284,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3449.0,
       "Draws": "76%"
+    },
+    {
+      "Version": "0.9.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3494,
+      "Range": 27,
+      "Matches": 318,
+      "Score": "51%",
+      "AverageOpponentElo": 3488.0,
+      "Draws": "85%"
     },
     {
       "Version": "0.9.3",
