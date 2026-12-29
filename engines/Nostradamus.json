@@ -3,8 +3,10 @@
     "Name": "Nostradamus",
     "Author": null,
     "Home": "https://github.com/david-carteau/nostradamus",
-    "Generated": "2026-12-29 17:56:25",
+    "Generated": "2026-12-29 23:45:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nostradamus+<version>&body=###%20Engine%20name%0ANostradamus%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/david-carteau/nostradamus/main/v0.1%20(decoder",
     "description": "The Nostradamus UCI chess engine uses language models inspired techniques to play chess:",
     "descriptionShort": "The Nostradamus UCI chess engine uses language models inspired techniques to play chess:",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": "Other",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
