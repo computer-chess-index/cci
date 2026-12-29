@@ -3,8 +3,10 @@
     "Name": "Mantissa",
     "Author": "Jeremy Wright",
     "Home": "https://github.com/jtheardw/mantissa",
-    "Generated": "2026-12-29 17:45:14",
+    "Generated": "2026-12-29 23:35:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mantissa+<version>&body=###%20Engine%20name%0AMantissa%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/AKS-Mantissa",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/jtheardw/mantissa/master/logos/mantissa_logo.png",
     "description": "Mantissa is a young UCI-compatible chess engine written as a side project to learn both chess programming and also rust.",
     "descriptionShort": "Mantissa is a young UCI-compatible chess engine written as a side project to learn both chess programming and also rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
