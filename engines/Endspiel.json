@@ -3,8 +3,10 @@
     "Name": "Endspiel",
     "Author": "Thilo Horstmann",
     "Home": "https://github.com/thilo11/endspiel",
-    "Generated": "2026-12-29 17:14:00",
+    "Generated": "2026-12-29 23:07:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Endspiel+<version>&body=###%20Engine%20name%0AEndspiel%0A%0A###%20Version%0A2.4.0",
+    "LichessBot": "https://lichess.org/@/endspiel-pi",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A free, open-source chess engine for analysing your games, practising at your own level and running engine matches.",
     "descriptionShort": "A free, open-source chess engine for analysing your games, practising at your own level and running engine matches.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -223,17 +225,6 @@
     {
       "Version": "2.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3333,
-      "Range": 33,
-      "Matches": 244,
-      "Score": "54%",
-      "AverageOpponentElo": 3270.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3425,
       "Range": 39,
@@ -241,6 +232,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3285.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3333,
+      "Range": 33,
+      "Matches": 244,
+      "Score": "54%",
+      "AverageOpponentElo": 3270.0,
+      "Draws": "68%"
     },
     {
       "Version": "2.3.0",
