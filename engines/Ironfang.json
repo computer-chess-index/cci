@@ -3,8 +3,10 @@
     "Name": "Ironfang",
     "Author": "Kumar Anurag",
     "Home": "https://github.com/cmd-anurag/Ironfang",
-    "Generated": "2026-12-29 17:32:08",
+    "Generated": "2026-12-29 23:23:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironfang+<version>&body=###%20Engine%20name%0AIronfang%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://ironfang.pages.dev/favicon.svg",
     "description": "Ironfang is a UCI chess engine written in C++17. It pairs an alpha-beta search with an NNUE evaluation.",
     "descriptionShort": "Ironfang is a UCI chess engine written in C++17. It pairs an alpha-beta search with an NNUE evaluation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
