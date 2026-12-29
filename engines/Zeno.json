@@ -3,10 +3,11 @@
     "Name": "Zeno",
     "Author": "Oswald Nounagnon",
     "Home": "https://github.com/Toudonou/zeno",
-    "Generated": "2026-12-29 07:28:52",
+    "Generated": "2026-12-29 18:41:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeno+<version>&body=###%20Engine%20name%0AZeno%0A%0A###%20Version%0A3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Zeno is a chess engine written in Rust. It uses bitboards, magic move generation, and supports standard chess rules including castling and en passant.",
+    "descriptionShort": "Zeno is a chess engine written in Rust. It uses bitboards, magic move generation, and supports standard chess rules including castling and en passant.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -107,6 +108,17 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2421,
+      "Range": 34,
+      "Matches": 296,
+      "Score": "51%",
+      "AverageOpponentElo": 2408.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2422,
       "Range": 32,
@@ -128,14 +140,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2421,
+      "Elo": 2388,
       "Range": 34,
-      "Matches": 296,
+      "Matches": 304,
       "Score": "51%",
-      "AverageOpponentElo": 2408.0,
-      "Draws": "27%"
+      "AverageOpponentElo": 2381.0,
+      "Draws": "20%"
     },
     {
       "Version": "3.0",
@@ -161,28 +173,6 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2388,
-      "Range": 34,
-      "Matches": 304,
-      "Score": "51%",
-      "AverageOpponentElo": 2381.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2028,
-      "Range": 30,
-      "Matches": 396,
-      "Score": "48%",
-      "AverageOpponentElo": 2056.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2133,
@@ -204,15 +194,15 @@
       "Draws": "21%"
     },
     {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2259,
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2028,
       "Range": 30,
-      "Matches": 384,
-      "Score": "49%",
-      "AverageOpponentElo": 2279.0,
-      "Draws": "24%"
+      "Matches": 396,
+      "Score": "48%",
+      "AverageOpponentElo": 2056.0,
+      "Draws": "20%"
     },
     {
       "Version": "2.0",
@@ -238,14 +228,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2161,
-      "Range": 28,
-      "Matches": 460,
+      "Elo": 2259,
+      "Range": 30,
+      "Matches": 384,
       "Score": "49%",
-      "AverageOpponentElo": 2168.0,
-      "Draws": "21%"
+      "AverageOpponentElo": 2279.0,
+      "Draws": "24%"
     },
     {
       "Version": "2.0",
@@ -271,14 +261,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1906,
-      "Range": 27,
-      "Matches": 482,
-      "Score": "48%",
-      "AverageOpponentElo": 1925.0,
-      "Draws": "20%"
+      "Elo": 2161,
+      "Range": 28,
+      "Matches": 460,
+      "Score": "49%",
+      "AverageOpponentElo": 2168.0,
+      "Draws": "21%"
     },
     {
       "Version": "2.0",
@@ -300,6 +290,17 @@
       "Matches": 174,
       "Score": "46%",
       "AverageOpponentElo": 1913.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1906,
+      "Range": 27,
+      "Matches": 482,
+      "Score": "48%",
+      "AverageOpponentElo": 1925.0,
       "Draws": "20%"
     }
   ],
