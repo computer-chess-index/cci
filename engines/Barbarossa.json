@@ -3,7 +3,7 @@
     "Name": "Barbarossa",
     "Author": "Nicu Ionita",
     "Home": "https://github.com/nionita/Barbarossa",
-    "Generated": "2026-12-29 17:12:54",
+    "Generated": "2026-12-29 16:45:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Barbarossa+<version>&body=###%20Engine%20name%0ABarbarossa%0A%0A###%20Version%0A0.9.0",
     "Logo": null,
     "description": "Barbarossa is a UCI chess engine written completely in Haskell. UCI is one of 2 protocols used in the computer chess scene to communicate between a chess GUI and a chess engine.",
@@ -165,17 +165,6 @@
     {
       "Version": "0.9.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2067,
-      "Range": 42,
-      "Matches": 194,
-      "Score": "51%",
-      "AverageOpponentElo": 2055.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2184,
       "Range": 56,
@@ -183,6 +172,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2213.0,
       "Draws": "14%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2067,
+      "Range": 42,
+      "Matches": 194,
+      "Score": "51%",
+      "AverageOpponentElo": 2055.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.8.0",
