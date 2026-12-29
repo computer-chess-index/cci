@@ -3,8 +3,10 @@
     "Name": "Deepov",
     "Author": "Romain Goussault, Navid Hedjazian",
     "Home": "https://github.com/RomainGoussault/Deepov",
-    "Generated": "2026-12-29 17:07:55",
+    "Generated": "2026-12-29 23:01:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Deepov+<version>&body=###%20Engine%20name%0ADeepov%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "C++ Chess Engine",
     "descriptionShort": "C++ Chess Engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-2.0",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
