@@ -3,10 +3,11 @@
     "Name": "Spike",
     "Author": "Volker Böhm, Ralf Schäfer",
     "Home": "https://github.com/Mangar2/Spike",
-    "Generated": "2026-12-29 07:13:30",
+    "Generated": "2026-12-29 18:25:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spike+<version>&body=###%20Engine%20name%0ASpike%0A%0A###%20Version%0A1.4.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "In short: Spike 1.4.1 is a freely available chess engine with a storied past – now modernized and cross-platform.",
+    "descriptionShort": "In short: Spike 1.4.1 is a freely available chess engine with a storied past – now modernized and cross-platform.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -107,17 +108,6 @@
     {
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2820,
-      "Range": 26,
-      "Matches": 502,
-      "Score": "50%",
-      "AverageOpponentElo": 2815.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2843,
       "Range": 35,
@@ -139,14 +129,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2722,
-      "Range": 34,
-      "Matches": 282,
-      "Score": "51%",
-      "AverageOpponentElo": 2718.0,
-      "Draws": "29%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2820,
+      "Range": 26,
+      "Matches": 502,
+      "Score": "50%",
+      "AverageOpponentElo": 2815.0,
+      "Draws": "33%"
     },
     {
       "Version": "1.4.2",
@@ -172,14 +162,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2403,
-      "Range": 35,
-      "Matches": 276,
+      "Elo": 2722,
+      "Range": 34,
+      "Matches": 282,
       "Score": "51%",
-      "AverageOpponentElo": 2395.0,
-      "Draws": "30%"
+      "AverageOpponentElo": 2718.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.4.2",
@@ -202,6 +192,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2257.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2403,
+      "Range": 35,
+      "Matches": 276,
+      "Score": "51%",
+      "AverageOpponentElo": 2395.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.4",
