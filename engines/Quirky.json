@@ -3,10 +3,11 @@
     "Name": "Quirky",
     "Author": "Anton Kernozhitsky",
     "Home": "https://github.com/Wind-Eagle/Quirky",
-    "Generated": "2026-12-29 06:58:58",
+    "Generated": "2026-12-29 18:08:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Quirky+<version>&body=###%20Engine%20name%0AQuirky%0A%0A###%20Version%0A3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Quirky is a simple chess engine, supporting UCI protocol.",
+    "descriptionShort": "Quirky is a simple chess engine, supporting UCI protocol.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -112,17 +113,6 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1223,
-      "Range": 21,
-      "Matches": 1660,
-      "Score": "25%",
-      "AverageOpponentElo": 1688.0,
-      "Draws": "3%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3353,
       "Range": 26,
@@ -144,14 +134,14 @@
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2109,
-      "Range": 23,
-      "Matches": 928,
-      "Score": "44%",
-      "AverageOpponentElo": 2203.0,
-      "Draws": "2%"
+      "Elo": 1223,
+      "Range": 21,
+      "Matches": 1660,
+      "Score": "25%",
+      "AverageOpponentElo": 1688.0,
+      "Draws": "3%"
     },
     {
       "Version": "3.0",
@@ -177,6 +167,28 @@
     },
     {
       "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2109,
+      "Range": 23,
+      "Matches": 928,
+      "Score": "44%",
+      "AverageOpponentElo": 2203.0,
+      "Draws": "2%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2959,
+      "Range": 22,
+      "Matches": 764,
+      "Score": "62%",
+      "AverageOpponentElo": 2566.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 911,
@@ -196,17 +208,6 @@
       "Score": "63%",
       "AverageOpponentElo": 2753.0,
       "Draws": "44%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2959,
-      "Range": 22,
-      "Matches": 764,
-      "Score": "62%",
-      "AverageOpponentElo": 2566.0,
-      "Draws": "39%"
     },
     {
       "Version": "2.1",
@@ -244,6 +245,17 @@
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3200,
+      "Range": 25,
+      "Matches": 438,
+      "Score": "52%",
+      "AverageOpponentElo": 3181.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3235,
       "Range": 32,
@@ -265,14 +277,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3200,
-      "Range": 25,
-      "Matches": 438,
-      "Score": "52%",
-      "AverageOpponentElo": 3181.0,
-      "Draws": "63%"
+      "Elo": 2966,
+      "Range": 23,
+      "Matches": 552,
+      "Score": "50%",
+      "AverageOpponentElo": 2947.0,
+      "Draws": "44%"
     },
     {
       "Version": "2.1",
@@ -295,17 +307,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2772.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2966,
-      "Range": 23,
-      "Matches": 552,
-      "Score": "50%",
-      "AverageOpponentElo": 2947.0,
-      "Draws": "44%"
     }
   ],
   "TestConditions": {
