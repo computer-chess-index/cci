@@ -3,7 +3,7 @@
     "Name": "Askaig",
     "Author": "Nguyen Van Thang",
     "Home": "https://github.com/sophiathedev/askaig",
-    "Generated": "2026-12-29 17:10:26",
+    "Generated": "2026-12-29 16:43:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Askaig+<version>&body=###%20Engine%20name%0AAskaig%0A%0A###%20Version%0A20260811",
     "Logo": null,
     "description": "Askaig is a UCI chess engine in C++26 — magic bitboards for move generation, an NNUE evaluation, and a heavily-pruned alpha-beta search parallelised with lazy SMP.",
@@ -144,17 +144,6 @@
     {
       "Version": "20261003",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3363,
-      "Range": 28,
-      "Matches": 378,
-      "Score": "52%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "20261003",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3309,
       "Range": 22,
@@ -165,14 +154,14 @@
     },
     {
       "Version": "20261003",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3349,
-      "Range": 26,
-      "Matches": 428,
-      "Score": "50%",
+      "Elo": 3363,
+      "Range": 28,
+      "Matches": 378,
+      "Score": "52%",
       "AverageOpponentElo": 3347.0,
-      "Draws": "51%"
+      "Draws": "48%"
     },
     {
       "Version": "20261003",
@@ -184,6 +173,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3255.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "20261003",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3349,
+      "Range": 26,
+      "Matches": 428,
+      "Score": "50%",
+      "AverageOpponentElo": 3347.0,
+      "Draws": "51%"
     },
     {
       "Version": "20261003",
