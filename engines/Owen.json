@@ -3,8 +3,9 @@
     "Name": "Owen",
     "Author": "Hemesh Kasukurthy",
     "Home": "https://github.com/HSR-projects/Owen",
-    "Generated": "2026-12-29 06:50:33",
+    "Generated": "2026-12-29 17:58:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Owen+<version>&body=###%20Engine%20name%0AOwen%0A%0A###%20Version%0A1.0.0",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -198,17 +199,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2776,
-      "Range": 30,
-      "Matches": 336,
-      "Score": "47%",
-      "AverageOpponentElo": 2796.0,
-      "Draws": "46%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2778,
       "Range": 33,
@@ -227,6 +217,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2703.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2776,
+      "Range": 30,
+      "Matches": 336,
+      "Score": "47%",
+      "AverageOpponentElo": 2796.0,
+      "Draws": "46%"
     },
     {
       "Version": "1.0.0",
