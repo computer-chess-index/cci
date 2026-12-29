@@ -3,7 +3,7 @@
     "Name": "Coco",
     "Author": null,
     "Home": "https://github.com/NotKaede-11/Coco-Engine",
-    "Generated": "2026-12-29 17:31:55",
+    "Generated": "2026-12-29 17:03:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coco+<version>&body=###%20Engine%20name%0ACoco%0A%0A###%20Version%0A1.5.1",
     "Logo": "https://raw.githubusercontent.com/NotKaede-11/Coco-Engine/main/assets/logo.png",
     "description": "Coco is a free, open-source C++20 chess engine for UCI-compatible GUIs. It is named after Coco from Witch Hat Atelier.",
@@ -319,6 +319,17 @@
     {
       "Version": "1.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2832,
+      "Range": 37,
+      "Matches": 238,
+      "Score": "50%",
+      "AverageOpponentElo": 2824.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "1.5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2866,
       "Range": 38,
@@ -337,17 +348,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2800.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "1.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2832,
-      "Range": 37,
-      "Matches": 238,
-      "Score": "50%",
-      "AverageOpponentElo": 2824.0,
-      "Draws": "30%"
     },
     {
       "Version": "1.5.0",
@@ -385,6 +385,17 @@
     {
       "Version": "1.5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2304,
+      "Range": 37,
+      "Matches": 274,
+      "Score": "46%",
+      "AverageOpponentElo": 2348.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "1.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2171,
       "Range": 32,
@@ -403,17 +414,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2361.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "1.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2304,
-      "Range": 37,
-      "Matches": 274,
-      "Score": "46%",
-      "AverageOpponentElo": 2348.0,
-      "Draws": "18%"
     }
   ],
   "TestConditions": {
