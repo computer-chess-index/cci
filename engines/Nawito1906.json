@@ -3,8 +3,10 @@
     "Name": "Nawito1906",
     "Author": null,
     "Home": "https://github.com/etorresf/Nawito1906",
-    "Generated": "2026-12-29 17:53:35",
+    "Generated": "2026-12-29 23:43:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nawito1906+<version>&body=###%20Engine%20name%0ANawito1906%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": "https://raw.githubusercontent.com/etorresf/Nawito1906/master/1906/logo.jpg",
     "description": "Nawito1906 is a free Cuban chess engine derived from Danasah5.07 compatible with the protocol Winboard.",
     "descriptionShort": "Nawito1906 is a free Cuban chess engine derived from Danasah5.07 compatible with the protocol Winboard.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
