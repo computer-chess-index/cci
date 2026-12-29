@@ -3,10 +3,11 @@
     "Name": "Chesslabnnet",
     "Author": null,
     "Home": "https://github.com/juansaturn2-arch/ChesslabNnet9",
-    "Generated": "2026-12-29 05:57:47",
+    "Generated": "2026-12-29 17:27:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesslabnnet+<version>&body=###%20Engine%20name%0AChesslabnnet%0A%0A###%20Version%0A9.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/juansaturn2-arch/ChesslabNnet9/main/ChesslabNnet9.png",
+    "description": "ChesslabNNet9 is an original UCI chess engine by K7, part of the K7 ChessLab Collection. It combines a modern alpha-beta search with its own NNUE network, trained from scratch on the K7NN format.",
+    "descriptionShort": "ChesslabNNet9 is an original UCI chess engine by K7, part of the K7 ChessLab Collection. It combines a modern alpha-beta search with its own NNUE network, trained from scratch on the K7NN format.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -86,17 +87,6 @@
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3086,
-      "Range": 26,
-      "Matches": 428,
-      "Score": "54%",
-      "AverageOpponentElo": 3038.0,
-      "Draws": "50%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3168,
       "Range": 32,
@@ -104,6 +94,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3163.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3086,
+      "Range": 26,
+      "Matches": 428,
+      "Score": "54%",
+      "AverageOpponentElo": 3038.0,
+      "Draws": "50%"
     },
     {
       "Version": "9.0",
