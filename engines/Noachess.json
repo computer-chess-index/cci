@@ -3,10 +3,11 @@
     "Name": "Noachess",
     "Author": "Juan C. J. Vadillo",
     "Home": "https://github.com/jcjimenezvadillo/NoaChess",
-    "Generated": "2026-12-29 06:48:08",
+    "Generated": "2026-12-29 17:56:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noachess+<version>&body=###%20Engine%20name%0ANoachess%0A%0A###%20Version%0A6.7.11",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "NoaChess is a modular UCI chess engine written from scratch in C# on .NET 10, with its own WPF board GUI. It follows an incremental, measured development process: every version is validated with unit tests, Perft, automated engine matches and Elo estimation before moving on.",
+    "descriptionShort": "NoaChess is a modular UCI chess engine written from scratch in C# on .NET 10, with its own WPF board GUI. It follows an incremental, measured development process: every version is validated with unit tests, Perft, automated engine matches and Elo estimation before moving on.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -119,17 +120,6 @@
     {
       "Version": "6.7.11",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3324,
-      "Range": 27,
-      "Matches": 384,
-      "Score": "54%",
-      "AverageOpponentElo": 3248.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "6.7.11",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3418,
       "Range": 30,
@@ -137,6 +127,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3421.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "6.7.11",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3324,
+      "Range": 27,
+      "Matches": 384,
+      "Score": "54%",
+      "AverageOpponentElo": 3248.0,
+      "Draws": "57%"
     },
     {
       "Version": "6.7.11",
