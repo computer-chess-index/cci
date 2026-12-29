@@ -3,7 +3,7 @@
     "Name": "Rustic",
     "Author": "Marcel Vanthoor",
     "Home": "https://github.com/mvanthoor/rustic",
-    "Generated": "2026-12-28 07:05:09",
+    "Generated": "2026-12-29 07:04:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustic+<version>&body=###%20Engine%20name%0ARustic%0A%0A###%20Version%0A3.0.6",
     "description": null,
     "descriptionShort": null,
@@ -106,17 +106,6 @@
     {
       "Version": "3.0.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1845,
-      "Range": 24,
-      "Matches": 644,
-      "Score": "54%",
-      "AverageOpponentElo": 1805.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "3.0.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1831,
       "Range": 32,
@@ -138,14 +127,14 @@
     },
     {
       "Version": "3.0.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1627,
-      "Range": 23,
-      "Matches": 674,
-      "Score": "46%",
-      "AverageOpponentElo": 1681.0,
-      "Draws": "22%"
+      "Elo": 1845,
+      "Range": 24,
+      "Matches": 644,
+      "Score": "54%",
+      "AverageOpponentElo": 1805.0,
+      "Draws": "19%"
     },
     {
       "Version": "3.0.6",
@@ -167,6 +156,17 @@
       "Matches": 448,
       "Score": "49%",
       "AverageOpponentElo": 1542.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1627,
+      "Range": 23,
+      "Matches": 674,
+      "Score": "46%",
+      "AverageOpponentElo": 1681.0,
       "Draws": "22%"
     }
   ],
