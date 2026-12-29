@@ -3,8 +3,10 @@
     "Name": "Monchester",
     "Author": "Taimo Peelo",
     "Home": "https://github.com/unserializable/monchester",
-    "Generated": "2026-12-29 17:49:36",
+    "Generated": "2026-12-29 23:39:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Monchester+<version>&body=###%20Engine%20name%0AMonchester%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": "https://raw.githubusercontent.com/unserializable/monchester/master/logos/monchester-logo-1-small.jpg",
     "description": "This is a basic chess engine (in C) that is able to play game from console and via CECP (XBoard) protocol.",
     "descriptionShort": "This is a basic chess engine (in C) that is able to play game from console and via CECP (XBoard) protocol.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Vim script",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
