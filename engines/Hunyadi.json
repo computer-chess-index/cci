@@ -3,8 +3,10 @@
     "Name": "Hunyadi",
     "Author": null,
     "Home": "https://github.com/ThatHungarian/Hunyadi",
-    "Generated": "2026-12-29 17:29:29",
+    "Generated": "2026-12-29 23:21:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hunyadi+<version>&body=###%20Engine%20name%0AHunyadi%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Hunyadi 4.0 is a UCI-compatible chess engine written in C++17.",
     "descriptionShort": "Hunyadi 4.0 is a UCI-compatible chess engine written in C++17.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "Apache-2.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
