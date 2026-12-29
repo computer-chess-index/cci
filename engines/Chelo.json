@@ -3,10 +3,11 @@
     "Name": "Chelo",
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-29 05:54:30",
+    "Generated": "2026-12-29 17:24:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/PrasannaOne/Chelo-UCI/main/docs/screenshots/chelo-banner.jpg",
+    "description": "Raise a chess companion from a total beginner, shape how it plays through every match, and battle your friends — all inside a calm, zero-ad, offline-first app (~1.2 MB core, ~5 MB with offline engine, puzzles & openings) built by a solo developer.",
+    "descriptionShort": "Raise a chess companion from a total beginner, shape how it plays through every match, and battle your friends — all inside a calm, zero-ad, offline-first app (~1.2 MB core, ~5 MB with offline engine, puzzles & openings) built by a solo developer.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -64,17 +65,6 @@
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 680,
-      "Range": 44,
-      "Matches": 250,
-      "Score": "32%",
-      "AverageOpponentElo": 941.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 729,
       "Range": 127,
@@ -85,14 +75,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 603,
-      "Range": 41,
-      "Matches": 244,
-      "Score": "39%",
-      "AverageOpponentElo": 859.0,
-      "Draws": "33%"
+      "Elo": 680,
+      "Range": 44,
+      "Matches": 250,
+      "Score": "32%",
+      "AverageOpponentElo": 941.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0",
@@ -104,6 +94,17 @@
       "Score": "33%",
       "AverageOpponentElo": 803.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 603,
+      "Range": 41,
+      "Matches": 244,
+      "Score": "39%",
+      "AverageOpponentElo": 859.0,
+      "Draws": "33%"
     },
     {
       "Version": "1.0",
