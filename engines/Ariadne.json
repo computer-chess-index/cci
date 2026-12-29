@@ -3,7 +3,7 @@
     "Name": "Ariadne",
     "Author": "Liam Galvin",
     "Home": "https://github.com/liamg/ariadne",
-    "Generated": "2026-12-29 17:09:47",
+    "Generated": "2026-12-29 16:42:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ariadne+<version>&body=###%20Engine%20name%0AAriadne%0A%0A###%20Version%0A0.6.0",
     "Logo": "https://raw.githubusercontent.com/liamg/ariadne/main/logo.svg",
     "description": "Ariadne is a UCI chess engine, written in Go.",
@@ -189,17 +189,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2078,
-      "Range": 26,
-      "Matches": 530,
-      "Score": "49%",
-      "AverageOpponentElo": 2121.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2203,
       "Range": 34,
@@ -220,15 +209,15 @@
       "Draws": "22%"
     },
     {
-      "Version": "0.4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2214,
-      "Range": 42,
-      "Matches": 204,
-      "Score": "46%",
-      "AverageOpponentElo": 2245.0,
-      "Draws": "25%"
+      "Elo": 2078,
+      "Range": 26,
+      "Matches": 530,
+      "Score": "49%",
+      "AverageOpponentElo": 2121.0,
+      "Draws": "26%"
     },
     {
       "Version": "0.4.0",
@@ -251,6 +240,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2358.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2214,
+      "Range": 42,
+      "Matches": 204,
+      "Score": "46%",
+      "AverageOpponentElo": 2245.0,
+      "Draws": "25%"
     },
     {
       "Version": "0.4.0",
