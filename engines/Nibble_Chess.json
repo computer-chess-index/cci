@@ -3,8 +3,10 @@
     "Name": "Nibble_Chess",
     "Author": null,
     "Home": "https://github.com/maksimKorzh/nibble-chess",
-    "Generated": "2026-12-29 17:55:20",
+    "Generated": "2026-12-29 23:44:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nibble_Chess+<version>&body=###%20Engine%20name%0ANibble_Chess%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/maksimKorzh/nibble-chess/master/nibble-chess.gif",
     "description": "Nibble chess is a simple console based chess program which can be extended to UCI chess engine. It's not intended to be used by end users, but by beginner programmers who looks for some sort of resources to get started with.",
     "descriptionShort": "Nibble chess is a simple console based chess program which can be extended to UCI chess engine. It's not intended to be used by end users, but by beginner programmers who looks for some sort of resources to get started with.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
