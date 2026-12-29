@@ -3,10 +3,11 @@
     "Name": "Bagatur",
     "Author": "Krasimir Topchiyski",
     "Home": "https://github.com/bagaturchess/Bagatur",
-    "Generated": "2026-12-29 05:44:27",
+    "Generated": "2026-12-29 17:12:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur+<version>&body=###%20Engine%20name%0ABagatur%0A%0A###%20Version%0A5.5c",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/bagaturchess/Bagatur/master/Resources/bin/engine/logo/Bagatur.jpg",
+    "description": "Bagatur chess engine is one of the strongest Java chess engines in the world.",
+    "descriptionShort": "Bagatur chess engine is one of the strongest Java chess engines in the world.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -350,6 +351,17 @@
     {
       "Version": "5.5c",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3249,
+      "Range": 25,
+      "Matches": 416,
+      "Score": "50%",
+      "AverageOpponentElo": 3248.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "5.5c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3293,
       "Range": 26,
@@ -371,14 +383,14 @@
     },
     {
       "Version": "5.5c",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3249,
+      "Elo": 2938,
       "Range": 25,
-      "Matches": 416,
-      "Score": "50%",
-      "AverageOpponentElo": 3248.0,
-      "Draws": "60%"
+      "Matches": 484,
+      "Score": "49%",
+      "AverageOpponentElo": 2944.0,
+      "Draws": "41%"
     },
     {
       "Version": "5.5c",
@@ -401,17 +413,6 @@
       "Score": "61%",
       "AverageOpponentElo": 1550.0,
       "Draws": "6%"
-    },
-    {
-      "Version": "5.5c",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2938,
-      "Range": 25,
-      "Matches": 484,
-      "Score": "49%",
-      "AverageOpponentElo": 2944.0,
-      "Draws": "41%"
     },
     {
       "Version": "5.5",
