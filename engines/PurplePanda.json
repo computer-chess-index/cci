@@ -3,8 +3,10 @@
     "Name": "PurplePanda",
     "Author": "Jakob Steininger",
     "Home": "https://github.com/Jakob256/PurplePanda",
-    "Generated": "2026-12-29 18:06:48",
+    "Generated": "2026-12-29 23:55:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PurplePanda+<version>&body=###%20Engine%20name%0APurplePanda%0A%0A###%20Version%0A21",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.github.com/Jakob256/PurplePanda/master/logo.png",
     "description": "Chess Engine",
     "descriptionShort": "Chess Engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -242,17 +244,6 @@
     {
       "Version": "20",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1989,
-      "Range": 25,
-      "Matches": 566,
-      "Score": "48%",
-      "AverageOpponentElo": 2018.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "20",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1995,
       "Range": 48,
@@ -274,14 +265,14 @@
     },
     {
       "Version": "20",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 1917,
+      "Elo": 1989,
       "Range": 25,
-      "Matches": 580,
-      "Score": "50%",
-      "AverageOpponentElo": 1922.0,
-      "Draws": "17%"
+      "Matches": 566,
+      "Score": "48%",
+      "AverageOpponentElo": 2018.0,
+      "Draws": "21%"
     },
     {
       "Version": "20",
@@ -304,6 +295,17 @@
       "Score": "46%",
       "AverageOpponentElo": 1937.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "20",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1917,
+      "Range": 25,
+      "Matches": 580,
+      "Score": "50%",
+      "AverageOpponentElo": 1922.0,
+      "Draws": "17%"
     },
     {
       "Version": "20",
