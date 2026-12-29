@@ -3,8 +3,9 @@
     "Name": "Rebel",
     "Author": "Ed Schroder",
     "Home": null,
-    "Generated": "2026-12-29 07:00:31",
+    "Generated": "2026-12-29 18:09:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rebel+<version>&body=###%20Engine%20name%0ARebel%0A%0A###%20Version%0A16.2",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -73,17 +74,6 @@
     {
       "Version": "16.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3455,
-      "Range": 27,
-      "Matches": 328,
-      "Score": "51%",
-      "AverageOpponentElo": 3447.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3534,
       "Range": 34,
@@ -102,6 +92,28 @@
       "Score": "50%",
       "AverageOpponentElo": 3468.0,
       "Draws": "83%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3455,
+      "Range": 27,
+      "Matches": 328,
+      "Score": "51%",
+      "AverageOpponentElo": 3447.0,
+      "Draws": "78%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3393,
+      "Range": 21,
+      "Matches": 540,
+      "Score": "53%",
+      "AverageOpponentElo": 3372.0,
+      "Draws": "77%"
     },
     {
       "Version": "16.2",
@@ -124,17 +136,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3461.0,
       "Draws": "73%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3393,
-      "Range": 21,
-      "Matches": 540,
-      "Score": "53%",
-      "AverageOpponentElo": 3372.0,
-      "Draws": "77%"
     },
     {
       "Version": "16.2",
