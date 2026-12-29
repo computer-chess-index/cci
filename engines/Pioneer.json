@@ -3,8 +3,10 @@
     "Name": "Pioneer",
     "Author": "Garrison Will",
     "Home": "https://github.com/WillGarrison1/Pioneer",
-    "Generated": "2026-12-29 18:02:38",
+    "Generated": "2026-12-29 23:51:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pioneer+<version>&body=###%20Engine%20name%0APioneer%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "The 4th version of my simple chess AI, written from scratch!",
     "descriptionShort": "The 4th version of my simple chess AI, written from scratch!",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
