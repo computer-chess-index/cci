@@ -3,7 +3,7 @@
     "Name": "Prophet",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/prophet",
-    "Generated": "2026-12-28 06:57:12",
+    "Generated": "2026-12-29 06:56:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prophet+<version>&body=###%20Engine%20name%0AProphet%0A%0A###%20Version%0A5.2",
     "description": null,
     "descriptionShort": null,
@@ -73,9 +73,9 @@
         {
           "Version": "5.2",
           "Published": "2026-05-16",
-          "STC": 2024,
+          "STC": 2025,
           "LTC": 2353,
-          "VLTC": 2387,
+          "VLTC": 2385,
           "Comment": null
         },
         {
@@ -83,7 +83,7 @@
           "Published": "2025-09-16",
           "STC": 2049,
           "LTC": 2336,
-          "VLTC": 2446,
+          "VLTC": 2445,
           "Comment": null
         }
       ]
@@ -160,7 +160,7 @@
       "Version": "5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2387,
+      "Elo": 2385,
       "Range": 31,
       "Matches": 350,
       "Score": "48%",
@@ -226,34 +226,12 @@
       "Version": "5.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2024,
+      "Elo": 2025,
       "Range": 29,
       "Matches": 422,
       "Score": "49%",
       "AverageOpponentElo": 2037.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2500,
-      "Range": 46,
-      "Matches": 176,
-      "Score": "49%",
-      "AverageOpponentElo": 2498.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2446,
-      "Range": 45,
-      "Matches": 166,
-      "Score": "45%",
-      "AverageOpponentElo": 2502.0,
-      "Draws": "30%"
     },
     {
       "Version": "5.1",
@@ -265,6 +243,39 @@
       "Score": "48%",
       "AverageOpponentElo": 2537.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2500,
+      "Range": 45,
+      "Matches": 180,
+      "Score": "49%",
+      "AverageOpponentElo": 2498.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2445,
+      "Range": 45,
+      "Matches": 166,
+      "Score": "45%",
+      "AverageOpponentElo": 2500.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2441,
+      "Range": 45,
+      "Matches": 176,
+      "Score": "49%",
+      "AverageOpponentElo": 2452.0,
+      "Draws": "25%"
     },
     {
       "Version": "5.1",
@@ -290,14 +301,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2441,
-      "Range": 45,
-      "Matches": 176,
+      "Elo": 2120,
+      "Range": 46,
+      "Matches": 172,
       "Score": "49%",
-      "AverageOpponentElo": 2452.0,
-      "Draws": "25%"
+      "AverageOpponentElo": 2160.0,
+      "Draws": "21%"
     },
     {
       "Version": "5.1",
@@ -320,17 +331,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2165.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2120,
-      "Range": 46,
-      "Matches": 172,
-      "Score": "49%",
-      "AverageOpponentElo": 2160.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
@@ -367,15 +367,15 @@
       "E1": {
         "STC": [
           2049,
-          2024
+          2025
         ],
         "LTC": [
           2336,
           2353
         ],
         "VLTC": [
-          2446,
-          2387
+          2445,
+          2385
         ]
       },
       "P1": {
