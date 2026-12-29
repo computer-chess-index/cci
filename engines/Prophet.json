@@ -3,8 +3,10 @@
     "Name": "Prophet",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/prophet",
-    "Generated": "2026-12-29 18:05:40",
+    "Generated": "2026-12-29 23:54:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prophet+<version>&body=###%20Engine%20name%0AProphet%0A%0A###%20Version%0A5.2",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "Prophet is a chess playing program written in C. Technically it's a chess engine, meaning there is no graphical user interface.",
     "descriptionShort": "Prophet is a chess playing program written in C. Technically it's a chess engine, meaning there is no graphical user interface.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -138,17 +140,6 @@
     {
       "Version": "5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2506,
-      "Range": 28,
-      "Matches": 438,
-      "Score": "49%",
-      "AverageOpponentElo": 2516.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "5.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2518,
       "Range": 35,
@@ -170,14 +161,14 @@
     },
     {
       "Version": "5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2392,
+      "Elo": 2506,
       "Range": 28,
-      "Matches": 432,
+      "Matches": 438,
       "Score": "49%",
-      "AverageOpponentElo": 2402.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2516.0,
+      "Draws": "26%"
     },
     {
       "Version": "5.2",
@@ -203,14 +194,14 @@
     },
     {
       "Version": "5.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2132,
-      "Range": 30,
-      "Matches": 404,
-      "Score": "52%",
-      "AverageOpponentElo": 2113.0,
-      "Draws": "22%"
+      "Elo": 2392,
+      "Range": 28,
+      "Matches": 432,
+      "Score": "49%",
+      "AverageOpponentElo": 2402.0,
+      "Draws": "29%"
     },
     {
       "Version": "5.2",
@@ -233,6 +224,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2037.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "5.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2132,
+      "Range": 30,
+      "Matches": 404,
+      "Score": "52%",
+      "AverageOpponentElo": 2113.0,
+      "Draws": "22%"
     },
     {
       "Version": "5.1",
@@ -270,6 +272,17 @@
     {
       "Version": "5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2430,
+      "Range": 28,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 2445.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2441,
       "Range": 45,
@@ -291,14 +304,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2430,
-      "Range": 28,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 2445.0,
-      "Draws": "30%"
+      "Elo": 2171,
+      "Range": 27,
+      "Matches": 482,
+      "Score": "51%",
+      "AverageOpponentElo": 2165.0,
+      "Draws": "28%"
     },
     {
       "Version": "5.1",
@@ -321,17 +334,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2071.0,
       "Draws": "26%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2171,
-      "Range": 27,
-      "Matches": 482,
-      "Score": "51%",
-      "AverageOpponentElo": 2165.0,
-      "Draws": "28%"
     }
   ],
   "TestConditions": {
