@@ -3,10 +3,11 @@
     "Name": "C4ke",
     "Author": null,
     "Home": "https://github.com/citrus610/c4ke",
-    "Generated": "2026-12-29 05:50:43",
+    "Generated": "2026-12-29 17:19:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+C4ke+<version>&body=###%20Engine%20name%0AC4ke%0A%0A###%20Version%0A3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/citrus610/c4ke/main/logo.png",
+    "description": "chess 4k engine",
+    "descriptionShort": "chess 4k engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -88,6 +89,17 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3097,
+      "Range": 25,
+      "Matches": 500,
+      "Score": "50%",
+      "AverageOpponentElo": 3073.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3150,
       "Range": 24,
@@ -106,17 +118,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3124.0,
       "Draws": "44%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3097,
-      "Range": 25,
-      "Matches": 500,
-      "Score": "50%",
-      "AverageOpponentElo": 3073.0,
-      "Draws": "46%"
     },
     {
       "Version": "3.0",
@@ -154,6 +155,17 @@
     {
       "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2750,
+      "Range": 22,
+      "Matches": 660,
+      "Score": "49%",
+      "AverageOpponentElo": 2762.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2749,
       "Range": 29,
@@ -172,17 +184,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2670.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2750,
-      "Range": 22,
-      "Matches": 660,
-      "Score": "49%",
-      "AverageOpponentElo": 2762.0,
-      "Draws": "36%"
     }
   ],
   "TestConditions": {
