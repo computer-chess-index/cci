@@ -3,7 +3,7 @@
     "Name": "Bagatur",
     "Author": "Krasimir Topchiyski",
     "Home": "https://github.com/bagaturchess/Bagatur",
-    "Generated": "2026-12-29 17:12:37",
+    "Generated": "2026-12-29 16:45:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur+<version>&body=###%20Engine%20name%0ABagatur%0A%0A###%20Version%0A5.5c",
     "Logo": "https://raw.githubusercontent.com/bagaturchess/Bagatur/master/Resources/bin/engine/logo/Bagatur.jpg",
     "description": "Bagatur chess engine is one of the strongest Java chess engines in the world.",
@@ -318,6 +318,17 @@
     {
       "Version": "5.5c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3294,
+      "Range": 24,
+      "Matches": 504,
+      "Score": "53%",
+      "AverageOpponentElo": 3213.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "5.5c",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3317,
       "Range": 25,
@@ -339,14 +350,14 @@
     },
     {
       "Version": "5.5c",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3294,
-      "Range": 24,
-      "Matches": 504,
-      "Score": "53%",
-      "AverageOpponentElo": 3213.0,
-      "Draws": "57%"
+      "Elo": 3158,
+      "Range": 22,
+      "Matches": 666,
+      "Score": "56%",
+      "AverageOpponentElo": 2974.0,
+      "Draws": "47%"
     },
     {
       "Version": "5.5c",
@@ -369,17 +380,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3221.0,
       "Draws": "53%"
-    },
-    {
-      "Version": "5.5c",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3158,
-      "Range": 22,
-      "Matches": 666,
-      "Score": "56%",
-      "AverageOpponentElo": 2974.0,
-      "Draws": "47%"
     },
     {
       "Version": "5.5c",
