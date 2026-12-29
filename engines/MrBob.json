@@ -3,8 +3,10 @@
     "Name": "MrBob",
     "Author": "Vincent Yu",
     "Home": "https://github.com/bobsquared/Mr_Bob_Chess",
-    "Generated": "2026-12-29 17:51:09",
+    "Generated": "2026-12-29 23:40:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MrBob+<version>&body=###%20Engine%20name%0AMrBob%0A%0A###%20Version%0A2.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/bobsquared/Mr_Bob_Chess/master/logo.png",
     "description": "Chess engine in C++",
     "descriptionShort": "Chess engine in C++",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
