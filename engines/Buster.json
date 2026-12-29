@@ -3,10 +3,11 @@
     "Name": "Buster",
     "Author": "Anders Carlsson",
     "Home": "https://github.com/andersrcarlsson-stack/Buster-Chess",
-    "Generated": "2026-12-29 05:50:11",
+    "Generated": "2026-12-29 17:19:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Buster+<version>&body=###%20Engine%20name%0ABuster%0A%0A###%20Version%0A7.0.4",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "A UCI chess engine in C++, by Anders R Carlsson.",
+    "descriptionShort": "A UCI chess engine in C++, by Anders R Carlsson.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -216,17 +217,6 @@
     {
       "Version": "7.0.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2246,
-      "Range": 39,
-      "Matches": 238,
-      "Score": "57%",
-      "AverageOpponentElo": 2159.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "7.0.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2148,
       "Range": 37,
@@ -236,15 +226,15 @@
       "Draws": "20%"
     },
     {
-      "Version": "7.0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2554,
-      "Range": 35,
-      "Matches": 272,
-      "Score": "55%",
-      "AverageOpponentElo": 2507.0,
-      "Draws": "29%"
+      "Version": "7.0.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2246,
+      "Range": 39,
+      "Matches": 238,
+      "Score": "57%",
+      "AverageOpponentElo": 2159.0,
+      "Draws": "28%"
     },
     {
       "Version": "7.0.2",
@@ -259,14 +249,14 @@
     },
     {
       "Version": "7.0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2529,
-      "Range": 36,
-      "Matches": 256,
-      "Score": "51%",
-      "AverageOpponentElo": 2520.0,
-      "Draws": "27%"
+      "Elo": 2554,
+      "Range": 35,
+      "Matches": 272,
+      "Score": "55%",
+      "AverageOpponentElo": 2507.0,
+      "Draws": "29%"
     },
     {
       "Version": "7.0.2",
@@ -278,6 +268,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2610.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "7.0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2529,
+      "Range": 36,
+      "Matches": 256,
+      "Score": "51%",
+      "AverageOpponentElo": 2520.0,
+      "Draws": "27%"
     },
     {
       "Version": "7.0.2",
