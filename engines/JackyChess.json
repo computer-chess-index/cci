@@ -3,8 +3,10 @@
     "Name": "JackyChess",
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-29 17:32:57",
+    "Generated": "2026-12-29 23:24:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12",
+    "LichessBot": "https://lichess.org/@/jackychessbot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/matthiaslang/jackychess/master/docs/logos/jacky_chess_logo_01.png",
     "description": "A simple UCI chess engine written in Java named after my dog \"Jacky\"!",
     "descriptionShort": "A simple UCI chess engine written in Java named after my dog \"Jacky\"!",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -252,17 +254,6 @@
     {
       "Version": "25.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2655,
-      "Range": 23,
-      "Matches": 602,
-      "Score": "52%",
-      "AverageOpponentElo": 2641.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "25.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2696,
       "Range": 27,
@@ -281,6 +272,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2597.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "25.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2655,
+      "Range": 23,
+      "Matches": 602,
+      "Score": "52%",
+      "AverageOpponentElo": 2641.0,
+      "Draws": "35%"
     },
     {
       "Version": "25.12",
