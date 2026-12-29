@@ -3,7 +3,7 @@
     "Name": "Chesseagle",
     "Author": "Khalid Almehairbi",
     "Home": "https://github.com/KMA-DB/ChessEagle",
-    "Generated": "2026-12-29 17:26:47",
+    "Generated": "2026-12-29 16:58:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesseagle+<version>&body=###%20Engine%20name%0AChesseagle%0A%0A###%20Version%0A1.3",
     "Logo": null,
     "description": "ChessEagle is a chess engine I have been developing, written from scratch and trained on its own games. Its neural network learned from positions in ChessEagle's own self-play games, scored by ChessEagle itself, without evaluations from any other engine.",
@@ -157,17 +157,6 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3406,
-      "Range": 32,
-      "Matches": 256,
-      "Score": "51%",
-      "AverageOpponentElo": 3378.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3309,
       "Range": 25,
@@ -178,14 +167,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3326,
-      "Range": 33,
-      "Matches": 246,
+      "Elo": 3406,
+      "Range": 32,
+      "Matches": 256,
       "Score": "51%",
-      "AverageOpponentElo": 3291.0,
-      "Draws": "62%"
+      "AverageOpponentElo": 3378.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.2",
@@ -200,14 +189,14 @@
     },
     {
       "Version": "1.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2962,
-      "Range": 31,
-      "Matches": 320,
-      "Score": "49%",
-      "AverageOpponentElo": 2965.0,
-      "Draws": "45%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3326,
+      "Range": 33,
+      "Matches": 246,
+      "Score": "51%",
+      "AverageOpponentElo": 3291.0,
+      "Draws": "62%"
     },
     {
       "Version": "1.2",
@@ -219,6 +208,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3043.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2962,
+      "Range": 31,
+      "Matches": 320,
+      "Score": "49%",
+      "AverageOpponentElo": 2965.0,
+      "Draws": "45%"
     }
   ],
   "TestConditions": {
