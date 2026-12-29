@@ -3,8 +3,10 @@
     "Name": "FoxSEE",
     "Author": "Zixiao Han",
     "Home": "https://github.com/buildingwheels/FoxSEE",
-    "Generated": "2026-12-29 17:18:56",
+    "Generated": "2026-12-29 23:11:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FoxSEE+<version>&body=###%20Engine%20name%0AFoxSEE%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/redsalmon91/FoxSEE/master/resources/logo.jpg",
     "description": "UCI chess engine written in Rust!",
     "descriptionShort": "UCI chess engine written in Rust!",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "Apache-2.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
