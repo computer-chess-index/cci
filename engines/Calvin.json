@@ -3,8 +3,9 @@
     "Name": "Calvin",
     "Author": "Dan Kelsey",
     "Home": "https://github.com/kelseyde/calvin-chess-engine",
-    "Generated": "2026-12-29 16:52:44",
+    "Generated": "2026-12-29 22:46:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Calvin+<version>&body=###%20Engine%20name%0ACalvin%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Calvin_Bot",
     "Logo": "https://raw.githubusercontent.com/kelseyde/calvin-chess-engine/main/src/main/resources/logo.png",
     "description": "A superhuman chess engine written in Java.",
     "descriptionShort": "A superhuman chess engine written in Java.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
