@@ -3,8 +3,10 @@
     "Name": "Grandroque",
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-29 17:24:58",
+    "Generated": "2026-12-29 23:16:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "GrandRoque is a UCI chess engine written in C++, with its own NNUE network trained with bullet.",
     "descriptionShort": "GrandRoque is a UCI chess engine written in C++, with its own NNUE network trained with bullet.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN, together with another engine",
     "NeuralNetwork": "?"
   },
   "Versions": [
