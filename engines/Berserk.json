@@ -3,7 +3,7 @@
     "Name": "Berserk",
     "Author": "Jay Honnold",
     "Home": "https://github.com/jhonnold/berserk",
-    "Generated": "2026-12-28 05:45:51",
+    "Generated": "2026-12-29 05:46:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Berserk+<version>&body=###%20Engine%20name%0ABerserk%0A%0A###%20Version%0A14",
     "description": null,
     "descriptionShort": null,
@@ -217,14 +217,14 @@
           "Published": "2026-05-24",
           "STC": 3471,
           "LTC": 3626,
-          "VLTC": 3686,
+          "VLTC": 3684,
           "Comment": null
         },
         {
           "Version": "13",
           "Published": "2024-03-31",
           "STC": 1581,
-          "LTC": 3559,
+          "LTC": 3557,
           "VLTC": 3622,
           "Comment": null
         }
@@ -258,11 +258,11 @@
       "Version": "14",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3686,
+      "Elo": 3684,
       "Range": 36,
       "Matches": 172,
       "Score": "50%",
-      "AverageOpponentElo": 3683.0,
+      "AverageOpponentElo": 3681.0,
       "Draws": "94%"
     },
     {
@@ -317,7 +317,7 @@
       "Range": 33,
       "Matches": 212,
       "Score": "49%",
-      "AverageOpponentElo": 3633.0,
+      "AverageOpponentElo": 3632.0,
       "Draws": "83%"
     },
     {
@@ -326,10 +326,10 @@
       "Variant": "E1",
       "Elo": 3353,
       "Range": 21,
-      "Matches": 582,
+      "Matches": 586,
       "Score": "48%",
       "AverageOpponentElo": 3370.0,
-      "Draws": "73%"
+      "Draws": "72%"
     },
     {
       "Version": "14",
@@ -347,9 +347,9 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3471,
-      "Range": 26,
-      "Matches": 374,
-      "Score": "49%",
+      "Range": 25,
+      "Matches": 382,
+      "Score": "50%",
       "AverageOpponentElo": 3443.0,
       "Draws": "76%"
     },
@@ -401,12 +401,12 @@
       "Version": "13",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3559,
-      "Range": 55,
-      "Matches": 90,
-      "Score": "63%",
-      "AverageOpponentElo": 3425.0,
-      "Draws": "68%"
+      "Elo": 3557,
+      "Range": 54,
+      "Matches": 94,
+      "Score": "62%",
+      "AverageOpponentElo": 3430.0,
+      "Draws": "69%"
     },
     {
       "Version": "13",
@@ -504,12 +504,12 @@
           3471
         ],
         "LTC": [
-          3559,
+          3557,
           3626
         ],
         "VLTC": [
           3622,
-          3686
+          3684
         ]
       }
     },
