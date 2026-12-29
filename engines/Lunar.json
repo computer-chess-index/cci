@@ -3,8 +3,10 @@
     "Name": "Lunar",
     "Author": "Patrick Hilhorst",
     "Home": "https://github.com/Synthetica9/lunar",
-    "Generated": "2026-12-29 17:43:10",
+    "Generated": "2026-12-29 23:33:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lunar+<version>&body=###%20Engine%20name%0ALunar%0A%0A###%20Version%0A0.4.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Synthetica9/lunar/master/art/lunar.png",
     "description": "Lunar is a chess engine written in Rust. It is named that because it was started during a (partial) solar eclipse, and there is a lot of iron oxide (rust) on the moon.",
     "descriptionShort": "Lunar is a chess engine written in Rust. It is named that because it was started during a (partial) solar eclipse, and there is a lot of iron oxide (rust) on the moon.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
