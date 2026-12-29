@@ -3,8 +3,9 @@
     "Name": "RuthIron",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/RuthIron",
-    "Generated": "2026-12-29 07:05:05",
+    "Generated": "2026-12-29 18:14:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RuthIron+<version>&body=###%20Engine%20name%0ARuthIron%0A%0A###%20Version%0A21.9.6.7",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -109,6 +110,17 @@
     {
       "Version": "21.9.6.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2777,
+      "Range": 26,
+      "Matches": 474,
+      "Score": "50%",
+      "AverageOpponentElo": 2765.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "21.9.6.7",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2861,
       "Range": 24,
@@ -130,14 +142,14 @@
     },
     {
       "Version": "21.9.6.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2777,
-      "Range": 26,
-      "Matches": 474,
+      "Elo": 2666,
+      "Range": 25,
+      "Matches": 540,
       "Score": "50%",
-      "AverageOpponentElo": 2765.0,
-      "Draws": "34%"
+      "AverageOpponentElo": 2654.0,
+      "Draws": "31%"
     },
     {
       "Version": "21.9.6.7",
@@ -163,14 +175,14 @@
     },
     {
       "Version": "21.9.6.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2666,
-      "Range": 25,
-      "Matches": 540,
-      "Score": "50%",
-      "AverageOpponentElo": 2654.0,
-      "Draws": "31%"
+      "Elo": 2294,
+      "Range": 27,
+      "Matches": 462,
+      "Score": "46%",
+      "AverageOpponentElo": 2333.0,
+      "Draws": "32%"
     },
     {
       "Version": "21.9.6.7",
@@ -192,17 +204,6 @@
       "Matches": 342,
       "Score": "48%",
       "AverageOpponentElo": 2475.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "21.9.6.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2294,
-      "Range": 27,
-      "Matches": 462,
-      "Score": "46%",
-      "AverageOpponentElo": 2333.0,
       "Draws": "32%"
     },
     {
