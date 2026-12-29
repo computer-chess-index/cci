@@ -3,8 +3,10 @@
     "Name": "Rista",
     "Author": "Phan Khoi Nguyen",
     "Home": "https://github.com/Nguyen-dev1506/Rista",
-    "Generated": "2026-12-29 18:11:17",
+    "Generated": "2026-12-29 23:59:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rista+<version>&body=###%20Engine%20name%0ARista%0A%0A###%20Version%0A5.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Rista is a UCI chess engine written in C++20. I started working on it for fun because I love chess, and kept improving it step by step from a simple engine to NNUE and multi-threaded search.",
     "descriptionShort": "Rista is a UCI chess engine written in C++20. I started working on it for fun because I love chess, and kept improving it step by step from a simple engine to NNUE and multi-threaded search.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -271,17 +273,6 @@
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3320,
-      "Range": 32,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 3317.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3384,
       "Range": 42,
@@ -289,6 +280,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3391.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3320,
+      "Range": 32,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "70%"
     },
     {
       "Version": "4.0",
