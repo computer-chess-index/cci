@@ -3,8 +3,10 @@
     "Name": "Hopper",
     "Author": "Jonathan McDermid",
     "Home": "https://github.com/jonathanmcdermid/Hopper-Chess-Engine",
-    "Generated": "2026-12-29 17:28:56",
+    "Generated": "2026-12-29 23:20:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hopper+<version>&body=###%20Engine%20name%0AHopper%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/jonathanmcdermid/Hopper-Chess-Engine/master/images/hopperImage.png",
     "description": "This is an amateur chess engine, and still in development. UCI compatibility for Arena is limited, but functional for standard play.",
     "descriptionShort": "This is an amateur chess engine, and still in development. UCI compatibility for Arena is limited, but functional for standard play.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
