@@ -3,7 +3,7 @@
     "Name": "Cataphract",
     "Author": null,
     "Home": "https://github.com/masceron/Cataphract",
-    "Generated": "2026-12-29 17:21:44",
+    "Generated": "2026-12-29 16:53:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cataphract+<version>&body=###%20Engine%20name%0ACataphract%0A%0A###%20Version%0A1.5.1",
     "Logo": null,
     "description": "A UCI chess engine written in C++.",
@@ -129,17 +129,6 @@
     {
       "Version": "1.5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3507,
-      "Range": 29,
-      "Matches": 290,
-      "Score": "51%",
-      "AverageOpponentElo": 3480.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3572,
       "Range": 34,
@@ -161,14 +150,14 @@
     },
     {
       "Version": "1.5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3472,
-      "Range": 26,
-      "Matches": 358,
-      "Score": "53%",
-      "AverageOpponentElo": 3429.0,
-      "Draws": "75%"
+      "Elo": 3507,
+      "Range": 29,
+      "Matches": 290,
+      "Score": "51%",
+      "AverageOpponentElo": 3480.0,
+      "Draws": "78%"
     },
     {
       "Version": "1.5.1",
@@ -194,6 +183,28 @@
     },
     {
       "Version": "1.5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3472,
+      "Range": 26,
+      "Matches": 358,
+      "Score": "53%",
+      "AverageOpponentElo": 3429.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3155,
+      "Range": 22,
+      "Matches": 586,
+      "Score": "48%",
+      "AverageOpponentElo": 3167.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "1.5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3248,
@@ -213,17 +224,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3326.0,
       "Draws": "66%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3155,
-      "Range": 22,
-      "Matches": 586,
-      "Score": "48%",
-      "AverageOpponentElo": 3167.0,
-      "Draws": "54%"
     }
   ],
   "TestConditions": {
