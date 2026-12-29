@@ -3,10 +3,11 @@
     "Name": "Minke",
     "Author": "Eduardo Marinho",
     "Home": "https://github.com/enfmarinho/Minke",
-    "Generated": "2026-12-29 06:42:01",
+    "Generated": "2026-12-29 17:48:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Minke+<version>&body=###%20Engine%20name%0AMinke%0A%0A###%20Version%0A7.0.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/enfmarinho/Minke/main/logo.png",
+    "description": "Top-30 chess engine worldwide",
+    "descriptionShort": "Top-30 chess engine worldwide",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -217,6 +218,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3374,
+      "Range": 27,
+      "Matches": 350,
+      "Score": "48%",
+      "AverageOpponentElo": 3387.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3397,
       "Range": 27,
@@ -235,28 +247,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3302.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3374,
-      "Range": 27,
-      "Matches": 350,
-      "Score": "48%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "6.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3339,
-      "Range": 46,
-      "Matches": 112,
-      "Score": "52%",
-      "AverageOpponentElo": 3326.0,
-      "Draws": "82%"
     },
     {
       "Version": "6.0.0",
@@ -282,14 +272,14 @@
     },
     {
       "Version": "6.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3305,
-      "Range": 38,
-      "Matches": 164,
-      "Score": "51%",
-      "AverageOpponentElo": 3298.0,
-      "Draws": "77%"
+      "Elo": 3339,
+      "Range": 46,
+      "Matches": 112,
+      "Score": "52%",
+      "AverageOpponentElo": 3326.0,
+      "Draws": "82%"
     },
     {
       "Version": "6.0.0",
@@ -315,6 +305,28 @@
     },
     {
       "Version": "6.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3305,
+      "Range": 38,
+      "Matches": 164,
+      "Score": "51%",
+      "AverageOpponentElo": 3298.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "6.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3220,
+      "Range": 47,
+      "Matches": 122,
+      "Score": "44%",
+      "AverageOpponentElo": 3262.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "6.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3075,
@@ -334,17 +346,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3174.0,
       "Draws": "59%"
-    },
-    {
-      "Version": "6.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3220,
-      "Range": 47,
-      "Matches": 122,
-      "Score": "44%",
-      "AverageOpponentElo": 3262.0,
-      "Draws": "57%"
     },
     {
       "Version": "5.0.0",
