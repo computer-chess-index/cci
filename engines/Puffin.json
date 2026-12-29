@@ -3,8 +3,10 @@
     "Name": "Puffin",
     "Author": "Kurt Peters",
     "Home": "https://github.com/kurt1288/Puffin",
-    "Generated": "2026-12-29 18:06:20",
+    "Generated": "2026-12-29 23:54:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Puffin+<version>&body=###%20Engine%20name%0APuffin%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/PuffinBot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/kurt1288/Puffin/main/puffin_logo.jpg",
     "description": "Puffin is a UCI-compatible chess engine written in C#.",
     "descriptionShort": "Puffin is a UCI-compatible chess engine written in C#.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
