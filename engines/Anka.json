@@ -3,8 +3,9 @@
     "Name": "Anka",
     "Author": "Mehmet Eren Yesilyurt",
     "Home": "https://github.com/erenyesilyurt/anka",
-    "Generated": "2026-12-29 16:40:24",
+    "Generated": "2026-12-29 22:34:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anka+<version>&body=###%20Engine%20name%0AAnka%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "Anka is an artificial intelligence system capable of playing chess. You can use it to play chess against the computer or to analyze your games.",
     "descriptionShort": "Anka is an artificial intelligence system capable of playing chess. You can use it to play chess against the computer or to analyze your games.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
