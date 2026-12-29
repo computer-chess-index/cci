@@ -3,7 +3,7 @@
     "Name": "Ariadne",
     "Author": "Liam Galvin",
     "Home": "https://github.com/liamg/ariadne",
-    "Generated": "2026-12-28 05:41:43",
+    "Generated": "2026-12-29 05:42:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ariadne+<version>&body=###%20Engine%20name%0AAriadne%0A%0A###%20Version%0A0.6.0",
     "description": null,
     "descriptionShort": null,
@@ -60,14 +60,14 @@
           "Published": "2026-08-29",
           "STC": 2078,
           "LTC": 2380,
-          "VLTC": 2510,
+          "VLTC": 2508,
           "Comment": null
         },
         {
           "Version": "0.4.0",
           "Published": "2026-08-16",
-          "STC": 1851,
-          "LTC": 2155,
+          "STC": 1852,
+          "LTC": 2156,
           "VLTC": 2214,
           "Comment": null
         }
@@ -145,7 +145,7 @@
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2510,
+      "Elo": 2508,
       "Range": 24,
       "Matches": 604,
       "Score": "47%",
@@ -171,7 +171,7 @@
       "Range": 32,
       "Matches": 322,
       "Score": "49%",
-      "AverageOpponentElo": 2476.0,
+      "AverageOpponentElo": 2477.0,
       "Draws": "35%"
     },
     {
@@ -215,7 +215,7 @@
       "Range": 26,
       "Matches": 530,
       "Score": "49%",
-      "AverageOpponentElo": 2120.0,
+      "AverageOpponentElo": 2121.0,
       "Draws": "26%"
     },
     {
@@ -277,22 +277,11 @@
       "Version": "0.4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2155,
+      "Elo": 2156,
       "Range": 40,
       "Matches": 226,
       "Score": "52%",
       "AverageOpponentElo": 2114.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "0.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1963,
-      "Range": 37,
-      "Matches": 256,
-      "Score": "50%",
-      "AverageOpponentElo": 1962.0,
       "Draws": "21%"
     },
     {
@@ -310,12 +299,23 @@
       "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1851,
+      "Elo": 1852,
       "Range": 39,
       "Matches": 248,
       "Score": "53%",
       "AverageOpponentElo": 1821.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1963,
+      "Range": 37,
+      "Matches": 256,
+      "Score": "50%",
+      "AverageOpponentElo": 1962.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
@@ -351,16 +351,16 @@
       ],
       "E1": {
         "STC": [
-          1851,
+          1852,
           2078
         ],
         "LTC": [
-          2155,
+          2156,
           2380
         ],
         "VLTC": [
           2214,
-          2510
+          2508
         ]
       },
       "P1": {
