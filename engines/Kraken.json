@@ -3,8 +3,10 @@
     "Name": "Kraken",
     "Author": null,
     "Home": "https://github.com/Thibor/Kraken",
-    "Generated": "2026-12-29 17:38:33",
+    "Generated": "2026-12-29 23:29:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kraken+<version>&body=###%20Engine%20name%0AKraken%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Thibor/Kraken/master/Resources/Kraken.jpg",
     "description": "Uci chess engine 2200 elo.",
     "descriptionShort": "Uci chess engine 2200 elo.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "Unlicense",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
