@@ -3,7 +3,7 @@
     "Name": "ChessGM",
     "Author": "Ilyin Yegor",
     "Home": "https://github.com/CoreJust/ChessGM",
-    "Generated": "2026-12-29 17:27:27",
+    "Generated": "2026-12-29 16:59:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGM+<version>&body=###%20Engine%20name%0AChessGM%0A%0A###%20Version%0A0.9.0",
     "Logo": null,
     "description": "ChessGM is a chess engine written in C++. It supports both Winboard and UCI and has its own console interface.",
@@ -101,17 +101,6 @@
     {
       "Version": "0.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3174,
-      "Range": 40,
-      "Matches": 176,
-      "Score": "51%",
-      "AverageOpponentElo": 3158.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3119,
       "Range": 29,
@@ -122,14 +111,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3081,
+      "Elo": 3174,
       "Range": 40,
-      "Matches": 172,
-      "Score": "50%",
-      "AverageOpponentElo": 3075.0,
-      "Draws": "53%"
+      "Matches": 176,
+      "Score": "51%",
+      "AverageOpponentElo": 3158.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.9.0",
@@ -144,14 +133,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2830,
-      "Range": 49,
-      "Matches": 130,
-      "Score": "57%",
-      "AverageOpponentElo": 2759.0,
-      "Draws": "42%"
+      "Elo": 3081,
+      "Range": 40,
+      "Matches": 172,
+      "Score": "50%",
+      "AverageOpponentElo": 3075.0,
+      "Draws": "53%"
     },
     {
       "Version": "0.9.0",
@@ -163,6 +152,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2734.0,
       "Draws": "37%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2830,
+      "Range": 49,
+      "Matches": 130,
+      "Score": "57%",
+      "AverageOpponentElo": 2759.0,
+      "Draws": "42%"
     },
     {
       "Version": "0.7.1",
