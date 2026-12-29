@@ -3,8 +3,10 @@
     "Name": "OutOfStockFish",
     "Author": "Angad Basandrai",
     "Home": "https://github.com/AngadBasandrai/out-of-stock-fish",
-    "Generated": "2026-12-29 17:58:32",
+    "Generated": "2026-12-29 23:47:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OutOfStockFish+<version>&body=###%20Engine%20name%0AOutOfStockFish%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Chess engine in Rust with a neural network",
     "descriptionShort": "Chess engine in Rust with a neural network",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
