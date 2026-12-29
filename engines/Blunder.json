@@ -3,8 +3,9 @@
     "Name": "Blunder",
     "Author": "Christian Dean",
     "Home": "https://github.com/deanmchris/blunder",
-    "Generated": "2026-12-29 16:49:24",
+    "Generated": "2026-12-29 22:43:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blunder+<version>&body=###%20Engine%20name%0ABlunder%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/deanmchris/blunder/main/logo/logo.png",
     "description": "Blunder is an open-source UCI compatible chess engine. The philosophy behind Blunder's design is for the code to be straightforward and easy to read, so that others can benefit from the project.",
     "descriptionShort": "Blunder is an open-source UCI compatible chess engine. The philosophy behind Blunder's design is for the code to be straightforward and easy to read, so that others can benefit from the project.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
