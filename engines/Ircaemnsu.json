@@ -3,8 +3,10 @@
     "Name": "Ircaemnsu",
     "Author": "Geralt Of Rivia",
     "Home": "https://github.com/GeOfRi0/ircaemnsu",
-    "Generated": "2026-12-29 17:31:54",
+    "Generated": "2026-12-29 23:23:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ircaemnsu+<version>&body=###%20Engine%20name%0AIrcaemnsu%0A%0A###%20Version%0A0.11.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/GeOfRi0/ircaemnsu/main/assets/logo.png",
     "description": "An original, open-source UCI chess engine written from scratch in Rust Featuring a custom AVX2-accelerated NNUE evaluation network and modern search architecture.",
     "descriptionShort": "An original, open-source UCI chess engine written from scratch in Rust Featuring a custom AVX2-accelerated NNUE evaluation network and modern search architecture.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
