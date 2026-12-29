@@ -3,8 +3,10 @@
     "Name": "Nayeem",
     "Author": "Mohamed Nayeem",
     "Home": "https://github.com/mnayeemdev/Nayeem-Chess-Engine",
-    "Generated": "2026-12-29 17:53:39",
+    "Generated": "2026-12-29 23:43:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nayeem+<version>&body=###%20Engine%20name%0ANayeem%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Nayeem Chess Engine is a free UCI chess engine by Mohamed Nayeem. It is derived from Stockfish and distributed under the same licence, the GNU General Public License version 3.",
     "descriptionShort": "Nayeem Chess Engine is a free UCI chess engine by Mohamed Nayeem. It is derived from Stockfish and distributed under the same licence, the GNU General Public License version 3.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "Chess960 (FRC)",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
