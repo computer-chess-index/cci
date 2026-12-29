@@ -3,7 +3,7 @@
     "Name": "RivalChess",
     "Author": "Chris Moreton",
     "Home": "https://github.com/chris-moreton/rivalchess-uci",
-    "Generated": "2026-12-28 07:02:35",
+    "Generated": "2026-12-29 07:02:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RivalChess+<version>&body=###%20Engine%20name%0ARivalChess%0A%0A###%20Version%0A41.0.0",
     "description": null,
     "descriptionShort": null,
@@ -83,9 +83,9 @@
         {
           "Version": "41.0.0",
           "Published": "2026-12-23",
-          "STC": null,
-          "LTC": 2525,
-          "VLTC": 2696,
+          "STC": 1991,
+          "LTC": 2533,
+          "VLTC": 2701,
           "Comment": null
         }
       ]
@@ -106,23 +106,34 @@
       "Version": "41.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2696,
-      "Range": 70,
-      "Matches": 68,
-      "Score": "56%",
-      "AverageOpponentElo": 2637.0,
-      "Draws": "29%"
+      "Elo": 2701,
+      "Range": 52,
+      "Matches": 120,
+      "Score": "54%",
+      "AverageOpponentElo": 2664.0,
+      "Draws": "31%"
     },
     {
       "Version": "41.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2525,
-      "Range": 117,
-      "Matches": 24,
-      "Score": "44%",
-      "AverageOpponentElo": 2584.0,
-      "Draws": "21%"
+      "Elo": 2533,
+      "Range": 52,
+      "Matches": 120,
+      "Score": "49%",
+      "AverageOpponentElo": 2541.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "41.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1991,
+      "Range": 121,
+      "Matches": 30,
+      "Score": "25%",
+      "AverageOpponentElo": 2248.0,
+      "Draws": "17%"
     }
   ],
   "TestConditions": {
