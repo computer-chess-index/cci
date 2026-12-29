@@ -3,7 +3,7 @@
     "Name": "Booot",
     "Author": "Alex Morozov",
     "Home": "https://github.com/booot76/Booot-chess-engine",
-    "Generated": "2026-12-29 17:17:38",
+    "Generated": "2026-12-29 16:49:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Booot+<version>&body=###%20Engine%20name%0ABooot%0A%0A###%20Version%0A7.4",
     "Logo": null,
     "description": "Multiplatform UCI chess engine written in Pascal by Alex Morozov.",
@@ -160,6 +160,17 @@
     {
       "Version": "7.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3505,
+      "Range": 28,
+      "Matches": 326,
+      "Score": "52%",
+      "AverageOpponentElo": 3470.0,
+      "Draws": "75%"
+    },
+    {
+      "Version": "7.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3499,
       "Range": 23,
@@ -178,17 +189,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3488.0,
       "Draws": "78%"
-    },
-    {
-      "Version": "7.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3505,
-      "Range": 28,
-      "Matches": 326,
-      "Score": "52%",
-      "AverageOpponentElo": 3470.0,
-      "Draws": "75%"
     },
     {
       "Version": "7.4",
