@@ -3,8 +3,9 @@
     "Name": "Sturddle2",
     "Author": "Cristian Vlasceanu",
     "Home": "https://github.com/cristivlas/sturddle-2",
-    "Generated": "2026-12-29 07:15:30",
+    "Generated": "2026-12-29 18:27:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sturddle2+<version>&body=###%20Engine%20name%0ASturddle2%0A%0A###%20Version%0A2.6.0",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -188,17 +189,6 @@
     {
       "Version": "2.8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3187,
-      "Range": 29,
-      "Matches": 324,
-      "Score": "51%",
-      "AverageOpponentElo": 3182.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "2.8.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3259,
       "Range": 30,
@@ -206,6 +196,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3256.0,
       "Draws": "63%"
+    },
+    {
+      "Version": "2.8.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3187,
+      "Range": 29,
+      "Matches": 324,
+      "Score": "51%",
+      "AverageOpponentElo": 3182.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.8.0",
@@ -331,17 +332,6 @@
     {
       "Version": "2.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3013,
-      "Range": 27,
-      "Matches": 380,
-      "Score": "46%",
-      "AverageOpponentElo": 3044.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "2.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3109,
       "Range": 29,
@@ -360,6 +350,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3164.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "2.6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3013,
+      "Range": 27,
+      "Matches": 380,
+      "Score": "46%",
+      "AverageOpponentElo": 3044.0,
+      "Draws": "52%"
     },
     {
       "Version": "2.6.0",
