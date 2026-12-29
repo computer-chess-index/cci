@@ -3,8 +3,10 @@
     "Name": "JavascriptChess",
     "Author": null,
     "Home": "https://github.com/billjordanchess/JavaScript-Chess",
-    "Generated": "2026-12-29 17:33:24",
+    "Generated": "2026-12-29 23:24:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JavascriptChess+<version>&body=###%20Engine%20name%0AJavascriptChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "none",
     "Logo": null,
     "description": "Simple but fast, JavaScript Chess Engine.",
     "descriptionShort": "Simple but fast, JavaScript Chess Engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE (the whole source was read: no NN code, a few HCE terms (passed pawn, isolated / doubled pawn))",
     "NeuralNetwork": "?"
   },
   "Versions": [
