@@ -3,8 +3,10 @@
     "Name": "DeepBlunder",
     "Author": "Boettcher Brandon",
     "Home": "https://github.com/boettcherb/DeepBlunder-Chess-Engine",
-    "Generated": "2026-12-29 17:07:47",
+    "Generated": "2026-12-29 23:01:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DeepBlunder+<version>&body=###%20Engine%20name%0ADeepBlunder%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/DeepBlunder-Bot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/boettcherb/DeepBlunder-Chess-Engine/master/img/deepblunder.png",
     "description": "A homemade UCI chess engine written from scratch in C++.",
     "descriptionShort": "A homemade UCI chess engine written from scratch in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
