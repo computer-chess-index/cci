@@ -3,8 +3,10 @@
     "Name": "K2",
     "Author": "Sergey Meus",
     "Home": "https://github.com/serg-meus/k2",
-    "Generated": "2026-12-29 17:34:56",
+    "Generated": "2026-12-29 23:26:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+K2+<version>&body=###%20Engine%20name%0AK2%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI, XBoard",
     "Logo": null,
     "description": "K2 is a hobby project, the aim is to have some fun with experiments on chess algorithms.",
     "descriptionShort": "K2 is a hobby project, the aim is to have some fun with experiments on chess algorithms.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, macOS",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
