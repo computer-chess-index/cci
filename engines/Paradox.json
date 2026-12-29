@@ -3,8 +3,10 @@
     "Name": "Paradox",
     "Author": null,
     "Home": "https://github.com/AdrianGHUB15/Simple-Engine-Paradox",
-    "Generated": "2026-12-29 17:59:23",
+    "Generated": "2026-12-29 23:48:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Paradox+<version>&body=###%20Engine%20name%0AParadox%0A%0A###%20Version%0A2",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": null,
     "description": null,
     "descriptionShort": null,
@@ -140,17 +142,6 @@
     {
       "Version": "2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1000,
-      "Range": 33,
-      "Matches": 352,
-      "Score": "50%",
-      "AverageOpponentElo": 1006.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 968,
       "Range": 39,
@@ -169,6 +160,17 @@
       "Score": "48%",
       "AverageOpponentElo": 959.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1000,
+      "Range": 33,
+      "Matches": 352,
+      "Score": "50%",
+      "AverageOpponentElo": 1006.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
