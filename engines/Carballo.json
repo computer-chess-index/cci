@@ -3,8 +3,9 @@
     "Name": "Carballo",
     "Author": null,
     "Home": "https://github.com/albertoruibal/carballo",
-    "Generated": "2026-12-29 16:53:08",
+    "Generated": "2026-12-29 22:47:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carballo+<version>&body=###%20Engine%20name%0ACarballo%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/albertoruibal/carballo/master/carballo.png",
     "description": "Carballo (the Galician word for Oak, it's all about search trees) is an Open Source Java chess engine with three interfaces:",
     "descriptionShort": "Carballo (the Galician word for Oak, it's all about search trees) is an Open Source Java chess engine with three interfaces:",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
