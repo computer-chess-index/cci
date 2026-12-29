@@ -3,10 +3,11 @@
     "Name": "Rubichess",
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-29 07:04:07",
+    "Generated": "2026-12-29 18:13:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Just another UCI compliant chess engine. Have a look at the ChangeLog for a detailed feature list.",
+    "descriptionShort": "Just another UCI compliant chess engine. Have a look at the ChangeLog for a detailed feature list.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -314,17 +315,6 @@
     {
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3356,
-      "Range": 11,
-      "Matches": 2300,
-      "Score": "51%",
-      "AverageOpponentElo": 3335.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3407,
       "Range": 26,
@@ -343,6 +333,17 @@
       "Score": "46%",
       "AverageOpponentElo": 3291.0,
       "Draws": "62%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3356,
+      "Range": 11,
+      "Matches": 2300,
+      "Score": "51%",
+      "AverageOpponentElo": 3335.0,
+      "Draws": "71%"
     }
   ],
   "TestConditions": {
