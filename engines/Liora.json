@@ -3,7 +3,7 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-28 06:35:46",
+    "Generated": "2026-12-29 06:35:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
     "description": null,
     "descriptionShort": null,
@@ -56,8 +56,8 @@
         {
           "Version": "11.0",
           "Published": "2026-10-29",
-          "STC": 2063,
-          "LTC": 2361,
+          "STC": 2064,
+          "LTC": 2367,
           "VLTC": 2408,
           "Comment": null
         }
@@ -100,7 +100,7 @@
       "Range": 48,
       "Matches": 142,
       "Score": "51%",
-      "AverageOpponentElo": 2529.0,
+      "AverageOpponentElo": 2530.0,
       "Draws": "30%"
     },
     {
@@ -111,7 +111,7 @@
       "Range": 33,
       "Matches": 340,
       "Score": "53%",
-      "AverageOpponentElo": 2476.0,
+      "AverageOpponentElo": 2475.0,
       "Draws": "22%"
     },
     {
@@ -155,19 +155,8 @@
       "Range": 36,
       "Matches": 264,
       "Score": "52%",
-      "AverageOpponentElo": 2029.0,
+      "AverageOpponentElo": 2030.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2408,
-      "Range": 35,
-      "Matches": 300,
-      "Score": "49%",
-      "AverageOpponentElo": 2422.0,
-      "Draws": "17%"
     },
     {
       "Version": "11.0",
@@ -182,14 +171,14 @@
     },
     {
       "Version": "11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2361,
-      "Range": 32,
-      "Matches": 372,
-      "Score": "48%",
-      "AverageOpponentElo": 2380.0,
-      "Draws": "15%"
+      "Elo": 2408,
+      "Range": 35,
+      "Matches": 300,
+      "Score": "49%",
+      "AverageOpponentElo": 2422.0,
+      "Draws": "17%"
     },
     {
       "Version": "11.0",
@@ -204,14 +193,14 @@
     },
     {
       "Version": "11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2063,
-      "Range": 30,
-      "Matches": 418,
-      "Score": "54%",
-      "AverageOpponentElo": 2016.0,
-      "Draws": "15%"
+      "Elo": 2367,
+      "Range": 32,
+      "Matches": 376,
+      "Score": "49%",
+      "AverageOpponentElo": 2380.0,
+      "Draws": "14%"
     },
     {
       "Version": "11.0",
@@ -222,6 +211,17 @@
       "Matches": 156,
       "Score": "50%",
       "AverageOpponentElo": 2165.0,
+      "Draws": "15%"
+    },
+    {
+      "Version": "11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2064,
+      "Range": 30,
+      "Matches": 418,
+      "Score": "54%",
+      "AverageOpponentElo": 2017.0,
       "Draws": "15%"
     }
   ],
@@ -258,11 +258,11 @@
       ],
       "E1": {
         "STC": [
-          2063,
+          2064,
           2044
         ],
         "LTC": [
-          2361,
+          2367,
           2377
         ],
         "VLTC": [
