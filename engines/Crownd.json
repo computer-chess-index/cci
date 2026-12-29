@@ -3,8 +3,10 @@
     "Name": "Crownd",
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-29 17:05:16",
+    "Generated": "2026-12-29 22:59:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://i.imgur.com/ilQuUoe.png",
     "description": "This is a UCI compliant chess engine written in c++, with NNUE evaluation.",
     "descriptionShort": "This is a UCI compliant chess engine written in c++, with NNUE evaluation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
