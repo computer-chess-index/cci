@@ -3,8 +3,9 @@
     "Name": "Gaviota",
     "Author": "Miguel Ballicora",
     "Home": null,
-    "Generated": "2026-12-29 06:17:46",
+    "Generated": "2026-12-29 17:21:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gaviota+<version>&body=###%20Engine%20name%0AGaviota%0A%0A###%20Version%0A1.0",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -66,6 +67,17 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2624,
+      "Range": 26,
+      "Matches": 532,
+      "Score": "51%",
+      "AverageOpponentElo": 2601.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2670,
       "Range": 13,
@@ -87,14 +99,14 @@
     },
     {
       "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2624,
-      "Range": 26,
-      "Matches": 532,
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2434,
+      "Range": 13,
+      "Matches": 2176,
       "Score": "51%",
-      "AverageOpponentElo": 2601.0,
-      "Draws": "24%"
+      "AverageOpponentElo": 2430.0,
+      "Draws": "25%"
     },
     {
       "Version": "1.0",
@@ -116,17 +128,6 @@
       "Matches": 502,
       "Score": "48%",
       "AverageOpponentElo": 2329.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2434,
-      "Range": 13,
-      "Matches": 2176,
-      "Score": "51%",
-      "AverageOpponentElo": 2430.0,
       "Draws": "25%"
     }
   ],
