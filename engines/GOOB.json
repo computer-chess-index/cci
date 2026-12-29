@@ -3,10 +3,11 @@
     "Name": "GOOB",
     "Author": "Gabriel Montes",
     "Home": "https://github.com/Gabrielkaos/ChessEngineGoobC",
-    "Generated": "2026-12-29 06:20:00",
+    "Generated": "2026-12-29 17:24:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GOOB+<version>&body=###%20Engine%20name%0AGOOB%0A%0A###%20Version%0A2.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/Gabrielkaos/ChessEngineGoobC/main/logo/GOOBLOGO2.bmp",
+    "description": "UCI-compliant chess engine written in C by Gabriel Montes.",
+    "descriptionShort": "UCI-compliant chess engine written in C by Gabriel Montes.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -104,17 +105,6 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3599,
-      "Range": 50,
-      "Matches": 104,
-      "Score": "56%",
-      "AverageOpponentElo": 3534.0,
-      "Draws": "72%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3474,
       "Range": 32,
@@ -122,6 +112,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3424.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3599,
+      "Range": 50,
+      "Matches": 104,
+      "Score": "56%",
+      "AverageOpponentElo": 3534.0,
+      "Draws": "72%"
     },
     {
       "Version": "3.0",
@@ -203,6 +204,17 @@
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2940,
+      "Range": 30,
+      "Matches": 340,
+      "Score": "49%",
+      "AverageOpponentElo": 2946.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2952,
       "Range": 29,
@@ -224,14 +236,14 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2940,
-      "Range": 30,
-      "Matches": 340,
-      "Score": "49%",
-      "AverageOpponentElo": 2946.0,
-      "Draws": "38%"
+      "Elo": 2581,
+      "Range": 31,
+      "Matches": 354,
+      "Score": "53%",
+      "AverageOpponentElo": 2541.0,
+      "Draws": "28%"
     },
     {
       "Version": "2.1",
@@ -254,17 +266,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2466.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2581,
-      "Range": 31,
-      "Matches": 354,
-      "Score": "53%",
-      "AverageOpponentElo": 2541.0,
-      "Draws": "28%"
     }
   ],
   "TestConditions": {
