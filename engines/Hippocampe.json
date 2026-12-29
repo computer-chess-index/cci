@@ -3,8 +3,10 @@
     "Name": "Hippocampe",
     "Author": "Pages Jeremy",
     "Home": "https://github.com/rchastain/hippocampe",
-    "Generated": "2026-12-29 17:28:07",
+    "Generated": "2026-12-29 23:19:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hippocampe+<version>&body=###%20Engine%20name%0AHippocampe%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "Hippocampe is an WinBoard/XBoard chess engine written in C by Jérémy Pages.",
     "descriptionShort": "Hippocampe is an WinBoard/XBoard chess engine written in C by Jérémy Pages.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
