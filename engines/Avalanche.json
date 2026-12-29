@@ -3,8 +3,9 @@
     "Name": "Avalanche",
     "Author": "Yinuo Huang",
     "Home": "https://github.com/SnowballSH/Avalanche",
-    "Generated": "2026-12-29 16:44:10",
+    "Generated": "2026-12-29 22:38:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Avalanche+<version>&body=###%20Engine%20name%0AAvalanche%0A%0A###%20Version%0A4.0.0",
+    "LichessBot": "https://lichess.org/@/IceBurnEngine",
     "Logo": "https://github.com/user-attachments/assets/9f698fd4-c191-4884-96e4-7f1aab867f16",
     "description": "Avalanche is a strong UCI chess engine written in Zig.",
     "descriptionShort": "Avalanche is a strong UCI chess engine written in Zig.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
