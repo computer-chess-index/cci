@@ -3,7 +3,7 @@
     "Name": "Fishrod",
     "Author": "Murat Can Isbilen",
     "Home": "https://github.com/Xelma123/Fishrod",
-    "Generated": "2026-12-28 06:14:31",
+    "Generated": "2026-12-29 06:14:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fishrod+<version>&body=###%20Engine%20name%0AFishrod%0A%0A###%20Version%0A0.1.0",
     "description": null,
     "descriptionShort": null,
@@ -38,8 +38,8 @@
         {
           "Version": "0.1.0",
           "Published": "2026-11-21",
-          "STC": 1913,
-          "LTC": 2187,
+          "STC": 1914,
+          "LTC": 2184,
           "VLTC": 2288,
           "Comment": null
         }
@@ -52,7 +52,7 @@
         {
           "Version": "0.1.0",
           "Published": "2026-11-21",
-          "STC": 2033,
+          "STC": 2032,
           "LTC": 2244,
           "VLTC": 2327,
           "Comment": null
@@ -91,17 +91,6 @@
     {
       "Version": "0.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2187,
-      "Range": 47,
-      "Matches": 170,
-      "Score": "51%",
-      "AverageOpponentElo": 2122.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2244,
       "Range": 56,
@@ -112,25 +101,36 @@
     },
     {
       "Version": "0.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1913,
-      "Range": 53,
-      "Matches": 136,
-      "Score": "47%",
-      "AverageOpponentElo": 1943.0,
-      "Draws": "16%"
+      "Elo": 2184,
+      "Range": 44,
+      "Matches": 186,
+      "Score": "50%",
+      "AverageOpponentElo": 2130.0,
+      "Draws": "20%"
     },
     {
       "Version": "0.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2033,
+      "Elo": 2032,
       "Range": 74,
       "Matches": 68,
       "Score": "49%",
       "AverageOpponentElo": 2049.0,
       "Draws": "12%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1914,
+      "Range": 53,
+      "Matches": 136,
+      "Score": "47%",
+      "AverageOpponentElo": 1943.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
