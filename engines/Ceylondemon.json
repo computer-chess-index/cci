@@ -3,8 +3,9 @@
     "Name": "Ceylondemon",
     "Author": "Madushan B. Dissanayake",
     "Home": "https://github.com/Madushan996/CeylonDemon2.0",
-    "Generated": "2026-12-29 05:53:33",
+    "Generated": "2026-12-29 17:23:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ceylondemon+<version>&body=###%20Engine%20name%0ACeylondemon%0A%0A###%20Version%0A3.3",
+    "Logo": "https://raw.githubusercontent.com/Madushan996/CeylonDemon2.0/main/assets/logo-3.3.png",
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -102,6 +103,17 @@
     {
       "Version": "3.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3259,
+      "Range": 26,
+      "Matches": 412,
+      "Score": "50%",
+      "AverageOpponentElo": 3256.0,
+      "Draws": "59%"
+    },
+    {
+      "Version": "3.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3301,
       "Range": 35,
@@ -120,17 +132,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3333.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "3.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3259,
-      "Range": 26,
-      "Matches": 412,
-      "Score": "50%",
-      "AverageOpponentElo": 3256.0,
-      "Draws": "59%"
     },
     {
       "Version": "3.3",
@@ -168,6 +169,17 @@
     {
       "Version": "3.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2988,
+      "Range": 44,
+      "Matches": 158,
+      "Score": "54%",
+      "AverageOpponentElo": 2948.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "3.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2992,
       "Range": 28,
@@ -186,28 +198,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2861.0,
       "Draws": "40%"
-    },
-    {
-      "Version": "3.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2988,
-      "Range": 44,
-      "Matches": 158,
-      "Score": "54%",
-      "AverageOpponentElo": 2948.0,
-      "Draws": "42%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3028,
-      "Range": 27,
-      "Matches": 400,
-      "Score": "47%",
-      "AverageOpponentElo": 3050.0,
-      "Draws": "47%"
     },
     {
       "Version": "2.0",
@@ -233,14 +223,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2911,
-      "Range": 26,
-      "Matches": 430,
-      "Score": "46%",
-      "AverageOpponentElo": 2944.0,
-      "Draws": "45%"
+      "Elo": 3028,
+      "Range": 27,
+      "Matches": 400,
+      "Score": "47%",
+      "AverageOpponentElo": 3050.0,
+      "Draws": "47%"
     },
     {
       "Version": "2.0",
@@ -262,6 +252,17 @@
       "Matches": 348,
       "Score": "52%",
       "AverageOpponentElo": 3046.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2911,
+      "Range": 26,
+      "Matches": 430,
+      "Score": "46%",
+      "AverageOpponentElo": 2944.0,
       "Draws": "45%"
     },
     {
