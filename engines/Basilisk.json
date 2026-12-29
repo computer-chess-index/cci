@@ -3,10 +3,11 @@
     "Name": "Basilisk",
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/basilisk",
-    "Generated": "2026-12-29 05:45:01",
+    "Generated": "2026-12-29 17:13:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Basilisk+<version>&body=###%20Engine%20name%0ABasilisk%0A%0A###%20Version%0A1.10.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/maelic13/basilisk/master/logo/basilisk.png",
+    "description": "Basilisk is a strong UCI chess engine written in C++23. It is meant to be used from a chess GUI or an engine-testing tool.",
+    "descriptionShort": "Basilisk is a strong UCI chess engine written in C++23. It is meant to be used from a chess GUI or an engine-testing tool.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -188,7 +189,7 @@
         {
           "Version": "1.13.0",
           "Published": "2026-12-22",
-          "STC": 3086,
+          "STC": 3089,
           "LTC": 3379,
           "VLTC": 3413,
           "Comment": null
@@ -460,12 +461,12 @@
       "Version": "1.13.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3086,
-      "Range": 39,
-      "Matches": 188,
+      "Elo": 3089,
+      "Range": 38,
+      "Matches": 192,
       "Score": "50%",
       "AverageOpponentElo": 3092.0,
-      "Draws": "49%"
+      "Draws": "50%"
     },
     {
       "Version": "1.12.0",
@@ -668,17 +669,6 @@
     {
       "Version": "1.10.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2907,
-      "Range": 28,
-      "Matches": 400,
-      "Score": "48%",
-      "AverageOpponentElo": 2927.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "1.10.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3015,
       "Range": 39,
@@ -700,14 +690,14 @@
     },
     {
       "Version": "1.10.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2832,
-      "Range": 29,
-      "Matches": 392,
-      "Score": "45%",
-      "AverageOpponentElo": 2884.0,
-      "Draws": "34%"
+      "Elo": 2907,
+      "Range": 28,
+      "Matches": 400,
+      "Score": "48%",
+      "AverageOpponentElo": 2927.0,
+      "Draws": "37%"
     },
     {
       "Version": "1.10.1",
@@ -733,14 +723,14 @@
     },
     {
       "Version": "1.10.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2500,
-      "Range": 34,
-      "Matches": 300,
-      "Score": "50%",
-      "AverageOpponentElo": 2500.0,
-      "Draws": "28%"
+      "Elo": 2832,
+      "Range": 29,
+      "Matches": 392,
+      "Score": "45%",
+      "AverageOpponentElo": 2884.0,
+      "Draws": "34%"
     },
     {
       "Version": "1.10.1",
@@ -763,6 +753,17 @@
       "Score": "44%",
       "AverageOpponentElo": 2658.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "1.10.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2500,
+      "Range": 34,
+      "Matches": 300,
+      "Score": "50%",
+      "AverageOpponentElo": 2500.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.10.0",
@@ -833,17 +834,6 @@
     {
       "Version": "1.10.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2588,
-      "Range": 30,
-      "Matches": 354,
-      "Score": "47%",
-      "AverageOpponentElo": 2619.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "1.10.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2604,
       "Range": 39,
@@ -860,8 +850,19 @@
       "Range": 34,
       "Matches": 312,
       "Score": "46%",
-      "AverageOpponentElo": 2550.0,
+      "AverageOpponentElo": 2549.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "1.10.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2588,
+      "Range": 30,
+      "Matches": 354,
+      "Score": "47%",
+      "AverageOpponentElo": 2619.0,
+      "Draws": "32%"
     },
     {
       "Version": "1.9.3",
@@ -1269,7 +1270,7 @@
           2515,
           2884,
           3082,
-          3086
+          3089
         ],
         "LTC": [
           2809,
