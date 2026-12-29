@@ -3,7 +3,7 @@
     "Name": "Astra",
     "Author": "Semih Özalp",
     "Home": "https://github.com/h1me01/Astra",
-    "Generated": "2026-12-28 05:42:35",
+    "Generated": "2026-12-29 05:42:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Astra+<version>&body=###%20Engine%20name%0AAstra%0A%0A###%20Version%0A7.0",
     "description": null,
     "descriptionShort": null,
@@ -100,7 +100,7 @@
           "Published": "2026-05-26",
           "STC": 3325,
           "LTC": 3540,
-          "VLTC": 3592,
+          "VLTC": 3591,
           "Comment": null
         },
         {
@@ -120,8 +120,8 @@
         {
           "Version": "7.0",
           "Published": "2026-05-26",
-          "STC": 3452,
-          "LTC": 3615,
+          "STC": 3451,
+          "LTC": 3614,
           "VLTC": 3661,
           "Comment": null
         },
@@ -130,7 +130,7 @@
           "Published": "2025-07-21",
           "STC": 3379,
           "LTC": 3542,
-          "VLTC": 3569,
+          "VLTC": 3568,
           "Comment": null
         }
       ]
@@ -185,7 +185,7 @@
       "Version": "7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3592,
+      "Elo": 3591,
       "Range": 26,
       "Matches": 368,
       "Score": "55%",
@@ -207,7 +207,7 @@
       "Version": "7.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3615,
+      "Elo": 3614,
       "Range": 36,
       "Matches": 196,
       "Score": "57%",
@@ -240,9 +240,9 @@
       "Version": "7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3452,
+      "Elo": 3451,
       "Range": 27,
-      "Matches": 336,
+      "Matches": 340,
       "Score": "50%",
       "AverageOpponentElo": 3449.0,
       "Draws": "74%"
@@ -261,19 +261,8 @@
     {
       "Version": "6.1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3525,
-      "Range": 23,
-      "Matches": 420,
-      "Score": "52%",
-      "AverageOpponentElo": 3509.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "6.1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3569,
+      "Elo": 3568,
       "Range": 76,
       "Matches": 48,
       "Score": "58%",
@@ -293,14 +282,14 @@
     },
     {
       "Version": "6.1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3487,
-      "Range": 25,
-      "Matches": 400,
-      "Score": "51%",
-      "AverageOpponentElo": 3475.0,
-      "Draws": "81%"
+      "Elo": 3525,
+      "Range": 23,
+      "Matches": 420,
+      "Score": "52%",
+      "AverageOpponentElo": 3509.0,
+      "Draws": "87%"
     },
     {
       "Version": "6.1.1",
@@ -326,6 +315,17 @@
     },
     {
       "Version": "6.1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3487,
+      "Range": 25,
+      "Matches": 400,
+      "Score": "51%",
+      "AverageOpponentElo": 3475.0,
+      "Draws": "81%"
+    },
+    {
+      "Version": "6.1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3379,
@@ -340,11 +340,11 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3221,
-      "Range": 28,
-      "Matches": 334,
+      "Range": 27,
+      "Matches": 350,
       "Score": "48%",
-      "AverageOpponentElo": 3209.0,
-      "Draws": "66%"
+      "AverageOpponentElo": 3210.0,
+      "Draws": "65%"
     },
     {
       "Version": "6.1.1",
@@ -400,20 +400,20 @@
         ],
         "VLTC": [
           3533,
-          3592
+          3591
         ]
       },
       "P1": {
         "STC": [
           3379,
-          3452
+          3451
         ],
         "LTC": [
           3542,
-          3615
+          3614
         ],
         "VLTC": [
-          3569,
+          3568,
           3661
         ]
       }
