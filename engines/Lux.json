@@ -3,8 +3,10 @@
     "Name": "Lux",
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-29 17:43:18",
+    "Generated": "2026-12-29 23:33:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Sidhant-Roymoulik/Lux/main/img/logo_2.jfif",
     "description": "UCI-Compatible Chess Engine Built in C++",
     "descriptionShort": "UCI-Compatible Chess Engine Built in C++",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -177,6 +179,17 @@
     {
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2637,
+      "Range": 23,
+      "Matches": 598,
+      "Score": "48%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2620,
       "Range": 28,
@@ -195,17 +208,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2554.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2637,
-      "Range": 23,
-      "Matches": 598,
-      "Score": "48%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "34%"
     },
     {
       "Version": "5.0",
