@@ -3,10 +3,11 @@
     "Name": "Lizard",
     "Author": "Liam McGuire",
     "Home": "https://github.com/liamt19/Lizard",
-    "Generated": "2026-12-29 06:36:13",
+    "Generated": "2026-12-29 17:42:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/liamt19/Lizard/main/Resources/logo.png",
+    "description": "Lizard - A C# chess engine",
+    "descriptionShort": "Lizard - A C# chess engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -320,6 +321,17 @@
     {
       "Version": "11.1.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3457,
+      "Range": 32,
+      "Matches": 256,
+      "Score": "57%",
+      "AverageOpponentElo": 3389.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "11.1.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3474,
       "Range": 21,
@@ -341,14 +353,14 @@
     },
     {
       "Version": "11.1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3457,
+      "Elo": 3177,
       "Range": 32,
-      "Matches": 256,
-      "Score": "57%",
-      "AverageOpponentElo": 3389.0,
-      "Draws": "71%"
+      "Matches": 262,
+      "Score": "52%",
+      "AverageOpponentElo": 3152.0,
+      "Draws": "59%"
     },
     {
       "Version": "11.1.5",
@@ -371,17 +383,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3324.0,
       "Draws": "71%"
-    },
-    {
-      "Version": "11.1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3177,
-      "Range": 32,
-      "Matches": 262,
-      "Score": "52%",
-      "AverageOpponentElo": 3152.0,
-      "Draws": "59%"
     },
     {
       "Version": "11.0",
