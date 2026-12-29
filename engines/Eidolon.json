@@ -3,8 +3,10 @@
     "Name": "Eidolon",
     "Author": "Malanca Daniel",
     "Home": "https://github.com/Daniel729/Eidolon",
-    "Generated": "2026-12-29 17:13:06",
+    "Generated": "2026-12-29 23:06:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eidolon+<version>&body=###%20Engine%20name%0AEidolon%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A performant NNUE-powered chess engine written in Rust.",
     "descriptionShort": "A performant NNUE-powered chess engine written in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
