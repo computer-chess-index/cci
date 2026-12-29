@@ -3,8 +3,10 @@
     "Name": "DON",
     "Author": null,
     "Home": "https://github.com/ehsanrashid/DON",
-    "Generated": "2026-12-29 17:10:15",
+    "Generated": "2026-12-29 23:03:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DON+<version>&body=###%20Engine%20name%0ADON%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ehsanrashid/DON/main/DON-logo.png",
     "description": "DON is a free and strong UCI chess engine that analyzes chess positions and computes the optimal moves.",
     "descriptionShort": "DON is a free and strong UCI chess engine that analyzes chess positions and computes the optimal moves.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
