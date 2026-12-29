@@ -3,7 +3,7 @@
     "Name": "Grandroque",
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-28 06:20:29",
+    "Generated": "2026-12-29 06:20:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
     "description": null,
     "descriptionShort": null,
@@ -34,8 +34,8 @@
           "Version": "8.4",
           "Published": "2026-12-19",
           "STC": 3200,
-          "LTC": 3418,
-          "VLTC": 3503,
+          "LTC": 3422,
+          "VLTC": 3491,
           "Comment": null
         }
       ]
@@ -47,9 +47,9 @@
         {
           "Version": "8.4",
           "Published": "2026-12-19",
-          "STC": 3355,
+          "STC": 3345,
           "LTC": 3548,
-          "VLTC": 3542,
+          "VLTC": 3541,
           "Comment": null
         }
       ]
@@ -65,7 +65,7 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3542,
+      "Elo": 3541,
       "Range": 82,
       "Matches": 44,
       "Score": "67%",
@@ -76,34 +76,45 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3503,
-      "Range": 59,
-      "Matches": 88,
-      "Score": "65%",
-      "AverageOpponentElo": 3295.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "8.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3418,
-      "Range": 45,
-      "Matches": 128,
-      "Score": "56%",
-      "AverageOpponentElo": 3345.0,
-      "Draws": "72%"
+      "Elo": 3491,
+      "Range": 43,
+      "Matches": 148,
+      "Score": "58%",
+      "AverageOpponentElo": 3376.0,
+      "Draws": "69%"
     },
     {
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3548,
-      "Range": 95,
-      "Matches": 36,
-      "Score": "72%",
-      "AverageOpponentElo": 3252.0,
-      "Draws": "56%"
+      "Range": 88,
+      "Matches": 40,
+      "Score": "70%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "60%"
+    },
+    {
+      "Version": "8.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3422,
+      "Range": 43,
+      "Matches": 140,
+      "Score": "56%",
+      "AverageOpponentElo": 3352.0,
+      "Draws": "73%"
+    },
+    {
+      "Version": "8.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3345,
+      "Range": 78,
+      "Matches": 44,
+      "Score": "53%",
+      "AverageOpponentElo": 3258.0,
+      "Draws": "66%"
     },
     {
       "Version": "8.4",
@@ -111,21 +122,10 @@
       "Variant": "E1",
       "Elo": 3200,
       "Range": 34,
-      "Matches": 236,
+      "Matches": 240,
       "Score": "54%",
       "AverageOpponentElo": 3160.0,
       "Draws": "60%"
-    },
-    {
-      "Version": "8.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3355,
-      "Range": 83,
-      "Matches": 40,
-      "Score": "55%",
-      "AverageOpponentElo": 3249.0,
-      "Draws": "65%"
     }
   ],
   "TestConditions": {
