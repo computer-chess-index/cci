@@ -3,8 +3,9 @@
     "Name": "Beast-CPP",
     "Author": null,
     "Home": "https://github.com/MARLIN-Tools/Beast-CPP",
-    "Generated": "2026-12-29 16:46:11",
+    "Generated": "2026-12-29 22:40:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beast-CPP+<version>&body=###%20Engine%20name%0ABeast-CPP%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "UCI-compatible C++ chess engine with:",
     "descriptionShort": "UCI-compatible C++ chess engine with:",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
