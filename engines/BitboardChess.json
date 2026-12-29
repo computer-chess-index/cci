@@ -3,8 +3,9 @@
     "Name": "BitboardChess",
     "Author": null,
     "Home": "https://github.com/billjordanchess/Bitboard-Chess",
-    "Generated": "2026-12-29 16:48:00",
+    "Generated": "2026-12-29 22:42:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BitboardChess+<version>&body=###%20Engine%20name%0ABitboardChess%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "Simple C++ chess playing program which uses bitboards.",
     "descriptionShort": "Simple C++ chess playing program which uses bitboards.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
