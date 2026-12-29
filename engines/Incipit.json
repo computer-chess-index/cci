@@ -3,10 +3,11 @@
     "Name": "Incipit",
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/incipit",
-    "Generated": "2026-12-29 06:25:56",
+    "Generated": "2026-12-29 17:30:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Incipit+<version>&body=###%20Engine%20name%0AIncipit%0A%0A###%20Version%0A0.7.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Incipit is an experimental chess engine by Adam Twiss, author of Coda. Coda, and its predecessor GoChess, were some of the first chess engines developed entirely using AI coding agents.",
+    "descriptionShort": "Incipit is an experimental chess engine by Adam Twiss, author of Coda. Coda, and its predecessor GoChess, were some of the first chess engines developed entirely using AI coding agents.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -172,17 +173,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3596,
-      "Range": 29,
-      "Matches": 262,
-      "Score": "51%",
-      "AverageOpponentElo": 3590.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3656,
       "Range": 44,
@@ -193,14 +183,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3553,
+      "Elo": 3596,
       "Range": 29,
-      "Matches": 274,
+      "Matches": 262,
       "Score": "51%",
-      "AverageOpponentElo": 3548.0,
-      "Draws": "81%"
+      "AverageOpponentElo": 3590.0,
+      "Draws": "90%"
     },
     {
       "Version": "0.6.0",
@@ -215,14 +205,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3517,
-      "Range": 33,
-      "Matches": 224,
-      "Score": "50%",
-      "AverageOpponentElo": 3509.0,
-      "Draws": "78%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3553,
+      "Range": 29,
+      "Matches": 274,
+      "Score": "51%",
+      "AverageOpponentElo": 3548.0,
+      "Draws": "81%"
     },
     {
       "Version": "0.6.0",
@@ -234,6 +224,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3402.0,
       "Draws": "73%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3517,
+      "Range": 33,
+      "Matches": 224,
+      "Score": "50%",
+      "AverageOpponentElo": 3509.0,
+      "Draws": "78%"
     },
     {
       "Version": "0.5.0",
