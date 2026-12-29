@@ -3,8 +3,10 @@
     "Name": "GopherCheck",
     "Author": "Stephen Lovell",
     "Home": "https://github.com/stephenjlovell/gopher_check",
-    "Generated": "2026-12-29 17:24:31",
+    "Generated": "2026-12-29 23:16:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GopherCheck+<version>&body=###%20Engine%20name%0AGopherCheck%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "An open-source, UCI chess engine written in Go!",
     "descriptionShort": "An open-source, UCI chess engine written in Go!",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "Other",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
