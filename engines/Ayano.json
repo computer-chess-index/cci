@@ -3,8 +3,9 @@
     "Name": "Ayano",
     "Author": "Jonathan Adriel Garcia Estrella",
     "Home": "https://github.com/CloseNoJona/ayano",
-    "Generated": "2026-12-29 16:44:48",
+    "Generated": "2026-12-29 22:38:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ayano+<version>&body=###%20Engine%20name%0AAyano%0A%0A###%20Version%0A0.11.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "UCI chess engine in C++20 with its own NNUE, written by an AI",
     "descriptionShort": "UCI chess engine in C++20 with its own NNUE, written by an AI",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -85,17 +86,6 @@
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3582,
-      "Range": 43,
-      "Matches": 140,
-      "Score": "61%",
-      "AverageOpponentElo": 3437.0,
-      "Draws": "76%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3530,
       "Range": 30,
@@ -103,6 +93,17 @@
       "Score": "59%",
       "AverageOpponentElo": 3379.0,
       "Draws": "75%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3582,
+      "Range": 43,
+      "Matches": 140,
+      "Score": "61%",
+      "AverageOpponentElo": 3437.0,
+      "Draws": "76%"
     },
     {
       "Version": "0.11.0",
