@@ -3,8 +3,10 @@
     "Name": "Eggnog",
     "Author": "Levi Gibson",
     "Home": "https://github.com/LeviGibson/eggnog-chess-engine",
-    "Generated": "2026-12-29 17:12:51",
+    "Generated": "2026-12-29 23:06:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eggnog+<version>&body=###%20Engine%20name%0AEggnog%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/eggnog-chess-engine",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "eggnog-chess-engine is an NNUE-based chess engine written by Levi Gibson.",
     "descriptionShort": "eggnog-chess-engine is an NNUE-based chess engine written by Levi Gibson.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
