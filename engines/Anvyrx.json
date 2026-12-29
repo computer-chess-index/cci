@@ -3,7 +3,7 @@
     "Name": "Anvyrx",
     "Author": "Anirudh ",
     "Home": "https://github.com/AnirudhRao-24/ANVYRX",
-    "Generated": "2026-12-29 17:08:24",
+    "Generated": "2026-12-29 16:41:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anvyrx+<version>&body=###%20Engine%20name%0AAnvyrx%0A%0A###%20Version%0A3.4.1",
     "Logo": "https://raw.githubusercontent.com/AnirudhRao-24/ANVYRX/main/assets/logo.png",
     "description": "A 64-bit bitboard + AVX-512/AVX2 SIMD NNUE Java UCI chess engine — rated 3,578 ± 28 CCRL Ordo (10+0.1) and 3,529 ± 27 (8+0.08) across 240 games against 3,425–3,632 anchors.",
@@ -90,17 +90,6 @@
     {
       "Version": "3.4.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3263,
-      "Range": 74,
-      "Matches": 52,
-      "Score": "60%",
-      "AverageOpponentElo": 3154.0,
-      "Draws": "54%"
-    },
-    {
-      "Version": "3.4.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3123,
       "Range": 31,
@@ -111,14 +100,14 @@
     },
     {
       "Version": "3.4.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3133,
-      "Range": 30,
-      "Matches": 310,
-      "Score": "45%",
-      "AverageOpponentElo": 3171.0,
-      "Draws": "52%"
+      "Elo": 3263,
+      "Range": 74,
+      "Matches": 52,
+      "Score": "60%",
+      "AverageOpponentElo": 3154.0,
+      "Draws": "54%"
     },
     {
       "Version": "3.4.1",
@@ -133,14 +122,14 @@
     },
     {
       "Version": "3.4.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2703,
-      "Range": 41,
-      "Matches": 184,
-      "Score": "48%",
-      "AverageOpponentElo": 2716.0,
-      "Draws": "36%"
+      "Elo": 3133,
+      "Range": 30,
+      "Matches": 310,
+      "Score": "45%",
+      "AverageOpponentElo": 3171.0,
+      "Draws": "52%"
     },
     {
       "Version": "3.4.1",
@@ -152,6 +141,17 @@
       "Score": "55%",
       "AverageOpponentElo": 2402.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "3.4.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2703,
+      "Range": 41,
+      "Matches": 184,
+      "Score": "48%",
+      "AverageOpponentElo": 2716.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
