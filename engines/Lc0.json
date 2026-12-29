@@ -3,10 +3,11 @@
     "Name": "Lc0",
     "Author": "https://lczero.org/",
     "Home": "https://github.com/LeelaChessZero/lc0",
-    "Generated": "2026-12-29 06:34:29",
+    "Generated": "2026-12-29 17:40:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lc0+<version>&body=###%20Engine%20name%0ALc0%0A%0A###%20Version%0A0.32.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Lc0 is a UCI-compliant chess engine designed to play chess via neural network, specifically those of the LeelaChessZero project.",
+    "descriptionShort": "Lc0 is a UCI-compliant chess engine designed to play chess via neural network, specifically those of the LeelaChessZero project.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -348,6 +349,17 @@
     {
       "Version": "0.32.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2408,
+      "Range": 21,
+      "Matches": 814,
+      "Score": "49%",
+      "AverageOpponentElo": 2415.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "0.32.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2245,
       "Range": 30,
@@ -366,17 +378,6 @@
       "Score": "40%",
       "AverageOpponentElo": 2163.0,
       "Draws": "20%"
-    },
-    {
-      "Version": "0.32.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2408,
-      "Range": 21,
-      "Matches": 814,
-      "Score": "49%",
-      "AverageOpponentElo": 2415.0,
-      "Draws": "24%"
     },
     {
       "Version": "0.29.0",
