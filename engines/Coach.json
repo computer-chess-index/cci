@@ -3,8 +3,10 @@
     "Name": "Coach",
     "Author": "Craig Ruddell",
     "Home": "https://github.com/sirslice71/Coach-Chess-Engine",
-    "Generated": "2026-12-29 17:03:02",
+    "Generated": "2026-12-29 22:57:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coach+<version>&body=###%20Engine%20name%0ACoach%0A%0A###%20Version%0A2.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Coach is an open-source JavaScript chess engine built to play strong chess, with a browser interface and UCI engine mode.",
     "descriptionShort": "Coach is an open-source JavaScript chess engine built to play strong chess, with a browser interface and UCI engine mode.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -193,17 +195,6 @@
     {
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1652,
-      "Range": 43,
-      "Matches": 188,
-      "Score": "49%",
-      "AverageOpponentElo": 1663.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1748,
       "Range": 60,
@@ -214,14 +205,14 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1528,
-      "Range": 35,
-      "Matches": 296,
-      "Score": "53%",
-      "AverageOpponentElo": 1500.0,
-      "Draws": "22%"
+      "Elo": 1652,
+      "Range": 43,
+      "Matches": 188,
+      "Score": "49%",
+      "AverageOpponentElo": 1663.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0.1",
@@ -236,13 +227,13 @@
     },
     {
       "Version": "1.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1180,
-      "Range": 42,
-      "Matches": 196,
-      "Score": "50%",
-      "AverageOpponentElo": 1179.0,
+      "Elo": 1528,
+      "Range": 35,
+      "Matches": 296,
+      "Score": "53%",
+      "AverageOpponentElo": 1500.0,
       "Draws": "22%"
     },
     {
@@ -255,6 +246,17 @@
       "Score": "53%",
       "AverageOpponentElo": 1288.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1180,
+      "Range": 42,
+      "Matches": 196,
+      "Score": "50%",
+      "AverageOpponentElo": 1179.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.0.0",
