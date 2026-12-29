@@ -3,10 +3,11 @@
     "Name": "Obsidian",
     "Author": "Gabriele Lombardo",
     "Home": "https://github.com/gab8192/Obsidian",
-    "Generated": "2026-12-29 06:49:13",
+    "Generated": "2026-12-29 17:57:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Obsidian+<version>&body=###%20Engine%20name%0AObsidian%0A%0A###%20Version%0A16.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "A top tier UCI chess engine written in c++, that I started developing in april 2023.",
+    "descriptionShort": "A top tier UCI chess engine written in c++, that I started developing in april 2023.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -217,17 +218,6 @@
     {
       "Version": "16.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3571,
-      "Range": 17,
-      "Matches": 800,
-      "Score": "51%",
-      "AverageOpponentElo": 3564.0,
-      "Draws": "89%"
-    },
-    {
-      "Version": "16.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3580,
       "Range": 26,
@@ -235,6 +225,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3582.0,
       "Draws": "85%"
+    },
+    {
+      "Version": "16.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3571,
+      "Range": 17,
+      "Matches": 800,
+      "Score": "51%",
+      "AverageOpponentElo": 3564.0,
+      "Draws": "89%"
     },
     {
       "Version": "16.0",
@@ -250,17 +251,6 @@
     {
       "Version": "16.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3449,
-      "Range": 14,
-      "Matches": 1196,
-      "Score": "49%",
-      "AverageOpponentElo": 3451.0,
-      "Draws": "76%"
-    },
-    {
-      "Version": "16.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3378,
       "Range": 20,
@@ -268,6 +258,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3393.0,
       "Draws": "74%"
+    },
+    {
+      "Version": "16.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3449,
+      "Range": 14,
+      "Matches": 1196,
+      "Score": "49%",
+      "AverageOpponentElo": 3451.0,
+      "Draws": "76%"
     },
     {
       "Version": "15.0",
