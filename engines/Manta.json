@@ -3,8 +3,10 @@
     "Name": "Manta",
     "Author": null,
     "Home": "https://github.com/maelic13/manta",
-    "Generated": "2026-12-29 17:45:10",
+    "Generated": "2026-12-29 23:35:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Manta+<version>&body=###%20Engine%20name%0AManta%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/maelic13/manta/master/logo/manta_light.png",
     "description": "Manta is a strong, open-source UCI chess engine written in Zig. It provides the chess-playing engine only; use it with a UCI-compatible chess interface for a graphical board, game management and engine matches.",
     "descriptionShort": "Manta is a strong, open-source UCI chess engine written in Zig. It provides the chess-playing engine only; use it with a UCI-compatible chess interface for a graphical board, game management and engine matches.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
