@@ -3,8 +3,10 @@
     "Name": "Onslaught",
     "Author": "Kai Chung",
     "Home": "https://github.com/kachhy/Onslaught",
-    "Generated": "2026-12-29 17:58:00",
+    "Generated": "2026-12-29 23:47:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onslaught+<version>&body=###%20Engine%20name%0AOnslaught%0A%0A###%20Version%0A2.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/kachhy/Onslaught/main/img/onslaught.png",
     "description": "Onslaught is a Universal Chess Interface (UCI) compliant chess engine developed in C++.",
     "descriptionShort": "Onslaught is a Universal Chess Interface (UCI) compliant chess engine developed in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
