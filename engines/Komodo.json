@@ -3,8 +3,10 @@
     "Name": "Komodo",
     "Author": "Dailey Don, Lefler Mark, Kaufmann Larry",
     "Home": null,
-    "Generated": "2026-12-29 17:38:25",
+    "Generated": "2026-12-29 23:29:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Komodo+<version>&body=###%20Engine%20name%0AKomodo%0A%0A###%20Version%0A14.1",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": null,
     "description": null,
     "descriptionShort": null,
@@ -74,6 +76,17 @@
     {
       "Version": "14.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3295,
+      "Range": 23,
+      "Matches": 504,
+      "Score": "52%",
+      "AverageOpponentElo": 3278.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "14.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3335,
       "Range": 12,
@@ -95,14 +108,14 @@
     },
     {
       "Version": "14.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3295,
-      "Range": 23,
-      "Matches": 504,
-      "Score": "52%",
-      "AverageOpponentElo": 3278.0,
-      "Draws": "61%"
+      "Elo": 3231,
+      "Range": 24,
+      "Matches": 494,
+      "Score": "50%",
+      "AverageOpponentElo": 3221.0,
+      "Draws": "52%"
     },
     {
       "Version": "14.1",
@@ -128,14 +141,14 @@
     },
     {
       "Version": "14.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3231,
-      "Range": 24,
-      "Matches": 494,
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3016,
+      "Range": 12,
+      "Matches": 1978,
       "Score": "50%",
-      "AverageOpponentElo": 3221.0,
-      "Draws": "52%"
+      "AverageOpponentElo": 3008.0,
+      "Draws": "46%"
     },
     {
       "Version": "14.1",
@@ -158,17 +171,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2907.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "14.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3016,
-      "Range": 12,
-      "Matches": 1978,
-      "Score": "50%",
-      "AverageOpponentElo": 3008.0,
-      "Draws": "46%"
     }
   ],
   "TestConditions": {
