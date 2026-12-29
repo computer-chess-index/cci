@@ -3,8 +3,9 @@
     "Name": "Bitchess",
     "Author": "Jason Đỗ",
     "Home": "https://github.com/JasonFoster0809/ChessAI4F",
-    "Generated": "2026-12-29 16:48:04",
+    "Generated": "2026-12-29 22:42:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitchess+<version>&body=###%20Engine%20name%0ABitchess%0A%0A###%20Version%0A1.0.1",
+    "LichessBot": "https://lichess.org/@/ChessAI4F",
     "Logo": null,
     "description": "BitChess is a C++17 UCI chess engine featuring SIMD-accelerated NNUE evaluation (LCNNUE01 / LCNNUE02), Fathom Syzygy tablebase probing, Lazy SMP search, and SPSA-tuned heuristics.",
     "descriptionShort": "BitChess is a C++17 UCI chess engine featuring SIMD-accelerated NNUE evaluation (LCNNUE01 / LCNNUE02), Fathom Syzygy tablebase probing, Lazy SMP search, and SPSA-tuned heuristics.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -198,17 +199,6 @@
     {
       "Version": "0.9.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3347,
-      "Range": 25,
-      "Matches": 394,
-      "Score": "48%",
-      "AverageOpponentElo": 3357.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "0.9.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3422,
       "Range": 74,
@@ -219,14 +209,14 @@
     },
     {
       "Version": "0.9.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3271,
-      "Range": 31,
-      "Matches": 270,
-      "Score": "51%",
-      "AverageOpponentElo": 3266.0,
-      "Draws": "67%"
+      "Elo": 3347,
+      "Range": 25,
+      "Matches": 394,
+      "Score": "48%",
+      "AverageOpponentElo": 3357.0,
+      "Draws": "71%"
     },
     {
       "Version": "0.9.7",
@@ -241,14 +231,14 @@
     },
     {
       "Version": "0.9.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3082,
-      "Range": 34,
-      "Matches": 248,
-      "Score": "53%",
-      "AverageOpponentElo": 3055.0,
-      "Draws": "52%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3271,
+      "Range": 31,
+      "Matches": 270,
+      "Score": "51%",
+      "AverageOpponentElo": 3266.0,
+      "Draws": "67%"
     },
     {
       "Version": "0.9.7",
@@ -260,6 +250,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2920.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "0.9.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3082,
+      "Range": 34,
+      "Matches": 248,
+      "Score": "53%",
+      "AverageOpponentElo": 3055.0,
+      "Draws": "52%"
     },
     {
       "Version": "0.9.4",
