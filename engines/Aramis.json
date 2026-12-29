@@ -3,8 +3,9 @@
     "Name": "Aramis",
     "Author": "Federico Saitta",
     "Home": "https://github.com/FedericoSaitta/Chess-Engine-in-cpp",
-    "Generated": "2026-12-29 16:41:54",
+    "Generated": "2026-12-29 22:35:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aramis+<version>&body=###%20Engine%20name%0AAramis%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Aramis-Bot",
     "Logo": "https://raw.githubusercontent.com/FedericoSaitta/Chess-Engine-in-cpp/master/AramisLogo.png",
     "description": "Aramis is an uci-compliant chess engine that does not have its own GUI. This project has been largely inspired by my previously built python chess engine which I estimate to play around 1400 - 1500 ELO.",
     "descriptionShort": "Aramis is an uci-compliant chess engine that does not have its own GUI. This project has been largely inspired by my previously built python chess engine which I estimate to play around 1400 - 1500 ELO.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
