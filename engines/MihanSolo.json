@@ -3,10 +3,11 @@
     "Name": "MihanSolo",
     "Author": "Benaragama Mihan",
     "Home": "https://github.com/montypylons/mihansolo_bot",
-    "Generated": "2026-12-29 06:41:13",
+    "Generated": "2026-12-29 17:47:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MihanSolo+<version>&body=###%20Engine%20name%0AMihanSolo%0A%0A###%20Version%0A9.0.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "MihanSolo chess engine, not a stockfish/leela clone. C++ based engine, decent but not great strength as far as engines go",
+    "descriptionShort": "MihanSolo chess engine, not a stockfish/leela clone. C++ based engine, decent but not great strength as far as engines go",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -179,6 +180,17 @@
     {
       "Version": "9.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1224,
+      "Range": 24,
+      "Matches": 682,
+      "Score": "54%",
+      "AverageOpponentElo": 1169.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "9.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1206,
       "Range": 37,
@@ -197,17 +209,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1208.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "9.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1224,
-      "Range": 24,
-      "Matches": 682,
-      "Score": "54%",
-      "AverageOpponentElo": 1169.0,
-      "Draws": "29%"
     }
   ],
   "TestConditions": {
