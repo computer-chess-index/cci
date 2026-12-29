@@ -3,8 +3,9 @@
     "Name": "Soomi",
     "Author": "Otto Laukkanen",
     "Home": "https://github.com/Koma1867/Soomi-V1-Chess-engine-in-golang",
-    "Generated": "2026-12-29 07:12:38",
+    "Generated": "2026-12-29 18:24:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Soomi+<version>&body=###%20Engine%20name%0ASoomi%0A%0A###%20Version%0A1.2.0B",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -141,17 +142,6 @@
     {
       "Version": "1.2.0B",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2311,
-      "Range": 35,
-      "Matches": 302,
-      "Score": "55%",
-      "AverageOpponentElo": 2237.0,
-      "Draws": "23%"
-    },
-    {
-      "Version": "1.2.0B",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2267,
       "Range": 29,
@@ -170,6 +160,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2379.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "1.2.0B",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2311,
+      "Range": 35,
+      "Matches": 302,
+      "Score": "55%",
+      "AverageOpponentElo": 2237.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.2.0B",
