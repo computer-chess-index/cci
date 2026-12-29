@@ -3,8 +3,10 @@
     "Name": "Dolphin",
     "Author": "Nguyễn Viết Huy",
     "Home": "https://github.com/aiagentvn/dolphin",
-    "Generated": "2026-12-29 17:10:11",
+    "Generated": "2026-12-29 23:03:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dolphin+<version>&body=###%20Engine%20name%0ADolphin%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Dolphin is a free, open-source UCI chess engine written in C#. It uses bitboards, a modern alpha-beta search and an NNUE neural-network evaluation that was trained from scratch on Dolphin's own self-play games.",
     "descriptionShort": "Dolphin is a free, open-source UCI chess engine written in C#. It uses bitboards, a modern alpha-beta search and an NNUE neural-network evaluation that was trained from scratch on Dolphin's own self-play games.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
