@@ -3,10 +3,11 @@
     "Name": "Trinity",
     "Author": "Ayman Mikhail",
     "Home": "https://github.com/ayman803/trinity",
-    "Generated": "2026-12-29 07:21:25",
+    "Generated": "2026-12-29 18:33:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Trinity+<version>&body=###%20Engine%20name%0ATrinity%0A%0A###%20Version%0A1.2.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "A UCI chess engine in Rust with an NNUE evaluation.",
+    "descriptionShort": "A UCI chess engine in Rust with an NNUE evaluation.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -151,17 +152,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3422,
-      "Range": 28,
-      "Matches": 334,
-      "Score": "51%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3507,
       "Range": 29,
@@ -169,6 +159,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3445.0,
       "Draws": "72%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3422,
+      "Range": 28,
+      "Matches": 334,
+      "Score": "51%",
+      "AverageOpponentElo": 3387.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.0.0",
