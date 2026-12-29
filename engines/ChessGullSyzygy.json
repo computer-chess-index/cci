@@ -3,8 +3,10 @@
     "Name": "ChessGullSyzygy",
     "Author": null,
     "Home": "https://github.com/Velmarin/Chess-Gull-Syzygy",
-    "Generated": "2026-12-29 16:59:22",
+    "Generated": "2026-12-29 22:53:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGullSyzygy+<version>&body=###%20Engine%20name%0AChessGullSyzygy%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Chess uci engine with support Syzygy tablebassses",
     "descriptionShort": "Chess uci engine with support Syzygy tablebassses",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
