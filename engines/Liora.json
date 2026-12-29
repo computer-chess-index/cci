@@ -3,10 +3,11 @@
     "Name": "Liora",
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-29 06:35:45",
+    "Generated": "2026-12-29 17:41:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Liora is a high-performance, open-source chess engine written in C. It supports the standard Universal Chess Interface (UCI) protocol and can be integrated with popular chess GUIs such as Cutechess, Arena, BanksiaGUI, and Nibbler.",
+    "descriptionShort": "Liora is a high-performance, open-source chess engine written in C. It supports the standard Universal Chess Interface (UCI) protocol and can be integrated with popular chess GUIs such as Cutechess, Arena, BanksiaGUI, and Nibbler.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -95,17 +96,6 @@
     {
       "Version": "11.13",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2542,
-      "Range": 48,
-      "Matches": 142,
-      "Score": "51%",
-      "AverageOpponentElo": 2530.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "11.13",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2507,
       "Range": 33,
@@ -116,14 +106,14 @@
     },
     {
       "Version": "11.13",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2449,
+      "Elo": 2542,
       "Range": 48,
-      "Matches": 150,
-      "Score": "53%",
-      "AverageOpponentElo": 2418.0,
-      "Draws": "27%"
+      "Matches": 142,
+      "Score": "51%",
+      "AverageOpponentElo": 2530.0,
+      "Draws": "30%"
     },
     {
       "Version": "11.13",
@@ -135,6 +125,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2363.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "11.13",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2449,
+      "Range": 48,
+      "Matches": 150,
+      "Score": "53%",
+      "AverageOpponentElo": 2418.0,
+      "Draws": "27%"
     },
     {
       "Version": "11.13",
