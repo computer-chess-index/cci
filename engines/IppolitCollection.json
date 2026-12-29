@@ -3,8 +3,10 @@
     "Name": "IppolitCollection",
     "Author": null,
     "Home": "https://github.com/Frosty54/Ippolit-Collection",
-    "Generated": "2026-12-29 17:31:46",
+    "Generated": "2026-12-29 23:23:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+IppolitCollection+<version>&body=###%20Engine%20name%0AIppolitCollection%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Ippolit engine family",
     "descriptionShort": "Ippolit engine family",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
