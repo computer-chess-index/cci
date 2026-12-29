@@ -3,10 +3,11 @@
     "Name": "Grail",
     "Author": "Jorgen Hanssen",
     "Home": "https://github.com/jorgenhanssen/grail",
-    "Generated": "2026-12-29 06:20:27",
+    "Generated": "2026-12-29 17:24:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grail+<version>&body=###%20Engine%20name%0AGrail%0A%0A###%20Version%0A2.0.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Grail is a hobby chess engine written in Rust. It began as an attempt to make a chess engine and has since become an elaborate system for turning my sanity and electricity bill into Elo.",
+    "descriptionShort": "Grail is a hobby chess engine written in Rust. It began as an attempt to make a chess engine and has since become an elaborate system for turning my sanity and electricity bill into Elo.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -249,17 +250,6 @@
     {
       "Version": "3.1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3231,
-      "Range": 24,
-      "Matches": 456,
-      "Score": "47%",
-      "AverageOpponentElo": 3254.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "3.1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3353,
       "Range": 32,
@@ -270,14 +260,14 @@
     },
     {
       "Version": "3.1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2954,
-      "Range": 30,
-      "Matches": 316,
-      "Score": "50%",
-      "AverageOpponentElo": 2955.0,
-      "Draws": "54%"
+      "Elo": 3231,
+      "Range": 24,
+      "Matches": 456,
+      "Score": "47%",
+      "AverageOpponentElo": 3254.0,
+      "Draws": "63%"
     },
     {
       "Version": "3.1.1",
@@ -288,6 +278,17 @@
       "Matches": 292,
       "Score": "49%",
       "AverageOpponentElo": 3090.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "3.1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2954,
+      "Range": 30,
+      "Matches": 316,
+      "Score": "50%",
+      "AverageOpponentElo": 2955.0,
       "Draws": "54%"
     },
     {
@@ -353,19 +354,8 @@
       "Range": 30,
       "Matches": 316,
       "Score": "51%",
-      "AverageOpponentElo": 2978.0,
+      "AverageOpponentElo": 2977.0,
       "Draws": "49%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3289,
-      "Range": 29,
-      "Matches": 312,
-      "Score": "49%",
-      "AverageOpponentElo": 3295.0,
-      "Draws": "69%"
     },
     {
       "Version": "3.0.0",
@@ -380,14 +370,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3186,
-      "Range": 25,
-      "Matches": 426,
-      "Score": "51%",
-      "AverageOpponentElo": 3177.0,
-      "Draws": "59%"
+      "Elo": 3289,
+      "Range": 29,
+      "Matches": 312,
+      "Score": "49%",
+      "AverageOpponentElo": 3295.0,
+      "Draws": "69%"
     },
     {
       "Version": "3.0.0",
@@ -402,14 +392,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3017,
-      "Range": 37,
-      "Matches": 216,
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3186,
+      "Range": 25,
+      "Matches": 426,
       "Score": "51%",
-      "AverageOpponentElo": 3008.0,
-      "Draws": "45%"
+      "AverageOpponentElo": 3177.0,
+      "Draws": "59%"
     },
     {
       "Version": "3.0.0",
@@ -421,6 +411,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2838.0,
       "Draws": "46%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3017,
+      "Range": 37,
+      "Matches": 216,
+      "Score": "51%",
+      "AverageOpponentElo": 3008.0,
+      "Draws": "45%"
     },
     {
       "Version": "2.0.1",
