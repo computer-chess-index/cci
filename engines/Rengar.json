@@ -3,8 +3,10 @@
     "Name": "Rengar",
     "Author": "Thomas Swayze",
     "Home": "https://github.com/teswayze/rengar",
-    "Generated": "2026-12-29 18:10:26",
+    "Generated": "2026-12-29 23:58:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rengar+<version>&body=###%20Engine%20name%0ARengar%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/MisterRengar",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A chess engine using a small neural network written in C++. Play me on lichess!",
     "descriptionShort": "A chess engine using a small neural network written in C++. Play me on lichess!",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
