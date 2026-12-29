@@ -3,8 +3,10 @@
     "Name": "Prune",
     "Author": "Thomas Girolami",
     "Home": "https://github.com/tgirolami09/Prune",
-    "Generated": "2026-12-29 18:05:58",
+    "Generated": "2026-12-29 23:54:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prune+<version>&body=###%20Engine%20name%0APrune%0A%0A###%20Version%0A4.0.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/tgirolami09/Prune/main/logo.png",
     "description": "UCI chess engine written in c++",
     "descriptionShort": "UCI chess engine written in c++",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -211,6 +213,17 @@
     {
       "Version": "4.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3518,
+      "Range": 24,
+      "Matches": 400,
+      "Score": "50%",
+      "AverageOpponentElo": 3518.0,
+      "Draws": "85%"
+    },
+    {
+      "Version": "4.0.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3576,
       "Range": 33,
@@ -232,14 +245,14 @@
     },
     {
       "Version": "4.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3518,
+      "Elo": 3457,
       "Range": 24,
-      "Matches": 400,
-      "Score": "50%",
-      "AverageOpponentElo": 3518.0,
-      "Draws": "85%"
+      "Matches": 418,
+      "Score": "51%",
+      "AverageOpponentElo": 3451.0,
+      "Draws": "75%"
     },
     {
       "Version": "4.0.1",
@@ -265,28 +278,6 @@
     },
     {
       "Version": "4.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3457,
-      "Range": 24,
-      "Matches": 418,
-      "Score": "51%",
-      "AverageOpponentElo": 3451.0,
-      "Draws": "75%"
-    },
-    {
-      "Version": "4.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3189,
-      "Range": 22,
-      "Matches": 578,
-      "Score": "48%",
-      "AverageOpponentElo": 3202.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "4.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3263,
@@ -308,15 +299,15 @@
       "Draws": "63%"
     },
     {
-      "Version": "3.2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "4.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3352,
-      "Range": 32,
-      "Matches": 264,
-      "Score": "54%",
-      "AverageOpponentElo": 3289.0,
-      "Draws": "66%"
+      "Elo": 3189,
+      "Range": 22,
+      "Matches": 578,
+      "Score": "48%",
+      "AverageOpponentElo": 3202.0,
+      "Draws": "61%"
     },
     {
       "Version": "3.2.1",
@@ -339,6 +330,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3371.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "3.2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3352,
+      "Range": 32,
+      "Matches": 264,
+      "Score": "54%",
+      "AverageOpponentElo": 3289.0,
+      "Draws": "66%"
     },
     {
       "Version": "3.2.1",
