@@ -3,10 +3,11 @@
     "Name": "Lolbot",
     "Author": "Lorentz Vedeler",
     "Home": "https://github.com/loldot/lolbot",
-    "Generated": "2026-12-29 06:36:27",
+    "Generated": "2026-12-29 17:42:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lolbot+<version>&body=###%20Engine%20name%0ALolbot%0A%0A###%20Version%0A0.3.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Chess engine",
+    "descriptionShort": "Chess engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -146,6 +147,17 @@
     {
       "Version": "0.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2444,
+      "Range": 26,
+      "Matches": 524,
+      "Score": "51%",
+      "AverageOpponentElo": 2422.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "0.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2516,
       "Range": 37,
@@ -167,14 +179,14 @@
     },
     {
       "Version": "0.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2444,
-      "Range": 26,
-      "Matches": 524,
-      "Score": "51%",
-      "AverageOpponentElo": 2422.0,
-      "Draws": "24%"
+      "Elo": 2408,
+      "Range": 25,
+      "Matches": 542,
+      "Score": "53%",
+      "AverageOpponentElo": 2384.0,
+      "Draws": "23%"
     },
     {
       "Version": "0.3.1",
@@ -200,14 +212,14 @@
     },
     {
       "Version": "0.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2408,
+      "Elo": 2090,
       "Range": 25,
-      "Matches": 542,
-      "Score": "53%",
-      "AverageOpponentElo": 2384.0,
-      "Draws": "23%"
+      "Matches": 556,
+      "Score": "49%",
+      "AverageOpponentElo": 2087.0,
+      "Draws": "22%"
     },
     {
       "Version": "0.3.1",
@@ -230,17 +242,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1997.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "0.3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2090,
-      "Range": 25,
-      "Matches": 556,
-      "Score": "49%",
-      "AverageOpponentElo": 2087.0,
-      "Draws": "22%"
     },
     {
       "Version": "0.2.3",
@@ -311,17 +312,6 @@
     {
       "Version": "0.2.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2029,
-      "Range": 28,
-      "Matches": 468,
-      "Score": "49%",
-      "AverageOpponentElo": 2037.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "0.2.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1940,
       "Range": 45,
@@ -340,6 +330,17 @@
       "Score": "51%",
       "AverageOpponentElo": 1899.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "0.2.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2029,
+      "Range": 28,
+      "Matches": 468,
+      "Score": "49%",
+      "AverageOpponentElo": 2037.0,
+      "Draws": "20%"
     },
     {
       "Version": "0.2.2",
