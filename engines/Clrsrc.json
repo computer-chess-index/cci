@@ -3,8 +3,10 @@
     "Name": "Clrsrc",
     "Author": null,
     "Home": "https://github.com/clrsrc/clrsrc",
-    "Generated": "2026-12-29 17:02:41",
+    "Generated": "2026-12-29 22:56:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clrsrc+<version>&body=###%20Engine%20name%0AClrsrc%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "clrsrc is a strong, original UCI chess engine written from scratch in Rust.",
     "descriptionShort": "clrsrc is a strong, original UCI chess engine written from scratch in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
