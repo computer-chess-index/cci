@@ -3,10 +3,11 @@
     "Name": "Endspiel",
     "Author": "Thilo Horstmann",
     "Home": "https://github.com/thilo11/endspiel",
-    "Generated": "2026-12-29 06:10:53",
+    "Generated": "2026-12-29 17:14:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Endspiel+<version>&body=###%20Engine%20name%0AEndspiel%0A%0A###%20Version%0A2.4.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "A free, open-source chess engine for analysing your games, practising at your own level and running engine matches.",
+    "descriptionShort": "A free, open-source chess engine for analysing your games, practising at your own level and running engine matches.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -244,17 +245,6 @@
     {
       "Version": "2.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3390,
-      "Range": 33,
-      "Matches": 240,
-      "Score": "53%",
-      "AverageOpponentElo": 3314.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "2.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3298,
       "Range": 29,
@@ -265,14 +255,14 @@
     },
     {
       "Version": "2.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3114,
-      "Range": 34,
-      "Matches": 258,
-      "Score": "54%",
-      "AverageOpponentElo": 3060.0,
-      "Draws": "49%"
+      "Elo": 3390,
+      "Range": 33,
+      "Matches": 240,
+      "Score": "53%",
+      "AverageOpponentElo": 3314.0,
+      "Draws": "68%"
     },
     {
       "Version": "2.3.0",
@@ -284,6 +274,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2950.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "2.3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3114,
+      "Range": 34,
+      "Matches": 258,
+      "Score": "54%",
+      "AverageOpponentElo": 3060.0,
+      "Draws": "49%"
     },
     {
       "Version": "2.2.0",
