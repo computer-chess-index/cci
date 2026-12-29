@@ -3,8 +3,9 @@
     "Name": "Chenglite",
     "Author": "Maksym Korzh",
     "Home": "https://github.com/maksimKorzh/Chenglite",
-    "Generated": "2026-12-29 16:56:24",
+    "Generated": "2026-12-29 22:50:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chenglite+<version>&body=###%20Engine%20name%0AChenglite%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "Chenglite is the successor of Chengine - my very first chess engine available at",
     "descriptionShort": "Chenglite is the successor of Chengine - my very first chess engine available at",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
