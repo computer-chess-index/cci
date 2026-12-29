@@ -3,8 +3,9 @@
     "Name": "Aqueval",
     "Author": "Deniz",
     "Home": "https://github.com/scarcities/aqueval-chess",
-    "Generated": "2026-12-29 16:41:41",
+    "Generated": "2026-12-29 22:35:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aqueval+<version>&body=###%20Engine%20name%0AAqueval%0A%0A###%20Version%0A1.1.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "A UCI-compatible chess engine written in Rust (edition 2021). aqueval chess combines legal bitboard move generation, modern game-tree search, and NNUE evaluation.",
     "descriptionShort": "A UCI-compatible chess engine written in Rust (edition 2021). aqueval chess combines legal bitboard move generation, modern game-tree search, and NNUE evaluation.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “usennue”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -114,23 +115,23 @@
     {
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2894,
-      "Range": 38,
-      "Matches": 220,
-      "Score": "55%",
-      "AverageOpponentElo": 2846.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "1.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2807,
       "Range": 28,
       "Matches": 406,
       "Score": "53%",
       "AverageOpponentElo": 2776.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2894,
+      "Range": 38,
+      "Matches": 220,
+      "Score": "55%",
+      "AverageOpponentElo": 2846.0,
       "Draws": "38%"
     }
   ],
