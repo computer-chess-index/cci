@@ -3,8 +3,10 @@
     "Name": "Lizard",
     "Author": "Liam McGuire",
     "Home": "https://github.com/liamt19/Lizard",
-    "Generated": "2026-12-29 17:42:01",
+    "Generated": "2026-12-29 23:32:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/liamt19/Lizard/main/Resources/logo.png",
     "description": "Lizard - A C# chess engine",
     "descriptionShort": "Lizard - A C# chess engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -189,17 +191,6 @@
     {
       "Version": "11.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3529,
-      "Range": 12,
-      "Matches": 1692,
-      "Score": "50%",
-      "AverageOpponentElo": 3530.0,
-      "Draws": "87%"
-    },
-    {
-      "Version": "11.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3615,
       "Range": 36,
@@ -217,6 +208,17 @@
       "Matches": 312,
       "Score": "50%",
       "AverageOpponentElo": 3532.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "11.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3529,
+      "Range": 12,
+      "Matches": 1692,
+      "Score": "50%",
+      "AverageOpponentElo": 3530.0,
       "Draws": "87%"
     },
     {
@@ -255,17 +257,6 @@
     {
       "Version": "11.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3351,
-      "Range": 23,
-      "Matches": 492,
-      "Score": "49%",
-      "AverageOpponentElo": 3360.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "11.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3218,
       "Range": 21,
@@ -286,15 +277,15 @@
       "Draws": "63%"
     },
     {
-      "Version": "11.1.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3507,
-      "Range": 46,
-      "Matches": 112,
-      "Score": "55%",
-      "AverageOpponentElo": 3461.0,
-      "Draws": "80%"
+      "Version": "11.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3351,
+      "Range": 23,
+      "Matches": 492,
+      "Score": "49%",
+      "AverageOpponentElo": 3360.0,
+      "Draws": "66%"
     },
     {
       "Version": "11.1.5",
@@ -320,14 +311,14 @@
     },
     {
       "Version": "11.1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3457,
-      "Range": 32,
-      "Matches": 256,
-      "Score": "57%",
-      "AverageOpponentElo": 3389.0,
-      "Draws": "71%"
+      "Elo": 3507,
+      "Range": 46,
+      "Matches": 112,
+      "Score": "55%",
+      "AverageOpponentElo": 3461.0,
+      "Draws": "80%"
     },
     {
       "Version": "11.1.5",
@@ -353,14 +344,14 @@
     },
     {
       "Version": "11.1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3177,
+      "Elo": 3457,
       "Range": 32,
-      "Matches": 262,
-      "Score": "52%",
-      "AverageOpponentElo": 3152.0,
-      "Draws": "59%"
+      "Matches": 256,
+      "Score": "57%",
+      "AverageOpponentElo": 3389.0,
+      "Draws": "71%"
     },
     {
       "Version": "11.1.5",
@@ -383,6 +374,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3324.0,
       "Draws": "71%"
+    },
+    {
+      "Version": "11.1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3177,
+      "Range": 32,
+      "Matches": 262,
+      "Score": "52%",
+      "AverageOpponentElo": 3152.0,
+      "Draws": "59%"
     },
     {
       "Version": "11.0",
