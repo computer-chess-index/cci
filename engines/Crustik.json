@@ -3,10 +3,11 @@
     "Name": "Crustik",
     "Author": "Dejon Eltahan",
     "Home": "https://github.com/Dejon51/Crustik",
-    "Generated": "2026-12-29 06:03:01",
+    "Generated": "2026-12-29 17:05:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crustik+<version>&body=###%20Engine%20name%0ACrustik%0A%0A###%20Version%0A0.3.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/Dejon51/Crustik/master/Crustik.png",
+    "description": "A Human like Chess Engine",
+    "descriptionShort": "A Human like Chess Engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -203,6 +204,17 @@
     {
       "Version": "0.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2928,
+      "Range": 33,
+      "Matches": 270,
+      "Score": "51%",
+      "AverageOpponentElo": 2916.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "0.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2952,
       "Range": 32,
@@ -224,14 +236,14 @@
     },
     {
       "Version": "0.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2928,
-      "Range": 33,
-      "Matches": 270,
-      "Score": "51%",
-      "AverageOpponentElo": 2916.0,
-      "Draws": "46%"
+      "Elo": 2655,
+      "Range": 34,
+      "Matches": 272,
+      "Score": "50%",
+      "AverageOpponentElo": 2651.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.3.0",
@@ -254,17 +266,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2583.0,
       "Draws": "34%"
-    },
-    {
-      "Version": "0.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2655,
-      "Range": 34,
-      "Matches": 272,
-      "Score": "50%",
-      "AverageOpponentElo": 2651.0,
-      "Draws": "38%"
     }
   ],
   "TestConditions": {
