@@ -3,8 +3,10 @@
     "Name": "chess22k",
     "Author": "Sander Maassen vd Brink",
     "Home": "https://github.com/sandermvdb/chess22k",
-    "Generated": "2026-12-29 16:57:31",
+    "Generated": "2026-12-29 22:52:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+chess22k+<version>&body=###%20Engine%20name%0Achess22k%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/sandermvdb/chess22k/master/logo.png",
     "description": "Chessengine written in Java",
     "descriptionShort": "Chessengine written in Java",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
