@@ -3,10 +3,11 @@
     "Name": "Cinder",
     "Author": "Bruno Dutra",
     "Home": "https://github.com/brunocodutra/cinder",
-    "Generated": "2026-12-29 05:59:35",
+    "Generated": "2026-12-29 17:30:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cinder+<version>&body=###%20Engine%20name%0ACinder%0A%0A###%20Version%0A0.6.1",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/brunocodutra/cinder/master/logo.svg",
+    "description": "Cinder is a hobby chess engine written in Rust.",
+    "descriptionShort": "Cinder is a hobby chess engine written in Rust.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -199,6 +200,17 @@
     {
       "Version": "0.6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3579,
+      "Range": 32,
+      "Matches": 220,
+      "Score": "51%",
+      "AverageOpponentElo": 3573.0,
+      "Draws": "92%"
+    },
+    {
+      "Version": "0.6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3671,
       "Range": 33,
@@ -217,28 +229,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3599.0,
       "Draws": "90%"
-    },
-    {
-      "Version": "0.6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3579,
-      "Range": 32,
-      "Matches": 220,
-      "Score": "51%",
-      "AverageOpponentElo": 3573.0,
-      "Draws": "92%"
-    },
-    {
-      "Version": "0.6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3573,
-      "Range": 25,
-      "Matches": 380,
-      "Score": "50%",
-      "AverageOpponentElo": 3572.0,
-      "Draws": "87%"
     },
     {
       "Version": "0.6.1",
@@ -264,14 +254,14 @@
     },
     {
       "Version": "0.6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3372,
-      "Range": 21,
-      "Matches": 594,
-      "Score": "47%",
-      "AverageOpponentElo": 3390.0,
-      "Draws": "73%"
+      "Elo": 3573,
+      "Range": 25,
+      "Matches": 380,
+      "Score": "50%",
+      "AverageOpponentElo": 3572.0,
+      "Draws": "87%"
     },
     {
       "Version": "0.6.1",
@@ -296,14 +286,14 @@
       "Draws": "81%"
     },
     {
-      "Version": "0.5.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "0.6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3596,
-      "Range": 46,
-      "Matches": 124,
-      "Score": "56%",
-      "AverageOpponentElo": 3449.0,
+      "Elo": 3372,
+      "Range": 21,
+      "Matches": 594,
+      "Score": "47%",
+      "AverageOpponentElo": 3390.0,
       "Draws": "73%"
     },
     {
@@ -330,14 +320,14 @@
     },
     {
       "Version": "0.5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3544,
-      "Range": 52,
-      "Matches": 96,
-      "Score": "58%",
-      "AverageOpponentElo": 3438.0,
-      "Draws": "76%"
+      "Elo": 3596,
+      "Range": 46,
+      "Matches": 124,
+      "Score": "56%",
+      "AverageOpponentElo": 3449.0,
+      "Draws": "73%"
     },
     {
       "Version": "0.5.2",
@@ -360,6 +350,17 @@
       "Score": "67%",
       "AverageOpponentElo": 3313.0,
       "Draws": "61%"
+    },
+    {
+      "Version": "0.5.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3544,
+      "Range": 52,
+      "Matches": 96,
+      "Score": "58%",
+      "AverageOpponentElo": 3438.0,
+      "Draws": "76%"
     },
     {
       "Version": "0.5.2",
