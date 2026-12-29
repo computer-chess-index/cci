@@ -3,7 +3,7 @@
     "Name": "DiscoCheck",
     "Author": "Lucas Braesch",
     "Home": null,
-    "Generated": "2026-12-28 06:06:47",
+    "Generated": "2026-12-29 06:06:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DiscoCheck+<version>&body=###%20Engine%20name%0ADiscoCheck%0A%0A###%20Version%0A5.2.1",
     "description": null,
     "descriptionShort": null,
@@ -66,6 +66,28 @@
     {
       "Version": "5.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2731,
+      "Range": 30,
+      "Matches": 414,
+      "Score": "53%",
+      "AverageOpponentElo": 2628.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "5.2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2680,
+      "Range": 27,
+      "Matches": 488,
+      "Score": "51%",
+      "AverageOpponentElo": 2655.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "5.2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2719,
       "Range": 14,
@@ -76,25 +98,14 @@
     },
     {
       "Version": "5.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2680,
-      "Range": 27,
-      "Matches": 484,
-      "Score": "51%",
-      "AverageOpponentElo": 2655.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "5.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2731,
-      "Range": 30,
-      "Matches": 406,
-      "Score": "53%",
-      "AverageOpponentElo": 2627.0,
-      "Draws": "25%"
+      "Elo": 2464,
+      "Range": 34,
+      "Matches": 318,
+      "Score": "48%",
+      "AverageOpponentElo": 2483.0,
+      "Draws": "23%"
     },
     {
       "Version": "5.2.1",
@@ -117,17 +128,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2398.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "5.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2466,
-      "Range": 34,
-      "Matches": 314,
-      "Score": "49%",
-      "AverageOpponentElo": 2483.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
