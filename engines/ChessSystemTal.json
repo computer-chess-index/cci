@@ -3,8 +3,9 @@
     "Name": "ChessSystemTal",
     "Author": "Chris Wittington",
     "Home": null,
-    "Generated": "2026-12-29 05:58:27",
+    "Generated": "2026-12-29 17:28:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessSystemTal+<version>&body=###%20Engine%20name%0AChessSystemTal%0A%0A###%20Version%0AExtreme",
+    "Logo": null,
     "description": null,
     "descriptionShort": null,
     "AIUsage": null,
@@ -78,17 +79,6 @@
     {
       "Version": "Extreme",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3179,
-      "Range": 23,
-      "Matches": 570,
-      "Score": "53%",
-      "AverageOpponentElo": 3146.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "Extreme",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3236,
       "Range": 24,
@@ -110,14 +100,14 @@
     },
     {
       "Version": "Extreme",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3101,
-      "Range": 24,
-      "Matches": 594,
-      "Score": "52%",
-      "AverageOpponentElo": 3065.0,
-      "Draws": "34%"
+      "Elo": 3179,
+      "Range": 23,
+      "Matches": 570,
+      "Score": "53%",
+      "AverageOpponentElo": 3146.0,
+      "Draws": "44%"
     },
     {
       "Version": "Extreme",
@@ -140,6 +130,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3173.0,
       "Draws": "43%"
+    },
+    {
+      "Version": "Extreme",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3101,
+      "Range": 24,
+      "Matches": 594,
+      "Score": "52%",
+      "AverageOpponentElo": 3065.0,
+      "Draws": "34%"
     },
     {
       "Version": "Extreme",
