@@ -3,7 +3,7 @@
     "Name": "Nemorino",
     "Author": "Christian Guenther",
     "Home": null,
-    "Generated": "2026-12-28 06:46:46",
+    "Generated": "2026-12-29 06:46:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nemorino+<version>&body=###%20Engine%20name%0ANemorino%0A%0A###%20Version%0A6.00",
     "description": null,
     "descriptionShort": null,
@@ -39,7 +39,7 @@
           "Version": "6.00",
           "Published": "2020-09-28",
           "STC": 2896,
-          "LTC": 3179,
+          "LTC": 3181,
           "VLTC": 3248,
           "Comment": null
         }
@@ -125,18 +125,18 @@
       "Variant": "P1",
       "Elo": 3297,
       "Range": 27,
-      "Matches": 390,
+      "Matches": 394,
       "Score": "54%",
-      "AverageOpponentElo": 3259.0,
+      "AverageOpponentElo": 3258.0,
       "Draws": "56%"
     },
     {
       "Version": "6.00",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3179,
+      "Elo": 3181,
       "Range": 22,
-      "Matches": 566,
+      "Matches": 570,
       "Score": "50%",
       "AverageOpponentElo": 3178.0,
       "Draws": "54%"
