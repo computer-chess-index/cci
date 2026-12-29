@@ -3,10 +3,11 @@
     "Name": "chess4j",
     "Author": "James Swafford",
     "Home": "https://github.com/jswaff/chess4j",
-    "Generated": "2026-12-29 05:56:03",
+    "Generated": "2026-12-29 17:25:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+chess4j+<version>&body=###%20Engine%20name%0Achess4j%0A%0A###%20Version%0A6.3",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "an Xboard compatible Java based chess engine",
+    "descriptionShort": "an Xboard compatible Java based chess engine",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -236,6 +237,17 @@
     {
       "Version": "6.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2268,
+      "Range": 51,
+      "Matches": 152,
+      "Score": "43%",
+      "AverageOpponentElo": 2403.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "6.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2263,
       "Range": 50,
@@ -257,14 +269,14 @@
     },
     {
       "Version": "6.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2268,
-      "Range": 51,
-      "Matches": 152,
-      "Score": "43%",
-      "AverageOpponentElo": 2403.0,
-      "Draws": "22%"
+      "Elo": 2114,
+      "Range": 46,
+      "Matches": 186,
+      "Score": "42%",
+      "AverageOpponentElo": 2210.0,
+      "Draws": "20%"
     },
     {
       "Version": "6.2",
@@ -290,14 +302,14 @@
     },
     {
       "Version": "6.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2114,
-      "Range": 46,
-      "Matches": 186,
-      "Score": "42%",
-      "AverageOpponentElo": 2210.0,
-      "Draws": "20%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1534,
+      "Range": 42,
+      "Matches": 222,
+      "Score": "45%",
+      "AverageOpponentElo": 1624.0,
+      "Draws": "15%"
     },
     {
       "Version": "6.2",
@@ -320,17 +332,6 @@
       "Score": "42%",
       "AverageOpponentElo": 1832.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "6.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1534,
-      "Range": 42,
-      "Matches": 222,
-      "Score": "45%",
-      "AverageOpponentElo": 1624.0,
-      "Draws": "15%"
     }
   ],
   "TestConditions": {
