@@ -3,8 +3,9 @@
     "Name": "chai",
     "Author": "Jakob Hackstein",
     "Home": "https://github.com/jakhac/chai",
-    "Generated": "2026-12-29 16:55:10",
+    "Generated": "2026-12-29 22:49:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+chai+<version>&body=###%20Engine%20name%0Achai%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": null,
     "description": "chai is a free UCI compatible chess engine playing at estimated ~2300 elo supporting state-of-the-art NNUE evaluation.",
     "descriptionShort": "chai is a free UCI compatible chess engine playing at estimated ~2300 elo supporting state-of-the-art NNUE evaluation.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by build flag USE_NNUE",
     "NeuralNetwork": "?"
   },
   "Versions": [
