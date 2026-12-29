@@ -3,8 +3,10 @@
     "Name": "Phalanxbb",
     "Author": "Nguyen Hong Pham",
     "Home": "https://github.com/nguyenpham/PhalanxBB",
-    "Generated": "2026-12-29 18:01:37",
+    "Generated": "2026-12-29 23:50:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Phalanxbb+<version>&body=###%20Engine%20name%0APhalanxbb%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/nguyenpham/PhalanxBB/main/icon/phalanx-bb-1024.png",
     "description": "Phalanx BB is a UCI chess engine: Stockfish 19's search with the hand-crafted evaluation of Phalanx XXV (Dušan Dobeš), rewritten on bitboards so that it is fast, and kept exactly as the original computes it.",
     "descriptionShort": "Phalanx BB is a UCI chess engine: Stockfish 19's search with the hand-crafted evaluation of Phalanx XXV (Dušan Dobeš), rewritten on bitboards so that it is fast, and kept exactly as the original computes it.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -109,17 +111,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2750,
-      "Range": 38,
-      "Matches": 240,
-      "Score": "51%",
-      "AverageOpponentElo": 2739.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2642,
       "Range": 36,
@@ -127,6 +118,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2610.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2750,
+      "Range": 38,
+      "Matches": 240,
+      "Score": "51%",
+      "AverageOpponentElo": 2739.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
