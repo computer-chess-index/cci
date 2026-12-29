@@ -3,10 +3,11 @@
     "Name": "Scarlet",
     "Author": "Evan Guerra",
     "Home": "https://github.com/EIG520/scarlet",
-    "Generated": "2026-12-29 07:06:34",
+    "Generated": "2026-12-29 18:16:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scarlet+<version>&body=###%20Engine%20name%0AScarlet%0A%0A###%20Version%0A1.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Scarlet is an open source chess engine that implements most of the UCI protocol. The engine includes an efficient bitboard representation of the gamestate based on the pext and pdep instructions, meaning that zen2 is unsupported.",
+    "descriptionShort": "Scarlet is an open source chess engine that implements most of the UCI protocol. The engine includes an efficient bitboard representation of the gamestate based on the pext and pdep instructions, meaning that zen2 is unsupported.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
@@ -193,6 +194,17 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2468,
+      "Range": 37,
+      "Matches": 250,
+      "Score": "51%",
+      "AverageOpponentElo": 2437.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2461,
       "Range": 40,
@@ -210,17 +222,6 @@
       "Matches": 348,
       "Score": "50%",
       "AverageOpponentElo": 2346.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2468,
-      "Range": 37,
-      "Matches": 250,
-      "Score": "51%",
-      "AverageOpponentElo": 2437.0,
       "Draws": "25%"
     },
     {
