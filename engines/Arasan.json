@@ -3,7 +3,7 @@
     "Name": "Arasan",
     "Author": "Jon Dart",
     "Home": "https://github.com/jdart1/arasan-chess",
-    "Generated": "2026-12-29 17:09:13",
+    "Generated": "2026-12-29 16:41:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arasan+<version>&body=###%20Engine%20name%0AArasan%0A%0A###%20Version%0A26.0",
     "Logo": "https://raw.githubusercontent.com/jdart1/arasan-chess/master/gui/res/ARASAN.ICO",
     "description": "Arasan is a chess engine, that is, a console-based program that plays the game of chess.",
@@ -267,17 +267,6 @@
     {
       "Version": "26.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3317,
-      "Range": 24,
-      "Matches": 426,
-      "Score": "49%",
-      "AverageOpponentElo": 3328.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "26.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3168,
       "Range": 21,
@@ -296,6 +285,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3264.0,
       "Draws": "65%"
+    },
+    {
+      "Version": "26.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3317,
+      "Range": 24,
+      "Matches": 426,
+      "Score": "49%",
+      "AverageOpponentElo": 3328.0,
+      "Draws": "68%"
     },
     {
       "Version": "25.4",
