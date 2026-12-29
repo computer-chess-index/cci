@@ -3,8 +3,10 @@
     "Name": "chessplusplus",
     "Author": "Adam Jedrych",
     "Home": "https://github.com/adajed/chessplusplus",
-    "Generated": "2026-12-29 17:00:10",
+    "Generated": "2026-12-29 22:54:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+chessplusplus+<version>&body=###%20Engine%20name%0Achessplusplus%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A UCI chess engine written in C++.",
     "descriptionShort": "A UCI chess engine written in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
