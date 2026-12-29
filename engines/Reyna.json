@@ -3,8 +3,10 @@
     "Name": "Reyna",
     "Author": "Renz Targa",
     "Home": "https://github.com/renztarga/Reyna",
-    "Generated": "2026-12-29 18:11:04",
+    "Generated": "2026-12-29 23:59:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Reyna+<version>&body=###%20Engine%20name%0AReyna%0A%0A###%20Version%0A1.0",
+    "LichessBot": "https://lichess.org/@/Reyna-Bot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Reyna is a free, open-source, and original UCI chess engine written in Rust. It is a traditional alpha-beta searcher with a hand-crafted evaluation.",
     "descriptionShort": "Reyna is a free, open-source, and original UCI chess engine written in Rust. It is a traditional alpha-beta searcher with a hand-crafted evaluation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
