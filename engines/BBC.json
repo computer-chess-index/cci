@@ -3,8 +3,9 @@
     "Name": "BBC",
     "Author": "Maksym Korzh",
     "Home": "https://github.com/maksimKorzh/bbc",
-    "Generated": "2026-12-29 16:45:49",
+    "Generated": "2026-12-29 22:39:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BBC+<version>&body=###%20Engine%20name%0ABBC%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/maksimKorzh/bbc/master/LOGO.png",
     "description": "UCI chess engine by Code Monkey King",
     "descriptionShort": "UCI chess engine by Code Monkey King",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
