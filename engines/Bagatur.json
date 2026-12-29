@@ -3,8 +3,9 @@
     "Name": "Bagatur",
     "Author": "Krasimir Topchiyski",
     "Home": "https://github.com/bagaturchess/Bagatur",
-    "Generated": "2026-12-29 16:45:08",
+    "Generated": "2026-12-29 22:39:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur+<version>&body=###%20Engine%20name%0ABagatur%0A%0A###%20Version%0A5.5c",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/bagaturchess/Bagatur/master/Resources/bin/engine/logo/Bagatur.jpg",
     "description": "Bagatur chess engine is one of the strongest Java chess engines in the world.",
     "descriptionShort": "Bagatur chess engine is one of the strongest Java chess engines in the world.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "EPL-2.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
