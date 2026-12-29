@@ -3,8 +3,9 @@
     "Name": "Blueproject",
     "Author": "Đặng Ngọc Phướ",
     "Home": "https://github.com/TheUser5056/BlueProject",
-    "Generated": "2026-12-29 16:49:20",
+    "Generated": "2026-12-29 22:43:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blueproject+<version>&body=###%20Engine%20name%0ABlueproject%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
     "Logo": null,
     "description": "BlueProject is an original, open-source UCI chess engine written from scratch in C++17 by TheUser5056.",
     "descriptionShort": "BlueProject is an original, open-source UCI chess engine written from scratch in C++17 by TheUser5056.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN and HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
