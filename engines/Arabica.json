@@ -3,8 +3,9 @@
     "Name": "Arabica",
     "Author": "Genio Mo",
     "Home": "https://github.com/geniomdev/arabica-chess",
-    "Generated": "2026-12-29 16:41:49",
+    "Generated": "2026-12-29 22:35:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arabica+<version>&body=###%20Engine%20name%0AArabica%0A%0A###%20Version%0A0.4.14",
+    "LichessBot": "https://lichess.org/@/ArabicaNNUE",
     "Logo": null,
     "description": "Arabica is a UCI chess engine written from scratch in Rust, with zero dependencies. The engine plays games against itself to produce training data, a built-in trainer learns from those games, and the resulting NNUE is compiled straight into the engine.",
     "descriptionShort": "Arabica is a UCI chess engine written from scratch in Rust, with zero dependencies. The engine plays games against itself to produce training data, a built-in trainer learns from those games, and the resulting NNUE is compiled straight into the engine.",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -279,17 +280,6 @@
     {
       "Version": "0.4.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3009,
-      "Range": 35,
-      "Matches": 236,
-      "Score": "47%",
-      "AverageOpponentElo": 3031.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "0.4.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2882,
       "Range": 35,
@@ -297,6 +287,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2850.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "0.4.12",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3009,
+      "Range": 35,
+      "Matches": 236,
+      "Score": "47%",
+      "AverageOpponentElo": 3031.0,
+      "Draws": "44%"
     },
     {
       "Version": "0.4.7",
@@ -411,17 +412,6 @@
     {
       "Version": "0.4.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2873,
-      "Range": 37,
-      "Matches": 232,
-      "Score": "52%",
-      "AverageOpponentElo": 2826.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "0.4.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2768,
       "Range": 30,
@@ -429,6 +419,17 @@
       "Score": "57%",
       "AverageOpponentElo": 2666.0,
       "Draws": "33%"
+    },
+    {
+      "Version": "0.4.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2873,
+      "Range": 37,
+      "Matches": 232,
+      "Score": "52%",
+      "AverageOpponentElo": 2826.0,
+      "Draws": "39%"
     },
     {
       "Version": "0.3.2",
