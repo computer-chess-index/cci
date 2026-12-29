@@ -3,10 +3,11 @@
     "Name": "Zerog",
     "Author": "Kristian Ekman",
     "Home": "https://github.com/KristianEkman/ZeroG",
-    "Generated": "2026-12-29 07:29:03",
+    "Generated": "2026-12-29 18:41:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zerog+<version>&body=###%20Engine%20name%0AZerog%0A%0A###%20Version%0A1.0.2",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "ZeroG is a high-performance chess engine written in C99, featuring a hybrid board representation, magic bitboards, Zobrist hashing, transposition tables, and a Universal Chess Interface (UCI) protocol engine loop.",
+    "descriptionShort": "ZeroG is a high-performance chess engine written in C99, featuring a hybrid board representation, magic bitboards, Zobrist hashing, transposition tables, and a Universal Chess Interface (UCI) protocol engine loop.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -83,17 +84,6 @@
     {
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2542,
-      "Range": 33,
-      "Matches": 316,
-      "Score": "53%",
-      "AverageOpponentElo": 2480.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "1.0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2592,
       "Range": 39,
@@ -112,6 +102,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2547.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2542,
+      "Range": 33,
+      "Matches": 316,
+      "Score": "53%",
+      "AverageOpponentElo": 2480.0,
+      "Draws": "31%"
     },
     {
       "Version": "1.0.2",
