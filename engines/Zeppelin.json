@@ -3,10 +3,11 @@
     "Name": "Zeppelin",
     "Author": "Jakub Szczerbinski",
     "Home": "https://github.com/jszczerbinsky/zeppelin",
-    "Generated": "2026-12-29 07:28:59",
+    "Generated": "2026-12-29 18:41:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeppelin+<version>&body=###%20Engine%20name%0AZeppelin%0A%0A###%20Version%0A1.5.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/jszczerbinsky/zeppelin/main/logo.png",
+    "description": "Zeppelin is a free, open-source chess engine, compatible with UCI protocol, optimized for x86_64 and aarch64 CPUs, working under Windows and Linux.",
+    "descriptionShort": "Zeppelin is a free, open-source chess engine, compatible with UCI protocol, optimized for x86_64 and aarch64 CPUs, working under Windows and Linux.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -203,17 +204,6 @@
     {
       "Version": "1.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2168,
-      "Range": 32,
-      "Matches": 360,
-      "Score": "46%",
-      "AverageOpponentElo": 2196.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2122,
       "Range": 27,
@@ -235,14 +225,14 @@
     },
     {
       "Version": "1.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1924,
-      "Range": 28,
-      "Matches": 482,
-      "Score": "51%",
-      "AverageOpponentElo": 1922.0,
-      "Draws": "19%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2168,
+      "Range": 32,
+      "Matches": 360,
+      "Score": "46%",
+      "AverageOpponentElo": 2196.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.5.0",
@@ -268,14 +258,14 @@
     },
     {
       "Version": "1.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1721,
-      "Range": 26,
-      "Matches": 524,
-      "Score": "45%",
-      "AverageOpponentElo": 1774.0,
-      "Draws": "22%"
+      "Elo": 1924,
+      "Range": 28,
+      "Matches": 482,
+      "Score": "51%",
+      "AverageOpponentElo": 1922.0,
+      "Draws": "19%"
     },
     {
       "Version": "1.5.0",
@@ -300,14 +290,14 @@
       "Draws": "21%"
     },
     {
-      "Version": "1.4.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "1.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1916,
-      "Range": 35,
-      "Matches": 296,
-      "Score": "60%",
-      "AverageOpponentElo": 1816.0,
+      "Elo": 1721,
+      "Range": 26,
+      "Matches": 524,
+      "Score": "45%",
+      "AverageOpponentElo": 1774.0,
       "Draws": "22%"
     },
     {
@@ -334,14 +324,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1914,
-      "Range": 37,
-      "Matches": 282,
-      "Score": "43%",
-      "AverageOpponentElo": 2007.0,
-      "Draws": "18%"
+      "Elo": 1916,
+      "Range": 35,
+      "Matches": 296,
+      "Score": "60%",
+      "AverageOpponentElo": 1816.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.4.2",
@@ -364,6 +354,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2032.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1914,
+      "Range": 37,
+      "Matches": 282,
+      "Score": "43%",
+      "AverageOpponentElo": 2007.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.4.2",
