@@ -3,8 +3,10 @@
     "Name": "Marty",
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/Marty",
-    "Generated": "2026-12-29 17:45:31",
+    "Generated": "2026-12-29 23:35:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Marty+<version>&body=###%20Engine%20name%0AMarty%0A%0A###%20Version%0A2.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/tedsummers/Marty/main/assets/marty-logo.png",
     "description": "Marty v2 is a standalone, native C11 UCI chess engine inspired by Marty Hirsch's legendary 1998 DOS engine, M-Chess Professional 8.0.",
     "descriptionShort": "Marty v2 is a standalone, native C11 UCI chess engine inspired by Marty Hirsch's legendary 1998 DOS engine, M-Chess Professional 8.0.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -75,17 +77,6 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3330,
-      "Range": 29,
-      "Matches": 348,
-      "Score": "55%",
-      "AverageOpponentElo": 3255.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3405,
       "Range": 31,
@@ -93,6 +84,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3371.0,
       "Draws": "71%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3330,
+      "Range": 29,
+      "Matches": 348,
+      "Score": "55%",
+      "AverageOpponentElo": 3255.0,
+      "Draws": "58%"
     },
     {
       "Version": "2.1",
