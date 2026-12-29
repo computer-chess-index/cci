@@ -3,8 +3,9 @@
     "Name": "Bagatur.Cpp",
     "Author": null,
     "Home": "https://github.com/bagaturchess/Bagatur.cpp",
-    "Generated": "2026-12-29 16:45:12",
+    "Generated": "2026-12-29 22:39:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur.Cpp+<version>&body=###%20Engine%20name%0ABagatur.Cpp%0A%0A###%20Version%0A",
+    "LichessBot": null,
     "Logo": "https://raw.githubusercontent.com/bagaturchess/Bagatur.cpp/main/Bagatur.cpp.png",
     "description": "Port of Bagatur chess engine from Java to C++",
     "descriptionShort": "Port of Bagatur chess engine from Java to C++",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
