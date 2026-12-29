@@ -3,8 +3,10 @@
     "Name": "Gnome",
     "Author": "Thibor Raven",
     "Home": "https://github.com/Thibor/Gnome",
-    "Generated": "2026-12-29 17:23:26",
+    "Generated": "2026-12-29 23:15:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gnome+<version>&body=###%20Engine%20name%0AGnome%0A%0A###%20Version%0A2026.02.08",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Thibor/Gnome/master/Resources/gnome.png",
     "description": "Small uci chess engine 1700 elo.",
     "descriptionShort": "Small uci chess engine 1700 elo.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "Unlicense",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -74,17 +76,6 @@
     {
       "Version": "2026.02.08",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 1582,
-      "Range": 24,
-      "Matches": 588,
-      "Score": "43%",
-      "AverageOpponentElo": 1666.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1516,
       "Range": 35,
@@ -106,14 +97,14 @@
     },
     {
       "Version": "2026.02.08",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 1563,
-      "Range": 22,
-      "Matches": 652,
-      "Score": "49%",
-      "AverageOpponentElo": 1578.0,
-      "Draws": "37%"
+      "Elo": 1582,
+      "Range": 24,
+      "Matches": 588,
+      "Score": "43%",
+      "AverageOpponentElo": 1666.0,
+      "Draws": "35%"
     },
     {
       "Version": "2026.02.08",
@@ -139,6 +130,28 @@
     },
     {
       "Version": "2026.02.08",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1563,
+      "Range": 22,
+      "Matches": 652,
+      "Score": "49%",
+      "AverageOpponentElo": 1578.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "2026.02.08",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1308,
+      "Range": 30,
+      "Matches": 364,
+      "Score": "50%",
+      "AverageOpponentElo": 1305.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "2026.02.08",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1372,
@@ -158,17 +171,6 @@
       "Score": "53%",
       "AverageOpponentElo": 1381.0,
       "Draws": "41%"
-    },
-    {
-      "Version": "2026.02.08",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1308,
-      "Range": 30,
-      "Matches": 364,
-      "Score": "50%",
-      "AverageOpponentElo": 1305.0,
-      "Draws": "36%"
     }
   ],
   "TestConditions": {
