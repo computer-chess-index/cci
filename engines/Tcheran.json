@@ -3,10 +3,11 @@
     "Name": "Tcheran",
     "Author": "Jonathan Gilchrist",
     "Home": "https://github.com/tcheran-chess/tcheran",
-    "Generated": "2026-12-29 07:17:51",
+    "Generated": "2026-12-29 18:29:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tcheran+<version>&body=###%20Engine%20name%0ATcheran%0A%0A###%20Version%0A13.0",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": "https://raw.githubusercontent.com/tcheran-chess/tcheran/master/.github/logo.svg",
+    "description": "Tcheran is a UCI chess (and fischer random chess) engine developed by @jgilchrist and written in Rust.",
+    "descriptionShort": "Tcheran is a UCI chess (and fischer random chess) engine developed by @jgilchrist and written in Rust.",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -374,17 +375,6 @@
     {
       "Version": "13.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3260,
-      "Range": 25,
-      "Matches": 408,
-      "Score": "47%",
-      "AverageOpponentElo": 3285.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "13.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3340,
       "Range": 28,
@@ -403,6 +393,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3383.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "13.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3260,
+      "Range": 25,
+      "Matches": 408,
+      "Score": "47%",
+      "AverageOpponentElo": 3285.0,
+      "Draws": "65%"
     },
     {
       "Version": "12.0",
