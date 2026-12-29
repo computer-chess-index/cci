@@ -3,8 +3,9 @@
     "Name": "Aku",
     "Author": "Hoa T. Vu",
     "Home": "https://github.com/hoavu-cs/aku-chess-engine",
-    "Generated": "2026-12-29 16:37:42",
+    "Generated": "2026-12-29 22:31:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aku+<version>&body=###%20Engine%20name%0AAku%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/AkuBot",
     "Logo": null,
     "description": "An ok UCI chess engine in C++",
     "descriptionShort": "An ok UCI chess engine in C++",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
     "Platforms": "macOS",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
