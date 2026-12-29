@@ -3,10 +3,11 @@
     "Name": "Rudim",
     "Author": "Vishnu Bhagyanath",
     "Home": "https://github.com/znxftw/rudim",
-    "Generated": "2026-12-29 07:04:19",
+    "Generated": "2026-12-29 18:13:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rudim+<version>&body=###%20Engine%20name%0ARudim%0A%0A###%20Version%0A3.0.5",
-    "description": null,
-    "descriptionShort": null,
+    "Logo": null,
+    "description": "Rudim is a UCI compatible chess engine written in Rust which uses Efficiently Updatable Neural Networks (NNUE).",
+    "descriptionShort": "Rudim is a UCI compatible chess engine written in Rust which uses Efficiently Updatable Neural Networks (NNUE).",
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
@@ -269,6 +270,17 @@
     {
       "Version": "3.0.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3046,
+      "Range": 29,
+      "Matches": 348,
+      "Score": "50%",
+      "AverageOpponentElo": 3046.0,
+      "Draws": "49%"
+    },
+    {
+      "Version": "3.0.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2927,
       "Range": 22,
@@ -290,14 +302,14 @@
     },
     {
       "Version": "3.0.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3046,
-      "Range": 29,
-      "Matches": 348,
-      "Score": "50%",
-      "AverageOpponentElo": 3046.0,
-      "Draws": "49%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2857,
+      "Range": 23,
+      "Matches": 564,
+      "Score": "48%",
+      "AverageOpponentElo": 2877.0,
+      "Draws": "43%"
     },
     {
       "Version": "3.0.5",
@@ -323,14 +335,14 @@
     },
     {
       "Version": "3.0.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2857,
-      "Range": 23,
-      "Matches": 564,
+      "Elo": 2552,
+      "Range": 26,
+      "Matches": 500,
       "Score": "48%",
-      "AverageOpponentElo": 2877.0,
-      "Draws": "43%"
+      "AverageOpponentElo": 2570.0,
+      "Draws": "29%"
     },
     {
       "Version": "3.0.5",
@@ -353,17 +365,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2691.0,
       "Draws": "35%"
-    },
-    {
-      "Version": "3.0.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2552,
-      "Range": 26,
-      "Matches": 500,
-      "Score": "48%",
-      "AverageOpponentElo": 2570.0,
-      "Draws": "29%"
     },
     {
       "Version": "3.0.4",
