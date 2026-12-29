@@ -3,8 +3,10 @@
     "Name": "Drofa",
     "Author": "Alexander Litov",
     "Home": "https://github.com/justNo4b/Drofa",
-    "Generated": "2026-12-29 17:11:17",
+    "Generated": "2026-12-29 23:04:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Drofa+<version>&body=###%20Engine%20name%0ADrofa%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/justNo4b/Drofa/master/Logo/Drofa.png",
     "description": "A UCI chess engine written in C++11. Drofa uses AB-search and combines hand-crafted evaluation (HCE) with supplementary NN, that uses King and Pawn (KPNN) positions as inputs (264 -> 16 -> 2).",
     "descriptionShort": "A UCI chess engine written in C++11. Drofa uses AB-search and combines hand-crafted evaluation (HCE) with supplementary NN, that uses King and Pawn (KPNN) positions as inputs (264 -> 16 -> 2).",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "both together: NN output is added to the HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
