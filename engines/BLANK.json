@@ -3,8 +3,9 @@
     "Name": "BLANK",
     "Author": "Ryan Lau",
     "Home": "https://github.com/RyanLauQF/BLANK-Chess",
-    "Generated": "2026-12-29 16:48:40",
+    "Generated": "2026-12-29 22:42:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BLANK+<version>&body=###%20Engine%20name%0ABLANK%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/BLANK_BOT",
     "Logo": null,
     "description": ">_BLANK is a UCI chess engine._",
     "descriptionShort": ">_BLANK is a UCI chess engine._",
@@ -14,9 +15,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
