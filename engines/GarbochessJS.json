@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "GarbochessJS",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/glinscott/Garbochess-JS",
-    "Generated": "2026-12-30 06:17:00",
+    "Generated": "2026-12-30 10:16:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GarbochessJS+<version>&body=###%20Engine%20name%0AGarbochessJS%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): book.bin: 65 KB"
   },
   "Versions": [],
   "Ratings": {
