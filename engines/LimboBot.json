@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "LimboBot",
+    "Aliases": null,
     "Author": "Lombardo Martin",
     "Home": "https://github.com/mlomb/cs-master-thesis",
-    "Generated": "2026-12-30 06:35:02",
+    "Generated": "2026-12-30 10:35:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+LimboBot+<version>&body=###%20Engine%20name%0ALimboBot%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/LimboBot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
