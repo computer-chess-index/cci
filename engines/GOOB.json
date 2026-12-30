@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "GOOB",
+    "Aliases": null,
     "Author": "Gabriel Montes",
     "Home": "https://github.com/Gabrielkaos/ChessEngineGoobC",
-    "Generated": "2026-12-30 06:19:28",
+    "Generated": "2026-12-30 10:19:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GOOB+<version>&body=###%20Engine%20name%0AGOOB%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -53,7 +58,7 @@
           "Published": "2026-12-01",
           "STC": 3155,
           "LTC": 3438,
-          "VLTC": 3472,
+          "VLTC": 3471,
           "Comment": null
         },
         {
@@ -61,7 +66,7 @@
           "Published": "2026-08-17",
           "STC": 2441,
           "LTC": 2870,
-          "VLTC": 2981,
+          "VLTC": 2982,
           "Comment": null
         }
       ]
@@ -107,6 +112,17 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3471,
+      "Range": 32,
+      "Matches": 258,
+      "Score": "54%",
+      "AverageOpponentElo": 3424.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3599,
       "Range": 50,
@@ -114,17 +130,6 @@
       "Score": "56%",
       "AverageOpponentElo": 3534.0,
       "Draws": "72%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3472,
-      "Range": 32,
-      "Matches": 254,
-      "Score": "55%",
-      "AverageOpponentElo": 3424.0,
-      "Draws": "68%"
     },
     {
       "Version": "3.0",
@@ -143,7 +148,7 @@
       "Variant": "E1",
       "Elo": 3438,
       "Range": 26,
-      "Matches": 368,
+      "Matches": 370,
       "Score": "55%",
       "AverageOpponentElo": 3390.0,
       "Draws": "71%"
@@ -196,7 +201,7 @@
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2981,
+      "Elo": 2982,
       "Range": 25,
       "Matches": 484,
       "Score": "49%",
@@ -311,8 +316,8 @@
           3438
         ],
         "VLTC": [
-          2981,
-          3472
+          2982,
+          3471
         ]
       },
       "P1": {
