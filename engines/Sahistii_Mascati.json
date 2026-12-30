@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sahistii_Mascati",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/shred2042/Sahistii_Mascati_Chess_Project",
-    "Generated": "2026-12-30 07:05:02",
+    "Generated": "2026-12-30 11:06:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sahistii_Mascati+<version>&body=###%20Engine%20name%0ASahistii_Mascati%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
