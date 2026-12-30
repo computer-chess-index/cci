@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chesser",
+    "Aliases": null,
     "Author": "Syed Fahad",
     "Home": "https://github.com/sinandredemption/chesser",
-    "Generated": "2026-12-30 05:56:55",
+    "Generated": "2026-12-30 09:54:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesser+<version>&body=###%20Engine%20name%0AChesser%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
