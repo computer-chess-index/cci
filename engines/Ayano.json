@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ayano",
+    "Aliases": null,
     "Author": "Jonathan Adriel Garcia Estrella",
     "Home": "https://github.com/CloseNoJona/ayano",
-    "Generated": "2026-12-30 05:43:57",
+    "Generated": "2026-12-30 09:40:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ayano+<version>&body=###%20Engine%20name%0AAyano%0A%0A###%20Version%0A0.11.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
@@ -131,17 +133,6 @@
     {
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3382,
-      "Range": 24,
-      "Matches": 444,
-      "Score": "55%",
-      "AverageOpponentElo": 3321.0,
-      "Draws": "66%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3298,
       "Range": 24,
@@ -149,6 +140,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3255.0,
       "Draws": "63%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3382,
+      "Range": 24,
+      "Matches": 444,
+      "Score": "55%",
+      "AverageOpponentElo": 3321.0,
+      "Draws": "66%"
     }
   ],
   "TestConditions": {
