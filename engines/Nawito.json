@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Nawito",
+    "Aliases": null,
     "Author": "Ernesto Torres Feliciano",
     "Home": "https://github.com/etorresf/Nawito64Bit",
-    "Generated": "2026-12-30 06:45:21",
+    "Generated": "2026-12-30 10:46:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nawito+<version>&body=###%20Engine%20name%0ANawito%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): Asere2205.bin: 967 KB, option: OwnBook"
   },
   "Versions": [
     {
