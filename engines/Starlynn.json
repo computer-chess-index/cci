@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Starlynn",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/zzzzz151/Starlynn",
-    "Generated": "2026-12-30 07:13:09",
+    "Generated": "2026-12-30 11:14:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Starlynn+<version>&body=###%20Engine%20name%0AStarlynn%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "WTFPL",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
