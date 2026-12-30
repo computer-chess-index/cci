@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Princhess",
+    "Aliases": null,
     "Author": "Lana Samson",
     "Home": "https://github.com/princesslana/princhess",
-    "Generated": "2026-12-30 06:55:52",
+    "Generated": "2026-12-30 10:57:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Princhess+<version>&body=###%20Engine%20name%0APrinchess%0A%0A###%20Version%0A0.22.0",
     "LichessBot": "https://lichess.org/@/princhess_bot,%20https://lichess.org/@/princhess_policy_bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -265,6 +270,17 @@
     {
       "Version": "0.22.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3156,
+      "Range": 24,
+      "Matches": 498,
+      "Score": "51%",
+      "AverageOpponentElo": 3151.0,
+      "Draws": "53%"
+    },
+    {
+      "Version": "0.22.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3177,
       "Range": 33,
@@ -283,17 +299,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3249.0,
       "Draws": "58%"
-    },
-    {
-      "Version": "0.22.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3156,
-      "Range": 24,
-      "Matches": 498,
-      "Score": "51%",
-      "AverageOpponentElo": 3151.0,
-      "Draws": "53%"
     },
     {
       "Version": "0.22.0",
