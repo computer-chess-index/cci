@@ -3,7 +3,7 @@
     "Name": "Stardust",
     "Author": "Farzeen Ilyas Zargar",
     "Home": "https://github.com/farilyaz/Stardust",
-    "Generated": "2026-12-30 00:11:20",
+    "Generated": "2026-12-30 07:13:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stardust+<version>&body=###%20Engine%20name%0AStardust%0A%0A###%20Version%0A1.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -23,6 +23,11 @@
   },
   "Versions": [
     {
+      "Version": "starbreaker-5.0",
+      "Published": "2026-12-30",
+      "Comment": null
+    },
+    {
       "Version": "2.0.0",
       "Published": "2026-12-25",
       "Comment": null
@@ -41,9 +46,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-12-12",
-          "STC": 2871,
-          "LTC": 3124,
-          "VLTC": 3245,
+          "STC": 2874,
+          "LTC": 3123,
+          "VLTC": 3244,
           "Comment": null
         }
       ]
@@ -55,9 +60,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-12-12",
-          "STC": 2982,
-          "LTC": 3272,
-          "VLTC": 3368,
+          "STC": 2984,
+          "LTC": 3270,
+          "VLTC": 3364,
           "Comment": null
         }
       ]
@@ -73,67 +78,67 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3368,
-      "Range": 38,
-      "Matches": 192,
-      "Score": "54%",
-      "AverageOpponentElo": 3312.0,
-      "Draws": "60%"
+      "Elo": 3364,
+      "Range": 35,
+      "Matches": 226,
+      "Score": "53%",
+      "AverageOpponentElo": 3320.0,
+      "Draws": "61%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3245,
+      "Elo": 3244,
       "Range": 30,
       "Matches": 310,
       "Score": "56%",
-      "AverageOpponentElo": 3183.0,
+      "AverageOpponentElo": 3182.0,
       "Draws": "58%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3272,
-      "Range": 36,
-      "Matches": 216,
-      "Score": "55%",
-      "AverageOpponentElo": 3217.0,
-      "Draws": "56%"
+      "Elo": 3270,
+      "Range": 35,
+      "Matches": 232,
+      "Score": "54%",
+      "AverageOpponentElo": 3222.0,
+      "Draws": "55%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3124,
+      "Elo": 3123,
       "Range": 34,
-      "Matches": 236,
+      "Matches": 240,
       "Score": "55%",
       "AverageOpponentElo": 3070.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2982,
-      "Range": 52,
-      "Matches": 112,
-      "Score": "54%",
-      "AverageOpponentElo": 2934.0,
-      "Draws": "45%"
+      "Draws": "61%"
     },
     {
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2871,
-      "Range": 36,
-      "Matches": 232,
+      "Elo": 2874,
+      "Range": 34,
+      "Matches": 256,
       "Score": "54%",
-      "AverageOpponentElo": 2835.0,
-      "Draws": "48%"
+      "AverageOpponentElo": 2839.0,
+      "Draws": "47%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2984,
+      "Range": 46,
+      "Matches": 140,
+      "Score": "54%",
+      "AverageOpponentElo": 2946.0,
+      "Draws": "47%"
     }
   ],
   "TestConditions": {
