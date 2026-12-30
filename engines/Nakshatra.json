@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Nakshatra",
+    "Aliases": null,
     "Author": "Bhat Gautham",
     "Home": "https://github.com/goutham/nakshatra",
-    "Generated": "2026-12-30 06:44:34",
+    "Generated": "2026-12-30 10:45:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nakshatra+<version>&body=###%20Engine%20name%0ANakshatra%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Nakshatra3",
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "Antichess",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
