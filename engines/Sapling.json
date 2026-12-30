@@ -3,8 +3,10 @@
     "Name": "Sapling",
     "Author": "Timothy Jones",
     "Home": "https://github.com/Timmoth/Sapling",
-    "Generated": "2026-12-29 18:16:01",
+    "Generated": "2026-12-30 00:03:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sapling+<version>&body=###%20Engine%20name%0ASapling%0A%0A###%20Version%0A2.1.0",
+    "LichessBot": "https://lichess.org/@/sapling-bot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Timmoth/Sapling/main/sapling-banner.png",
     "description": "A strong dotnet UCI Chess engine",
     "descriptionShort": "A strong dotnet UCI Chess engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "Apache-2.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
