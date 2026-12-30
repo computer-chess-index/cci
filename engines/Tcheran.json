@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Tcheran",
+    "Aliases": null,
     "Author": "Jonathan Gilchrist",
     "Home": "https://github.com/tcheran-chess/tcheran",
-    "Generated": "2026-12-30 07:16:54",
+    "Generated": "2026-12-30 11:18:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tcheran+<version>&body=###%20Engine%20name%0ATcheran%0A%0A###%20Version%0A13.0",
     "LichessBot": "https://lichess.org/@/jpg-bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -143,7 +148,7 @@
           "Published": "2026-10-14",
           "STC": 3281,
           "LTC": 3490,
-          "VLTC": 3557,
+          "VLTC": 3559,
           "Comment": null
         },
         {
@@ -151,7 +156,7 @@
           "Published": "2026-07-17",
           "STC": 3259,
           "LTC": 3465,
-          "VLTC": 3515,
+          "VLTC": 3517,
           "Comment": null
         }
       ]
@@ -257,7 +262,7 @@
       "Version": "14.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3557,
+      "Elo": 3559,
       "Range": 28,
       "Matches": 290,
       "Score": "50%",
@@ -323,7 +328,7 @@
       "Version": "13.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3515,
+      "Elo": 3517,
       "Range": 28,
       "Matches": 294,
       "Score": "48%",
@@ -377,6 +382,17 @@
     {
       "Version": "13.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3375,
+      "Range": 28,
+      "Matches": 320,
+      "Score": "49%",
+      "AverageOpponentElo": 3384.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "13.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3259,
       "Range": 25,
@@ -395,17 +411,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3332.0,
       "Draws": "70%"
-    },
-    {
-      "Version": "13.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3375,
-      "Range": 28,
-      "Matches": 320,
-      "Score": "49%",
-      "AverageOpponentElo": 3384.0,
-      "Draws": "68%"
     },
     {
       "Version": "12.0",
@@ -647,8 +652,8 @@
           3490
         ],
         "VLTC": [
-          3515,
-          3557
+          3517,
+          3559
         ]
       },
       "P1": {
