@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Integral",
+    "Aliases": null,
     "Author": "Aron Petkovski",
     "Home": "https://github.com/aronpetko/integral",
-    "Generated": "2026-12-30 06:25:51",
+    "Generated": "2026-12-30 10:26:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Integral+<version>&body=###%20Engine%20name%0AIntegral%0A%0A###%20Version%0A8.0",
     "LichessBot": "https://lichess.org/@/IntegralBot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -81,7 +86,7 @@
           "Published": "2025-02-14",
           "STC": 3306,
           "LTC": 3525,
-          "VLTC": 3559,
+          "VLTC": 3560,
           "Comment": null
         }
       ]
@@ -235,7 +240,7 @@
       "Version": "7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3559,
+      "Elo": 3560,
       "Range": 49,
       "Matches": 116,
       "Score": "60%",
@@ -300,6 +305,17 @@
     {
       "Version": "7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3380,
+      "Range": 15,
+      "Matches": 1158,
+      "Score": "50%",
+      "AverageOpponentElo": 3378.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3417,
       "Range": 36,
@@ -318,17 +334,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3289.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3380,
-      "Range": 15,
-      "Matches": 1158,
-      "Score": "50%",
-      "AverageOpponentElo": 3378.0,
-      "Draws": "70%"
     }
   ],
   "TestConditions": {
@@ -372,7 +377,7 @@
           3588
         ],
         "VLTC": [
-          3559,
+          3560,
           3619
         ]
       },
