@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Isa",
+    "Aliases": null,
     "Author": "Daniel Anulliero",
     "Home": "https://github.com/Dany1962/Isa-",
-    "Generated": "2026-12-30 06:26:38",
+    "Generated": "2026-12-30 10:27:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Isa+<version>&body=###%20Engine%20name%0AIsa%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
