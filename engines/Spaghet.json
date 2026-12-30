@@ -3,8 +3,10 @@
     "Name": "Spaghet",
     "Author": "Li Ying",
     "Home": "https://github.com/yl25946/spaghet",
-    "Generated": "2026-12-29 18:24:42",
+    "Generated": "2026-12-30 00:10:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spaghet+<version>&body=###%20Engine%20name%0ASpaghet%0A%0A###%20Version%0A3.1.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://github.com/user-attachments/assets/c4ecea73-5b38-4dcd-9023-a9becfde2209",
     "description": "bitboard chess engine",
     "descriptionShort": "bitboard chess engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -84,6 +86,17 @@
     {
       "Version": "3.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3536,
+      "Range": 35,
+      "Matches": 192,
+      "Score": "49%",
+      "AverageOpponentElo": 3544.0,
+      "Draws": "81%"
+    },
+    {
+      "Version": "3.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3441,
       "Range": 24,
@@ -101,17 +114,6 @@
       "Matches": 954,
       "Score": "50%",
       "AverageOpponentElo": 3474.0,
-      "Draws": "81%"
-    },
-    {
-      "Version": "3.1.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3536,
-      "Range": 35,
-      "Matches": 192,
-      "Score": "49%",
-      "AverageOpponentElo": 3544.0,
       "Draws": "81%"
     },
     {
