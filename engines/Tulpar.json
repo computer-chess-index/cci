@@ -3,8 +3,10 @@
     "Name": "Tulpar",
     "Author": "Şeref Gül",
     "Home": "https://github.com/Resfiu/tulpar-engine",
-    "Generated": "2026-12-29 18:34:10",
+    "Generated": "2026-12-30 00:19:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tulpar+<version>&body=###%20Engine%20name%0ATulpar%0A%0A###%20Version%0A1.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Tulpar 1.0 is an original standalone C++17 UCI chess engine with an embedded Gen-3 (TULP3) NNUE evaluation network (HalfKAv2, 32 symmetric king buckets, L1=2048 pairwise clipped-ReLU feature transformer with bit-exact NNZ neuron permutation, 8 × [L2=16 → L3=32 → 1] int8…",
     "descriptionShort": "Tulpar 1.0 is an original standalone C++17 UCI chess engine with an embedded Gen-3 (TULP3) NNUE evaluation network (HalfKAv2, 32 symmetric king buckets, L1=2048 pairwise clipped-ReLU feature transformer with bit-exact NNZ neuron permutation, 8 × [L2=16 → L3=32 → 1] int8…",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
