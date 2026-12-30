@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Grandroque",
+    "Aliases": null,
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-30 06:19:58",
+    "Generated": "2026-12-30 10:20:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, Windows",
+    "Platforms": "Windows, Linux, Android, web browser",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN, together with another engine",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
@@ -37,8 +42,8 @@
           "Version": "8.4",
           "Published": "2026-12-19",
           "STC": 3205,
-          "LTC": 3425,
-          "VLTC": 3491,
+          "LTC": 3428,
+          "VLTC": 3490,
           "Comment": null
         }
       ]
@@ -79,11 +84,11 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3491,
+      "Elo": 3490,
       "Range": 38,
-      "Matches": 176,
+      "Matches": 184,
       "Score": "57%",
-      "AverageOpponentElo": 3393.0,
+      "AverageOpponentElo": 3397.0,
       "Draws": "73%"
     },
     {
@@ -101,11 +106,11 @@
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3425,
-      "Range": 33,
-      "Matches": 230,
+      "Elo": 3428,
+      "Range": 32,
+      "Matches": 240,
       "Score": "54%",
-      "AverageOpponentElo": 3380.0,
+      "AverageOpponentElo": 3383.0,
       "Draws": "76%"
     },
     {
