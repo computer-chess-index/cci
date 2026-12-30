@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Toad",
+    "Aliases": null,
     "Author": "Danny Hammer",
     "Home": "https://github.com/dannyhammer/toad",
-    "Generated": "2026-12-30 07:18:53",
+    "Generated": "2026-12-30 11:20:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Toad+<version>&body=###%20Engine%20name%0AToad%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/toad-bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MPL-2.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
