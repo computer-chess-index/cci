@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Revolver",
+    "Aliases": null,
     "Author": "Deshawn Mohan-Smith",
     "Home": "https://github.com/GoldenRare/Revolver",
-    "Generated": "2026-12-30 07:01:02",
+    "Generated": "2026-12-30 11:02:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Revolver+<version>&body=###%20Engine%20name%0ARevolver%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -105,6 +110,17 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2793,
+      "Range": 27,
+      "Matches": 446,
+      "Score": "52%",
+      "AverageOpponentElo": 2753.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2836,
       "Range": 25,
@@ -122,17 +138,6 @@
       "Matches": 356,
       "Score": "50%",
       "AverageOpponentElo": 2878.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2793,
-      "Range": 27,
-      "Matches": 446,
-      "Score": "52%",
-      "AverageOpponentElo": 2753.0,
       "Draws": "38%"
     },
     {
@@ -297,7 +302,7 @@
       "Range": 42,
       "Matches": 202,
       "Score": "54%",
-      "AverageOpponentElo": 2060.0,
+      "AverageOpponentElo": 2061.0,
       "Draws": "26%"
     }
   ],
