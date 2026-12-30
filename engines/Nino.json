@@ -3,7 +3,7 @@
     "Name": "Nino",
     "Author": "Luzon Alfredo Jose",
     "Home": "https://github.com/allfre2/nino",
-    "Generated": "2026-12-29 23:45:09",
+    "Generated": "2026-12-30 06:47:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nino+<version>&body=###%20Engine%20name%0ANino%0A%0A###%20Version%0A0.0",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -50,9 +50,9 @@
         {
           "Version": "0.0",
           "Published": "2026-11-01",
-          "STC": 1222,
+          "STC": 1223,
           "LTC": 1129,
-          "VLTC": 1079,
+          "VLTC": 1080,
           "Comment": null
         }
       ]
@@ -68,7 +68,7 @@
       "Version": "0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1079,
+      "Elo": 1080,
       "Range": 39,
       "Matches": 206,
       "Score": "47%",
@@ -89,17 +89,6 @@
     {
       "Version": "0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1129,
-      "Range": 39,
-      "Matches": 208,
-      "Score": "49%",
-      "AverageOpponentElo": 1137.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 1014,
       "Range": 30,
@@ -110,14 +99,14 @@
     },
     {
       "Version": "0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1222,
-      "Range": 52,
-      "Matches": 132,
+      "Elo": 1129,
+      "Range": 39,
+      "Matches": 208,
       "Score": "49%",
-      "AverageOpponentElo": 1197.0,
-      "Draws": "24%"
+      "AverageOpponentElo": 1138.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.0",
@@ -129,6 +118,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1060.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1223,
+      "Range": 52,
+      "Matches": 132,
+      "Score": "49%",
+      "AverageOpponentElo": 1199.0,
+      "Draws": "24%"
     }
   ],
   "TestConditions": {
