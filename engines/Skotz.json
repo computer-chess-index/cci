@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Skotz",
+    "Aliases": null,
     "Author": "Scott Clayton",
     "Home": "https://github.com/skotz/skotz-chess-engine",
-    "Generated": "2026-12-30 07:10:20",
+    "Generated": "2026-12-30 11:11:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skotz+<version>&body=###%20Engine%20name%0ASkotz%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C#",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
