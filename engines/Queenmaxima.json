@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Queenmaxima",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/hof/queenmaxima",
-    "Generated": "2026-12-30 06:58:14",
+    "Generated": "2026-12-30 10:59:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Queenmaxima+<version>&body=###%20Engine%20name%0AQueenmaxima%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
