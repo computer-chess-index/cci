@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Floyd",
+    "Aliases": null,
     "Author": "Marcel van Kervinck",
     "Home": "https://github.com/kervinck/floyd",
-    "Generated": "2026-12-30 06:14:21",
+    "Generated": "2026-12-30 10:14:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Floyd+<version>&body=###%20Engine%20name%0AFloyd%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
