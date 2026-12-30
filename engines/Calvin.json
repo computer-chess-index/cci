@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Calvin",
+    "Aliases": null,
     "Author": "Dan Kelsey",
     "Home": "https://github.com/kelseyde/calvin-chess-engine",
-    "Generated": "2026-12-30 05:51:11",
+    "Generated": "2026-12-30 09:48:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Calvin+<version>&body=###%20Engine%20name%0ACalvin%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Calvin_Bot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
