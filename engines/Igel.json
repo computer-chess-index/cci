@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Igel",
+    "Aliases": null,
     "Author": "Volodymyr Shcherbyna",
     "Home": "https://github.com/vshcherbyna/igel",
-    "Generated": "2026-12-30 06:25:01",
+    "Generated": "2026-12-30 10:25:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Igel+<version>&body=###%20Engine%20name%0AIgel%0A%0A###%20Version%0A3.7.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by build flag PURE_HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -262,7 +267,7 @@
           "Published": "2026-08-27",
           "STC": 3210,
           "LTC": 3486,
-          "VLTC": 3532,
+          "VLTC": 3533,
           "Comment": null
         }
       ]
@@ -519,6 +524,17 @@
     {
       "Version": "3.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3538,
+      "Range": 28,
+      "Matches": 282,
+      "Score": "51%",
+      "AverageOpponentElo": 3529.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "3.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3629,
       "Range": 38,
@@ -531,23 +547,12 @@
       "Version": "3.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3532,
+      "Elo": 3533,
       "Range": 32,
       "Matches": 220,
       "Score": "49%",
       "AverageOpponentElo": 3538.0,
       "Draws": "86%"
-    },
-    {
-      "Version": "3.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3538,
-      "Range": 28,
-      "Matches": 282,
-      "Score": "51%",
-      "AverageOpponentElo": 3529.0,
-      "Draws": "87%"
     },
     {
       "Version": "3.7.0",
@@ -729,7 +734,7 @@
           3569
         ],
         "VLTC": [
-          3532,
+          3533,
           3573,
           3648,
           3599
