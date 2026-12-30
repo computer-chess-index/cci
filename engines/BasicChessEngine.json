@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "BasicChessEngine",
+    "Aliases": null,
     "Author": "Wimmer Alexander",
     "Home": "https://github.com/Checkmate6659/basic-chess-engine",
-    "Generated": "2026-12-30 05:44:46",
+    "Generated": "2026-12-30 09:41:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BasicChessEngine+<version>&body=###%20Engine%20name%0ABasicChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
