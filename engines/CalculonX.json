@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "CalculonX",
+    "Aliases": null,
     "Author": "Smith Barry",
     "Home": "https://github.com/BarrySW19/CalculonX",
-    "Generated": "2026-12-30 05:51:04",
+    "Generated": "2026-12-30 09:48:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CalculonX+<version>&body=###%20Engine%20name%0ACalculonX%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
