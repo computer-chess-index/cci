@@ -3,8 +3,10 @@
     "Name": "Uiagbot",
     "Author": "Jakob Maisch",
     "Home": "https://github.com/uiag/uiagBot",
-    "Generated": "2026-12-29 18:35:20",
+    "Generated": "2026-12-30 00:20:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uiagbot+<version>&body=###%20Engine%20name%0AUiagbot%0A%0A###%20Version%0A1.5",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A UCI chess engine written from scratch in C, with an evaluation network trained from scratch as well, plus the bot that plays it on Lichess.",
     "descriptionShort": "A UCI chess engine written from scratch in C, with an evaluation network trained from scratch as well, plus the bot that plays it on Lichess.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “EvalMode”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -87,17 +89,6 @@
     {
       "Version": "1.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3390,
-      "Range": 32,
-      "Matches": 260,
-      "Score": "56%",
-      "AverageOpponentElo": 3330.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3318,
       "Range": 30,
@@ -108,14 +99,14 @@
     },
     {
       "Version": "1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3204,
-      "Range": 44,
-      "Matches": 156,
+      "Elo": 3390,
+      "Range": 32,
+      "Matches": 260,
       "Score": "56%",
-      "AverageOpponentElo": 3137.0,
-      "Draws": "47%"
+      "AverageOpponentElo": 3330.0,
+      "Draws": "61%"
     },
     {
       "Version": "1.5",
@@ -127,6 +118,17 @@
       "Score": "54%",
       "AverageOpponentElo": 3011.0,
       "Draws": "50%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3204,
+      "Range": 44,
+      "Matches": 156,
+      "Score": "56%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "47%"
     }
   ],
   "TestConditions": {
