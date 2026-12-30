@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Waxman",
+    "Aliases": null,
     "Author": "Ivan Bacigal",
     "Home": null,
-    "Generated": "2026-12-30 07:24:30",
+    "Generated": "2026-12-30 11:26:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Waxman+<version>&body=###%20Engine%20name%0AWaxman%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
