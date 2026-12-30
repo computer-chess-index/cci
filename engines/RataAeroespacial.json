@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "RataAeroespacial",
+    "Aliases": null,
     "Author": "Uranga Daniel",
     "Home": null,
-    "Generated": "2026-12-30 06:59:14",
+    "Generated": "2026-12-30 11:00:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RataAeroespacial+<version>&body=###%20Engine%20name%0ARataAeroespacial%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
