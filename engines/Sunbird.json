@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sunbird",
+    "Aliases": null,
     "Author": "Jan M. D. Hansen",
     "Home": "https://github.com/jmdha/Sunbird",
-    "Generated": "2026-12-30 07:14:46",
+    "Generated": "2026-12-30 11:16:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sunbird+<version>&body=###%20Engine%20name%0ASunbird%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/sun_bird,%20https://lichess.org/@/sun_bord",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
