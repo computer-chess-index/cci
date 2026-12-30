@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Antares",
+    "Aliases": null,
     "Author": "Tian Alexander",
     "Home": "https://github.com/Alex2262/Antares",
-    "Generated": "2026-12-30 05:40:20",
+    "Generated": "2026-12-30 09:37:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Antares+<version>&body=###%20Engine%20name%0AAntares%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/AntaresPy",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Python",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
