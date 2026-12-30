@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Jace",
+    "Aliases": null,
     "Author": "Glen Carbon",
     "Home": "https://github.com/jsgroby/jace",
-    "Generated": "2026-12-30 06:26:57",
+    "Generated": "2026-12-30 10:27:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Jace+<version>&body=###%20Engine%20name%0AJace%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "both together: NN output is added to the HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot): option: Book"
   },
   "Versions": [
     {
@@ -73,7 +78,7 @@
           "Version": "1.5.1",
           "Published": "2026-11-05",
           "STC": 1706,
-          "LTC": 1987,
+          "LTC": 1989,
           "VLTC": 2039,
           "Comment": null
         },
@@ -135,17 +140,6 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2186,
-      "Range": 36,
-      "Matches": 272,
-      "Score": "49%",
-      "AverageOpponentElo": 2198.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2304,
       "Range": 42,
@@ -153,6 +147,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2318.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2186,
+      "Range": 36,
+      "Matches": 272,
+      "Score": "49%",
+      "AverageOpponentElo": 2198.0,
+      "Draws": "22%"
     },
     {
       "Version": "2.0",
@@ -289,6 +294,17 @@
     {
       "Version": "1.5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1989,
+      "Range": 38,
+      "Matches": 256,
+      "Score": "51%",
+      "AverageOpponentElo": 1976.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2037,
       "Range": 42,
@@ -296,17 +312,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2049.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1987,
-      "Range": 38,
-      "Matches": 256,
-      "Score": "51%",
-      "AverageOpponentElo": 1976.0,
-      "Draws": "20%"
     },
     {
       "Version": "1.5.1",
@@ -439,7 +444,7 @@
         ],
         "LTC": [
           1913,
-          1987,
+          1989,
           1986,
           2066
         ],
