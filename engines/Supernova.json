@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Supernova",
+    "Aliases": null,
     "Author": "Minkai Yang",
     "Home": "https://github.com/MichaeltheCoder7/Supernova",
-    "Generated": "2026-12-30 07:15:13",
+    "Generated": "2026-12-30 11:17:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Supernova+<version>&body=###%20Engine%20name%0ASupernova%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
