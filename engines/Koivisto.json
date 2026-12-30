@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Koivisto",
+    "Aliases": null,
     "Author": "Finn Eggers",
     "Home": "https://github.com/Luecx/Koivisto",
-    "Generated": "2026-12-30 06:32:06",
+    "Generated": "2026-12-30 10:32:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Koivisto+<version>&body=###%20Engine%20name%0AKoivisto%0A%0A###%20Version%0A9.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot): options: OwnBook, BookPath"
   },
   "Versions": [
     {
@@ -78,7 +83,7 @@
           "Published": "2023-01-15",
           "STC": 3208,
           "LTC": 3406,
-          "VLTC": 3461,
+          "VLTC": 3463,
           "Comment": null
         }
       ]
@@ -128,10 +133,10 @@
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3461,
+      "Elo": 3463,
       "Range": 27,
-      "Matches": 336,
-      "Score": "49%",
+      "Matches": 340,
+      "Score": "50%",
       "AverageOpponentElo": 3465.0,
       "Draws": "75%"
     },
