@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Knightstalker2026",
+    "Aliases": null,
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker-2026",
-    "Generated": "2026-12-30 06:31:34",
+    "Generated": "2026-12-30 10:32:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Knightstalker2026+<version>&body=###%20Engine%20name%0AKnightstalker2026%0A%0A###%20Version%0A2026.12",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Android, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file, Yes, built in: option: OwnBook"
   },
   "Versions": [
     {
@@ -97,8 +102,8 @@
           "Version": "2026.12",
           "Published": "2026-12-20",
           "STC": 2608,
-          "LTC": 2927,
-          "VLTC": 3031,
+          "LTC": 2930,
+          "VLTC": 3028,
           "Comment": null
         },
         {
@@ -155,9 +160,9 @@
       "Version": "2026.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3031,
+      "Elo": 3028,
       "Range": 36,
-      "Matches": 232,
+      "Matches": 234,
       "Score": "52%",
       "AverageOpponentElo": 3017.0,
       "Draws": "43%"
@@ -177,12 +182,12 @@
       "Version": "2026.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2927,
-      "Range": 35,
-      "Matches": 242,
+      "Elo": 2930,
+      "Range": 34,
+      "Matches": 252,
       "Score": "53%",
-      "AverageOpponentElo": 2903.0,
-      "Draws": "44%"
+      "AverageOpponentElo": 2904.0,
+      "Draws": "45%"
     },
     {
       "Version": "2026.12",
@@ -247,7 +252,7 @@
       "Range": 33,
       "Matches": 316,
       "Score": "55%",
-      "AverageOpponentElo": 2795.0,
+      "AverageOpponentElo": 2796.0,
       "Draws": "28%"
     },
     {
@@ -311,11 +316,11 @@
         ],
         "LTC": [
           2849,
-          2927
+          2930
         ],
         "VLTC": [
           2978,
-          3031
+          3028
         ]
       },
       "P1": {
