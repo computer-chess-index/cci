@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Skadi",
+    "Aliases": null,
     "Author": "Jan Nyström",
     "Home": "https://github.com/naj4you/Skadi",
-    "Generated": "2026-12-30 07:10:08",
+    "Generated": "2026-12-30 11:11:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skadi+<version>&body=###%20Engine%20name%0ASkadi%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Android, Linux, Windows",
+    "Platforms": "Windows, Linux, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
