@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Lunarr",
+    "Aliases": null,
     "Author": "Elia Giaccardi",
     "Home": "https://github.com/Eliagiac/lunarr-chess-engine",
-    "Generated": "2026-12-30 06:36:41",
+    "Generated": "2026-12-30 10:37:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lunarr+<version>&body=###%20Engine%20name%0ALunarr%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/WhiteWidowBot",
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
