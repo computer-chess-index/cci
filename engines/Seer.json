@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Seer",
+    "Aliases": null,
     "Author": "Connor McMonigle",
     "Home": "https://github.com/connormcmonigle/seer-nnue",
-    "Generated": "2026-12-30 07:06:59",
+    "Generated": "2026-12-30 11:08:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Seer+<version>&body=###%20Engine%20name%0ASeer%0A%0A###%20Version%0A2.8",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
@@ -162,17 +167,6 @@
     {
       "Version": "2.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3575,
-      "Range": 72,
-      "Matches": 44,
-      "Score": "49%",
-      "AverageOpponentElo": 3586.0,
-      "Draws": "84%"
-    },
-    {
-      "Version": "2.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3483,
       "Range": 39,
@@ -183,14 +177,14 @@
     },
     {
       "Version": "2.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3443,
-      "Range": 28,
-      "Matches": 314,
-      "Score": "51%",
-      "AverageOpponentElo": 3436.0,
-      "Draws": "75%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3575,
+      "Range": 72,
+      "Matches": 44,
+      "Score": "49%",
+      "AverageOpponentElo": 3586.0,
+      "Draws": "84%"
     },
     {
       "Version": "2.9.0",
@@ -205,14 +199,14 @@
     },
     {
       "Version": "2.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3194,
-      "Range": 27,
-      "Matches": 362,
-      "Score": "54%",
-      "AverageOpponentElo": 3162.0,
-      "Draws": "60%"
+      "Elo": 3443,
+      "Range": 28,
+      "Matches": 314,
+      "Score": "51%",
+      "AverageOpponentElo": 3436.0,
+      "Draws": "75%"
     },
     {
       "Version": "2.9.0",
@@ -226,15 +220,15 @@
       "Draws": "68%"
     },
     {
-      "Version": "2.8",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3556,
-      "Range": 35,
-      "Matches": 192,
-      "Score": "48%",
-      "AverageOpponentElo": 3564.0,
-      "Draws": "79%"
+      "Version": "2.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3194,
+      "Range": 27,
+      "Matches": 362,
+      "Score": "54%",
+      "AverageOpponentElo": 3162.0,
+      "Draws": "60%"
     },
     {
       "Version": "2.8",
@@ -257,6 +251,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3447.0,
       "Draws": "75%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3556,
+      "Range": 35,
+      "Matches": 192,
+      "Score": "48%",
+      "AverageOpponentElo": 3564.0,
+      "Draws": "79%"
     },
     {
       "Version": "2.8",
