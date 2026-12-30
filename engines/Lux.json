@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Lux",
+    "Aliases": null,
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-30 06:36:45",
+    "Generated": "2026-12-30 10:37:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -108,7 +113,7 @@
           "Published": "2026-04-10",
           "STC": 2215,
           "LTC": 2564,
-          "VLTC": 2657,
+          "VLTC": 2655,
           "Comment": null
         }
       ]
@@ -169,9 +174,9 @@
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2657,
+      "Elo": 2655,
       "Range": 27,
-      "Matches": 448,
+      "Matches": 452,
       "Score": "51%",
       "AverageOpponentElo": 2641.0,
       "Draws": "32%"
