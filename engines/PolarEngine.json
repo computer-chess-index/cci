@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "PolarEngine",
+    "Aliases": null,
     "Author": "Malin Odd Gunnar",
     "Home": "https://github.com/OGMalin/PolarEngine",
-    "Generated": "2026-12-30 06:54:22",
+    "Generated": "2026-12-30 10:55:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PolarEngine+<version>&body=###%20Engine%20name%0APolarEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
