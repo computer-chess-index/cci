@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "DuchChess",
+    "Aliases": null,
     "Author": "Pravda Sebastian",
     "Home": "https://github.com/starvy/duchchess",
-    "Generated": "2026-12-30 06:08:08",
+    "Generated": "2026-12-30 10:07:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DuchChess+<version>&body=###%20Engine%20name%0ADuchChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
