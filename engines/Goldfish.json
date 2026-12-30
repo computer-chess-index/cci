@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Goldfish",
+    "Aliases": null,
     "Author": "Bendik Samseth",
     "Home": "https://github.com/bsamseth/goldfish",
-    "Generated": "2026-12-30 06:19:21",
+    "Generated": "2026-12-30 10:19:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Goldfish+<version>&body=###%20Engine%20name%0AGoldfish%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Linux",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
