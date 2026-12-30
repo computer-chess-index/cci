@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Bitfoot",
+    "Aliases": null,
     "Author": "Chidester Shawn",
     "Home": "https://github.com/zd3nik/Bitfoot",
-    "Generated": "2026-12-30 05:47:04",
+    "Generated": "2026-12-30 09:44:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitfoot+<version>&body=###%20Engine%20name%0ABitfoot%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
