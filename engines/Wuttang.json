@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Wuttang",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/lokesh58/Wuttang",
-    "Generated": "2026-12-30 07:26:09",
+    "Generated": "2026-12-30 11:28:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wuttang+<version>&body=###%20Engine%20name%0AWuttang%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
