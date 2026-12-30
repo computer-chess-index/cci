@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Xiphos",
+    "Aliases": null,
     "Author": "Milos Tatarevic",
     "Home": "https://github.com/milostatarevic/xiphos",
-    "Generated": "2026-12-30 07:26:20",
+    "Generated": "2026-12-30 11:28:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xiphos+<version>&body=###%20Engine%20name%0AXiphos%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
