@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gull",
+    "Aliases": null,
     "Author": "Demichev Vadim",
     "Home": "https://github.com/basil00/Gull",
-    "Generated": "2026-12-30 06:20:48",
+    "Generated": "2026-12-30 10:20:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -69,6 +74,17 @@
     {
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3004,
+      "Range": 13,
+      "Matches": 1800,
+      "Score": "50%",
+      "AverageOpponentElo": 3001.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2996,
       "Range": 27,
@@ -90,14 +106,14 @@
     },
     {
       "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3004,
-      "Range": 13,
-      "Matches": 1800,
-      "Score": "50%",
-      "AverageOpponentElo": 3001.0,
-      "Draws": "39%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2722,
+      "Range": 29,
+      "Matches": 380,
+      "Score": "49%",
+      "AverageOpponentElo": 2735.0,
+      "Draws": "32%"
     },
     {
       "Version": "3",
@@ -120,17 +136,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2727.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2722,
-      "Range": 29,
-      "Matches": 380,
-      "Score": "49%",
-      "AverageOpponentElo": 2735.0,
-      "Draws": "32%"
     }
   ],
   "TestConditions": {
