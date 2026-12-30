@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Kociolek",
+    "Aliases": null,
     "Author": "Kociolek",
     "Home": "https://github.com/Koci0l/NNUE-Chess-engine",
-    "Generated": "2026-12-30 06:31:58",
+    "Generated": "2026-12-30 10:32:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kociolek+<version>&body=###%20Engine%20name%0AKociolek%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -151,7 +156,7 @@
       "Range": 30,
       "Matches": 372,
       "Score": "36%",
-      "AverageOpponentElo": 689.0,
+      "AverageOpponentElo": 690.0,
       "Draws": "58%"
     },
     {
