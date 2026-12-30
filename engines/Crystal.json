@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Crystal",
+    "Aliases": null,
     "Author": "Joseph Ellis",
     "Home": "https://github.com/jhellis3/Stockfish",
-    "Generated": "2026-12-30 06:02:39",
+    "Generated": "2026-12-30 10:01:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crystal+<version>&body=###%20Engine%20name%0ACrystal%0A%0A###%20Version%0A9",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -269,6 +271,17 @@
     {
       "Version": "5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3555,
+      "Range": 27,
+      "Matches": 320,
+      "Score": "55%",
+      "AverageOpponentElo": 3510.0,
+      "Draws": "85%"
+    },
+    {
+      "Version": "5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3588,
       "Range": 46,
@@ -290,14 +303,14 @@
     },
     {
       "Version": "5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3555,
-      "Range": 27,
-      "Matches": 320,
-      "Score": "55%",
-      "AverageOpponentElo": 3510.0,
-      "Draws": "85%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3528,
+      "Range": 44,
+      "Matches": 124,
+      "Score": "54%",
+      "AverageOpponentElo": 3486.0,
+      "Draws": "82%"
     },
     {
       "Version": "5",
@@ -323,28 +336,6 @@
     },
     {
       "Version": "5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3528,
-      "Range": 44,
-      "Matches": 124,
-      "Score": "54%",
-      "AverageOpponentElo": 3486.0,
-      "Draws": "82%"
-    },
-    {
-      "Version": "5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3390,
-      "Range": 12,
-      "Matches": 1796,
-      "Score": "52%",
-      "AverageOpponentElo": 3378.0,
-      "Draws": "73%"
-    },
-    {
-      "Version": "5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3290,
@@ -364,6 +355,17 @@
       "Score": "57%",
       "AverageOpponentElo": 3294.0,
       "Draws": "66%"
+    },
+    {
+      "Version": "5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3390,
+      "Range": 12,
+      "Matches": 1796,
+      "Score": "52%",
+      "AverageOpponentElo": 3378.0,
+      "Draws": "73%"
     }
   ],
   "TestConditions": {
