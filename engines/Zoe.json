@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zoe",
+    "Aliases": null,
     "Author": "James Stanley",
     "Home": "https://github.com/jes/zoe",
-    "Generated": "2026-12-30 07:28:50",
+    "Generated": "2026-12-30 11:30:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zoe+<version>&body=###%20Engine%20name%0AZoe%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
