@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Russell",
+    "Aliases": null,
     "Author": "Dominic Fuentes",
     "Home": "https://github.com/stup1d1y-0bv10us/russell",
-    "Generated": "2026-12-30 07:03:50",
+    "Generated": "2026-12-30 11:05:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Russell+<version>&body=###%20Engine%20name%0ARussell%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot): options: OwnBook, BookPath"
   },
   "Versions": [
     {
@@ -219,7 +224,7 @@
       "Range": 30,
       "Matches": 348,
       "Score": "51%",
-      "AverageOpponentElo": 1813.0,
+      "AverageOpponentElo": 1814.0,
       "Draws": "39%"
     },
     {
@@ -269,17 +274,6 @@
     {
       "Version": "1.9",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1879,
-      "Range": 39,
-      "Matches": 220,
-      "Score": "47%",
-      "AverageOpponentElo": 1916.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "1.9",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 1709,
       "Range": 32,
@@ -287,6 +281,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1697.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "1.9",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 1879,
+      "Range": 39,
+      "Matches": 220,
+      "Score": "47%",
+      "AverageOpponentElo": 1916.0,
+      "Draws": "33%"
     },
     {
       "Version": "1.9",
@@ -489,17 +494,6 @@
     {
       "Version": "1.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1385,
-      "Range": 45,
-      "Matches": 168,
-      "Score": "53%",
-      "AverageOpponentElo": 1365.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1469,
       "Range": 54,
@@ -507,6 +501,17 @@
       "Score": "44%",
       "AverageOpponentElo": 1589.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "1.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1385,
+      "Range": 45,
+      "Matches": 168,
+      "Score": "53%",
+      "AverageOpponentElo": 1365.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
