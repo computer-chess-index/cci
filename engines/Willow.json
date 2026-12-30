@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Willow",
+    "Aliases": null,
     "Author": "Adam Kulju",
     "Home": "https://github.com/Adam-Kulju/Willow",
-    "Generated": "2026-12-30 07:25:20",
+    "Generated": "2026-12-30 11:27:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Willow+<version>&body=###%20Engine%20name%0AWillow%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
