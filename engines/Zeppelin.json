@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zeppelin",
+    "Aliases": null,
     "Author": "Jakub Szczerbinski",
     "Home": "https://github.com/jszczerbinsky/zeppelin",
-    "Generated": "2026-12-30 07:27:58",
+    "Generated": "2026-12-30 11:30:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeppelin+<version>&body=###%20Engine%20name%0AZeppelin%0A%0A###%20Version%0A1.5.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
