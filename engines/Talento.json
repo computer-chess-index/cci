@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Talento",
+    "Aliases": null,
     "Author": "Tiago Daniel",
     "Home": "https://github.com/tiago-daniel/Talento",
-    "Generated": "2026-12-30 07:16:20",
+    "Generated": "2026-12-30 11:18:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Talento+<version>&body=###%20Engine%20name%0ATalento%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Unlicense",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
