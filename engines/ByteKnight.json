@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "ByteKnight",
+    "Aliases": null,
     "Author": "Paul T",
     "Home": "https://github.com/DeveloperPaul123/byte-knight",
-    "Generated": "2026-12-30 05:50:14",
+    "Generated": "2026-12-30 09:47:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ByteKnight+<version>&body=###%20Engine%20name%0AByteKnight%0A%0A###%20Version%0A4.0.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -116,21 +118,10 @@
       "Variant": "E1",
       "Elo": 2722,
       "Range": 25,
-      "Matches": 508,
+      "Matches": 510,
       "Score": "51%",
       "AverageOpponentElo": 2701.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "4.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2673,
-      "Range": 25,
-      "Matches": 516,
-      "Score": "51%",
-      "AverageOpponentElo": 2665.0,
-      "Draws": "36%"
     },
     {
       "Version": "4.0.0",
@@ -156,14 +147,14 @@
     },
     {
       "Version": "4.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2414,
+      "Elo": 2673,
       "Range": 25,
-      "Matches": 556,
-      "Score": "52%",
-      "AverageOpponentElo": 2396.0,
-      "Draws": "29%"
+      "Matches": 516,
+      "Score": "51%",
+      "AverageOpponentElo": 2665.0,
+      "Draws": "36%"
     },
     {
       "Version": "4.0.0",
@@ -186,6 +177,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2302.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "4.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2414,
+      "Range": 25,
+      "Matches": 556,
+      "Score": "52%",
+      "AverageOpponentElo": 2396.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
