@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Protej",
+    "Aliases": null,
     "Author": "Alex Brunetti",
     "Home": null,
-    "Generated": "2026-12-30 06:56:29",
+    "Generated": "2026-12-30 10:57:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Protej+<version>&body=###%20Engine%20name%0AProtej%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
