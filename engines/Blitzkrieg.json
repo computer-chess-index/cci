@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Blitzkrieg",
+    "Aliases": null,
     "Author": "Rian Neogi",
     "Home": "https://github.com/rianneogi/Blitzkrieg",
-    "Generated": "2026-12-30 05:47:49",
+    "Generated": "2026-12-30 09:44:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blitzkrieg+<version>&body=###%20Engine%20name%0ABlitzkrieg%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
