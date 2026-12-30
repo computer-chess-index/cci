@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Brogle",
+    "Aliases": null,
     "Author": "Hammer Danny",
     "Home": "https://github.com/dannyhammer/brogle",
-    "Generated": "2026-12-30 05:49:22",
+    "Generated": "2026-12-30 09:46:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Brogle+<version>&body=###%20Engine%20name%0ABrogle%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
