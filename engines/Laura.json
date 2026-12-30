@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Laura",
+    "Aliases": null,
     "Author": "Hans Tibberio",
     "Home": "https://github.com/HansTibberio/Laura",
-    "Generated": "2026-12-30 06:33:39",
+    "Generated": "2026-12-30 10:34:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laura+<version>&body=###%20Engine%20name%0ALaura%0A%0A###%20Version%0A4.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -82,8 +87,8 @@
           "Version": "9.0.0",
           "Published": "2026-12-23",
           "STC": 2453,
-          "LTC": 2826,
-          "VLTC": 2935,
+          "LTC": 2827,
+          "VLTC": 2940,
           "Comment": null
         },
         {
@@ -237,12 +242,12 @@
       "Version": "9.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2935,
-      "Range": 56,
-      "Matches": 96,
+      "Elo": 2940,
+      "Range": 55,
+      "Matches": 100,
       "Score": "55%",
-      "AverageOpponentElo": 2900.0,
-      "Draws": "43%"
+      "AverageOpponentElo": 2903.0,
+      "Draws": "42%"
     },
     {
       "Version": "9.0.0",
@@ -259,11 +264,11 @@
       "Version": "9.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2826,
+      "Elo": 2827,
       "Range": 52,
       "Matches": 116,
       "Score": "50%",
-      "AverageOpponentElo": 2828.0,
+      "AverageOpponentElo": 2830.0,
       "Draws": "35%"
     },
     {
@@ -801,7 +806,7 @@
           2280,
           2412,
           2653,
-          2826
+          2827
         ],
         "VLTC": [
           1848,
@@ -809,7 +814,7 @@
           2450,
           2612,
           2772,
-          2935
+          2940
         ]
       },
       "P1": {
