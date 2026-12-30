@@ -3,8 +3,10 @@
     "Name": "Vajolet2",
     "Author": "Marco Belli",
     "Home": "https://github.com/elcabesa/vajolet",
-    "Generated": "2026-12-29 18:36:01",
+    "Generated": "2026-12-30 00:21:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Vajolet2+<version>&body=###%20Engine%20name%0AVajolet2%0A%0A###%20Version%0A3.2",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Vajolet is a free UCI chess engine.",
     "descriptionShort": "Vajolet is a free UCI chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -288,17 +290,6 @@
     {
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3059,
-      "Range": 27,
-      "Matches": 406,
-      "Score": "50%",
-      "AverageOpponentElo": 3056.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3117,
       "Range": 40,
@@ -320,14 +311,14 @@
     },
     {
       "Version": "3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2836,
-      "Range": 28,
-      "Matches": 384,
+      "Elo": 3059,
+      "Range": 27,
+      "Matches": 406,
       "Score": "50%",
-      "AverageOpponentElo": 2832.0,
-      "Draws": "41%"
+      "AverageOpponentElo": 3056.0,
+      "Draws": "43%"
     },
     {
       "Version": "3.1",
@@ -350,6 +341,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2676.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2836,
+      "Range": 28,
+      "Matches": 384,
+      "Score": "50%",
+      "AverageOpponentElo": 2832.0,
+      "Draws": "41%"
     },
     {
       "Version": "3.0",
