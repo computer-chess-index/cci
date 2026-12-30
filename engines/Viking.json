@@ -3,8 +3,10 @@
     "Name": "Viking",
     "Author": "Dario Pendic",
     "Home": "https://github.com/nbqofficial/viking",
-    "Generated": "2026-12-29 18:36:51",
+    "Generated": "2026-12-30 00:21:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Viking+<version>&body=###%20Engine%20name%0AViking%0A%0A###%20Version%0AR5",
+    "LichessBot": "https://lichess.org/@/VikingNNUE",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/nbqofficial/viking/master/assets/logo.png",
     "description": "Viking is a free and strong UCI chess engine that can be used to analyze chess positions and come up with the optimal move.",
     "descriptionShort": "Viking is a free and strong UCI chess engine that can be used to analyze chess positions and come up with the optimal move.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
