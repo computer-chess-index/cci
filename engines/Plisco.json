@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Plisco",
+    "Aliases": null,
     "Author": "Guido Flohr",
     "Home": "https://github.com/gflohr/Chess-Plisco",
-    "Generated": "2026-12-30 06:53:59",
+    "Generated": "2026-12-30 10:55:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Plisco+<version>&body=###%20Engine%20name%0APlisco%0A%0A###%20Version%0A1.0.1",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Perl",
     "LicenseType": "Other",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
