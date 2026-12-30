@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ronja",
+    "Aliases": null,
     "Author": "Johan Dykstrom",
     "Home": "https://github.com/dykstrom/ronja",
-    "Generated": "2026-12-30 07:03:01",
+    "Generated": "2026-12-30 11:04:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ronja+<version>&body=###%20Engine%20name%0ARonja%0A%0A###%20Version%0A0.11.0",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
@@ -76,7 +81,7 @@
         {
           "Version": "0.11.0",
           "Published": "2026-12-22",
-          "STC": 1013,
+          "STC": 1017,
           "LTC": 1219,
           "VLTC": 1334,
           "Comment": null
@@ -163,12 +168,12 @@
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1013,
+      "Elo": 1017,
       "Range": 43,
-      "Matches": 196,
+      "Matches": 200,
       "Score": "43%",
-      "AverageOpponentElo": 1169.0,
-      "Draws": "31%"
+      "AverageOpponentElo": 1166.0,
+      "Draws": "32%"
     }
   ],
   "TestConditions": {
