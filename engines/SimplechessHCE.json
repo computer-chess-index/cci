@@ -3,8 +3,10 @@
     "Name": "SimplechessHCE",
     "Author": null,
     "Home": "https://github.com/LinkLikesLattes/SimpleChess-HCE",
-    "Generated": "2026-12-29 18:21:35",
+    "Generated": "2026-12-30 00:07:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+SimplechessHCE+<version>&body=###%20Engine%20name%0ASimplechessHCE%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A C++ chess engine with full UCI support. It evaluates using human chess princples.",
     "descriptionShort": "A C++ chess engine with full UCI support. It evaluates using human chess princples.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
