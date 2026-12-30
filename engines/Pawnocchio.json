@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Pawnocchio",
+    "Aliases": null,
     "Author": "Jonathan Hallström",
     "Home": "https://github.com/JonathanHallstrom/pawnocchio",
-    "Generated": "2026-12-30 06:51:18",
+    "Generated": "2026-12-30 10:52:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pawnocchio+<version>&body=###%20Engine%20name%0APawnocchio%0A%0A###%20Version%0A2.0.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -211,17 +216,6 @@
     {
       "Version": "2.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3614,
-      "Range": 18,
-      "Matches": 710,
-      "Score": "49%",
-      "AverageOpponentElo": 3621.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "2.0.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3600,
       "Range": 27,
@@ -243,14 +237,14 @@
     },
     {
       "Version": "2.0.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3587,
-      "Range": 26,
-      "Matches": 328,
-      "Score": "50%",
-      "AverageOpponentElo": 3587.0,
-      "Draws": "91%"
+      "Elo": 3614,
+      "Range": 18,
+      "Matches": 710,
+      "Score": "49%",
+      "AverageOpponentElo": 3621.0,
+      "Draws": "90%"
     },
     {
       "Version": "2.0.1",
@@ -276,14 +270,14 @@
     },
     {
       "Version": "2.0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3421,
-      "Range": 22,
-      "Matches": 516,
-      "Score": "47%",
-      "AverageOpponentElo": 3440.0,
-      "Draws": "78%"
+      "Elo": 3587,
+      "Range": 26,
+      "Matches": 328,
+      "Score": "50%",
+      "AverageOpponentElo": 3587.0,
+      "Draws": "91%"
     },
     {
       "Version": "2.0.1",
@@ -306,6 +300,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3534.0,
       "Draws": "86%"
+    },
+    {
+      "Version": "2.0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3421,
+      "Range": 22,
+      "Matches": 516,
+      "Score": "47%",
+      "AverageOpponentElo": 3440.0,
+      "Draws": "78%"
     },
     {
       "Version": "1.9.2",
