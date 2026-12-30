@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Jacksprat",
+    "Aliases": null,
     "Author": "Josh Scholar",
     "Home": "https://github.com/differentprogramming/jacksprat",
-    "Generated": "2026-12-30 06:27:12",
+    "Generated": "2026-12-30 10:27:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Jacksprat+<version>&body=###%20Engine%20name%0AJacksprat%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
