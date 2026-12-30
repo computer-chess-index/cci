@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Noachess",
+    "Aliases": null,
     "Author": "Juan C. J. Vadillo",
     "Home": "https://github.com/jcjimenezvadillo/NoaChess",
-    "Generated": "2026-12-30 06:47:35",
+    "Generated": "2026-12-30 10:48:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noachess+<version>&body=###%20Engine%20name%0ANoachess%0A%0A###%20Version%0A6.7.11",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
@@ -166,17 +171,6 @@
     {
       "Version": "6.7.11",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3143,
-      "Range": 36,
-      "Matches": 216,
-      "Score": "51%",
-      "AverageOpponentElo": 3119.0,
-      "Draws": "55%"
-    },
-    {
-      "Version": "6.7.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2997,
       "Range": 28,
@@ -184,6 +178,17 @@
       "Score": "56%",
       "AverageOpponentElo": 2935.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "6.7.11",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3143,
+      "Range": 36,
+      "Matches": 216,
+      "Score": "51%",
+      "AverageOpponentElo": 3119.0,
+      "Draws": "55%"
     }
   ],
   "TestConditions": {
