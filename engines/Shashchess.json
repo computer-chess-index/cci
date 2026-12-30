@@ -3,8 +3,10 @@
     "Name": "Shashchess",
     "Author": "Andrea Manzo",
     "Home": "https://github.com/amchess/ShashChess",
-    "Generated": "2026-12-29 18:20:00",
+    "Generated": "2026-12-30 00:06:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shashchess+<version>&body=###%20Engine%20name%0AShashchess%0A%0A###%20Version%0A41.2",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/amchess/ShashChess/master/logo/ShashChess.bmp",
     "description": "ShashChess is a free UCI chess engine derived from Stockfish family chess engines. For the evaluation function, we utilize the collaboration between Leela Chess Zero and Stockfish, for which we express our sincere gratitude.",
     "descriptionShort": "ShashChess is a free UCI chess engine derived from Stockfish family chess engines. For the evaluation function, we utilize the collaboration between Leela Chess Zero and Stockfish, for which we express our sincere gratitude.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "HTML",
     "LicenseType": "GPL-3.0",
     "Platforms": "Android, Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -655,17 +657,6 @@
     {
       "Version": "42",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3654,
-      "Range": 36,
-      "Matches": 180,
-      "Score": "53%",
-      "AverageOpponentElo": 3632.0,
-      "Draws": "88%"
-    },
-    {
-      "Version": "42",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3742,
       "Range": 55,
@@ -673,6 +664,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3729.0,
       "Draws": "96%"
+    },
+    {
+      "Version": "42",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3654,
+      "Range": 36,
+      "Matches": 180,
+      "Score": "53%",
+      "AverageOpponentElo": 3632.0,
+      "Draws": "88%"
     },
     {
       "Version": "42",
@@ -787,17 +789,6 @@
     {
       "Version": "41.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3568,
-      "Range": 33,
-      "Matches": 212,
-      "Score": "48%",
-      "AverageOpponentElo": 3578.0,
-      "Draws": "82%"
-    },
-    {
-      "Version": "41.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3482,
       "Range": 28,
@@ -816,6 +807,17 @@
       "Score": "51%",
       "AverageOpponentElo": 3509.0,
       "Draws": "83%"
+    },
+    {
+      "Version": "41.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3568,
+      "Range": 33,
+      "Matches": 212,
+      "Score": "48%",
+      "AverageOpponentElo": 3578.0,
+      "Draws": "82%"
     },
     {
       "Version": "41",
