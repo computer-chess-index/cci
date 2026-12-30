@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "KarlySixtyfour",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/kirchoffpt/karly-sixtyfour",
-    "Generated": "2026-12-30 06:29:32",
+    "Generated": "2026-12-30 10:29:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+KarlySixtyfour+<version>&body=###%20Engine%20name%0AKarlySixtyfour%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/karly64",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
