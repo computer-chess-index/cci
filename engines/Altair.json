@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Altair",
+    "Aliases": null,
     "Author": "Alexander Tian",
     "Home": "https://github.com/Alex2262/AltairChessEngine",
-    "Generated": "2026-12-30 05:38:46",
+    "Generated": "2026-12-30 09:35:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Altair+<version>&body=###%20Engine%20name%0AAltair%0A%0A###%20Version%0A7.0.0",
     "LichessBot": "https://lichess.org/@/Altair_Engine",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
@@ -67,7 +69,7 @@
           "Version": "7.0.0",
           "Published": "2024-02-17",
           "STC": 3058,
-          "LTC": 3317,
+          "LTC": 3318,
           "VLTC": 3360,
           "Comment": null
         }
@@ -106,6 +108,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3384,
+      "Range": 10,
+      "Matches": 2316,
+      "Score": "50%",
+      "AverageOpponentElo": 3380.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3451,
       "Range": 31,
@@ -127,14 +140,14 @@
     },
     {
       "Version": "7.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3384,
-      "Range": 10,
-      "Matches": 2316,
+      "Elo": 3366,
+      "Range": 11,
+      "Matches": 2132,
       "Score": "50%",
-      "AverageOpponentElo": 3380.0,
-      "Draws": "71%"
+      "AverageOpponentElo": 3363.0,
+      "Draws": "70%"
     },
     {
       "Version": "7.0.0",
@@ -151,7 +164,7 @@
       "Version": "7.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3317,
+      "Elo": 3318,
       "Range": 20,
       "Matches": 620,
       "Score": "50%",
@@ -160,14 +173,14 @@
     },
     {
       "Version": "7.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3366,
+      "Elo": 3163,
       "Range": 11,
-      "Matches": 2132,
-      "Score": "50%",
-      "AverageOpponentElo": 3363.0,
-      "Draws": "70%"
+      "Matches": 2196,
+      "Score": "52%",
+      "AverageOpponentElo": 3125.0,
+      "Draws": "56%"
     },
     {
       "Version": "7.0.0",
@@ -190,17 +203,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3050.0,
       "Draws": "48%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3163,
-      "Range": 11,
-      "Matches": 2196,
-      "Score": "52%",
-      "AverageOpponentElo": 3125.0,
-      "Draws": "56%"
     }
   ],
   "TestConditions": {
