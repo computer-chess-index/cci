@@ -3,8 +3,10 @@
     "Name": "Sophix",
     "Author": null,
     "Home": "https://github.com/FireFather/sophix",
-    "Generated": "2026-12-29 18:24:14",
+    "Generated": "2026-12-30 00:10:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sophix+<version>&body=###%20Engine%20name%0ASophix%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Xiphos chess engine ported from C to C++ and modernized",
     "descriptionShort": "Xiphos chess engine ported from C to C++ and modernized",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
