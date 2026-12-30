@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MorphyChess",
+    "Aliases": null,
     "Author": "Dominic C Marcello",
     "Home": "https://github.com/dmarce1/MorphyChess",
-    "Generated": "2026-12-30 06:42:54",
+    "Generated": "2026-12-30 10:43:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MorphyChess+<version>&body=###%20Engine%20name%0AMorphyChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (own format): 2 files, 262 KB, the largest: book.bin 131 KB"
   },
   "Versions": [
     {
