@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ironfang",
+    "Aliases": null,
     "Author": "Kumar Anurag",
     "Home": "https://github.com/cmd-anurag/Ironfang",
-    "Generated": "2026-12-30 06:26:30",
+    "Generated": "2026-12-30 10:26:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironfang+<version>&body=###%20Engine%20name%0AIronfang%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS, Android, web browser",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
