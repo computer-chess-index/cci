@@ -3,9 +3,10 @@
     "Name": "Allayachess",
     "Author": null,
     "Home": "https://github.com/Dawidgda/AllayaChess",
-    "Generated": "2026-12-29 22:33:02",
+    "Generated": "2026-12-30 05:38:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Allayachess+<version>&body=###%20Engine%20name%0AAllayachess%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "AllayaChess is a chess engine written in Python for Windows. This repository includes the engine files, including AllayaChess.exe and book.bin. The book.bin file is an optional opening book and is not required to use the engine, but an external GUI is needed to run the engine.…",
     "descriptionShort": "AllayaChess is a chess engine written in Python for Windows. This repository includes the engine files, including AllayaChess.exe and book.bin. The book.bin file is an optional opening book and is not required to use the engine, but an external GUI is needed to run the engine.…",
@@ -87,7 +88,7 @@
           "Published": "2026-09-14",
           "STC": 2051,
           "LTC": 2417,
-          "VLTC": 2546,
+          "VLTC": 2545,
           "Comment": null
         }
       ]
@@ -99,9 +100,9 @@
         {
           "Version": "2.1",
           "Published": "2026-09-14",
-          "STC": 2159,
-          "LTC": 2510,
-          "VLTC": 2599,
+          "STC": 2160,
+          "LTC": 2512,
+          "VLTC": 2600,
           "Comment": null
         }
       ]
@@ -116,24 +117,35 @@
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2600,
+      "Range": 42,
+      "Matches": 182,
+      "Score": "52%",
+      "AverageOpponentElo": 2581.0,
+      "Draws": "32%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2546,
+      "Elo": 2545,
       "Range": 27,
-      "Matches": 446,
+      "Matches": 448,
       "Score": "55%",
       "AverageOpponentElo": 2498.0,
       "Draws": "33%"
     },
     {
       "Version": "2.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2599,
-      "Range": 42,
-      "Matches": 182,
-      "Score": "52%",
-      "AverageOpponentElo": 2579.0,
-      "Draws": "32%"
+      "Elo": 2512,
+      "Range": 32,
+      "Matches": 312,
+      "Score": "54%",
+      "AverageOpponentElo": 2469.0,
+      "Draws": "33%"
     },
     {
       "Version": "2.1",
@@ -148,24 +160,13 @@
     },
     {
       "Version": "2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2510,
-      "Range": 32,
-      "Matches": 312,
-      "Score": "54%",
-      "AverageOpponentElo": 2468.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2159,
+      "Elo": 2160,
       "Range": 38,
       "Matches": 228,
       "Score": "52%",
-      "AverageOpponentElo": 2144.0,
+      "AverageOpponentElo": 2145.0,
       "Draws": "29%"
     },
     {
