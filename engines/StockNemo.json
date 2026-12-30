@@ -3,8 +3,10 @@
     "Name": "StockNemo",
     "Author": "Shaheryar Sohail",
     "Home": "https://github.com/TheBlackPlague/StockNemo",
-    "Generated": "2026-12-29 18:26:27",
+    "Generated": "2026-12-30 00:12:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+StockNemo+<version>&body=###%20Engine%20name%0AStockNemo%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/StockNemo",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/TheBlackPlague/StockNemo/master/.readme/Logo/Banner.png",
     "description": "A C# Chess Engine Finding Good Moves.",
     "descriptionShort": "A C# Chess Engine Finding Good Moves.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "LGPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
