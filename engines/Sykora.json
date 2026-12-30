@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sykora",
+    "Aliases": null,
     "Author": "Sullivan Bognar",
     "Home": "https://github.com/sb2bg/sykora",
-    "Generated": "2026-12-30 07:15:48",
+    "Generated": "2026-12-30 11:17:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sykora+<version>&body=###%20Engine%20name%0ASykora%0A%0A###%20Version%0A4.0",
     "LichessBot": "https://lichess.org/@/sykorabot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Zig",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by a setting or build flag",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -73,7 +78,7 @@
           "Published": "2026-11-23",
           "STC": 3096,
           "LTC": 3411,
-          "VLTC": 3464,
+          "VLTC": 3465,
           "Comment": null
         },
         {
@@ -187,7 +192,7 @@
       "Version": "4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3464,
+      "Elo": 3465,
       "Range": 51,
       "Matches": 88,
       "Score": "49%",
@@ -582,7 +587,7 @@
         "VLTC": [
           3133,
           3297,
-          3464
+          3465
         ]
       },
       "P1": {
