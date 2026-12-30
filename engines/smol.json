@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "smol",
+    "Aliases": null,
     "Author": "Gediminas Masaitis",
     "Home": "https://github.com/GediminasMasaitis/Chess-Challenge-Submission",
-    "Generated": "2026-12-30 07:11:11",
+    "Generated": "2026-12-30 11:12:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+smol+<version>&body=###%20Engine%20name%0Asmol%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
