@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gilipol",
+    "Aliases": null,
     "Author": "José Carlos Martínez Galán",
     "Home": "https://github.com/Lacovipo/Gilipol",
-    "Generated": "2026-12-30 06:18:13",
+    "Generated": "2026-12-30 10:18:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gilipol+<version>&body=###%20Engine%20name%0AGilipol%0A%0A###%20Version%0A2.00",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -161,17 +166,6 @@
     {
       "Version": "3.20",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3120,
-      "Range": 27,
-      "Matches": 392,
-      "Score": "47%",
-      "AverageOpponentElo": 3137.0,
-      "Draws": "54%"
-    },
-    {
-      "Version": "3.20",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3019,
       "Range": 27,
@@ -179,6 +173,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3021.0,
       "Draws": "51%"
+    },
+    {
+      "Version": "3.20",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3120,
+      "Range": 27,
+      "Matches": 392,
+      "Score": "47%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "54%"
     },
     {
       "Version": "3.20",
@@ -337,6 +342,17 @@
     {
       "Version": "1.00netbin",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2932,
+      "Range": 62,
+      "Matches": 104,
+      "Score": "67%",
+      "AverageOpponentElo": 2619.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "1.00netbin",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2831,
       "Range": 58,
@@ -355,17 +371,6 @@
       "Score": "59%",
       "AverageOpponentElo": 2695.0,
       "Draws": "39%"
-    },
-    {
-      "Version": "1.00netbin",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2932,
-      "Range": 62,
-      "Matches": 104,
-      "Score": "67%",
-      "AverageOpponentElo": 2619.0,
-      "Draws": "31%"
     },
     {
       "Version": "1.00netbin",
