@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Anshul",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/sharmaharish/anshul",
-    "Generated": "2026-12-30 05:40:13",
+    "Generated": "2026-12-30 09:36:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anshul+<version>&body=###%20Engine%20name%0AAnshul%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
