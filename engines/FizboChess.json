@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "FizboChess",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/MoonstoneLight/Fizbo-Chess",
-    "Generated": "2026-12-30 06:14:05",
+    "Generated": "2026-12-30 10:13:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FizboChess+<version>&body=###%20Engine%20name%0AFizboChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
