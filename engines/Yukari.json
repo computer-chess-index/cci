@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Yukari",
+    "Aliases": null,
     "Author": "Yukari Chess",
     "Home": "https://github.com/yukarichess/yukari",
-    "Generated": "2026-12-30 07:27:01",
+    "Generated": "2026-12-30 11:29:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukari+<version>&body=###%20Engine%20name%0AYukari%0A%0A###%20Version%0A2025.11.1",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -162,6 +167,17 @@
     {
       "Version": "2025.11.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3116,
+      "Range": 19,
+      "Matches": 792,
+      "Score": "51%",
+      "AverageOpponentElo": 3087.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "2025.11.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3155,
       "Range": 27,
@@ -180,17 +196,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3054.0,
       "Draws": "59%"
-    },
-    {
-      "Version": "2025.11.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3116,
-      "Range": 19,
-      "Matches": 792,
-      "Score": "51%",
-      "AverageOpponentElo": 3087.0,
-      "Draws": "61%"
     }
   ],
   "TestConditions": {
