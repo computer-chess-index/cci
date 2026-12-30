@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chekmo",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/okalachev/chekmo",
-    "Generated": "2026-12-30 05:54:08",
+    "Generated": "2026-12-30 09:51:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chekmo+<version>&body=###%20Engine%20name%0AChekmo%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Python",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
