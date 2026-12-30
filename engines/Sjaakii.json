@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sjaakii",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/RMKirkpatrick/SjaakII",
-    "Generated": "2026-12-30 07:09:48",
+    "Generated": "2026-12-30 11:11:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sjaakii+<version>&body=###%20Engine%20name%0ASjaakii%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "Chess960 (FRC), Crazyhouse, Capablanca, Xiangqi (Chinese chess), Shogi (Japanese chess), Makruk",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
