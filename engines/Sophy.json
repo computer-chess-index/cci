@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sophy",
+    "Aliases": null,
     "Author": "Ryo Teguramori",
     "Home": "https://github.com/syanidar/Sophy",
-    "Generated": "2026-12-30 07:11:58",
+    "Generated": "2026-12-30 11:13:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sophy+<version>&body=###%20Engine%20name%0ASophy%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Haskell",
     "LicenseType": "BSD-3-Clause",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
