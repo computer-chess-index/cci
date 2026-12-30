@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Robbolito",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/FireFather/robbolito",
-    "Generated": "2026-12-30 07:01:43",
+    "Generated": "2026-12-30 11:03:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Robbolito+<version>&body=###%20Engine%20name%0ARobbolito%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
