@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Manta",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/maelic13/manta",
-    "Generated": "2026-12-30 06:38:28",
+    "Generated": "2026-12-30 10:39:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Manta+<version>&body=###%20Engine%20name%0AManta%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Zig",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
