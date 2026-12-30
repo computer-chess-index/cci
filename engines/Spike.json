@@ -3,8 +3,10 @@
     "Name": "Spike",
     "Author": "Volker Böhm, Ralf Schäfer",
     "Home": "https://github.com/Mangar2/Spike",
-    "Generated": "2026-12-29 18:25:03",
+    "Generated": "2026-12-30 00:10:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Spike+<version>&body=###%20Engine%20name%0ASpike%0A%0A###%20Version%0A1.4.2",
+    "LichessBot": null,
+    "Protocol": "UCI, XBoard",
     "Logo": null,
     "description": "In short: Spike 1.4.1 is a freely available chess engine with a storied past – now modernized and cross-platform.",
     "descriptionShort": "In short: Spike 1.4.1 is a freely available chess engine with a storied past – now modernized and cross-platform.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -141,6 +143,17 @@
     {
       "Version": "1.4.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2722,
+      "Range": 34,
+      "Matches": 282,
+      "Score": "51%",
+      "AverageOpponentElo": 2718.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "1.4.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2759,
       "Range": 29,
@@ -162,14 +175,14 @@
     },
     {
       "Version": "1.4.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2722,
-      "Range": 34,
-      "Matches": 282,
+      "Elo": 2403,
+      "Range": 35,
+      "Matches": 276,
       "Score": "51%",
-      "AverageOpponentElo": 2718.0,
-      "Draws": "29%"
+      "AverageOpponentElo": 2395.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.4.2",
@@ -192,28 +205,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2257.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "1.4.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2403,
-      "Range": 35,
-      "Matches": 276,
-      "Score": "51%",
-      "AverageOpponentElo": 2395.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2831,
-      "Range": 45,
-      "Matches": 164,
-      "Score": "51%",
-      "AverageOpponentElo": 2830.0,
-      "Draws": "32%"
     },
     {
       "Version": "1.4",
@@ -239,14 +230,25 @@
     },
     {
       "Version": "1.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2741,
-      "Range": 48,
-      "Matches": 144,
-      "Score": "50%",
-      "AverageOpponentElo": 2738.0,
-      "Draws": "27%"
+      "Elo": 2831,
+      "Range": 45,
+      "Matches": 164,
+      "Score": "51%",
+      "AverageOpponentElo": 2830.0,
+      "Draws": "32%"
+    },
+    {
+      "Version": "1.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2653,
+      "Range": 36,
+      "Matches": 262,
+      "Score": "54%",
+      "AverageOpponentElo": 2577.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.4",
@@ -262,24 +264,24 @@
     {
       "Version": "1.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2653,
-      "Range": 36,
-      "Matches": 262,
-      "Score": "54%",
-      "AverageOpponentElo": 2577.0,
-      "Draws": "29%"
+      "Variant": "T1",
+      "Elo": 2741,
+      "Range": 48,
+      "Matches": 144,
+      "Score": "50%",
+      "AverageOpponentElo": 2738.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2348,
-      "Range": 32,
-      "Matches": 404,
-      "Score": "45%",
-      "AverageOpponentElo": 2417.0,
-      "Draws": "23%"
+      "Variant": "E1",
+      "Elo": 2202,
+      "Range": 44,
+      "Matches": 198,
+      "Score": "51%",
+      "AverageOpponentElo": 2180.0,
+      "Draws": "18%"
     },
     {
       "Version": "1.4",
@@ -295,13 +297,13 @@
     {
       "Version": "1.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2202,
-      "Range": 44,
-      "Matches": 198,
-      "Score": "51%",
-      "AverageOpponentElo": 2180.0,
-      "Draws": "18%"
+      "Variant": "T1",
+      "Elo": 2348,
+      "Range": 32,
+      "Matches": 404,
+      "Score": "45%",
+      "AverageOpponentElo": 2417.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
