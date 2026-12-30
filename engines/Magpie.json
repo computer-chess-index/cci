@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Magpie",
+    "Aliases": null,
     "Author": "George Bland",
     "Home": "https://github.com/mrgwbland/Magpie",
-    "Generated": "2026-12-30 06:37:53",
+    "Generated": "2026-12-30 10:38:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Magpie+<version>&body=###%20Engine%20name%0AMagpie%0A%0A###%20Version%0A0.3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -275,6 +280,17 @@
     {
       "Version": "0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 423,
+      "Range": 46,
+      "Matches": 188,
+      "Score": "37%",
+      "AverageOpponentElo": 598.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 425,
       "Range": 87,
@@ -293,17 +309,6 @@
       "Score": "21%",
       "AverageOpponentElo": 1156.0,
       "Draws": "32%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 423,
-      "Range": 46,
-      "Matches": 188,
-      "Score": "37%",
-      "AverageOpponentElo": 598.0,
-      "Draws": "35%"
     }
   ],
   "TestConditions": {
