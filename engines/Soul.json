@@ -3,8 +3,10 @@
     "Name": "Soul",
     "Author": null,
     "Home": "https://github.com/Aethdv/Soul",
-    "Generated": "2026-12-29 18:24:30",
+    "Generated": "2026-12-30 00:10:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Soul+<version>&body=###%20Engine%20name%0ASoul%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI, XBoard",
     "Logo": "https://raw.githubusercontent.com/Aethdv/Soul/banyan/assets/tetosing.png",
     "description": "Soul is a modern, hand-crafted evaluation (HCE) alpha-beta chess engine written in Rust.",
     "descriptionShort": "Soul is a modern, hand-crafted evaluation (HCE) alpha-beta chess engine written in Rust.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
