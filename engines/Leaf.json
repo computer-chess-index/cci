@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Leaf",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/taperihn0/Leaf-Engine",
-    "Generated": "2026-12-30 06:33:57",
+    "Generated": "2026-12-30 10:34:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Leaf+<version>&body=###%20Engine%20name%0ALeaf%0A%0A###%20Version%0A1.0.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, included (Polyglot): 2 files, 11 MB, the largest: komodo.bin 9.3 MB"
   },
   "Versions": [
     {
@@ -43,7 +48,7 @@
           "Published": "2026-07-29",
           "STC": 2545,
           "LTC": 2780,
-          "VLTC": 2827,
+          "VLTC": 2828,
           "Comment": null
         }
       ]
@@ -104,7 +109,7 @@
       "Version": "1.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2827,
+      "Elo": 2828,
       "Range": 26,
       "Matches": 478,
       "Score": "49%",
