@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Kingfisher",
+    "Aliases": null,
     "Author": "Eric Yip",
     "Home": "https://github.com/eric-ycw/kingfisher",
-    "Generated": "2026-12-30 06:30:34",
+    "Generated": "2026-12-30 10:31:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kingfisher+<version>&body=###%20Engine%20name%0AKingfisher%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
