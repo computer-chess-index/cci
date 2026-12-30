@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "FracTal",
+    "Aliases": null,
     "Author": "Visan Alexandru",
     "Home": "https://github.com/visanalexandru/FracTal-ChessEngine",
-    "Generated": "2026-12-30 06:14:59",
+    "Generated": "2026-12-30 10:14:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FracTal+<version>&body=###%20Engine%20name%0AFracTal%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
