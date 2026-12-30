@@ -3,8 +3,10 @@
     "Name": "Skadi",
     "Author": "Jan Nyström",
     "Home": "https://github.com/naj4you/Skadi",
-    "Generated": "2026-12-29 18:22:19",
+    "Generated": "2026-12-30 00:08:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skadi+<version>&body=###%20Engine%20name%0ASkadi%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/naj4you/Skadi/main/docs/images/skadi_social_preview.jpg",
     "description": "Skadi is a free UCI chess engine written in C++ by Jan Nyström, Sweden. It evaluates positions with its own small neural network, trained only on games that its development engine, Hel, has played against itself.",
     "descriptionShort": "Skadi is a free UCI chess engine written in C++ by Jan Nyström, Sweden. It evaluates positions with its own small neural network, trained only on games that its development engine, Hel, has played against itself.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "NNUE",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
