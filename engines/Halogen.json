@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Halogen",
+    "Aliases": null,
     "Author": "Kieren Pearson",
     "Home": "https://github.com/KierenP/Halogen",
-    "Generated": "2026-12-30 06:21:37",
+    "Generated": "2026-12-30 10:21:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Halogen+<version>&body=###%20Engine%20name%0AHalogen%0A%0A###%20Version%0A16.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -286,7 +291,7 @@
       "Variant": "E1",
       "Elo": 3291,
       "Range": 21,
-      "Matches": 596,
+      "Matches": 600,
       "Score": "48%",
       "AverageOpponentElo": 3305.0,
       "Draws": "61%"
@@ -327,6 +332,17 @@
     {
       "Version": "15.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3483,
+      "Range": 30,
+      "Matches": 276,
+      "Score": "52%",
+      "AverageOpponentElo": 3464.0,
+      "Draws": "79%"
+    },
+    {
+      "Version": "15.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3549,
       "Range": 54,
@@ -348,17 +364,6 @@
     },
     {
       "Version": "15.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3483,
-      "Range": 30,
-      "Matches": 276,
-      "Score": "52%",
-      "AverageOpponentElo": 3464.0,
-      "Draws": "79%"
-    },
-    {
-      "Version": "15.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3360,
@@ -376,7 +381,7 @@
       "Range": 30,
       "Matches": 312,
       "Score": "51%",
-      "AverageOpponentElo": 3189.0,
+      "AverageOpponentElo": 3190.0,
       "Draws": "59%"
     },
     {
