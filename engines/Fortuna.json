@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Fortuna",
+    "Aliases": null,
     "Author": "Alexandru Visan",
     "Home": "https://github.com/visanalexandru/fortuna",
-    "Generated": "2026-12-30 06:14:47",
+    "Generated": "2026-12-30 10:14:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fortuna+<version>&body=###%20Engine%20name%0AFortuna%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
