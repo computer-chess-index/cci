@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Minic",
+    "Aliases": null,
     "Author": "Vivien Clauzon",
     "Home": "https://github.com/tryingsomestuff/Minic",
-    "Generated": "2026-12-30 06:40:55",
+    "Generated": "2026-12-30 10:41:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Minic+<version>&body=###%20Engine%20name%0AMinic%0A%0A###%20Version%0A3.41",
     "LichessBot": "https://lichess.org/@/xr_a_y",
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, Windows",
+    "Platforms": "Windows, Linux, Android",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960 (DFRC), Antichess",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "both: NN or HCE is chosen per position, UCI option “forceNNUE” makes it NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -659,6 +664,17 @@
     {
       "Version": "3.41",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3272,
+      "Range": 12,
+      "Matches": 1890,
+      "Score": "50%",
+      "AverageOpponentElo": 3268.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "3.41",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3329,
       "Range": 26,
@@ -680,14 +696,14 @@
     },
     {
       "Version": "3.41",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3272,
+      "Elo": 2973,
       "Range": 12,
-      "Matches": 1890,
-      "Score": "50%",
-      "AverageOpponentElo": 3268.0,
-      "Draws": "63%"
+      "Matches": 2074,
+      "Score": "51%",
+      "AverageOpponentElo": 2959.0,
+      "Draws": "50%"
     },
     {
       "Version": "3.41",
@@ -710,17 +726,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2917.0,
       "Draws": "49%"
-    },
-    {
-      "Version": "3.41",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2973,
-      "Range": 12,
-      "Matches": 2074,
-      "Score": "51%",
-      "AverageOpponentElo": 2959.0,
-      "Draws": "50%"
     }
   ],
   "TestConditions": {
