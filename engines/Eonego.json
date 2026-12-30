@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Eonego",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Houijasu/Eonego",
-    "Generated": "2026-12-30 06:10:46",
+    "Generated": "2026-12-30 10:10:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eonego+<version>&body=###%20Engine%20name%0AEonego%0A%0A###%20Version%0A0.1.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -48,7 +50,7 @@
           "Published": "2026-07-27",
           "STC": 3013,
           "LTC": 3351,
-          "VLTC": 3409,
+          "VLTC": 3410,
           "Comment": null
         }
       ]
@@ -109,12 +111,23 @@
       "Version": "0.1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3409,
+      "Elo": 3410,
       "Range": 23,
       "Matches": 484,
       "Score": "50%",
       "AverageOpponentElo": 3411.0,
       "Draws": "71%"
+    },
+    {
+      "Version": "0.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3375,
+      "Range": 26,
+      "Matches": 412,
+      "Score": "54%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.1.0",
@@ -137,17 +150,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3359.0,
       "Draws": "69%"
-    },
-    {
-      "Version": "0.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3375,
-      "Range": 26,
-      "Matches": 412,
-      "Score": "54%",
-      "AverageOpponentElo": 3317.0,
-      "Draws": "63%"
     },
     {
       "Version": "0.1.0",
