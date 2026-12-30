@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Dual",
+    "Aliases": null,
     "Author": "Tomasz Stawowy",
     "Home": "https://github.com/DSTGU/Dual",
-    "Generated": "2026-12-30 06:08:05",
+    "Generated": "2026-12-30 10:07:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dual+<version>&body=###%20Engine%20name%0ADual%0A%0A###%20Version%0A0.4.3",
     "LichessBot": "https://lichess.org/@/Dual-bot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -381,7 +383,7 @@
       "Range": 34,
       "Matches": 278,
       "Score": "53%",
-      "AverageOpponentElo": 2803.0,
+      "AverageOpponentElo": 2804.0,
       "Draws": "43%"
     },
     {
