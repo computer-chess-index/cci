@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Melsh",
+    "Aliases": null,
     "Author": "Elsharawy Mahmoud",
     "Home": "https://github.com/mse63/melsh_bot",
-    "Generated": "2026-12-30 06:39:47",
+    "Generated": "2026-12-30 10:40:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Melsh+<version>&body=###%20Engine%20name%0AMelsh%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/melsh_bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
