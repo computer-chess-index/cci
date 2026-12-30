@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Cwtch",
+    "Aliases": null,
     "Author": "Colin Jenkins",
     "Home": "https://github.com/op12no2/cwtch",
-    "Generated": "2026-12-30 06:03:00",
+    "Generated": "2026-12-30 10:01:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cwtch+<version>&body=###%20Engine%20name%0ACwtch%0A%0A###%20Version%0A6",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -74,8 +76,8 @@
         {
           "Version": "5",
           "Published": "2026-04-06",
-          "STC": 2880,
-          "LTC": 3129,
+          "STC": 2881,
+          "LTC": 3131,
           "VLTC": 3204,
           "Comment": null
         }
@@ -187,7 +189,7 @@
       "Range": 22,
       "Matches": 584,
       "Score": "52%",
-      "AverageOpponentElo": 3227.0,
+      "AverageOpponentElo": 3228.0,
       "Draws": "53%"
     },
     {
@@ -293,7 +295,7 @@
       "Version": "5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3129,
+      "Elo": 3131,
       "Range": 30,
       "Matches": 340,
       "Score": "53%",
@@ -326,7 +328,7 @@
       "Version": "5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2880,
+      "Elo": 2881,
       "Range": 32,
       "Matches": 313,
       "Score": "49%",
@@ -400,11 +402,11 @@
       ],
       "E1": {
         "STC": [
-          2880,
+          2881,
           2961
         ],
         "LTC": [
-          3129,
+          3131,
           3243
         ],
         "VLTC": [
