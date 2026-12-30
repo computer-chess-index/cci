@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Erebus",
+    "Aliases": null,
     "Author": "Joshua Shriver",
     "Home": "https://github.com/jshriver/Erebus",
-    "Generated": "2026-12-30 06:11:01",
+    "Generated": "2026-12-30 10:10:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Erebus+<version>&body=###%20Engine%20name%0AErebus%0A%0A###%20Version%0A2.2.7",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -37,7 +39,7 @@
           "Version": "2.2.7",
           "Published": "2026-12-13",
           "STC": 2892,
-          "LTC": 3237,
+          "LTC": 3236,
           "VLTC": 3303,
           "Comment": null
         }
@@ -101,9 +103,9 @@
       "Version": "2.2.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3237,
-      "Range": 28,
-      "Matches": 336,
+      "Elo": 3236,
+      "Range": 27,
+      "Matches": 356,
       "Score": "49%",
       "AverageOpponentElo": 3233.0,
       "Draws": "64%"
@@ -127,7 +129,7 @@
       "Range": 34,
       "Matches": 230,
       "Score": "53%",
-      "AverageOpponentElo": 2867.0,
+      "AverageOpponentElo": 2869.0,
       "Draws": "63%"
     }
   ],
