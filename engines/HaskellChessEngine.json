@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "HaskellChessEngine",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/zbkruturaj/haskell-chess-engine",
-    "Generated": "2026-12-30 06:22:05",
+    "Generated": "2026-12-30 10:22:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+HaskellChessEngine+<version>&body=###%20Engine%20name%0AHaskellChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Haskell",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
