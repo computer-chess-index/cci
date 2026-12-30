@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Kaissa",
+    "Aliases": null,
     "Author": "Jasper Sinclair",
     "Home": "https://github.com/jasper-sinclair/Kaissa",
-    "Generated": "2026-12-30 06:29:17",
+    "Generated": "2026-12-30 10:29:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kaissa+<version>&body=###%20Engine%20name%0AKaissa%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
