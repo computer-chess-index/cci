@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Labzero",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/carlok/labzero",
-    "Generated": "2026-12-30 06:32:55",
+    "Generated": "2026-12-30 10:33:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Labzero+<version>&body=###%20Engine%20name%0ALabzero%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/LabZeroBot0",
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: options: OwnBook, BookFile"
   },
   "Versions": [
     {
