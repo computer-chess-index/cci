@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "PZChessBot",
+    "Aliases": null,
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/PZChessBot",
-    "Generated": "2026-12-30 06:57:48",
+    "Generated": "2026-12-30 10:59:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PZChessBot+<version>&body=###%20Engine%20name%0APZChessBot%0A%0A###%20Version%0A7.1",
     "LichessBot": "https://lichess.org/@/PZChessBot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -122,7 +127,7 @@
         {
           "Version": "7.0",
           "Published": "2026-05-07",
-          "STC": 3163,
+          "STC": 3164,
           "LTC": 3486,
           "VLTC": 3555,
           "Comment": null
@@ -367,7 +372,7 @@
       "Variant": "E1",
       "Elo": 3236,
       "Range": 22,
-      "Matches": 528,
+      "Matches": 532,
       "Score": "46%",
       "AverageOpponentElo": 3262.0,
       "Draws": "66%"
@@ -435,7 +440,7 @@
       "Range": 68,
       "Matches": 56,
       "Score": "54%",
-      "AverageOpponentElo": 3445.0,
+      "AverageOpponentElo": 3447.0,
       "Draws": "63%"
     },
     {
@@ -464,7 +469,7 @@
       "Version": "7.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3163,
+      "Elo": 3164,
       "Range": 60,
       "Matches": 80,
       "Score": "46%",
@@ -605,7 +610,7 @@
       ],
       "E1": {
         "STC": [
-          3163,
+          3164,
           3236,
           3332
         ],
