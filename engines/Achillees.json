@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Achillees",
+    "Aliases": null,
     "Author": "Daniel Diaz",
     "Home": "https://github.com/tempate/Achillees",
-    "Generated": "2026-12-30 05:36:12",
+    "Generated": "2026-12-30 09:32:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Achillees+<version>&body=###%20Engine%20name%0AAchillees%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Achillees",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
