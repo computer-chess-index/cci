@@ -3,8 +3,10 @@
     "Name": "Zahak",
     "Author": "Amanj Sherwany",
     "Home": "https://github.com/amanjpro/zahak",
-    "Generated": "2026-12-29 18:41:11",
+    "Generated": "2026-12-30 00:25:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zahak+<version>&body=###%20Engine%20name%0AZahak%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/zahak_engine",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/amanjpro/zahak/master/zahak_logo.svg",
     "description": "Zahak is a bare chess engine AI, that means it doesn't come with any GUI interface. That also means, it is easy to plug it into any chess GUI that supports UCI protocol.",
     "descriptionShort": "Zahak is a bare chess engine AI, that means it doesn't come with any GUI interface. That also means, it is easy to plug it into any chess GUI that supports UCI protocol.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
