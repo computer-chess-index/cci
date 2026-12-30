@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Missingpawn",
+    "Aliases": null,
     "Author": "Kacper Wieczorek",
     "Home": "https://github.com/MissingHacker20/MissingPawn",
-    "Generated": "2026-12-30 06:41:36",
+    "Generated": "2026-12-30 10:42:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Missingpawn+<version>&body=###%20Engine%20name%0AMissingpawn%0A%0A###%20Version%0A2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot), Yes, built in: DCbook_large.bin: 6.4 MB"
   },
   "Versions": [
     {
@@ -146,8 +151,19 @@
       "Range": 46,
       "Matches": 162,
       "Score": "48%",
-      "AverageOpponentElo": 1085.0,
+      "AverageOpponentElo": 1087.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 840,
+      "Range": 43,
+      "Matches": 196,
+      "Score": "51%",
+      "AverageOpponentElo": 824.0,
+      "Draws": "29%"
     },
     {
       "Version": "2",
@@ -170,17 +186,6 @@
       "Score": "48%",
       "AverageOpponentElo": 906.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 840,
-      "Range": 43,
-      "Matches": 196,
-      "Score": "51%",
-      "AverageOpponentElo": 824.0,
-      "Draws": "29%"
     }
   ],
   "TestConditions": {
