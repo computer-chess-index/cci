@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Cheng4",
+    "Aliases": null,
     "Author": "Martin Sedlak",
     "Home": "https://github.com/kmar/cheng4_releases",
-    "Generated": "2026-12-30 05:54:25",
+    "Generated": "2026-12-30 09:51:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cheng4+<version>&body=###%20Engine%20name%0ACheng4%0A%0A###%20Version%0A4.49",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -237,17 +239,6 @@
     {
       "Version": "4.48",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3247,
-      "Range": 29,
-      "Matches": 320,
-      "Score": "52%",
-      "AverageOpponentElo": 3210.0,
-      "Draws": "58%"
-    },
-    {
-      "Version": "4.48",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3309,
       "Range": 39,
@@ -269,14 +260,14 @@
     },
     {
       "Version": "4.48",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2989,
+      "Elo": 3247,
       "Range": 29,
-      "Matches": 370,
-      "Score": "54%",
-      "AverageOpponentElo": 2942.0,
-      "Draws": "41%"
+      "Matches": 320,
+      "Score": "52%",
+      "AverageOpponentElo": 3210.0,
+      "Draws": "58%"
     },
     {
       "Version": "4.48",
@@ -295,10 +286,21 @@
       "Variant": "E1",
       "Elo": 2930,
       "Range": 32,
-      "Matches": 300,
+      "Matches": 304,
       "Score": "55%",
-      "AverageOpponentElo": 2840.0,
+      "AverageOpponentElo": 2842.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "4.48",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2989,
+      "Range": 29,
+      "Matches": 370,
+      "Score": "54%",
+      "AverageOpponentElo": 2942.0,
+      "Draws": "41%"
     }
   ],
   "TestConditions": {
