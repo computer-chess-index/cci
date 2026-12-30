@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Rodent_II",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/nescitus/Rodent_II",
-    "Generated": "2026-12-30 07:02:38",
+    "Generated": "2026-12-30 11:04:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rodent_II+<version>&body=###%20Engine%20name%0ARodent_II%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 34 files, 64 MB, the largest: rodent.bin 10 MB, options: OwnBook, GuideBookFile, MainBookFile"
   },
   "Versions": [],
   "Ratings": {
