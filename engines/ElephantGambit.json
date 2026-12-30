@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "ElephantGambit",
+    "Aliases": null,
     "Author": "Ek Alexander Loodin",
     "Home": "https://github.com/looak/elephant",
-    "Generated": "2026-12-30 06:09:42",
+    "Generated": "2026-12-30 10:09:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ElephantGambit+<version>&body=###%20Engine%20name%0AElephantGambit%0A%0A###%20Version%0A1.6.0",
     "LichessBot": "https://lichess.org/@/elephantgambitengine",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -99,9 +101,9 @@
         {
           "Version": "1.3.2",
           "Published": "2026-10-25",
-          "STC": 2363,
+          "STC": 2365,
           "LTC": 2720,
-          "VLTC": 2782,
+          "VLTC": 2784,
           "Comment": null
         },
         {
@@ -109,14 +111,14 @@
           "Published": "2026-10-14",
           "STC": 2217,
           "LTC": 2534,
-          "VLTC": 2600,
+          "VLTC": 2599,
           "Comment": null
         },
         {
           "Version": "0.15.2",
           "Published": "2026-10-11",
           "STC": 2226,
-          "LTC": 2464,
+          "LTC": 2465,
           "VLTC": 2596,
           "Comment": null
         },
@@ -214,7 +216,7 @@
       "Variant": "E1",
       "Elo": 2747,
       "Range": 26,
-      "Matches": 446,
+      "Matches": 452,
       "Score": "50%",
       "AverageOpponentElo": 2746.0,
       "Draws": "40%"
@@ -245,11 +247,11 @@
       "Version": "1.3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2782,
+      "Elo": 2784,
       "Range": 28,
       "Matches": 416,
       "Score": "53%",
-      "AverageOpponentElo": 2762.0,
+      "AverageOpponentElo": 2763.0,
       "Draws": "34%"
     },
     {
@@ -300,9 +302,9 @@
       "Version": "1.3.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2363,
+      "Elo": 2365,
       "Range": 32,
-      "Matches": 328,
+      "Matches": 332,
       "Score": "50%",
       "AverageOpponentElo": 2360.0,
       "Draws": "30%"
@@ -322,7 +324,7 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2600,
+      "Elo": 2599,
       "Range": 39,
       "Matches": 232,
       "Score": "50%",
@@ -410,11 +412,11 @@
       "Version": "0.15.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2464,
+      "Elo": 2465,
       "Range": 52,
       "Matches": 122,
       "Score": "51%",
-      "AverageOpponentElo": 2445.0,
+      "AverageOpponentElo": 2446.0,
       "Draws": "30%"
     },
     {
@@ -447,7 +449,7 @@
       "Range": 87,
       "Matches": 48,
       "Score": "51%",
-      "AverageOpponentElo": 2549.0,
+      "AverageOpponentElo": 2550.0,
       "Draws": "19%"
     },
     {
@@ -510,19 +512,19 @@
         "STC": [
           2226,
           2217,
-          2363,
+          2365,
           2475
         ],
         "LTC": [
-          2464,
+          2465,
           2534,
           2720,
           2747
         ],
         "VLTC": [
           2596,
-          2600,
-          2782,
+          2599,
+          2784,
           2832
         ]
       },
