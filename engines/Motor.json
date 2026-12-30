@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Motor",
+    "Aliases": null,
     "Author": "Martin Novák",
     "Home": "https://github.com/martinnovaak/motor",
-    "Generated": "2026-12-30 06:43:05",
+    "Generated": "2026-12-30 10:44:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Motor+<version>&body=###%20Engine%20name%0AMotor%0A%0A###%20Version%0A0.9.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -84,7 +89,7 @@
         {
           "Version": "0.8.0",
           "Published": "2024-10-28",
-          "STC": 3271,
+          "STC": 3272,
           "LTC": 3478,
           "VLTC": 3505,
           "Comment": null
@@ -336,7 +341,7 @@
       "Version": "0.8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3271,
+      "Elo": 3272,
       "Range": 34,
       "Matches": 220,
       "Score": "48%",
@@ -410,7 +415,7 @@
       ],
       "E1": {
         "STC": [
-          3271,
+          3272,
           3236
         ],
         "LTC": [
