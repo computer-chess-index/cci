@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gambit",
+    "Aliases": null,
     "Author": "Taeyang Han",
     "Home": "https://github.com/TaeyangHan09/ChessEngine-Gambit",
-    "Generated": "2026-12-30 06:16:41",
+    "Generated": "2026-12-30 10:16:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit+<version>&body=###%20Engine%20name%0AGambit%0A%0A###%20Version%0A1.1",
     "LichessBot": "https://lichess.org/@/ChessEngine_Gambit",
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
     "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
