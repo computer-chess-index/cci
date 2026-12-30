@@ -3,8 +3,10 @@
     "Name": "Skyfury",
     "Author": "Artanis Plays",
     "Home": "https://github.com/ArtanisPlays/skyfury",
-    "Generated": "2026-12-29 18:22:35",
+    "Generated": "2026-12-30 00:08:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skyfury+<version>&body=###%20Engine%20name%0ASkyfury%0A%0A###%20Version%0A2.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Skyfury is a self-taught NNUE chess engine created by Artanis.",
     "descriptionShort": "Skyfury is a self-taught NNUE chess engine created by Artanis.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -86,17 +88,6 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3190,
-      "Range": 29,
-      "Matches": 334,
-      "Score": "52%",
-      "AverageOpponentElo": 3178.0,
-      "Draws": "56%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3274,
       "Range": 47,
@@ -104,6 +95,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3282.0,
       "Draws": "64%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3190,
+      "Range": 29,
+      "Matches": 334,
+      "Score": "52%",
+      "AverageOpponentElo": 3178.0,
+      "Draws": "56%"
     },
     {
       "Version": "2.0",
