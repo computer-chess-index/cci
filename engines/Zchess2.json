@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zchess2",
+    "Aliases": null,
     "Author": "Ramsay Eamonn",
     "Home": null,
-    "Generated": "2026-12-30 07:27:44",
+    "Generated": "2026-12-30 11:29:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zchess2+<version>&body=###%20Engine%20name%0AZchess2%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
