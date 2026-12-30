@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Rebel-14.1.02-Chess-System-TAL-1",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/egh-s/Rebel-14.1.02-Chess-System-TAL-1",
-    "Generated": "2026-12-30 07:00:00",
+    "Generated": "2026-12-30 11:01:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rebel-14.1.02-Chess-System-TAL-1+<version>&body=###%20Engine%20name%0ARebel-14.1.02-Chess-System-TAL-1%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by build flag NNUE_EVAL",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
