@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Doumi",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/seungjaeryanlee/Doumi-Chess",
-    "Generated": "2026-12-30 06:07:20",
+    "Generated": "2026-12-30 10:06:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Doumi+<version>&body=###%20Engine%20name%0ADoumi%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
