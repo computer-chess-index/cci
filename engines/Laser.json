@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Laser",
+    "Aliases": null,
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-30 06:33:31",
+    "Generated": "2026-12-30 10:34:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -159,6 +164,17 @@
     {
       "Version": "1.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3070,
+      "Range": 12,
+      "Matches": 1966,
+      "Score": "51%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "44%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3108,
       "Range": 27,
@@ -177,17 +193,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3012.0,
       "Draws": "43%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3070,
-      "Range": 12,
-      "Matches": 1966,
-      "Score": "51%",
-      "AverageOpponentElo": 3059.0,
-      "Draws": "44%"
     },
     {
       "Version": "1.7",
