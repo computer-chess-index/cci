@@ -3,8 +3,10 @@
     "Name": "Shadowfax",
     "Author": "Greeshmanth Pulicallu",
     "Home": "https://github.com/Greeshmanth1909/shadowfax",
-    "Generated": "2026-12-29 18:19:04",
+    "Generated": "2026-12-30 00:05:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shadowfax+<version>&body=###%20Engine%20name%0AShadowfax%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://github.com/user-attachments/assets/1f233586-a2c3-4838-beeb-3fcbd793ba82",
     "description": "Shadowfax is a UCI chess engine written entirely from scratch in Golang. It will be using classic evlauation and move generation methods.",
     "descriptionShort": "Shadowfax is a UCI chess engine written entirely from scratch in Golang. It will be using classic evlauation and move generation methods.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": null,
     "Platforms": "macOS",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
