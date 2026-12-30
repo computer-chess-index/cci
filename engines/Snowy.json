@@ -3,8 +3,10 @@
     "Name": "Snowy",
     "Author": "Jason Creighton",
     "Home": "https://github.com/JasonCreighton/snowy",
-    "Generated": "2026-12-29 18:23:44",
+    "Generated": "2026-12-30 00:09:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Snowy+<version>&body=###%20Engine%20name%0ASnowy%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Snowy is a UCI chess engine written in C++. It uses an array-based board representation (ie, not bitboard), and searches in a straightforward minimax manner, with no depth extensions or reductions.",
     "descriptionShort": "Snowy is a UCI chess engine written in C++. It uses an array-based board representation (ie, not bitboard), and searches in a straightforward minimax manner, with no depth extensions or reductions.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
