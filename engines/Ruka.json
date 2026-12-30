@@ -3,8 +3,10 @@
     "Name": "Ruka",
     "Author": null,
     "Home": "https://github.com/Joel-VO/Ruka-Chess",
-    "Generated": "2026-12-29 18:14:00",
+    "Generated": "2026-12-30 00:01:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruka+<version>&body=###%20Engine%20name%0ARuka%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Ruka-Chess",
+    "Protocol": "UCI",
     "Logo": "https://github.com/user-attachments/assets/613145a1-e65c-4aca-ba22-5978d9e25e28",
     "description": "Ruka Chess is a high-performance chess engine developed in Rust. Combining efficiency, speed, and strategic depth, Ruka represents my personal approach and passion to computational chess.",
     "descriptionShort": "Ruka Chess is a high-performance chess engine developed in Rust. Combining efficiency, speed, and strategic depth, Ruka represents my personal approach and passion to computational chess.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by a setting or build flag",
     "NeuralNetwork": "?"
   },
   "Versions": [
