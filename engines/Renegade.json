@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Renegade",
+    "Aliases": null,
     "Author": "Krisztián Peőcz",
     "Home": "https://github.com/pkrisz99/Renegade",
-    "Generated": "2026-12-30 07:00:31",
+    "Generated": "2026-12-30 11:02:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Renegade+<version>&body=###%20Engine%20name%0ARenegade%0A%0A###%20Version%0A1.3.1",
     "LichessBot": "https://lichess.org/@/RenegadeEngine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -155,6 +160,17 @@
     {
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3557,
+      "Range": 26,
+      "Matches": 354,
+      "Score": "53%",
+      "AverageOpponentElo": 3487.0,
+      "Draws": "79%"
+    },
+    {
+      "Version": "1.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3549,
       "Range": 33,
@@ -176,14 +192,14 @@
     },
     {
       "Version": "1.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3557,
-      "Range": 26,
-      "Matches": 354,
-      "Score": "53%",
-      "AverageOpponentElo": 3487.0,
-      "Draws": "79%"
+      "Elo": 3492,
+      "Range": 25,
+      "Matches": 392,
+      "Score": "54%",
+      "AverageOpponentElo": 3436.0,
+      "Draws": "76%"
     },
     {
       "Version": "1.3.1",
@@ -206,17 +222,6 @@
       "Score": "55%",
       "AverageOpponentElo": 3514.0,
       "Draws": "75%"
-    },
-    {
-      "Version": "1.3.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3492,
-      "Range": 25,
-      "Matches": 392,
-      "Score": "54%",
-      "AverageOpponentElo": 3436.0,
-      "Draws": "76%"
     },
     {
       "Version": "1.3.1",
@@ -287,6 +292,17 @@
     {
       "Version": "1.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3525,
+      "Range": 31,
+      "Matches": 260,
+      "Score": "53%",
+      "AverageOpponentElo": 3474.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "1.3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3586,
       "Range": 54,
@@ -308,14 +324,14 @@
     },
     {
       "Version": "1.3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3525,
-      "Range": 31,
-      "Matches": 260,
+      "Elo": 3355,
+      "Range": 35,
+      "Matches": 218,
       "Score": "53%",
-      "AverageOpponentElo": 3474.0,
-      "Draws": "77%"
+      "AverageOpponentElo": 3297.0,
+      "Draws": "66%"
     },
     {
       "Version": "1.3.0",
@@ -338,17 +354,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3217.0,
       "Draws": "57%"
-    },
-    {
-      "Version": "1.3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3355,
-      "Range": 35,
-      "Matches": 218,
-      "Score": "53%",
-      "AverageOpponentElo": 3297.0,
-      "Draws": "66%"
     }
   ],
   "TestConditions": {
