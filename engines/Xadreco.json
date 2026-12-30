@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Xadreco",
+    "Aliases": null,
     "Author": "Ruben Carlo Benante",
     "Home": "https://github.com/drbeco/xadreco",
-    "Generated": "2026-12-30 07:26:16",
+    "Generated": "2026-12-30 11:28:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xadreco+<version>&body=###%20Engine%20name%0AXadreco%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Xadreco",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: options: Book, BookFile"
   },
   "Versions": [
     {
