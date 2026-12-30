@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Waldi",
+    "Aliases": null,
     "Author": "Finn Eggers, Noah Caplinger",
     "Home": "https://github.com/Luecx/Chess",
-    "Generated": "2026-12-30 07:24:09",
+    "Generated": "2026-12-30 11:26:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Waldi+<version>&body=###%20Engine%20name%0AWaldi%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/FN_Waldi",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
