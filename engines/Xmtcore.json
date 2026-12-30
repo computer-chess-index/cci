@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Xmtcore",
+    "Aliases": null,
     "Author": "André Semitan",
     "Home": "https://github.com/amito12309856/XMTCore",
-    "Generated": "2026-12-30 07:26:24",
+    "Generated": "2026-12-30 11:28:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xmtcore+<version>&body=###%20Engine%20name%0AXmtcore%0A%0A###%20Version%0A2.1.1",
     "LichessBot": "https://lichess.org/@/XMTCore",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by a setting or build flag",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -76,7 +81,7 @@
         {
           "Version": "2.1.1",
           "Published": "2026-12-05",
-          "STC": 2226,
+          "STC": 2228,
           "LTC": 2519,
           "VLTC": 2606,
           "Comment": null
@@ -163,7 +168,7 @@
       "Version": "2.1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2226,
+      "Elo": 2228,
       "Range": 36,
       "Matches": 268,
       "Score": "50%",
