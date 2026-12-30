@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chesslabnnet",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/juansaturn2-arch/ChesslabNnet9",
-    "Generated": "2026-12-30 05:57:24",
+    "Generated": "2026-12-30 09:55:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chesslabnnet+<version>&body=###%20Engine%20name%0AChesslabnnet%0A%0A###%20Version%0A9.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -125,7 +127,7 @@
       "Variant": "E1",
       "Elo": 2747,
       "Range": 29,
-      "Matches": 384,
+      "Matches": 388,
       "Score": "50%",
       "AverageOpponentElo": 2745.0,
       "Draws": "35%"
