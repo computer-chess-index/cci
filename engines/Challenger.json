@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Challenger",
+    "Aliases": null,
     "Author": "Simjanovski Nikola",
     "Home": "https://github.com/SimjanovskiNikola/FRI_Challenger",
-    "Generated": "2026-12-30 05:53:34",
+    "Generated": "2026-12-30 09:51:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Challenger+<version>&body=###%20Engine%20name%0AChallenger%0A%0A###%20Version%0A0.6.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -139,17 +141,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2369,
-      "Range": 24,
-      "Matches": 586,
-      "Score": "49%",
-      "AverageOpponentElo": 2377.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2342,
       "Range": 34,
@@ -171,14 +162,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2060,
-      "Range": 22,
-      "Matches": 774,
+      "Elo": 2369,
+      "Range": 24,
+      "Matches": 586,
       "Score": "49%",
-      "AverageOpponentElo": 2063.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 2377.0,
+      "Draws": "27%"
     },
     {
       "Version": "0.6.0",
@@ -201,6 +192,17 @@
       "Score": "48%",
       "AverageOpponentElo": 1914.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2060,
+      "Range": 22,
+      "Matches": 774,
+      "Score": "49%",
+      "AverageOpponentElo": 2063.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
