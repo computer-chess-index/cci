@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Lizard",
+    "Aliases": null,
     "Author": "Liam McGuire",
     "Home": "https://github.com/liamt19/Lizard",
-    "Generated": "2026-12-30 06:35:36",
+    "Generated": "2026-12-30 10:36:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lizard+<version>&body=###%20Engine%20name%0ALizard%0A%0A###%20Version%0A11.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -112,7 +117,7 @@
           "Version": "11.2",
           "Published": "2025-01-08",
           "STC": 3216,
-          "LTC": 3453,
+          "LTC": 3455,
           "VLTC": 3533,
           "Comment": null
         },
@@ -236,7 +241,7 @@
       "Version": "11.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3453,
+      "Elo": 3455,
       "Range": 25,
       "Matches": 396,
       "Score": "50%",
@@ -350,7 +355,7 @@
       "Range": 32,
       "Matches": 256,
       "Score": "57%",
-      "AverageOpponentElo": 3387.0,
+      "AverageOpponentElo": 3389.0,
       "Draws": "71%"
     },
     {
@@ -491,7 +496,7 @@
         ],
         "LTC": [
           3456,
-          3453
+          3455
         ],
         "VLTC": [
           3506,
