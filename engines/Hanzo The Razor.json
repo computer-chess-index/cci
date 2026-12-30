@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hanzo The Razor",
+    "Aliases": null,
     "Author": "Varkey Vigi",
     "Home": null,
-    "Generated": "2026-12-30 06:21:54",
+    "Generated": "2026-12-30 10:22:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hanzo The Razor+<version>&body=###%20Engine%20name%0AHanzo The Razor%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
