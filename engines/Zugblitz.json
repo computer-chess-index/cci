@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zugblitz",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/P1X3R/zugblitz",
-    "Generated": "2026-12-30 07:29:05",
+    "Generated": "2026-12-30 11:31:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zugblitz+<version>&body=###%20Engine%20name%0AZugblitz%0A%0A###%20Version%0A1.3.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -43,7 +48,7 @@
           "Published": "2026-06-13",
           "STC": 1571,
           "LTC": 1762,
-          "VLTC": 1831,
+          "VLTC": 1832,
           "Comment": null
         },
         {
@@ -128,7 +133,7 @@
       "Version": "1.3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1831,
+      "Elo": 1832,
       "Range": 26,
       "Matches": 538,
       "Score": "55%",
@@ -343,7 +348,7 @@
         ],
         "VLTC": [
           1960,
-          1831
+          1832
         ]
       },
       "P1": {
