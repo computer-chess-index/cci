@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Z5",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/zzzzz151/z5",
-    "Generated": "2026-12-30 07:27:13",
+    "Generated": "2026-12-30 11:29:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Z5+<version>&body=###%20Engine%20name%0AZ5%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "WTFPL",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
