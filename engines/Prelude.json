@@ -3,7 +3,7 @@
     "Name": "Prelude",
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Prelude",
-    "Generated": "2026-12-29 23:53:39",
+    "Generated": "2026-12-30 06:55:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prelude+<version>&body=###%20Engine%20name%0APrelude%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -46,9 +46,9 @@
         {
           "Version": "2.1",
           "Published": "2025-12-10",
-          "STC": 2917,
-          "LTC": 3209,
-          "VLTC": 3302,
+          "STC": 2916,
+          "LTC": 3208,
+          "VLTC": 3301,
           "Comment": null
         }
       ]
@@ -91,18 +91,18 @@
       "Range": 27,
       "Matches": 366,
       "Score": "54%",
-      "AverageOpponentElo": 3316.0,
+      "AverageOpponentElo": 3317.0,
       "Draws": "65%"
     },
     {
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3302,
+      "Elo": 3301,
       "Range": 23,
       "Matches": 538,
       "Score": "51%",
-      "AverageOpponentElo": 3267.0,
+      "AverageOpponentElo": 3266.0,
       "Draws": "62%"
     },
     {
@@ -124,18 +124,18 @@
       "Range": 25,
       "Matches": 444,
       "Score": "52%",
-      "AverageOpponentElo": 3299.0,
+      "AverageOpponentElo": 3301.0,
       "Draws": "60%"
     },
     {
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3209,
+      "Elo": 3208,
       "Range": 22,
       "Matches": 570,
       "Score": "53%",
-      "AverageOpponentElo": 3162.0,
+      "AverageOpponentElo": 3160.0,
       "Draws": "62%"
     },
     {
@@ -153,11 +153,11 @@
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2917,
+      "Elo": 2916,
       "Range": 22,
-      "Matches": 624,
+      "Matches": 628,
       "Score": "47%",
-      "AverageOpponentElo": 2939.0,
+      "AverageOpponentElo": 2938.0,
       "Draws": "46%"
     },
     {
@@ -177,7 +177,7 @@
       "Variant": "P1",
       "Elo": 3093,
       "Range": 26,
-      "Matches": 422,
+      "Matches": 426,
       "Score": "50%",
       "AverageOpponentElo": 3096.0,
       "Draws": "54%"
