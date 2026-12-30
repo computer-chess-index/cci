@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Noggin",
+    "Aliases": null,
     "Author": "Jeremy Lim",
     "Home": "https://github.com/jeremyylimmm/noggin",
-    "Generated": "2026-12-30 06:47:42",
+    "Generated": "2026-12-30 10:48:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noggin+<version>&body=###%20Engine%20name%0ANoggin%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -47,8 +52,8 @@
           "Version": "2.1",
           "Published": "2026-07-04",
           "STC": 2530,
-          "LTC": 2812,
-          "VLTC": 2917,
+          "LTC": 2813,
+          "VLTC": 2916,
           "Comment": null
         },
         {
@@ -133,12 +138,12 @@
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2917,
+      "Elo": 2916,
       "Range": 29,
-      "Matches": 400,
+      "Matches": 404,
       "Score": "54%",
-      "AverageOpponentElo": 2826.0,
-      "Draws": "37%"
+      "AverageOpponentElo": 2827.0,
+      "Draws": "38%"
     },
     {
       "Version": "2.1",
@@ -166,7 +171,7 @@
       "Version": "2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2812,
+      "Elo": 2813,
       "Range": 27,
       "Matches": 460,
       "Score": "51%",
@@ -209,6 +214,17 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2942,
+      "Range": 49,
+      "Matches": 128,
+      "Score": "56%",
+      "AverageOpponentElo": 2894.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2916,
       "Range": 86,
@@ -227,28 +243,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2842.0,
       "Draws": "41%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2942,
-      "Range": 49,
-      "Matches": 128,
-      "Score": "56%",
-      "AverageOpponentElo": 2894.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2768,
-      "Range": 47,
-      "Matches": 146,
-      "Score": "49%",
-      "AverageOpponentElo": 2772.0,
-      "Draws": "38%"
     },
     {
       "Version": "2.0",
@@ -274,14 +268,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2477,
-      "Range": 55,
-      "Matches": 120,
-      "Score": "47%",
-      "AverageOpponentElo": 2543.0,
-      "Draws": "27%"
+      "Elo": 2768,
+      "Range": 47,
+      "Matches": 146,
+      "Score": "49%",
+      "AverageOpponentElo": 2772.0,
+      "Draws": "38%"
     },
     {
       "Version": "2.0",
@@ -304,6 +298,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2562.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2477,
+      "Range": 55,
+      "Matches": 120,
+      "Score": "47%",
+      "AverageOpponentElo": 2545.0,
+      "Draws": "27%"
     }
   ],
   "TestConditions": {
@@ -344,11 +349,11 @@
         ],
         "LTC": [
           2768,
-          2812
+          2813
         ],
         "VLTC": [
           2861,
-          2917
+          2916
         ]
       },
       "P1": {
