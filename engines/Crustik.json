@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Crustik",
+    "Aliases": null,
     "Author": "Dejon Eltahan",
     "Home": "https://github.com/Dejon51/Crustik",
-    "Generated": "2026-12-30 06:02:32",
+    "Generated": "2026-12-30 10:01:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crustik+<version>&body=###%20Engine%20name%0ACrustik%0A%0A###%20Version%0A0.3.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
