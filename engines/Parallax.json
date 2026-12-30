@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Parallax",
+    "Aliases": null,
     "Author": "Akhil Enjapoori",
     "Home": "https://github.com/mynameisname3033/Parallax",
-    "Generated": "2026-12-30 06:50:44",
+    "Generated": "2026-12-30 10:51:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Parallax+<version>&body=###%20Engine%20name%0AParallax%0A%0A###%20Version%0A1.0.2",
     "LichessBot": "https://lichess.org/@/ParallaxEngine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
@@ -66,9 +71,9 @@
         {
           "Version": "1.0.2",
           "Published": "2026-12-19",
-          "STC": 2572,
+          "STC": 2565,
           "LTC": 2931,
-          "VLTC": 3000,
+          "VLTC": 2998,
           "Comment": null
         }
       ]
@@ -109,11 +114,11 @@
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3000,
-      "Range": 31,
-      "Matches": 312,
+      "Elo": 2998,
+      "Range": 30,
+      "Matches": 320,
       "Score": "55%",
-      "AverageOpponentElo": 2952.0,
+      "AverageOpponentElo": 2954.0,
       "Draws": "48%"
     },
     {
@@ -153,11 +158,11 @@
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2572,
-      "Range": 51,
-      "Matches": 132,
+      "Elo": 2565,
+      "Range": 48,
+      "Matches": 144,
       "Score": "49%",
-      "AverageOpponentElo": 2577.0,
+      "AverageOpponentElo": 2576.0,
       "Draws": "26%"
     }
   ],
