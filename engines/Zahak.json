@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zahak",
+    "Aliases": null,
     "Author": "Amanj Sherwany",
     "Home": "https://github.com/amanjpro/zahak",
-    "Generated": "2026-12-30 07:27:25",
+    "Generated": "2026-12-30 11:29:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zahak+<version>&body=###%20Engine%20name%0AZahak%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/zahak_engine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot): options: OwnBook, BookFile"
   },
   "Versions": [
     {
