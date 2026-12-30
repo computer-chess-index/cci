@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Witz",
+    "Aliases": null,
     "Author": "Pradu Kannan",
     "Home": null,
-    "Generated": "2026-12-30 07:25:39",
+    "Generated": "2026-12-30 11:27:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Witz+<version>&body=###%20Engine%20name%0AWitz%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
