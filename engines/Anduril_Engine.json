@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Anduril_Engine",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Krtoonbrat/Anduril_Engine",
-    "Generated": "2026-12-30 05:39:35",
+    "Generated": "2026-12-30 09:36:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anduril_Engine+<version>&body=###%20Engine%20name%0AAnduril_Engine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
