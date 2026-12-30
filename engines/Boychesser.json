@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Boychesser",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/analog-hors/Boychesser",
-    "Generated": "2026-12-30 05:48:40",
+    "Generated": "2026-12-30 09:45:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Boychesser+<version>&body=###%20Engine%20name%0ABoychesser%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
