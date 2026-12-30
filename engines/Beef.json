@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Beef",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/jtseng20/Beef",
-    "Generated": "2026-12-30 05:45:24",
+    "Generated": "2026-12-30 09:42:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Beef+<version>&body=###%20Engine%20name%0ABeef%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
