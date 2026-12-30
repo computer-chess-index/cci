@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Echekinator",
+    "Aliases": null,
     "Author": "Timothee Fixy",
     "Home": "https://github.com/Tym972/Echekinator",
-    "Generated": "2026-12-30 06:08:51",
+    "Generated": "2026-12-30 10:08:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Echekinator+<version>&body=###%20Engine%20name%0AEchekinator%0A%0A###%20Version%0A1.1",
     "LichessBot": "https://lichess.org/@/Echekinator",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "OCaml",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -68,7 +70,7 @@
           "Version": "1.1",
           "Published": "2026-09-30",
           "STC": 1975,
-          "LTC": 2279,
+          "LTC": 2280,
           "VLTC": 2376,
           "Comment": null
         },
@@ -335,7 +337,7 @@
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2279,
+      "Elo": 2280,
       "Range": 36,
       "Matches": 270,
       "Score": "46%",
@@ -517,7 +519,7 @@
         ],
         "LTC": [
           1972,
-          2279,
+          2280,
           2471,
           2861
         ],
