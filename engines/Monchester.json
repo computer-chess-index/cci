@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Monchester",
+    "Aliases": null,
     "Author": "Taimo Peelo",
     "Home": "https://github.com/unserializable/monchester",
-    "Generated": "2026-12-30 06:42:10",
+    "Generated": "2026-12-30 10:43:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Monchester+<version>&body=###%20Engine%20name%0AMonchester%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Vim script",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
