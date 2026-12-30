@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "SoloEngine",
+    "Aliases": null,
     "Author": "Yunus Emre Yıldız",
     "Home": "https://github.com/yunusemreyldz07/SoloEngine",
-    "Generated": "2026-12-30 07:11:46",
+    "Generated": "2026-12-30 11:13:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+SoloEngine+<version>&body=###%20Engine%20name%0ASoloEngine%0A%0A###%20Version%0A2.2.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -71,7 +76,7 @@
         {
           "Version": "2.2.0",
           "Published": "2026-06-06",
-          "STC": 2786,
+          "STC": 2788,
           "LTC": 3081,
           "VLTC": 3182,
           "Comment": null
@@ -264,7 +269,7 @@
       "Version": "2.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2786,
+      "Elo": 2788,
       "Range": 25,
       "Matches": 496,
       "Score": "48%",
@@ -570,7 +575,7 @@
       "E1": {
         "STC": [
           2120,
-          2786
+          2788
         ],
         "LTC": [
           2537,
