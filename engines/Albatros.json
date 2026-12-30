@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Albatros",
+    "Aliases": null,
     "Author": "Grevent Daniel",
     "Home": "https://github.com/PiIsRational/Albatros",
-    "Generated": "2026-12-30 05:37:39",
+    "Generated": "2026-12-30 09:34:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Albatros+<version>&body=###%20Engine%20name%0AAlbatros%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Albatros_Engine",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by a setting or build flag",
