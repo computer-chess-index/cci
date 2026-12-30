@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Yukoo",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Virinas-code/Yukoo",
-    "Generated": "2026-12-30 07:27:05",
+    "Generated": "2026-12-30 11:29:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yukoo+<version>&body=###%20Engine%20name%0AYukoo%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Python",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
