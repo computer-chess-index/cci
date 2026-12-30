@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Stepbot",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Player52/Stepbot_chess",
-    "Generated": "2026-12-30 07:13:28",
+    "Generated": "2026-12-30 11:15:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stepbot+<version>&body=###%20Engine%20name%0AStepbot%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
