@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "UCI_Zotchess",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/MatthewSJohnson/UCI_ZotChess",
-    "Generated": "2026-12-30 07:21:53",
+    "Generated": "2026-12-30 11:24:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+UCI_Zotchess+<version>&body=###%20Engine%20name%0AUCI_Zotchess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
