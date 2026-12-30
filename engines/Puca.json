@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Puca",
+    "Aliases": null,
     "Author": "Howe Shaun",
     "Home": "https://github.com/shaunihowe/pucachess",
-    "Generated": "2026-12-30 06:56:48",
+    "Generated": "2026-12-30 10:58:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Puca+<version>&body=###%20Engine%20name%0APuca%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
