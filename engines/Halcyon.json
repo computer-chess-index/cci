@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Halcyon",
+    "Aliases": null,
     "Author": "Nicholas Hamilton",
     "Home": "https://github.com/nhamil/halcyon",
-    "Generated": "2026-12-30 06:21:33",
+    "Generated": "2026-12-30 10:21:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Halcyon+<version>&body=###%20Engine%20name%0AHalcyon%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/halcyonbot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
