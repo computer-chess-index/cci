@@ -3,8 +3,10 @@
     "Name": "Tinman",
     "Author": "Mike Leany",
     "Home": "https://github.com/mikeleany/tinman",
-    "Generated": "2026-12-29 18:31:36",
+    "Generated": "2026-12-30 00:16:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tinman+<version>&body=###%20Engine%20name%0ATinman%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "Tinman is a computer chess engine developed by Mike Leany. It is written in Rust and based on his old chess engine, Vapor, which was written in C.",
     "descriptionShort": "Tinman is a computer chess engine developed by Mike Leany. It is written in Rust and based on his old chess engine, Vapor, which was written in C.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MPL-2.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
