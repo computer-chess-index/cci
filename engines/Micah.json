@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Micah",
+    "Aliases": null,
     "Author": "Folkert van Heusden",
     "Home": "https://github.com/folkertvanheusden/Micah",
-    "Generated": "2026-12-30 06:40:10",
+    "Generated": "2026-12-30 10:41:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Micah+<version>&body=###%20Engine%20name%0AMicah%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux, Android",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
