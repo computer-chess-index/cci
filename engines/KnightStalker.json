@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "KnightStalker",
+    "Aliases": null,
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/KnightStalker",
-    "Generated": "2026-12-30 06:31:31",
+    "Generated": "2026-12-30 10:32:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+KnightStalker+<version>&body=###%20Engine%20name%0AKnightStalker%0A%0A###%20Version%0A3.0.0",
     "LichessBot": "https://lichess.org/@/KnightStalker_UCI",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Android, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
@@ -190,7 +195,7 @@
       "Range": 37,
       "Matches": 246,
       "Score": "53%",
-      "AverageOpponentElo": 2010.0,
+      "AverageOpponentElo": 2012.0,
       "Draws": "30%"
     },
     {
@@ -207,17 +212,6 @@
     {
       "Version": "2.5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2002,
-      "Range": 50,
-      "Matches": 144,
-      "Score": "51%",
-      "AverageOpponentElo": 1993.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "2.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 1989,
       "Range": 41,
@@ -225,6 +219,17 @@
       "Score": "54%",
       "AverageOpponentElo": 1953.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "2.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2002,
+      "Range": 50,
+      "Matches": 144,
+      "Score": "51%",
+      "AverageOpponentElo": 1993.0,
+      "Draws": "20%"
     },
     {
       "Version": "2.5.0",
