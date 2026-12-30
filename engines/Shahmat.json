@@ -3,8 +3,10 @@
     "Name": "Shahmat",
     "Author": "Daniel Feigin",
     "Home": "https://github.com/fatcatsat6/shahmat",
-    "Generated": "2026-12-29 18:19:09",
+    "Generated": "2026-12-30 00:05:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shahmat+<version>&body=###%20Engine%20name%0AShahmat%0A%0A###%20Version%0A0.2.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A chess engine written from scratch in Rust, aiming at roughly 2500 CCRL. It plays on Lichess as SHAHMATBOT.",
     "descriptionShort": "A chess engine written from scratch in Rust, aiming at roughly 2500 CCRL. It plays on Lichess as SHAHMATBOT.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by build flag nnue",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -70,17 +72,6 @@
     {
       "Version": "0.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2788,
-      "Range": 45,
-      "Matches": 144,
-      "Score": "52%",
-      "AverageOpponentElo": 2769.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "0.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2724,
       "Range": 32,
@@ -91,14 +82,14 @@
     },
     {
       "Version": "0.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2718,
-      "Range": 35,
-      "Matches": 264,
-      "Score": "54%",
-      "AverageOpponentElo": 2681.0,
-      "Draws": "32%"
+      "Elo": 2788,
+      "Range": 45,
+      "Matches": 144,
+      "Score": "52%",
+      "AverageOpponentElo": 2769.0,
+      "Draws": "44%"
     },
     {
       "Version": "0.2.0",
@@ -110,6 +101,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2624.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "0.2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2718,
+      "Range": 35,
+      "Matches": 264,
+      "Score": "54%",
+      "AverageOpponentElo": 2681.0,
+      "Draws": "32%"
     },
     {
       "Version": "0.2.0",
