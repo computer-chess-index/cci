@@ -3,7 +3,7 @@
     "Name": "Prometheus",
     "Author": "Gisi Alex",
     "Home": "https://github.com/AlexGisi/prometheus-chess",
-    "Generated": "2026-12-29 23:54:14",
+    "Generated": "2026-12-30 06:56:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prometheus+<version>&body=###%20Engine%20name%0APrometheus%0A%0A###%20Version%0A0.2.1",
     "LichessBot": "https://lichess.org/@/prometheus-bot",
     "Protocol": "UCI",
@@ -60,9 +60,9 @@
         {
           "Version": "0.2.1",
           "Published": "2025-08-18",
-          "STC": 1384,
-          "LTC": 1507,
-          "VLTC": 1615,
+          "STC": 1388,
+          "LTC": 1509,
+          "VLTC": 1617,
           "Comment": null
         }
       ]
@@ -98,11 +98,11 @@
       "Version": "0.2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1615,
+      "Elo": 1617,
       "Range": 42,
       "Matches": 228,
       "Score": "45%",
-      "AverageOpponentElo": 1709.0,
+      "AverageOpponentElo": 1710.0,
       "Draws": "18%"
     },
     {
@@ -119,12 +119,23 @@
     {
       "Version": "0.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 1532,
+      "Range": 26,
+      "Matches": 566,
+      "Score": "48%",
+      "AverageOpponentElo": 1575.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "0.2.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1507,
+      "Elo": 1509,
       "Range": 38,
       "Matches": 250,
       "Score": "46%",
-      "AverageOpponentElo": 1543.0,
+      "AverageOpponentElo": 1547.0,
       "Draws": "21%"
     },
     {
@@ -140,24 +151,24 @@
     },
     {
       "Version": "0.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 1532,
-      "Range": 26,
-      "Matches": 566,
-      "Score": "48%",
-      "AverageOpponentElo": 1575.0,
+      "Elo": 1393,
+      "Range": 27,
+      "Matches": 572,
+      "Score": "51%",
+      "AverageOpponentElo": 1382.0,
       "Draws": "18%"
     },
     {
       "Version": "0.2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1384,
+      "Elo": 1388,
       "Range": 38,
       "Matches": 274,
       "Score": "53%",
-      "AverageOpponentElo": 1350.0,
+      "AverageOpponentElo": 1353.0,
       "Draws": "16%"
     },
     {
@@ -170,17 +181,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1353.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "0.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1393,
-      "Range": 27,
-      "Matches": 572,
-      "Score": "51%",
-      "AverageOpponentElo": 1382.0,
-      "Draws": "18%"
     }
   ],
   "TestConditions": {
