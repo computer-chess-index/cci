@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Flip4IT",
+    "Aliases": null,
     "Author": "Stefan-Dobrin Cosmin, Nita Catalina, Daniel-Octavian Rizea, Rafaela Voiculescu",
     "Home": "https://github.com/cosminstefanxp/XBoard-Chess-Engine",
-    "Generated": "2026-12-30 06:14:14",
+    "Generated": "2026-12-30 10:14:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Flip4IT+<version>&body=###%20Engine%20name%0AFlip4IT%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (own format, Polyglot): 2 files, 1.0 MB, the largest: mainbook.bin 939 KB"
   },
   "Versions": [],
   "Ratings": {
