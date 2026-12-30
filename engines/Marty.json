@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Marty",
+    "Aliases": null,
     "Author": "Ted Summers",
     "Home": "https://github.com/tedsummers/Marty",
-    "Generated": "2026-12-30 06:38:47",
+    "Generated": "2026-12-30 10:39:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Marty+<version>&body=###%20Engine%20name%0AMarty%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file: options: Book, BookPath"
   },
   "Versions": [
     {
@@ -48,7 +53,7 @@
           "Published": "2026-11-29",
           "STC": 2973,
           "LTC": 3245,
-          "VLTC": 3329,
+          "VLTC": 3330,
           "Comment": null
         }
       ]
@@ -89,7 +94,7 @@
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3329,
+      "Elo": 3330,
       "Range": 29,
       "Matches": 348,
       "Score": "55%",
