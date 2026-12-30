@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "CiorapBot",
+    "Aliases": null,
     "Author": "Vlad Ciocoiu",
     "Home": "https://github.com/vladciocoiu/ciorap-bot",
-    "Generated": "2026-12-30 05:59:20",
+    "Generated": "2026-12-30 09:57:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CiorapBot+<version>&body=###%20Engine%20name%0ACiorapBot%0A%0A###%20Version%0A0.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
