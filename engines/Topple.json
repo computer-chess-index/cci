@@ -3,8 +3,10 @@
     "Name": "Topple",
     "Author": "Vincent Tang",
     "Home": "https://github.com/konsolas/ToppleChess/",
-    "Generated": "2026-12-29 18:32:35",
+    "Generated": "2026-12-30 00:17:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Topple+<version>&body=###%20Engine%20name%0ATopple%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Topple is a UCI-compatible chess engine. Topple v0.7.5 is rated 3063 on CCRL 40/15 on 4 threads.",
     "descriptionShort": "Topple is a UCI-compatible chess engine. Topple v0.7.5 is rated 3063 on CCRL 40/15 on 4 threads.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
