@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Detroid",
+    "Aliases": null,
     "Author": "Viktor Csomor",
     "Home": "https://github.com/ViktorC/DETROID",
-    "Generated": "2026-12-30 06:05:28",
+    "Generated": "2026-12-30 10:04:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Detroid+<version>&body=###%20Engine%20name%0ADetroid%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
