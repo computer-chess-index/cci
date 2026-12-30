@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Goldfinger",
+    "Aliases": null,
     "Author": "Yang Daniel",
     "Home": "https://github.com/danielwzyang/goldfinger",
-    "Generated": "2026-12-30 06:19:18",
+    "Generated": "2026-12-30 10:19:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Goldfinger+<version>&body=###%20Engine%20name%0AGoldfinger%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/goldfinger-bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN and HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 4 files, 12 MB, the largest: komodo.bin 9.3 MB"
   },
   "Versions": [],
   "Ratings": {
