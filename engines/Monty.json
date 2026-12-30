@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Monty",
+    "Aliases": null,
     "Author": "Jamie Whiting",
     "Home": "https://github.com/jw1912/monty/",
-    "Generated": "2026-12-30 06:42:29",
+    "Generated": "2026-12-30 10:43:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Monty+<version>&body=###%20Engine%20name%0AMonty%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
