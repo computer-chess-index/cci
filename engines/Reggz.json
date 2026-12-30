@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Reggz",
+    "Aliases": null,
     "Author": "Salonen Tomi",
     "Home": "https://github.com/tailow/reggz",
-    "Generated": "2026-12-30 07:00:24",
+    "Generated": "2026-12-30 11:01:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Reggz+<version>&body=###%20Engine%20name%0AReggz%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Reggz",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
