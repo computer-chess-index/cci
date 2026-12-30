@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Publius",
+    "Aliases": null,
     "Author": "Pawel Koziol",
     "Home": "https://github.com/nescitus/publius",
-    "Generated": "2026-12-30 06:56:44",
+    "Generated": "2026-12-30 10:58:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Publius+<version>&body=###%20Engine%20name%0APublius%0A%0A###%20Version%0A1.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN, and HCE when no network is loaded, NN or HCE, by build flag HCE_ONLY",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -42,14 +47,14 @@
           "Version": "1.1",
           "Published": "2025-12-31",
           "STC": 2369,
-          "LTC": 2669,
+          "LTC": 2670,
           "VLTC": 2800,
           "Comment": null
         },
         {
           "Version": "1.0",
           "Published": "2025-10-19",
-          "STC": 2736,
+          "STC": 2739,
           "LTC": 3052,
           "VLTC": 3158,
           "Comment": null
@@ -161,7 +166,7 @@
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2669,
+      "Elo": 2670,
       "Range": 26,
       "Matches": 506,
       "Score": "51%",
@@ -270,6 +275,17 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2843,
+      "Range": 36,
+      "Matches": 232,
+      "Score": "53%",
+      "AverageOpponentElo": 2809.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2858,
       "Range": 37,
@@ -282,23 +298,12 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2736,
-      "Range": 37,
-      "Matches": 246,
-      "Score": "55%",
-      "AverageOpponentElo": 2682.0,
-      "Draws": "33%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2843,
+      "Elo": 2739,
       "Range": 36,
-      "Matches": 232,
-      "Score": "53%",
-      "AverageOpponentElo": 2809.0,
-      "Draws": "41%"
+      "Matches": 250,
+      "Score": "55%",
+      "AverageOpponentElo": 2684.0,
+      "Draws": "33%"
     }
   ],
   "TestConditions": {
@@ -334,12 +339,12 @@
       ],
       "E1": {
         "STC": [
-          2736,
+          2739,
           2369
         ],
         "LTC": [
           3052,
-          2669
+          2670
         ],
         "VLTC": [
           3158,
