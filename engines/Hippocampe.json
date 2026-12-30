@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hippocampe",
+    "Aliases": null,
     "Author": "Pages Jeremy",
     "Home": "https://github.com/rchastain/hippocampe",
-    "Generated": "2026-12-30 06:22:49",
+    "Generated": "2026-12-30 10:23:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hippocampe+<version>&body=###%20Engine%20name%0AHippocampe%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
