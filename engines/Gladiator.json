@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gladiator",
+    "Aliases": null,
     "Author": "David Garcinuno Enriquez",
     "Home": "https://github.com/dagaren/gladiator-chess",
-    "Generated": "2026-12-30 06:18:32",
+    "Generated": "2026-12-30 10:18:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gladiator+<version>&body=###%20Engine%20name%0AGladiator%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Java",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
