@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Tri-OS",
+    "Aliases": null,
     "Author": "Derek Holmes, Dann Ormond, David Rees, Casey Shurtliff",
     "Home": null,
-    "Generated": "2026-12-30 07:20:19",
+    "Generated": "2026-12-30 11:22:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tri-OS+<version>&body=###%20Engine%20name%0ATri-OS%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
