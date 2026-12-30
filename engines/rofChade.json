@@ -3,7 +3,7 @@
     "Name": "rofChade",
     "Author": "Ronald Friederich",
     "Home": "https://rofchade.nl/",
-    "Generated": "2026-12-30 00:00:58",
+    "Generated": "2026-12-30 07:02:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+rofChade+<version>&body=###%20Engine%20name%0ArofChade%0A%0A###%20Version%0A3.1",
     "LichessBot": null,
     "Protocol": "?",
@@ -37,8 +37,8 @@
           "Version": "3.1",
           "Published": "2023-10-01",
           "STC": 3146,
-          "LTC": 3387,
-          "VLTC": 3472,
+          "LTC": 3386,
+          "VLTC": 3471,
           "Comment": null
         }
       ]
@@ -52,7 +52,7 @@
           "Published": "2023-10-01",
           "STC": 3247,
           "LTC": 3460,
-          "VLTC": 3514,
+          "VLTC": 3515,
           "Comment": null
         }
       ]
@@ -88,18 +88,18 @@
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3472,
+      "Elo": 3471,
       "Range": 27,
       "Matches": 322,
       "Score": "49%",
-      "AverageOpponentElo": 3478.0,
+      "AverageOpponentElo": 3476.0,
       "Draws": "77%"
     },
     {
       "Version": "3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3514,
+      "Elo": 3515,
       "Range": 33,
       "Matches": 228,
       "Score": "50%",
@@ -132,12 +132,12 @@
       "Version": "3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3387,
+      "Elo": 3386,
       "Range": 22,
-      "Matches": 508,
+      "Matches": 524,
       "Score": "51%",
-      "AverageOpponentElo": 3376.0,
-      "Draws": "70%"
+      "AverageOpponentElo": 3375.0,
+      "Draws": "69%"
     },
     {
       "Version": "3.1",
@@ -156,9 +156,9 @@
       "Variant": "P1",
       "Elo": 3247,
       "Range": 24,
-      "Matches": 484,
+      "Matches": 488,
       "Score": "49%",
-      "AverageOpponentElo": 3252.0,
+      "AverageOpponentElo": 3254.0,
       "Draws": "58%"
     },
     {
@@ -169,7 +169,7 @@
       "Range": 21,
       "Matches": 588,
       "Score": "48%",
-      "AverageOpponentElo": 3160.0,
+      "AverageOpponentElo": 3159.0,
       "Draws": "61%"
     }
   ],
