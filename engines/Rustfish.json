@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Rustfish",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/syzygy1/Rustfish",
-    "Generated": "2026-12-30 07:03:58",
+    "Generated": "2026-12-30 11:05:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustfish+<version>&body=###%20Engine%20name%0ARustfish%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
