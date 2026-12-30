@@ -3,8 +3,10 @@
     "Name": "Seggz",
     "Author": "Tomi Salonen",
     "Home": "https://github.com/tailow/chess-engine",
-    "Generated": "2026-12-29 18:18:36",
+    "Generated": "2026-12-30 00:05:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Seggz+<version>&body=###%20Engine%20name%0ASeggz%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://github.com/tailow/chess-engine/assets/8077152/c68962b0-ac8a-488b-8a65-3816060beab7",
     "description": "Best UCI chess engine on the market.",
     "descriptionShort": "Best UCI chess engine on the market.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
