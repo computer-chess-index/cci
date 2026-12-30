@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Revenge",
+    "Aliases": null,
     "Author": "Fabio Gobbato",
     "Home": "https://www.revengechess.com/",
-    "Generated": "2026-12-30 07:00:54",
+    "Generated": "2026-12-30 11:02:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Revenge+<version>&body=###%20Engine%20name%0ARevenge%0A%0A###%20Version%0A4.0.7",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -145,10 +150,10 @@
       "Variant": "E1",
       "Elo": 3225,
       "Range": 22,
-      "Matches": 564,
+      "Matches": 568,
       "Score": "49%",
       "AverageOpponentElo": 3237.0,
-      "Draws": "63%"
+      "Draws": "62%"
     },
     {
       "Version": "4.0.7",
