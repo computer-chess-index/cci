@@ -723,6 +723,7 @@
     let engineEntries = [];
     let activeLoadController = null;
     let loadGeneration = 0;
+    let activeEnginePath = "";
 
     function showStatus(message, isError = false, retry = null) {
         statusBox.replaceChildren();
@@ -858,7 +859,7 @@
     }
 
     function chartColor(palette, index) {
-        const fallback = ["#a3a3a3", "#222221", "#faa371"];
+        const fallback = ["#93c5fd", "#3b82f6", "#1e3a8a"];
         const candidate = Array.isArray(palette) ? palette[index % palette.length] : null;
         const color = typeof candidate === "string" && /^#[0-9a-f]{6}$/i.test(candidate)
             ? candidate
@@ -960,17 +961,24 @@
                 startsSegment = false;
             });
             if (pathData) {
-                svg.append(svgElement("path", {
+                const pathAttributes = {
                     d: pathData.trim(), stroke: color, class: "chart-line"
-                }));
+                };
+                if (item.dashed) {
+                    pathAttributes["stroke-dasharray"] = "2 6";
+                    pathAttributes["stroke-opacity"] = "0.5";
+                }
+                svg.append(svgElement("path", pathAttributes));
             }
             item.values.slice(0, chart.Versions.length).forEach((rawValue, index) => {
                 const value = finiteNumber(rawValue);
                 if (value === null) return;
-                const point = svgElement("circle", {
+                const pointAttributes = {
                     cx: xPosition(index), cy: yPosition(value), r: 4,
                     fill: color, class: "chart-point"
-                });
+                };
+                if (item.dashed) pointAttributes["fill-opacity"] = "0.3";
+                const point = svgElement("circle", pointAttributes);
                 const pointTitle = svgElement("title");
                 pointTitle.textContent = `${item.label}: ${chart.Versions[index]} — ${value}`;
                 point.append(pointTitle);
@@ -978,7 +986,16 @@
             });
             const legendItem = element("li");
             const key = element("span", null, "chart-key");
-            key.style.backgroundColor = color;
+            if (item.dashed) {
+                key.style.width = "18px";
+                key.style.height = "3px";
+                key.style.borderRadius = "0";
+                key.style.backgroundColor = "transparent";
+                key.style.backgroundImage = `linear-gradient(to right, ${color} 0 4px, transparent 4px 7px)`;
+                key.style.backgroundSize = "7px 3px";
+            } else {
+                key.style.backgroundColor = color;
+            }
             key.setAttribute("aria-hidden", "true");
             legendItem.append(key, document.createTextNode(item.label));
             legend.append(legendItem);
@@ -1001,13 +1018,19 @@
             { key: "LTC", label: "LTC (60.0+0.60s)" },
             { key: "VLTC", label: "VLTC (2m24s+1.12s)" }
         ];
+        const timeControlColors = {
+            STC: "#93c5fd",
+            LTC: "#3b82f6",
+            VLTC: "#1e3a8a"
+        };
         const combined = charts?.E1P1;
         if (combined && Array.isArray(combined.Versions)) {
             const series = ["E1", "P1"].flatMap(variant =>
                 timeControls.map((timeControl, index) => ({
                     label: `${variant}: ${timeControl.label}`,
                     values: combined[variant]?.[timeControl.key],
-                    color: chartColor(combined.SeriesColors, index)
+                    color: timeControlColors[timeControl.key],
+                    dashed: variant === "P1"
                 }))
             ).filter(item => Array.isArray(item.values));
             const chart = renderLineChart("Rating History E1 / P1", combined, series);
@@ -1021,7 +1044,7 @@
                 .map((timeControl, index) => ({
                     label: `T1: ${timeControl.label}`,
                     values: t1[timeControl.key],
-                    color: chartColor(t1.SeriesColors, index)
+                    color: timeControlColors[timeControl.key]
                 }));
             const chart = renderLineChart("Rating History T1", t1, series);
             if (chart) details.append(chart);
@@ -1202,7 +1225,8 @@
         stats.append(
             statCard("CCI Rating", ratingValue, true),
             statCard("Current Release", currentReleaseVersion, false, latestRelease === "—" ? null : latestRelease),
-            statCard("Known Releases", versions.length)
+            statCard("Known Releases", versions.length, false,
+                firstRelease === "—" ? null : `First Release: ${firstRelease}`)
         );
         overview.append(stats);
 
@@ -1215,22 +1239,37 @@
         safeLink("Open Lichess profile", engine.LichessBot, lichessBot);
         const protocol = element("div", null, "tile-value");
         protocol.textContent = engine.Protocol || "Unknown";
+        const license = element("div", null, "tile-value");
+        const licenseText = engine.LicenseType || "—";
+        license.append(element("div", licenseText));
+        const openSource = String(engine.OpenSource ?? "").trim().toLowerCase();
+        if (openSource === "yes" || openSource === "true" || openSource === "open") {
+            license.append(element("span", "Open Source", "stat-detail"));
+        } else if (openSource === "no" || openSource === "false" || openSource === "closed") {
+            license.append(element("span", "Closed Source", "stat-detail"));
+        }
+        const platforms = element("div", null, "tile-value");
+        platforms.append(element("div", engine.Platforms || "—"));
+        if (engine.Prebuilt) {
+            platforms.append(element("span", `Prebuilt: ${engine.Prebuilt}`, "stat-detail"));
+        }
+        const name = element("div", null, "tile-value");
+        name.append(element("div", engine.Name || "—"));
+        if (Array.isArray(engine.Aliases) ? engine.Aliases.length : engine.Aliases) {
+            const aliases = Array.isArray(engine.Aliases)
+                ? engine.Aliases.filter(alias => alias !== null && String(alias).trim()).join(", ")
+                : String(engine.Aliases).trim();
+            if (aliases) name.append(element("span", `Aliases: ${aliases}`, "stat-detail"));
+        }
         infoGrid.append(
+            infoTile("Name", name),
             infoTile("Author", author),
             infoTile("Homepage", home),
             ...(engine.LichessBot ? [infoTile("LiChess Bot", lichessBot)] : []),
             infoTile("Protocol", protocol),
-            infoTile("Open Source", engine.OpenSource),
-            infoTile("Programming Languages", engine.ProgrammingLanguages),
-            infoTile("License", engine.LicenseType),
-            infoTile("Platforms", engine.Platforms),
-            infoTile("Variants", engine.Variants),
-            infoTile("Search Algorithm", engine.SearchAlgorithm),
-            infoTile("Evaluation Method", engine.EvaluationMethod),
-            infoTile("Neural Network", engine.NeuralNetwork),
-            infoTile("AI Usage", engine.AIUsage),
-            infoTile("Origins", engine.Origins),
-            infoTile("First Release", firstRelease)
+            infoTile("License", license),
+            infoTile("Platforms", platforms),
+            infoTile("Variants", engine.Variants)
         );
         overview.append(infoGrid);
 
@@ -1240,6 +1279,23 @@
             overview.append(submit);
         }
         details.append(overview);
+
+        const technicalSection = element("section", null, "card");
+        technicalSection.append(element("h2", "Technical Information"));
+        const technicalGrid = element("div", null, "info-grid");
+        technicalGrid.append(
+            infoTile("Programming Languages", engine.ProgrammingLanguages),
+            infoTile("Search Algorithm", engine.SearchAlgorithm),
+            infoTile("Evaluation Method", engine.EvaluationMethod),
+            infoTile("Neural Network", engine.NeuralNetwork),
+            infoTile("AI Usage", engine.AIUsage),
+            infoTile("Origins", engine.Origins),
+            infoTile("Learning", engine.Learning),
+            infoTile("Endgame TB", engine.EndgameTablebases),
+            infoTile("Opening books", engine.OpeningBook)
+        );
+        technicalSection.append(technicalGrid);
+        details.append(technicalSection);
 
         const versionsSection = element("section", null, "card");
         versionsSection.append(element("h2", "Versions"));
@@ -1542,7 +1598,7 @@
         }
     }
 
-    function renderEngineOptions(query = "") {
+    function renderEngineOptions(query = "", preferredPath = "") {
         const normalizedQuery = query.trim().toLocaleLowerCase();
         const matches = engineEntries.filter(entry =>
             entry.File.replace(/\.json$/i, "").toLocaleLowerCase().includes(normalizedQuery)
@@ -1559,6 +1615,9 @@
             select.append(option);
         });
         select.disabled = false;
+        if (matches.some(entry => entry.Path === preferredPath)) {
+            select.value = preferredPath;
+        }
         return matches;
     }
 
@@ -1604,22 +1663,31 @@
                 : entries.find(entry => entry.Path === lastEngine) || entries.find(entry => entry.File === "Stockfish.json");
             if (selected) {
                 select.value = selected.Path;
+                activeEnginePath = selected.Path;
                 setEngineUrl(selected, "replace");
             }
             const loadSelectedEngine = (historyMode = "push") => {
                 const entry = entries.find(candidate => candidate.Path === select.value);
                 if (!entry) return;
+                activeEnginePath = entry.Path;
                 setEngineUrl(entry, historyMode);
                 loadEngine(entry);
             };
             select.addEventListener("change", () => loadSelectedEngine("push"));
             engineSearch.addEventListener("input", () => {
-                const matches = renderEngineOptions(engineSearch.value);
-                if (matches?.length) {
-                    select.value = matches[0].Path;
-                    setEngineUrl(matches[0], "replace");
-                    loadEngine(matches[0]);
-                }
+                renderEngineOptions(engineSearch.value, activeEnginePath);
+            });
+            engineSearch.addEventListener("keydown", event => {
+                if (event.key !== "Enter") return;
+                event.preventDefault();
+                const selectedPath = select.value;
+                const selectedMatch = entries.find(entry => entry.Path === selectedPath);
+                if (!selectedMatch) return;
+                renderEngineOptions("", selectedMatch.Path);
+                select.value = selectedMatch.Path;
+                engineSearch.value = "";
+                activeEnginePath = selectedMatch.Path;
+                loadSelectedEngine("push");
             });
             window.addEventListener("popstate", () => {
                 const requestedName = new URLSearchParams(window.location.search).get("engine");
@@ -1629,6 +1697,7 @@
                 if (!entry) return;
                 renderEngineOptions();
                 select.value = entry.Path;
+                activeEnginePath = entry.Path;
                 engineSearch.value = "";
                 loadEngine(entry);
             });
