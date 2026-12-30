@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Virutor Chess",
+    "Aliases": null,
     "Author": "Vaclav Vavra",
     "Home": null,
-    "Generated": "2026-12-30 07:23:49",
+    "Generated": "2026-12-30 11:25:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Virutor Chess+<version>&body=###%20Engine%20name%0AVirutor Chess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
