@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chelo",
+    "Aliases": null,
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-30 05:54:11",
+    "Generated": "2026-12-30 09:51:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, web browser",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN and HCE",
