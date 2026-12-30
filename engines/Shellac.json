@@ -3,8 +3,10 @@
     "Name": "Shellac",
     "Author": null,
     "Home": "https://github.com/amberg12/shellac",
-    "Generated": "2026-12-29 18:20:12",
+    "Generated": "2026-12-30 00:06:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shellac+<version>&body=###%20Engine%20name%0AShellac%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A chess engine written in C++. It is compatible with any GUI with UCI support.",
     "descriptionShort": "A chess engine written in C++. It is compatible with any GUI with UCI support.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
