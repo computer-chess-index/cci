@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ziggy",
+    "Aliases": null,
     "Author": "Hrafn Eiriksson",
     "Home": "https://github.com/krummi/ChessEngine",
-    "Generated": "2026-12-30 07:28:38",
+    "Generated": "2026-12-30 11:30:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ziggy+<version>&body=###%20Engine%20name%0AZiggy%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Java",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
