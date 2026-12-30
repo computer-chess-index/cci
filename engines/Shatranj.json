@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Shatranj",
+    "Aliases": null,
     "Author": "Sam Tannous",
     "Home": "https://github.com/stannous/shatranj",
-    "Generated": "2026-12-30 07:08:12",
+    "Generated": "2026-12-30 11:09:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shatranj+<version>&body=###%20Engine%20name%0AShatranj%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Python",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (own format): shatranj-book.bin: 3.5 MB"
   },
   "Versions": [],
   "Ratings": {
