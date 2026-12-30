@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Vietnamesecoffee",
+    "Aliases": null,
     "Author": "William Nguyen",
     "Home": "https://github.com/williamvietnguyen/vietnamesecoffee",
-    "Generated": "2026-12-30 07:23:21",
+    "Generated": "2026-12-30 11:25:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Vietnamesecoffee+<version>&body=###%20Engine%20name%0AVietnamesecoffee%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/VietnameseCoffee",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Go",
     "LicenseType": null,
-    "Platforms": "Linux",
+    "Platforms": "Linux, Windows",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), Crazyhouse",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
