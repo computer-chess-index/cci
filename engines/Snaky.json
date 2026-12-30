@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Snaky",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Carleslc/Snaky",
-    "Generated": "2026-12-30 07:11:22",
+    "Generated": "2026-12-30 11:13:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Snaky+<version>&body=###%20Engine%20name%0ASnaky%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Snaky-Bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Kotlin",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, included (Polyglot): 9 files, 33 KB, the largest: book.bin 16 KB, option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
