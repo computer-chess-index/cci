@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Pygo",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Dragjon/PyGo",
-    "Generated": "2026-12-30 06:57:30",
+    "Generated": "2026-12-30 10:58:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Pygo+<version>&body=###%20Engine%20name%0APygo%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Ofish",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "HTML",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE (the whole source was read: no NN code, a few HCE terms (piece-square table, game phase))",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 2 files, 19 MB, the largest: komodo.bin 9.3 MB"
   },
   "Versions": [],
   "Ratings": {
