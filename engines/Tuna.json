@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Tuna",
+    "Aliases": null,
     "Author": "Bill Chow",
     "Home": "https://github.com/billchow98/chess",
-    "Generated": "2026-12-30 07:21:00",
+    "Generated": "2026-12-30 11:23:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tuna+<version>&body=###%20Engine%20name%0ATuna%0A%0A###%20Version%0A1.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -37,7 +42,7 @@
           "Version": "1.0.0",
           "Published": "2025-09-28",
           "STC": 2014,
-          "LTC": 2371,
+          "LTC": 2373,
           "VLTC": 2458,
           "Comment": null
         }
@@ -132,9 +137,9 @@
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2371,
+      "Elo": 2373,
       "Range": 28,
-      "Matches": 438,
+      "Matches": 442,
       "Score": "49%",
       "AverageOpponentElo": 2368.0,
       "Draws": "26%"
