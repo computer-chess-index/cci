@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Lxna",
+    "Aliases": null,
     "Author": "Ludovic Debever",
     "Home": "https://github.com/Lxdovic/Lxna",
-    "Generated": "2026-12-30 06:36:53",
+    "Generated": "2026-12-30 10:37:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lxna+<version>&body=###%20Engine%20name%0ALxna%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/LxnaEngine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
