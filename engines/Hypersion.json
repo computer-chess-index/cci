@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hypersion",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/RenCopp/Hypersion",
-    "Generated": "2026-12-30 06:24:26",
+    "Generated": "2026-12-30 10:24:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hypersion+<version>&body=###%20Engine%20name%0AHypersion%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Hypersion",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN, and HCE when no network is loaded",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "Yes, external file (Polyglot): default: Perfect2023.bin (not in this repo), options: OwnBook, BookFile, BookBestMove"
   },
   "Versions": [
     {
