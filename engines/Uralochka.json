@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Uralochka",
+    "Aliases": null,
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-30 07:22:16",
+    "Generated": "2026-12-30 11:24:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -114,17 +119,6 @@
     {
       "Version": "3.41a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3421,
-      "Range": 24,
-      "Matches": 422,
-      "Score": "51%",
-      "AverageOpponentElo": 3411.0,
-      "Draws": "74%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3499,
       "Range": 28,
@@ -143,6 +137,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3453.0,
       "Draws": "81%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3421,
+      "Range": 24,
+      "Matches": 422,
+      "Score": "51%",
+      "AverageOpponentElo": 3411.0,
+      "Draws": "74%"
     },
     {
       "Version": "3.41a",
