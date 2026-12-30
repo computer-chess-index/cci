@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Clunk",
+    "Aliases": null,
     "Author": "Chidester Shawn",
     "Home": "https://github.com/zd3nik/Clunk",
-    "Generated": "2026-12-30 06:00:16",
+    "Generated": "2026-12-30 09:58:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clunk+<version>&body=###%20Engine%20name%0AClunk%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
