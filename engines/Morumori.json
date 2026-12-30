@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Morumori",
+    "Aliases": null,
     "Author": "D. Kováč, A. H. Štefkov",
     "Home": "https://github.com/damiankovac0-pixel/MoruMori-1-releases",
-    "Generated": "2026-12-30 06:43:01",
+    "Generated": "2026-12-30 10:43:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Morumori+<version>&body=###%20Engine%20name%0AMorumori%0A%0A###%20Version%0A0.2.3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "No",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "?",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -103,10 +108,10 @@
       "Variant": "E1",
       "Elo": 3317,
       "Range": 33,
-      "Matches": 244,
+      "Matches": 248,
       "Score": "53%",
-      "AverageOpponentElo": 3283.0,
-      "Draws": "62%"
+      "AverageOpponentElo": 3285.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.2.3",
