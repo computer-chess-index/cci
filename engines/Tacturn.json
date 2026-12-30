@@ -3,7 +3,7 @@
     "Name": "Tacturn",
     "Author": "Mohammad Umar Khan",
     "Home": "https://github.com/umarzo/tacturn",
-    "Generated": "2026-12-30 00:14:21",
+    "Generated": "2026-12-30 07:16:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tacturn+<version>&body=###%20Engine%20name%0ATacturn%0A%0A###%20Version%0A1.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -46,9 +46,9 @@
         {
           "Version": "1.2",
           "Published": "2026-10-29",
-          "STC": 2213,
+          "STC": 2211,
           "LTC": 2583,
-          "VLTC": 2719,
+          "VLTC": 2716,
           "Comment": null
         }
       ]
@@ -60,8 +60,8 @@
         {
           "Version": "1.2",
           "Published": "2026-10-29",
-          "STC": 2290,
-          "LTC": 2703,
+          "STC": 2291,
+          "LTC": 2704,
           "VLTC": 2776,
           "Comment": null
         }
@@ -82,16 +82,16 @@
       "Range": 34,
       "Matches": 296,
       "Score": "56%",
-      "AverageOpponentElo": 2666.0,
+      "AverageOpponentElo": 2668.0,
       "Draws": "31%"
     },
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2719,
+      "Elo": 2716,
       "Range": 27,
-      "Matches": 462,
+      "Matches": 470,
       "Score": "51%",
       "AverageOpponentElo": 2676.0,
       "Draws": "30%"
@@ -100,11 +100,11 @@
       "Version": "1.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2703,
+      "Elo": 2704,
       "Range": 31,
       "Matches": 390,
       "Score": "58%",
-      "AverageOpponentElo": 2531.0,
+      "AverageOpponentElo": 2533.0,
       "Draws": "28%"
     },
     {
@@ -115,30 +115,30 @@
       "Range": 28,
       "Matches": 460,
       "Score": "54%",
-      "AverageOpponentElo": 2444.0,
+      "AverageOpponentElo": 2442.0,
       "Draws": "28%"
     },
     {
       "Version": "1.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2213,
-      "Range": 32,
-      "Matches": 392,
+      "Variant": "P1",
+      "Elo": 2291,
+      "Range": 39,
+      "Matches": 260,
       "Score": "54%",
-      "AverageOpponentElo": 2114.0,
-      "Draws": "16%"
+      "AverageOpponentElo": 2157.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2290,
-      "Range": 39,
-      "Matches": 260,
+      "Variant": "E1",
+      "Elo": 2211,
+      "Range": 32,
+      "Matches": 392,
       "Score": "54%",
-      "AverageOpponentElo": 2156.0,
-      "Draws": "21%"
+      "AverageOpponentElo": 2113.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
