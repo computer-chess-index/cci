@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Mayfly",
+    "Aliases": null,
     "Author": "Ryan Chen",
     "Home": "https://github.com/rc397/mayfly-chess",
-    "Generated": "2026-12-30 06:39:24",
+    "Generated": "2026-12-30 10:40:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Mayfly+<version>&body=###%20Engine%20name%0AMayfly%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN, together with another engine",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
