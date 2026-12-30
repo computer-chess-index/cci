@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Endspiel",
+    "Aliases": null,
     "Author": "Thilo Horstmann",
     "Home": "https://github.com/thilo11/endspiel",
-    "Generated": "2026-12-30 06:10:20",
+    "Generated": "2026-12-30 10:09:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Endspiel+<version>&body=###%20Engine%20name%0AEndspiel%0A%0A###%20Version%0A2.4.0",
     "LichessBot": "https://lichess.org/@/endspiel-pi",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -252,7 +254,7 @@
       "Range": 29,
       "Matches": 321,
       "Score": "53%",
-      "AverageOpponentElo": 3256.0,
+      "AverageOpponentElo": 3258.0,
       "Draws": "65%"
     },
     {
@@ -329,7 +331,7 @@
       "Range": 34,
       "Matches": 224,
       "Score": "52%",
-      "AverageOpponentElo": 3270.0,
+      "AverageOpponentElo": 3271.0,
       "Draws": "64%"
     },
     {
@@ -351,7 +353,7 @@
       "Range": 36,
       "Matches": 208,
       "Score": "48%",
-      "AverageOpponentElo": 2988.0,
+      "AverageOpponentElo": 2989.0,
       "Draws": "54%"
     }
   ],
