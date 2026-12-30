@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gambit_Fruit",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/lazydroid/gambit-fruit",
-    "Generated": "2026-12-30 06:16:49",
+    "Generated": "2026-12-30 10:16:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gambit_Fruit+<version>&body=###%20Engine%20name%0AGambit_Fruit%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): book_small.bin: 503 KB, option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
