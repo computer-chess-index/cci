@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Wilted",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/THETILTED1/Wilted-Chess-Engine",
-    "Generated": "2026-12-30 07:25:24",
+    "Generated": "2026-12-30 11:27:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wilted+<version>&body=###%20Engine%20name%0AWilted%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
