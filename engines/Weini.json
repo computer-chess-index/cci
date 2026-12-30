@@ -3,8 +3,10 @@
     "Name": "Weini",
     "Author": "Vivien Clauzon",
     "Home": "https://github.com/tryingsomestuff/Weini",
-    "Generated": "2026-12-29 18:38:25",
+    "Generated": "2026-12-30 00:23:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Weini+<version>&body=###%20Engine%20name%0AWeini%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/weini",
+    "Protocol": "UCI, XBoard",
     "Logo": null,
     "description": "Weini is the chess engine I develop just for fun and learn about chess programming. A lot of ideas are taken from chessprogramming wiki and talkchess forum.",
     "descriptionShort": "Weini is the chess engine I develop just for fun and learn about chess programming. A lot of ideas are taken from chessprogramming wiki and talkchess forum.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
