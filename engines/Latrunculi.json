@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Latrunculi",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/zm-bm/latrunculi",
-    "Generated": "2026-12-30 06:33:35",
+    "Generated": "2026-12-30 10:34:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Latrunculi+<version>&body=###%20Engine%20name%0ALatrunculi%0A%0A###%20Version%0A2.0.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -61,7 +66,7 @@
         {
           "Version": "2.0.1",
           "Published": "2026-12-05",
-          "STC": 2774,
+          "STC": 2776,
           "LTC": 3100,
           "VLTC": 3204,
           "Comment": null
@@ -148,7 +153,7 @@
       "Version": "2.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2774,
+      "Elo": 2776,
       "Range": 25,
       "Matches": 496,
       "Score": "55%",
