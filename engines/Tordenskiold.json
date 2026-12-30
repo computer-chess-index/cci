@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Tordenskiold",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/AoschkA/Tordenskiold",
-    "Generated": "2026-12-30 07:19:38",
+    "Generated": "2026-12-30 11:21:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tordenskiold+<version>&body=###%20Engine%20name%0ATordenskiold%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
