@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Potential",
+    "Aliases": null,
     "Author": "Eren Araz",
     "Home": "https://github.com/ProgramciDusunur/Potential",
-    "Generated": "2026-12-30 06:55:15",
+    "Generated": "2026-12-30 10:56:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Potential+<version>&body=###%20Engine%20name%0APotential%0A%0A###%20Version%0Aunlocked",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "macOS",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -58,13 +63,13 @@
           "Published": "2026-07-27",
           "STC": 2570,
           "LTC": 2996,
-          "VLTC": 3117,
+          "VLTC": 3119,
           "Comment": null
         },
         {
           "Version": "3.0.0",
           "Published": "2025-08-28",
-          "STC": 2338,
+          "STC": 2342,
           "LTC": 2781,
           "VLTC": 2931,
           "Comment": null
@@ -151,9 +156,9 @@
       "Version": "unlocked",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3117,
+      "Elo": 3119,
       "Range": 22,
-      "Matches": 586,
+      "Matches": 590,
       "Score": "51%",
       "AverageOpponentElo": 3112.0,
       "Draws": "48%"
@@ -349,12 +354,12 @@
       "Version": "3.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2338,
+      "Elo": 2342,
       "Range": 38,
-      "Matches": 256,
+      "Matches": 260,
       "Score": "45%",
-      "AverageOpponentElo": 2412.0,
-      "Draws": "20%"
+      "AverageOpponentElo": 2411.0,
+      "Draws": "21%"
     }
   ],
   "TestConditions": {
@@ -390,7 +395,7 @@
       ],
       "E1": {
         "STC": [
-          2338,
+          2342,
           2570
         ],
         "LTC": [
@@ -399,7 +404,7 @@
         ],
         "VLTC": [
           2931,
-          3117
+          3119
         ]
       },
       "P1": {
