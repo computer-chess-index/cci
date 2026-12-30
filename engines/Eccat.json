@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Eccat",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/skycloudd/eccat",
-    "Generated": "2026-12-30 06:08:40",
+    "Generated": "2026-12-30 10:07:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eccat+<version>&body=###%20Engine%20name%0AEccat%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/kybot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
