@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Abulafia",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/nionita/Abulafia",
-    "Generated": "2026-12-30 05:36:00",
+    "Generated": "2026-12-30 09:32:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Abulafia+<version>&body=###%20Engine%20name%0AAbulafia%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Haskell",
     "LicenseType": "BSD-3-Clause",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
