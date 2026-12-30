@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Trappybeowulf",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/vollmerm/TrappyBeowulf",
-    "Generated": "2026-12-30 07:20:08",
+    "Generated": "2026-12-30 11:22:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Trappybeowulf+<version>&body=###%20Engine%20name%0ATrappybeowulf%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard, UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, included (own format): book.dat: 117 bytes, option: BOOKFILE"
   },
   "Versions": [],
   "Ratings": {
