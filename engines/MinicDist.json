@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MinicDist",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/tryingsomestuff/Minic-Dist",
-    "Generated": "2026-12-30 06:40:59",
+    "Generated": "2026-12-30 10:41:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MinicDist+<version>&body=###%20Engine%20name%0AMinicDist%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "JavaScript",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
