@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "IndusDragon",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Razamindset/indus-dragon",
-    "Generated": "2026-12-30 06:25:28",
+    "Generated": "2026-12-30 10:25:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+IndusDragon+<version>&body=###%20Engine%20name%0AIndusDragon%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/indusdragon",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Linux",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
