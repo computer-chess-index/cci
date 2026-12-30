@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Facon",
+    "Aliases": null,
     "Author": "Carlos M. Canavessi",
     "Home": "https://github.com/CMCanavessi/facon",
-    "Generated": "2026-12-30 06:12:26",
+    "Generated": "2026-12-30 10:12:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Facon+<version>&body=###%20Engine%20name%0AFacon%0A%0A###%20Version%0A1.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -251,10 +256,10 @@
       "Variant": "E1",
       "Elo": 2746,
       "Range": 32,
-      "Matches": 296,
+      "Matches": 300,
       "Score": "52%",
       "AverageOpponentElo": 2727.0,
-      "Draws": "38%"
+      "Draws": "39%"
     },
     {
       "Version": "1.8",
@@ -297,7 +302,7 @@
       "Range": 24,
       "Matches": 522,
       "Score": "49%",
-      "AverageOpponentElo": 2952.0,
+      "AverageOpponentElo": 2954.0,
       "Draws": "40%"
     },
     {
