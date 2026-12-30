@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "paulchen332",
+    "Aliases": null,
     "Author": "Philipp Lenk",
     "Home": "https://github.com/philipplenk/paulchen332",
-    "Generated": "2026-12-30 06:51:07",
+    "Generated": "2026-12-30 10:52:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+paulchen332+<version>&body=###%20Engine%20name%0Apaulchen332%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "BSD-2-Clause",
     "Platforms": "Linux, Windows",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
