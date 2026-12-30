@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Monik",
+    "Aliases": null,
     "Author": "Sylvain Lacombe",
     "Home": "https://github.com/slacombe/monik",
-    "Generated": "2026-12-30 06:42:13",
+    "Generated": "2026-12-30 10:43:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Monik+<version>&body=###%20Engine%20name%0AMonik%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [],
   "Ratings": {
