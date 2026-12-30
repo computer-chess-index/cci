@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "DiscoCheck",
+    "Aliases": null,
     "Author": "Lucas Braesch",
     "Home": null,
-    "Generated": "2026-12-30 06:06:29",
+    "Generated": "2026-12-30 10:05:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+DiscoCheck+<version>&body=###%20Engine%20name%0ADiscoCheck%0A%0A###%20Version%0A5.2.1",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -69,17 +71,6 @@
     {
       "Version": "5.2.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2731,
-      "Range": 30,
-      "Matches": 418,
-      "Score": "53%",
-      "AverageOpponentElo": 2631.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "5.2.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2719,
       "Range": 14,
@@ -101,14 +92,14 @@
     },
     {
       "Version": "5.2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2465,
-      "Range": 34,
-      "Matches": 318,
-      "Score": "48%",
-      "AverageOpponentElo": 2484.0,
-      "Draws": "23%"
+      "Elo": 2731,
+      "Range": 30,
+      "Matches": 418,
+      "Score": "53%",
+      "AverageOpponentElo": 2631.0,
+      "Draws": "26%"
     },
     {
       "Version": "5.2.1",
@@ -131,6 +122,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2396.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "5.2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2465,
+      "Range": 34,
+      "Matches": 318,
+      "Score": "48%",
+      "AverageOpponentElo": 2484.0,
+      "Draws": "23%"
     }
   ],
   "TestConditions": {
