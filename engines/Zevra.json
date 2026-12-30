@@ -3,8 +3,10 @@
     "Name": "Zevra",
     "Author": "Oleg Smirnov",
     "Home": "https://github.com/sovaz1997/Zevra2",
-    "Generated": "2026-12-29 18:42:15",
+    "Generated": "2026-12-30 00:26:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zevra+<version>&body=###%20Engine%20name%0AZevra%0A%0A###%20Version%0A2.7",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://i.ibb.co/rd64j8q/Zevra-Logo-Horizontal.png",
     "description": "Zevra 2 is a free and open-source UCI chess engine, written in C and licensed under the GPLv3.",
     "descriptionShort": "Zevra 2 is a free and open-source UCI chess engine, written in C and licensed under the GPLv3.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "Other",
     "Platforms": "macOS",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -166,6 +168,17 @@
     {
       "Version": "2.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2865,
+      "Range": 23,
+      "Matches": 578,
+      "Score": "48%",
+      "AverageOpponentElo": 2886.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "2.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3024,
       "Range": 27,
@@ -184,17 +197,6 @@
       "Score": "53%",
       "AverageOpponentElo": 2915.0,
       "Draws": "41%"
-    },
-    {
-      "Version": "2.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2865,
-      "Range": 23,
-      "Matches": 578,
-      "Score": "48%",
-      "AverageOpponentElo": 2886.0,
-      "Draws": "46%"
     },
     {
       "Version": "2.7",
@@ -265,6 +267,17 @@
     {
       "Version": "2.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2399,
+      "Range": 38,
+      "Matches": 252,
+      "Score": "57%",
+      "AverageOpponentElo": 2327.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2499,
       "Range": 40,
@@ -283,17 +296,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2488.0,
       "Draws": "27%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2399,
-      "Range": 38,
-      "Matches": 252,
-      "Score": "57%",
-      "AverageOpponentElo": 2327.0,
-      "Draws": "22%"
     },
     {
       "Version": "2.5",
