@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "CrapBot",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Spoonvin/crap-bot-2.0",
-    "Generated": "2026-12-30 06:01:58",
+    "Generated": "2026-12-30 10:00:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CrapBot+<version>&body=###%20Engine%20name%0ACrapBot%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/crapBot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
