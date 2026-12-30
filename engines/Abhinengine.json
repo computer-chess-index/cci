@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Abhinengine",
+    "Aliases": null,
     "Author": "Abhineet Kulkarni",
     "Home": "https://github.com/abhineetabhaykulkarnikulkarni-cloud/AbhinEngine",
-    "Generated": "2026-12-30 05:35:49",
+    "Generated": "2026-12-30 09:32:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Abhinengine+<version>&body=###%20Engine%20name%0AAbhinengine%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
