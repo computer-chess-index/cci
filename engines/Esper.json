@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Esper",
+    "Aliases": null,
     "Author": "Peter Tran",
     "Home": "https://github.com/proc/Esper",
-    "Generated": "2026-12-30 06:11:13",
+    "Generated": "2026-12-30 10:10:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Esper+<version>&body=###%20Engine%20name%0AEsper%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, web browser",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
