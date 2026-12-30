@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "TigranChessEngine",
+    "Aliases": null,
     "Author": "Gábor Mihály",
     "Home": "https://github.com/googyi/Tigran-Chess-Engine",
-    "Generated": "2026-12-30 07:18:24",
+    "Generated": "2026-12-30 11:20:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+TigranChessEngine+<version>&body=###%20Engine%20name%0ATigranChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "Freeware",
     "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
