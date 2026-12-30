@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Amundsen",
+    "Aliases": null,
     "Author": "John Bergbom",
     "Home": "https://github.com/johnbergbom/Amundsen",
-    "Generated": "2026-12-30 05:39:08",
+    "Generated": "2026-12-30 09:35:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Amundsen+<version>&body=###%20Engine%20name%0AAmundsen%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
