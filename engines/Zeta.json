@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Zeta",
+    "Aliases": null,
     "Author": "Srdja Matovic",
     "Home": null,
-    "Generated": "2026-12-30 07:28:07",
+    "Generated": "2026-12-30 11:30:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zeta+<version>&body=###%20Engine%20name%0AZeta%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
