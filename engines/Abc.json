@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Abc",
+    "Aliases": null,
     "Author": "Maksym Korzh",
     "Home": "https://github.com/maksimKorzh/abc",
-    "Generated": "2026-12-30 05:35:46",
+    "Generated": "2026-12-30 09:32:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Abc+<version>&body=###%20Engine%20name%0AAbc%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "HTML",
     "LicenseType": "LGPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
