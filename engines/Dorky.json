@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Dorky",
+    "Aliases": null,
     "Author": "Matt KcKnight",
     "Home": "https://github.com/matt-dot-net/dorky-release",
-    "Generated": "2026-12-30 06:07:02",
+    "Generated": "2026-12-30 10:06:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dorky+<version>&body=###%20Engine%20name%0ADorky%0A%0A###%20Version%0A5.1",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": null,
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -69,7 +71,7 @@
           "Published": "2026-08-21",
           "STC": 2180,
           "LTC": 2576,
-          "VLTC": 2722,
+          "VLTC": 2723,
           "Comment": null
         }
       ]
@@ -275,7 +277,7 @@
       "Version": "5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2722,
+      "Elo": 2723,
       "Range": 28,
       "Matches": 424,
       "Score": "48%",
@@ -437,7 +439,7 @@
           2720
         ],
         "VLTC": [
-          2722,
+          2723,
           2770,
           2809
         ]
