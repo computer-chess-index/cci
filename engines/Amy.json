@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Amy",
+    "Aliases": null,
     "Author": "Thorsten Greiner",
     "Home": "https://github.com/thgreiner/amy",
-    "Generated": "2026-12-30 05:39:12",
+    "Generated": "2026-12-30 09:35:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Amy+<version>&body=###%20Engine%20name%0AAmy%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "BSD-2-Clause",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
