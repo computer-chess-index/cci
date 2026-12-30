@@ -3,9 +3,10 @@
     "Name": "Barbarossa",
     "Author": "Nicu Ionita",
     "Home": "https://github.com/nionita/Barbarossa",
-    "Generated": "2026-12-29 22:39:23",
+    "Generated": "2026-12-30 05:44:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Barbarossa+<version>&body=###%20Engine%20name%0ABarbarossa%0A%0A###%20Version%0A0.9.0",
     "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Barbarossa is a UCI chess engine written completely in Haskell. UCI is one of 2 protocols used in the computer chess scene to communicate between a chess GUI and a chess engine.",
     "descriptionShort": "Barbarossa is a UCI chess engine written completely in Haskell. UCI is one of 2 protocols used in the computer chess scene to communicate between a chess GUI and a chess engine.",
@@ -76,15 +77,15 @@
           "Version": "0.9.0",
           "Published": "2026-11-23",
           "STC": 2067,
-          "LTC": 2500,
-          "VLTC": 2633,
+          "LTC": 2499,
+          "VLTC": 2631,
           "Comment": null
         },
         {
           "Version": "0.8.0",
           "Published": "2026-10-18",
           "STC": 2037,
-          "LTC": 2338,
+          "LTC": 2337,
           "VLTC": 2481,
           "Comment": null
         }
@@ -97,17 +98,17 @@
         {
           "Version": "0.9.0",
           "Published": "2026-11-23",
-          "STC": 2184,
-          "LTC": 2565,
-          "VLTC": 2687,
+          "STC": 2186,
+          "LTC": 2568,
+          "VLTC": 2688,
           "Comment": null
         },
         {
           "Version": "0.8.0",
           "Published": "2026-10-18",
-          "STC": 2130,
-          "LTC": 2448,
-          "VLTC": 2526,
+          "STC": 2132,
+          "LTC": 2449,
+          "VLTC": 2527,
           "Comment": null
         }
       ]
@@ -122,57 +123,46 @@
     {
       "Version": "0.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2687,
-      "Range": 41,
-      "Matches": 190,
-      "Score": "54%",
-      "AverageOpponentElo": 2655.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2633,
+      "Elo": 2631,
       "Range": 45,
-      "Matches": 154,
+      "Matches": 158,
       "Score": "54%",
-      "AverageOpponentElo": 2595.0,
+      "AverageOpponentElo": 2596.0,
       "Draws": "36%"
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2565,
-      "Range": 57,
-      "Matches": 108,
-      "Score": "55%",
-      "AverageOpponentElo": 2518.0,
-      "Draws": "22%"
+      "Elo": 2688,
+      "Range": 41,
+      "Matches": 190,
+      "Score": "54%",
+      "AverageOpponentElo": 2657.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2500,
+      "Elo": 2499,
       "Range": 40,
       "Matches": 216,
       "Score": "53%",
-      "AverageOpponentElo": 2469.0,
+      "AverageOpponentElo": 2468.0,
       "Draws": "27%"
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2184,
-      "Range": 56,
-      "Matches": 118,
-      "Score": "47%",
-      "AverageOpponentElo": 2213.0,
-      "Draws": "14%"
+      "Elo": 2568,
+      "Range": 57,
+      "Matches": 108,
+      "Score": "55%",
+      "AverageOpponentElo": 2519.0,
+      "Draws": "22%"
     },
     {
       "Version": "0.9.0",
@@ -186,14 +176,25 @@
       "Draws": "24%"
     },
     {
+      "Version": "0.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2186,
+      "Range": 56,
+      "Matches": 118,
+      "Score": "47%",
+      "AverageOpponentElo": 2214.0,
+      "Draws": "14%"
+    },
+    {
       "Version": "0.8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2526,
+      "Elo": 2527,
       "Range": 52,
       "Matches": 144,
       "Score": "61%",
-      "AverageOpponentElo": 2225.0,
+      "AverageOpponentElo": 2228.0,
       "Draws": "27%"
     },
     {
@@ -211,18 +212,18 @@
       "Version": "0.8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2448,
+      "Elo": 2449,
       "Range": 46,
       "Matches": 192,
       "Score": "60%",
-      "AverageOpponentElo": 2195.0,
+      "AverageOpponentElo": 2196.0,
       "Draws": "20%"
     },
     {
       "Version": "0.8.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2338,
+      "Elo": 2337,
       "Range": 44,
       "Matches": 268,
       "Score": "68%",
@@ -233,11 +234,11 @@
       "Version": "0.8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2130,
+      "Elo": 2132,
       "Range": 49,
       "Matches": 174,
       "Score": "61%",
-      "AverageOpponentElo": 1874.0,
+      "AverageOpponentElo": 1875.0,
       "Draws": "23%"
     },
     {
@@ -289,26 +290,26 @@
           2067
         ],
         "LTC": [
-          2338,
-          2500
+          2337,
+          2499
         ],
         "VLTC": [
           2481,
-          2633
+          2631
         ]
       },
       "P1": {
         "STC": [
-          2130,
-          2184
+          2132,
+          2186
         ],
         "LTC": [
-          2448,
-          2565
+          2449,
+          2568
         ],
         "VLTC": [
-          2526,
-          2687
+          2527,
+          2688
         ]
       }
     }
