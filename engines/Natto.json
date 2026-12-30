@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Natto",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/rglenister/natto",
-    "Generated": "2026-12-30 06:45:09",
+    "Generated": "2026-12-30 10:46:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Natto+<version>&body=###%20Engine%20name%0ANatto%0A%0A###%20Version%0A0.1.9",
     "LichessBot": "https://lichess.org/@/natto-bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file, Yes, built in: options: ownbook, bookdepth"
   },
   "Versions": [
     {
