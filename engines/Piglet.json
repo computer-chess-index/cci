@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Piglet",
+    "Aliases": null,
     "Author": "Paul Webster",
     "Home": "https://github.com/paulrwebster/Piglet",
-    "Generated": "2026-12-30 06:53:25",
+    "Generated": "2026-12-30 10:54:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Piglet+<version>&body=###%20Engine%20name%0APiglet%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
