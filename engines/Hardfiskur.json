@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hardfiskur",
+    "Aliases": null,
     "Author": "Zhang Tyler",
     "Home": "https://github.com/t-veor/hardfiskur",
-    "Generated": "2026-12-30 06:21:58",
+    "Generated": "2026-12-30 10:22:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hardfiskur+<version>&body=###%20Engine%20name%0AHardfiskur%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
