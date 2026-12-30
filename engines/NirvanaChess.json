@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "NirvanaChess",
+    "Aliases": null,
     "Author": "Thomas Kolarik",
     "Home": null,
-    "Generated": "2026-12-30 06:47:31",
+    "Generated": "2026-12-30 10:48:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NirvanaChess+<version>&body=###%20Engine%20name%0ANirvanaChess%0A%0A###%20Version%0A2.5",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -69,17 +74,6 @@
     {
       "Version": "2.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2962,
-      "Range": 13,
-      "Matches": 1846,
-      "Score": "49%",
-      "AverageOpponentElo": 2969.0,
-      "Draws": "39%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2915,
       "Range": 24,
@@ -101,14 +95,14 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2692,
-      "Range": 12,
-      "Matches": 2202,
-      "Score": "51%",
-      "AverageOpponentElo": 2681.0,
-      "Draws": "31%"
+      "Elo": 2962,
+      "Range": 13,
+      "Matches": 1846,
+      "Score": "49%",
+      "AverageOpponentElo": 2969.0,
+      "Draws": "39%"
     },
     {
       "Version": "2.5",
@@ -118,7 +112,7 @@
       "Range": 25,
       "Matches": 532,
       "Score": "49%",
-      "AverageOpponentElo": 2646.0,
+      "AverageOpponentElo": 2647.0,
       "Draws": "32%"
     },
     {
@@ -130,6 +124,17 @@
       "Matches": 472,
       "Score": "50%",
       "AverageOpponentElo": 2678.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2692,
+      "Range": 12,
+      "Matches": 2202,
+      "Score": "51%",
+      "AverageOpponentElo": 2681.0,
       "Draws": "31%"
     }
   ],
