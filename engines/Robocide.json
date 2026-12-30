@@ -3,8 +3,10 @@
     "Name": "Robocide",
     "Author": "Daniel White",
     "Home": "https://github.com/DanielWhite94/robocide",
-    "Generated": "2026-12-29 18:11:54",
+    "Generated": "2026-12-30 00:00:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Robocide+<version>&body=###%20Engine%20name%0ARobocide%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Robocide is a free, open-source UCI chess engine written in C from scratch. It is not a complete chess playing program and requires an interface supporting the UCI protocol.",
     "descriptionShort": "Robocide is a free, open-source UCI chess engine written in C from scratch. It is not a complete chess playing program and requires an interface supporting the UCI protocol.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
