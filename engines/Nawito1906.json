@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Nawito1906",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/etorresf/Nawito1906",
-    "Generated": "2026-12-30 06:45:24",
+    "Generated": "2026-12-30 10:46:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nawito1906+<version>&body=###%20Engine%20name%0ANawito1906%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
