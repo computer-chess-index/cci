@@ -3,8 +3,10 @@
     "Name": "Shuffle",
     "Author": "Arjun Basandrai",
     "Home": "https://github.com/ArjunBasandrai/shuffle-chess-engine",
-    "Generated": "2026-12-29 18:20:45",
+    "Generated": "2026-12-30 00:06:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shuffle+<version>&body=###%20Engine%20name%0AShuffle%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ArjunBasandrai/shuffle-chess-engine/main/assets/logo.png",
     "description": "> Shuffle is a UCI based chess engine written entirely in C. > It is a magic bitboards based engine with an ELO of around 2200",
     "descriptionShort": "> Shuffle is a UCI based chess engine written entirely in C. > It is a magic bitboards based engine with an ELO of around 2200",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
