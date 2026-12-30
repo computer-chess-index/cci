@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Lazarus",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Quinniboi10/Lazarus",
-    "Generated": "2026-12-30 06:33:47",
+    "Generated": "2026-12-30 10:34:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lazarus+<version>&body=###%20Engine%20name%0ALazarus%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
