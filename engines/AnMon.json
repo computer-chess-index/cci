@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "AnMon",
+    "Aliases": null,
     "Author": "Christian Barreteau",
     "Home": null,
-    "Generated": "2026-12-30 05:39:57",
+    "Generated": "2026-12-30 09:36:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AnMon+<version>&body=###%20Engine%20name%0AAnMon%0A%0A###%20Version%0A5.75",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -80,8 +82,19 @@
     {
       "Version": "5.75",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2014,
+      "Range": 34,
+      "Matches": 316,
+      "Score": "49%",
+      "AverageOpponentElo": 2034.0,
+      "Draws": "21%"
+    },
+    {
+      "Version": "5.75",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1985,
+      "Elo": 1986,
       "Range": 29,
       "Matches": 428,
       "Score": "49%",
@@ -98,17 +111,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2097.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "5.75",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2014,
-      "Range": 34,
-      "Matches": 316,
-      "Score": "49%",
-      "AverageOpponentElo": 2034.0,
-      "Draws": "21%"
     }
   ],
   "TestConditions": {
