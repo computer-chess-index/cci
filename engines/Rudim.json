@@ -3,8 +3,10 @@
     "Name": "Rudim",
     "Author": "Vishnu Bhagyanath",
     "Home": "https://github.com/znxftw/rudim",
-    "Generated": "2026-12-29 18:13:49",
+    "Generated": "2026-12-30 00:01:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rudim+<version>&body=###%20Engine%20name%0ARudim%0A%0A###%20Version%0A3.0.5",
+    "LichessBot": "https://lichess.org/@/rudim-bot",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Rudim is a UCI compatible chess engine written in Rust which uses Efficiently Updatable Neural Networks (NNUE).",
     "descriptionShort": "Rudim is a UCI compatible chess engine written in Rust which uses Efficiently Updatable Neural Networks (NNUE).",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -303,6 +305,17 @@
     {
       "Version": "3.0.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2936,
+      "Range": 27,
+      "Matches": 426,
+      "Score": "49%",
+      "AverageOpponentElo": 2943.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "3.0.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2857,
       "Range": 23,
@@ -324,14 +337,14 @@
     },
     {
       "Version": "3.0.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2936,
+      "Elo": 2681,
       "Range": 27,
-      "Matches": 426,
+      "Matches": 436,
       "Score": "49%",
-      "AverageOpponentElo": 2943.0,
-      "Draws": "43%"
+      "AverageOpponentElo": 2691.0,
+      "Draws": "35%"
     },
     {
       "Version": "3.0.5",
@@ -354,17 +367,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2647.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "3.0.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2681,
-      "Range": 27,
-      "Matches": 436,
-      "Score": "49%",
-      "AverageOpponentElo": 2691.0,
-      "Draws": "35%"
     },
     {
       "Version": "3.0.4",
