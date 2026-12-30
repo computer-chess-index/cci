@@ -3,9 +3,10 @@
     "Name": "Annie",
     "Author": "Jost Triller",
     "Home": "https://github.com/tsoj/Annie",
-    "Generated": "2026-12-29 22:34:45",
+    "Generated": "2026-12-30 05:40:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Annie+<version>&body=###%20Engine%20name%0AAnnie%0A%0A###%20Version%0A1.2",
     "LichessBot": "https://lichess.org/@/Annie_Archy",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Annie is based on the chess engine Nalwald.",
     "descriptionShort": "Annie is based on the chess engine Nalwald.",
@@ -54,9 +55,9 @@
         {
           "Version": "1.2",
           "Published": "2026-01-17",
-          "STC": 1320,
-          "LTC": 1420,
-          "VLTC": 1446,
+          "STC": 1323,
+          "LTC": 1423,
+          "VLTC": 1449,
           "Comment": null
         }
       ]
@@ -92,11 +93,11 @@
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1446,
+      "Elo": 1449,
       "Range": 37,
       "Matches": 284,
       "Score": "54%",
-      "AverageOpponentElo": 1407.0,
+      "AverageOpponentElo": 1409.0,
       "Draws": "16%"
     },
     {
@@ -125,11 +126,11 @@
       "Version": "1.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1420,
+      "Elo": 1423,
       "Range": 42,
       "Matches": 220,
       "Score": "48%",
-      "AverageOpponentElo": 1473.0,
+      "AverageOpponentElo": 1476.0,
       "Draws": "16%"
     },
     {
@@ -158,11 +159,11 @@
       "Version": "1.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1320,
+      "Elo": 1323,
       "Range": 35,
       "Matches": 282,
       "Score": "51%",
-      "AverageOpponentElo": 1312.0,
+      "AverageOpponentElo": 1315.0,
       "Draws": "23%"
     },
     {
