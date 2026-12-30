@@ -3,8 +3,10 @@
     "Name": "Serendipity",
     "Author": "Xu Shawn",
     "Home": "https://github.com/xu-shawn/Serendipity",
-    "Generated": "2026-12-29 18:18:54",
+    "Generated": "2026-12-30 00:05:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Serendipity+<version>&body=###%20Engine%20name%0ASerendipity%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Serendipity is a UCI chess engine written in the Java programming language. With a CCRL rating of more than 3500 elo, it is the strongest Java chess engine in the world.",
     "descriptionShort": "Serendipity is a UCI chess engine written in the Java programming language. With a CCRL rating of more than 3500 elo, it is the strongest Java chess engine in the world.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": "AGPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
