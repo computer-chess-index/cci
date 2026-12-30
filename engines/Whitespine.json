@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Whitespine",
+    "Aliases": null,
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/whitespine",
-    "Generated": "2026-12-30 07:25:08",
+    "Generated": "2026-12-30 11:27:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Whitespine+<version>&body=###%20Engine%20name%0AWhitespine%0A%0A###%20Version%0A1.4.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -265,6 +270,17 @@
     {
       "Version": "1.3.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 834,
+      "Range": 182,
+      "Matches": 28,
+      "Score": "11%",
+      "AverageOpponentElo": 1889.0,
+      "Draws": "7%"
+    },
+    {
+      "Version": "1.3.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 941,
       "Range": 256,
@@ -283,17 +299,6 @@
       "Score": "46%",
       "AverageOpponentElo": 1014.0,
       "Draws": "12%"
-    },
-    {
-      "Version": "1.3.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 834,
-      "Range": 182,
-      "Matches": 28,
-      "Score": "11%",
-      "AverageOpponentElo": 1889.0,
-      "Draws": "7%"
     },
     {
       "Version": "1.3.3",
