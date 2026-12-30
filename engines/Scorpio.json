@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Scorpio",
+    "Aliases": null,
     "Author": "Daniel Shawul",
     "Home": "https://github.com/dshawul/Scorpio",
-    "Generated": "2026-12-30 07:06:20",
+    "Generated": "2026-12-30 11:08:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scorpio+<version>&body=###%20Engine%20name%0AScorpio%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “use_nn”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Nalimov)",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
