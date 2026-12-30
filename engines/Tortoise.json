@@ -3,8 +3,10 @@
     "Name": "Tortoise",
     "Author": null,
     "Home": "https://github.com/ElectricTortoise/Tortoise",
-    "Generated": "2026-12-29 18:32:52",
+    "Generated": "2026-12-30 00:18:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tortoise+<version>&body=###%20Engine%20name%0ATortoise%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ElectricTortoise/Tortoise/master/Resources/TortoiseLogo.png",
     "description": "Tortoise Chess Engine",
     "descriptionShort": "Tortoise Chess Engine",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
