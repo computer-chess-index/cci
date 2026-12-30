@@ -3,8 +3,10 @@
     "Name": "Rustic",
     "Author": "Marcel Vanthoor",
     "Home": "https://github.com/mvanthoor/rustic",
-    "Generated": "2026-12-29 18:14:24",
+    "Generated": "2026-12-30 00:02:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustic+<version>&body=###%20Engine%20name%0ARustic%0A%0A###%20Version%0A3.0.6",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://rustic-chess.org/img/rustic-logo-web.jpg",
     "description": "Rustic is a chess engine. It is written from scratch in the Rust programming language.",
     "descriptionShort": "Rustic is a chess engine. It is written from scratch in the Rust programming language.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -140,6 +142,17 @@
     {
       "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1627,
+      "Range": 23,
+      "Matches": 674,
+      "Score": "46%",
+      "AverageOpponentElo": 1681.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1625,
       "Range": 36,
@@ -157,17 +170,6 @@
       "Matches": 448,
       "Score": "49%",
       "AverageOpponentElo": 1542.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "3.0.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1627,
-      "Range": 23,
-      "Matches": 674,
-      "Score": "46%",
-      "AverageOpponentElo": 1681.0,
       "Draws": "22%"
     }
   ],
