@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Surveyor",
+    "Aliases": null,
     "Author": "Naman Thanki",
     "Home": "https://github.com/amberg12/surveyor",
-    "Generated": "2026-12-30 07:15:33",
+    "Generated": "2026-12-30 11:17:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Surveyor+<version>&body=###%20Engine%20name%0ASurveyor%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
