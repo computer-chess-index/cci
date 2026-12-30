@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Tal",
+    "Aliases": null,
     "Author": "Chris Whittington",
     "Home": "https://github.com/ChrisWhittington/Chess-System-Tal-NNUE-2",
-    "Generated": "2026-12-30 07:16:12",
+    "Generated": "2026-12-30 11:18:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tal+<version>&body=###%20Engine%20name%0ATal%0A%0A###%20Version%0A2.07",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": null,
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file (Polyglot)"
   },
   "Versions": [
     {
@@ -58,7 +63,7 @@
           "Published": "2026-06-20",
           "STC": 3155,
           "LTC": 3411,
-          "VLTC": 3468,
+          "VLTC": 3470,
           "Comment": null
         }
       ]
@@ -108,9 +113,9 @@
       "Version": "2.07",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3468,
-      "Range": 25,
-      "Matches": 400,
+      "Elo": 3470,
+      "Range": 24,
+      "Matches": 404,
       "Score": "48%",
       "AverageOpponentElo": 3482.0,
       "Draws": "77%"
