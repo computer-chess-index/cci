@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "PyChess",
+    "Aliases": null,
     "Author": "Bajusz Tamas, Ahle Dybdahl Thomas, Blanchard Justin",
     "Home": "https://github.com/pychess/pychess",
-    "Generated": "2026-12-30 06:57:25",
+    "Generated": "2026-12-30 10:58:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PyChess+<version>&body=###%20Engine%20name%0APyChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), Crazyhouse, Atomic",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, included (Polyglot), Yes, built in: pychess_book.bin: 2.2 MB"
   },
   "Versions": [
     {
