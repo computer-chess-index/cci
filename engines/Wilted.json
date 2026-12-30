@@ -3,8 +3,10 @@
     "Name": "Wilted",
     "Author": null,
     "Home": "https://github.com/THETILTED1/Wilted-Chess-Engine",
-    "Generated": "2026-12-29 18:38:53",
+    "Generated": "2026-12-30 00:23:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wilted+<version>&body=###%20Engine%20name%0AWilted%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/THETILTED1/Wilted-Chess-Engine/main/logo.jpg",
     "description": "A UCI-compliant chess engine by TheTilted096 featuring NNUE evaluation and modern search techniques.",
     "descriptionShort": "A UCI-compliant chess engine by TheTilted096 featuring NNUE evaluation and modern search techniques.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
