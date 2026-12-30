@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ivanhoe",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Censor/Ivanhoe",
-    "Generated": "2026-12-30 06:26:42",
+    "Generated": "2026-12-30 10:27:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ivanhoe+<version>&body=###%20Engine%20name%0AIvanhoe%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
