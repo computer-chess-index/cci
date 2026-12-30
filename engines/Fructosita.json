@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Fructosita",
+    "Aliases": null,
     "Author": "Antonio Espinosa",
     "Home": "https://github.com/josantesbo/Fructosita-Chess-Engine",
-    "Generated": "2026-12-30 06:16:06",
+    "Generated": "2026-12-30 10:15:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fructosita+<version>&body=###%20Engine%20name%0AFructosita%0A%0A###%20Version%0A3.5.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): test_book.bin: 96 bytes, options: OwnBook, BookFile"
   },
   "Versions": [
     {
@@ -191,17 +196,6 @@
     {
       "Version": "3.5.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2994,
-      "Range": 34,
-      "Matches": 256,
-      "Score": "53%",
-      "AverageOpponentElo": 2973.0,
-      "Draws": "46%"
-    },
-    {
-      "Version": "3.5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2915,
       "Range": 30,
@@ -209,6 +203,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2923.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "3.5.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2994,
+      "Range": 34,
+      "Matches": 256,
+      "Score": "53%",
+      "AverageOpponentElo": 2973.0,
+      "Draws": "46%"
     },
     {
       "Version": "3.5.2",
@@ -295,7 +300,7 @@
       "Range": 32,
       "Matches": 320,
       "Score": "52%",
-      "AverageOpponentElo": 2550.0,
+      "AverageOpponentElo": 2552.0,
       "Draws": "34%"
     },
     {
