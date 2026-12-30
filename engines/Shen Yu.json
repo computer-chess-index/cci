@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Shen Yu",
+    "Aliases": null,
     "Author": "Aaron Li",
     "Home": "https://github.com/AAce3/ShenYu",
-    "Generated": "2026-12-30 07:08:20",
+    "Generated": "2026-12-30 11:10:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shen Yu+<version>&body=###%20Engine%20name%0AShen Yu%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
