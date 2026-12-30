@@ -3,8 +3,10 @@
     "Name": "The Turk",
     "Author": "Yakup Ipek",
     "Home": "https://github.com/YakupIpek/TheTurk",
-    "Generated": "2026-12-29 18:30:20",
+    "Generated": "2026-12-30 00:15:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+The Turk+<version>&body=###%20Engine%20name%0AThe Turk%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "XBoard",
     "Logo": null,
     "description": "The Turk is chess engine without GUI however you can play chess against it under Arena GUI. The Turk has been written in Object Oriented Design instead of traditional functional chess engines.",
     "descriptionShort": "The Turk is chess engine without GUI however you can play chess against it under Arena GUI. The Turk has been written in Object Oriented Design instead of traditional functional chess engines.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
