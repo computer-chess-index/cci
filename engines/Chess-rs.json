@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chess-rs",
+    "Aliases": null,
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-30 05:55:15",
+    "Generated": "2026-12-30 09:52:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-rs+<version>&body=###%20Engine%20name%0AChess-rs%0A%0A###%20Version%0A0.7.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -94,9 +96,9 @@
         {
           "Version": "0.6.0",
           "Published": "2025-11-11",
-          "STC": 1582,
+          "STC": 1584,
           "LTC": 1809,
-          "VLTC": 1860,
+          "VLTC": 1862,
           "Comment": null
         }
       ]
@@ -280,7 +282,7 @@
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1860,
+      "Elo": 1862,
       "Range": 42,
       "Matches": 216,
       "Score": "49%",
@@ -346,7 +348,7 @@
       "Version": "0.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1582,
+      "Elo": 1584,
       "Range": 38,
       "Matches": 258,
       "Score": "52%",
@@ -420,7 +422,7 @@
       ],
       "E1": {
         "STC": [
-          1582,
+          1584,
           1611
         ],
         "LTC": [
@@ -428,7 +430,7 @@
           1836
         ],
         "VLTC": [
-          1860,
+          1862,
           1895
         ]
       },
