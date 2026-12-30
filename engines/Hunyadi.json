@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hunyadi",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/ThatHungarian/Hunyadi",
-    "Generated": "2026-12-30 06:24:04",
+    "Generated": "2026-12-30 10:24:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hunyadi+<version>&body=###%20Engine%20name%0AHunyadi%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "Apache-2.0",
     "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
