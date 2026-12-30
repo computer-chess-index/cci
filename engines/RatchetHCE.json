@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "RatchetHCE",
+    "Aliases": null,
     "Author": "Tony Harmelink",
     "Home": "https://github.com/ratchet-chess/ratchet-hce",
-    "Generated": "2026-12-30 06:59:18",
+    "Generated": "2026-12-30 11:00:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RatchetHCE+<version>&body=###%20Engine%20name%0ARatchetHCE%0A%0A###%20Version%0A0.5.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "TypeScript",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android, web browser",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -93,17 +98,6 @@
     {
       "Version": "0.5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3389,
-      "Range": 26,
-      "Matches": 388,
-      "Score": "52%",
-      "AverageOpponentElo": 3371.0,
-      "Draws": "62%"
-    },
-    {
-      "Version": "0.5.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3461,
       "Range": 42,
@@ -111,6 +105,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3465.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "0.5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3389,
+      "Range": 26,
+      "Matches": 388,
+      "Score": "52%",
+      "AverageOpponentElo": 3371.0,
+      "Draws": "62%"
     },
     {
       "Version": "0.5.0",
@@ -197,7 +202,7 @@
       "Range": 31,
       "Matches": 322,
       "Score": "56%",
-      "AverageOpponentElo": 3140.0,
+      "AverageOpponentElo": 3141.0,
       "Draws": "48%"
     },
     {
