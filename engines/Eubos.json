@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Eubos",
+    "Aliases": null,
     "Author": "Chris Bolt",
     "Home": "https://github.com/cjbolt/EubosChess",
-    "Generated": "2026-12-30 06:11:28",
+    "Generated": "2026-12-30 10:11:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eubos+<version>&body=###%20Engine%20name%0AEubos%0A%0A###%20Version%0A4.5",
     "LichessBot": "https://lichess.org/@/eubos,%20https://lichess.org/@/baby_eubos",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -333,7 +338,7 @@
           "Published": "2026-06-09",
           "STC": 2363,
           "LTC": 2562,
-          "VLTC": 2696,
+          "VLTC": 2699,
           "Comment": null
         },
         {
@@ -434,9 +439,9 @@
       "Version": "4.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2696,
+      "Elo": 2699,
       "Range": 26,
-      "Matches": 494,
+      "Matches": 498,
       "Score": "49%",
       "AverageOpponentElo": 2709.0,
       "Draws": "27%"
@@ -469,7 +474,7 @@
       "Variant": "E1",
       "Elo": 2562,
       "Range": 28,
-      "Matches": 444,
+      "Matches": 448,
       "Score": "47%",
       "AverageOpponentElo": 2592.0,
       "Draws": "26%"
@@ -715,7 +720,7 @@
         ],
         "VLTC": [
           2534,
-          2696
+          2699
         ]
       },
       "P1": {
