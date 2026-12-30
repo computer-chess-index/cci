@@ -3,8 +3,10 @@
     "Name": "Saherator",
     "Author": "Đorđe",
     "Home": "https://github.com/43zao/saherator",
-    "Generated": "2026-12-29 18:15:38",
+    "Generated": "2026-12-30 00:03:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Saherator+<version>&body=###%20Engine%20name%0ASaherator%0A%0A###%20Version%0A1.6.0",
+    "LichessBot": "https://lichess.org/@/saherator",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Djole's c++ chess engine.",
     "descriptionShort": "Djole's c++ chess engine.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -95,17 +97,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2815,
-      "Range": 39,
-      "Matches": 216,
-      "Score": "55%",
-      "AverageOpponentElo": 2766.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2697,
       "Range": 39,
@@ -116,14 +107,14 @@
     },
     {
       "Version": "1.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2769,
-      "Range": 68,
-      "Matches": 68,
-      "Score": "54%",
-      "AverageOpponentElo": 2736.0,
-      "Draws": "37%"
+      "Elo": 2815,
+      "Range": 39,
+      "Matches": 216,
+      "Score": "55%",
+      "AverageOpponentElo": 2766.0,
+      "Draws": "32%"
     },
     {
       "Version": "1.6.0",
@@ -135,6 +126,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2660.0,
       "Draws": "30%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2769,
+      "Range": 68,
+      "Matches": 68,
+      "Score": "54%",
+      "AverageOpponentElo": 2736.0,
+      "Draws": "37%"
     },
     {
       "Version": "1.6.0",
