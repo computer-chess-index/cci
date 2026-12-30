@@ -3,7 +3,7 @@
     "Name": "Sirius",
     "Author": "mcthouacbb",
     "Home": "https://github.com/mcthouacbb/Sirius",
-    "Generated": "2026-12-30 00:07:51",
+    "Generated": "2026-12-30 07:09:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sirius+<version>&body=###%20Engine%20name%0ASirius%0A%0A###%20Version%0A9.0",
     "LichessBot": "https://lichess.org/@/Sirius_Bot",
     "Protocol": "UCI",
@@ -56,9 +56,9 @@
         {
           "Version": "9.0",
           "Published": "2025-07-04",
-          "STC": 3016,
-          "LTC": 3283,
-          "VLTC": 3351,
+          "STC": 3015,
+          "LTC": 3282,
+          "VLTC": 3349,
           "Comment": null
         }
       ]
@@ -70,7 +70,7 @@
         {
           "Version": "9.0",
           "Published": "2025-07-04",
-          "STC": 3127,
+          "STC": 3129,
           "LTC": 3376,
           "VLTC": 3426,
           "Comment": null
@@ -119,11 +119,11 @@
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3351,
+      "Elo": 3349,
       "Range": 21,
-      "Matches": 576,
+      "Matches": 580,
       "Score": "51%",
-      "AverageOpponentElo": 3343.0,
+      "AverageOpponentElo": 3341.0,
       "Draws": "65%"
     },
     {
@@ -145,18 +145,18 @@
       "Range": 24,
       "Matches": 462,
       "Score": "50%",
-      "AverageOpponentElo": 3380.0,
+      "AverageOpponentElo": 3382.0,
       "Draws": "61%"
     },
     {
       "Version": "9.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3283,
+      "Elo": 3282,
       "Range": 21,
       "Matches": 600,
       "Score": "50%",
-      "AverageOpponentElo": 3282.0,
+      "AverageOpponentElo": 3281.0,
       "Draws": "55%"
     },
     {
@@ -174,22 +174,22 @@
       "Version": "9.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3127,
+      "Elo": 3129,
       "Range": 29,
-      "Matches": 350,
+      "Matches": 354,
       "Score": "48%",
-      "AverageOpponentElo": 3147.0,
+      "AverageOpponentElo": 3148.0,
       "Draws": "49%"
     },
     {
       "Version": "9.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3016,
+      "Elo": 3015,
       "Range": 22,
       "Matches": 604,
       "Score": "50%",
-      "AverageOpponentElo": 3017.0,
+      "AverageOpponentElo": 3016.0,
       "Draws": "48%"
     }
   ],
