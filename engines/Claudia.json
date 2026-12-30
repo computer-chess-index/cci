@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Claudia",
+    "Aliases": null,
     "Author": "Antonio Garro",
     "Home": "https://github.com/antoniogarro/Claudia",
-    "Generated": "2026-12-30 05:59:30",
+    "Generated": "2026-12-30 09:57:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Claudia+<version>&body=###%20Engine%20name%0AClaudia%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
