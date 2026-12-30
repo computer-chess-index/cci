@@ -3,8 +3,10 @@
     "Name": "Schoenemann",
     "Author": null,
     "Home": "https://github.com/Jochengehtab/Schoenemann",
-    "Generated": "2026-12-29 18:17:17",
+    "Generated": "2026-12-30 00:04:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Schoenemann+<version>&body=###%20Engine%20name%0ASchoenemann%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Schoenemann",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Jochengehtab/Schoenemann/main/logo.png",
     "description": "A simple yet powerful chess engine written in C++.",
     "descriptionShort": "A simple yet powerful chess engine written in C++.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
