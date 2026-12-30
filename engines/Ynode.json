@@ -3,8 +3,10 @@
     "Name": "Ynode",
     "Author": "oozturk777",
     "Home": "https://github.com/oozturk777/ynode",
-    "Generated": "2026-12-29 18:40:30",
+    "Generated": "2026-12-30 00:25:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ynode+<version>&body=###%20Engine%20name%0AYnode%0A%0A###%20Version%0A0234",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": null,
     "description": null,
     "descriptionShort": null,
@@ -237,6 +239,17 @@
     {
       "Version": "0219",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3382,
+      "Range": 27,
+      "Matches": 336,
+      "Score": "52%",
+      "AverageOpponentElo": 3357.0,
+      "Draws": "79%"
+    },
+    {
+      "Version": "0219",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3515,
       "Range": 97,
@@ -258,14 +271,14 @@
     },
     {
       "Version": "0219",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3382,
-      "Range": 27,
-      "Matches": 336,
-      "Score": "52%",
-      "AverageOpponentElo": 3357.0,
-      "Draws": "79%"
+      "Elo": 3333,
+      "Range": 25,
+      "Matches": 406,
+      "Score": "49%",
+      "AverageOpponentElo": 3326.0,
+      "Draws": "72%"
     },
     {
       "Version": "0219",
@@ -291,14 +304,14 @@
     },
     {
       "Version": "0219",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3333,
-      "Range": 25,
-      "Matches": 406,
-      "Score": "49%",
-      "AverageOpponentElo": 3326.0,
-      "Draws": "72%"
+      "Elo": 3151,
+      "Range": 24,
+      "Matches": 490,
+      "Score": "53%",
+      "AverageOpponentElo": 3105.0,
+      "Draws": "57%"
     },
     {
       "Version": "0219",
@@ -321,17 +334,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3008.0,
       "Draws": "54%"
-    },
-    {
-      "Version": "0219",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3151,
-      "Range": 24,
-      "Matches": 490,
-      "Score": "53%",
-      "AverageOpponentElo": 3105.0,
-      "Draws": "57%"
     }
   ],
   "TestConditions": {
