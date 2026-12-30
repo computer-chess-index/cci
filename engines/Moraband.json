@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Moraband",
+    "Aliases": null,
     "Author": "Brighten Zhang",
     "Home": "https://github.com/bistromath25/moraband",
-    "Generated": "2026-12-30 06:42:43",
+    "Generated": "2026-12-30 10:43:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Moraband+<version>&body=###%20Engine%20name%0AMoraband%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/morabandbot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
