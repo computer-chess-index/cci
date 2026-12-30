@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Klak",
+    "Aliases": null,
     "Author": "Daniele Marpino",
     "Home": "https://github.com/Spunc595/Klak",
-    "Generated": "2026-12-30 06:31:04",
+    "Generated": "2026-12-30 10:31:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Klak+<version>&body=###%20Engine%20name%0AKlak%0A%0A###%20Version%0A1.3.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -83,7 +88,7 @@
           "Version": "1.2.0",
           "Published": "2026-11-14",
           "STC": 1434,
-          "LTC": 1501,
+          "LTC": 1503,
           "VLTC": 1663,
           "Comment": null
         },
@@ -100,7 +105,7 @@
           "Published": "2026-11-06",
           "STC": 1347,
           "LTC": 1431,
-          "VLTC": 1554,
+          "VLTC": 1555,
           "Comment": null
         }
       ]
@@ -327,7 +332,7 @@
       "Version": "1.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1501,
+      "Elo": 1503,
       "Range": 55,
       "Matches": 122,
       "Score": "52%",
@@ -437,7 +442,7 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1554,
+      "Elo": 1555,
       "Range": 34,
       "Matches": 312,
       "Score": "57%",
@@ -534,12 +539,12 @@
         "LTC": [
           1431,
           1503,
-          1501,
+          1503,
           1544,
           1605
         ],
         "VLTC": [
-          1554,
+          1555,
           1588,
           1663,
           1586,
