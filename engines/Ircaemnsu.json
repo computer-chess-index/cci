@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ircaemnsu",
+    "Aliases": null,
     "Author": "Geralt Of Rivia",
     "Home": "https://github.com/GeOfRi0/ircaemnsu",
-    "Generated": "2026-12-30 06:26:19",
+    "Generated": "2026-12-30 10:26:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ircaemnsu+<version>&body=###%20Engine%20name%0AIrcaemnsu%0A%0A###%20Version%0A0.11.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -85,11 +90,11 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3474,
-      "Range": 48,
-      "Matches": 112,
+      "Range": 47,
+      "Matches": 116,
       "Score": "55%",
-      "AverageOpponentElo": 3387.0,
-      "Draws": "71%"
+      "AverageOpponentElo": 3390.0,
+      "Draws": "72%"
     },
     {
       "Version": "0.11.0",
