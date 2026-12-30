@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Smallbrain",
+    "Aliases": null,
     "Author": "Max (Disservin)",
     "Home": "https://github.com/Disservin/Smallbrain",
-    "Generated": "2026-12-30 07:10:48",
+    "Generated": "2026-12-30 11:12:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Smallbrain+<version>&body=###%20Engine%20name%0ASmallbrain%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
