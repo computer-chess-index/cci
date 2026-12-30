@@ -3,7 +3,7 @@
     "Name": "Uralochka",
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-30 00:20:44",
+    "Generated": "2026-12-30 07:22:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Uralochka+<version>&body=###%20Engine%20name%0AUralochka%0A%0A###%20Version%0A3.41a",
     "LichessBot": null,
     "Protocol": "?",
@@ -42,8 +42,8 @@
           "Version": "3.41a",
           "Published": "2024-05-04",
           "STC": null,
-          "LTC": 3422,
-          "VLTC": 3486,
+          "LTC": 3421,
+          "VLTC": 3484,
           "Comment": null
         }
       ]
@@ -93,11 +93,11 @@
       "Version": "3.41a",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3486,
+      "Elo": 3484,
       "Range": 27,
-      "Matches": 322,
+      "Matches": 330,
       "Score": "49%",
-      "AverageOpponentElo": 3495.0,
+      "AverageOpponentElo": 3494.0,
       "Draws": "79%"
     },
     {
@@ -114,12 +114,23 @@
     {
       "Version": "3.41a",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3421,
+      "Range": 24,
+      "Matches": 422,
+      "Score": "51%",
+      "AverageOpponentElo": 3411.0,
+      "Draws": "74%"
+    },
+    {
+      "Version": "3.41a",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3499,
       "Range": 28,
       "Matches": 312,
       "Score": "50%",
-      "AverageOpponentElo": 3498.0,
+      "AverageOpponentElo": 3499.0,
       "Draws": "80%"
     },
     {
@@ -132,17 +143,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3453.0,
       "Draws": "81%"
-    },
-    {
-      "Version": "3.41a",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3422,
-      "Range": 24,
-      "Matches": 422,
-      "Score": "51%",
-      "AverageOpponentElo": 3413.0,
-      "Draws": "74%"
     },
     {
       "Version": "3.41a",
