@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Andoma",
+    "Aliases": null,
     "Author": "Healey Andrew",
     "Home": "https://github.com/healeycodes/andoma",
-    "Generated": "2026-12-30 05:39:27",
+    "Generated": "2026-12-30 09:36:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Andoma+<version>&body=###%20Engine%20name%0AAndoma%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
