@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Nino",
+    "Aliases": null,
     "Author": "Luzon Alfredo Jose",
     "Home": "https://github.com/allfre2/nino",
-    "Generated": "2026-12-30 06:47:28",
+    "Generated": "2026-12-30 10:48:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nino+<version>&body=###%20Engine%20name%0ANino%0A%0A###%20Version%0A0.0",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (own format): book.bin: 90 bytes"
   },
   "Versions": [
     {
@@ -89,17 +94,6 @@
     {
       "Version": "0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1014,
-      "Range": 30,
-      "Matches": 368,
-      "Score": "48%",
-      "AverageOpponentElo": 1026.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1129,
       "Range": 39,
@@ -110,14 +104,14 @@
     },
     {
       "Version": "0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1094,
-      "Range": 43,
-      "Matches": 186,
-      "Score": "52%",
-      "AverageOpponentElo": 1060.0,
-      "Draws": "31%"
+      "Elo": 1014,
+      "Range": 30,
+      "Matches": 368,
+      "Score": "48%",
+      "AverageOpponentElo": 1026.0,
+      "Draws": "36%"
     },
     {
       "Version": "0.0",
@@ -129,6 +123,17 @@
       "Score": "49%",
       "AverageOpponentElo": 1199.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1094,
+      "Range": 43,
+      "Matches": 186,
+      "Score": "52%",
+      "AverageOpponentElo": 1060.0,
+      "Draws": "31%"
     }
   ],
   "TestConditions": {
