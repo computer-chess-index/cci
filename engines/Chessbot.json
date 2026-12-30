@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chessbot",
+    "Aliases": null,
     "Author": "Haupt Johannes, (HTWSAAR.de)",
     "Home": "https://github.com/johnniegf/chessbot",
-    "Generated": "2026-12-30 05:56:06",
+    "Generated": "2026-12-30 09:53:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chessbot+<version>&body=###%20Engine%20name%0AChessbot%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "LGPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
