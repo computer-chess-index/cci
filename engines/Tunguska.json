@@ -3,8 +3,10 @@
     "Name": "Tunguska",
     "Author": "Fernando Tenorio",
     "Home": "https://github.com/fernandotenorio/Tunguska",
-    "Generated": "2026-12-29 18:34:19",
+    "Generated": "2026-12-30 00:19:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tunguska+<version>&body=###%20Engine%20name%0ATunguska%0A%0A###%20Version%0A2.2",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Tunguska is a UCI-compliant chess engine written in C++. It uses a bitboard representation and a Neural Network Updated Efficiently (NNUE) architecture for evaluation.",
     "descriptionShort": "Tunguska is a UCI-compliant chess engine written in C++. It uses a bitboard representation and a Neural Network Updated Efficiently (NNUE) architecture for evaluation.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -116,17 +118,6 @@
     {
       "Version": "2.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3289,
-      "Range": 30,
-      "Matches": 284,
-      "Score": "50%",
-      "AverageOpponentElo": 3286.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "2.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3308,
       "Range": 26,
@@ -148,14 +139,14 @@
     },
     {
       "Version": "2.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3183,
-      "Range": 33,
-      "Matches": 244,
-      "Score": "49%",
-      "AverageOpponentElo": 3186.0,
-      "Draws": "61%"
+      "Elo": 3289,
+      "Range": 30,
+      "Matches": 284,
+      "Score": "50%",
+      "AverageOpponentElo": 3286.0,
+      "Draws": "68%"
     },
     {
       "Version": "2.2",
@@ -181,14 +172,14 @@
     },
     {
       "Version": "2.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2919,
-      "Range": 34,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 2919.0,
-      "Draws": "51%"
+      "Elo": 3183,
+      "Range": 33,
+      "Matches": 244,
+      "Score": "49%",
+      "AverageOpponentElo": 3186.0,
+      "Draws": "61%"
     },
     {
       "Version": "2.2",
@@ -211,6 +202,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2801.0,
       "Draws": "48%"
+    },
+    {
+      "Version": "2.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2919,
+      "Range": 34,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 2919.0,
+      "Draws": "51%"
     },
     {
       "Version": "2.1",
@@ -281,6 +283,17 @@
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2820,
+      "Range": 23,
+      "Matches": 540,
+      "Score": "48%",
+      "AverageOpponentElo": 2838.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "2.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2846,
       "Range": 38,
@@ -299,17 +312,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2718.0,
       "Draws": "40%"
-    },
-    {
-      "Version": "2.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2820,
-      "Range": 23,
-      "Matches": 540,
-      "Score": "48%",
-      "AverageOpponentElo": 2838.0,
-      "Draws": "46%"
     },
     {
       "Version": "2.0",
