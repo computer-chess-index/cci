@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Montecraplo",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/kevlu8/Montecraplo",
-    "Generated": "2026-12-30 06:42:25",
+    "Generated": "2026-12-30 10:43:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Montecraplo+<version>&body=###%20Engine%20name%0AMontecraplo%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
