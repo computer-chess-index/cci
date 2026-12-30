@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Colossuschess",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/MartinPBryant/ColossusChess",
-    "Generated": "2026-12-30 06:00:55",
+    "Generated": "2026-12-30 09:59:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Colossuschess+<version>&body=###%20Engine%20name%0AColossuschess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
