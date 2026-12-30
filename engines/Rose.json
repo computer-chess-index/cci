@@ -3,8 +3,10 @@
     "Name": "Rose",
     "Author": null,
     "Home": "https://github.com/87flowers/Rose",
-    "Generated": "2026-12-29 18:13:24",
+    "Generated": "2026-12-30 00:01:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rose+<version>&body=###%20Engine%20name%0ARose%0A%0A###%20Version%0A1.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI, XBoard",
     "Logo": null,
     "description": "Rose is an experimental classical chess and chess960 engine. Most notably, Rose is the first engine to utilise SIMD-accelerated attack tables .",
     "descriptionShort": "Rose is an experimental classical chess and chess960 engine. Most notably, Rose is the first engine to utilise SIMD-accelerated attack tables .",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -166,17 +168,6 @@
     {
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3406,
-      "Range": 25,
-      "Matches": 390,
-      "Score": "49%",
-      "AverageOpponentElo": 3411.0,
-      "Draws": "71%"
-    },
-    {
-      "Version": "1.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3455,
       "Range": 33,
@@ -198,14 +189,14 @@
     },
     {
       "Version": "1.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3352,
-      "Range": 27,
-      "Matches": 346,
-      "Score": "50%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "65%"
+      "Elo": 3406,
+      "Range": 25,
+      "Matches": 390,
+      "Score": "49%",
+      "AverageOpponentElo": 3411.0,
+      "Draws": "71%"
     },
     {
       "Version": "1.0.0",
@@ -227,6 +218,17 @@
       "Matches": 514,
       "Score": "48%",
       "AverageOpponentElo": 3297.0,
+      "Draws": "65%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3352,
+      "Range": 27,
+      "Matches": 346,
+      "Score": "50%",
+      "AverageOpponentElo": 3347.0,
       "Draws": "65%"
     },
     {
