@@ -3,8 +3,10 @@
     "Name": "Topas",
     "Author": "Sam Nelson",
     "Home": "https://github.com/samcn8/topas",
-    "Generated": "2026-12-29 18:32:31",
+    "Generated": "2026-12-30 00:17:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Topas+<version>&body=###%20Engine%20name%0ATopas%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Topas is an open source UCI chess engine written in Rust with a focus on clean, readable code.",
     "descriptionShort": "Topas is an open source UCI chess engine written in Rust with a focus on clean, readable code.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
