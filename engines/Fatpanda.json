@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Fatpanda",
+    "Aliases": null,
     "Author": "Rahul Biradar",
     "Home": "https://github.com/Rahulbiradar9/FatPanda",
-    "Generated": "2026-12-30 06:12:50",
+    "Generated": "2026-12-30 10:12:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fatpanda+<version>&body=###%20Engine%20name%0AFatpanda%0A%0A###%20Version%0A0.1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot): default: book.bin (not in this repo), options: OwnBook, BookFile"
   },
   "Versions": [
     {
