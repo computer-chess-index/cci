@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "StreetTiger",
+    "Aliases": null,
     "Author": "John Redmond",
     "Home": "https://github.com/StreetTigerEngine/street-tiger",
-    "Generated": "2026-12-30 07:14:18",
+    "Generated": "2026-12-30 11:16:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+StreetTiger+<version>&body=###%20Engine%20name%0AStreetTiger%0A%0A###%20Version%0A3.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": "Other",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC)",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -110,6 +115,17 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2935,
+      "Range": 33,
+      "Matches": 276,
+      "Score": "54%",
+      "AverageOpponentElo": 2898.0,
+      "Draws": "47%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3006,
       "Range": 36,
@@ -117,17 +133,6 @@
       "Score": "55%",
       "AverageOpponentElo": 2965.0,
       "Draws": "36%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2935,
-      "Range": 33,
-      "Matches": 276,
-      "Score": "54%",
-      "AverageOpponentElo": 2897.0,
-      "Draws": "47%"
     },
     {
       "Version": "3.0",
@@ -170,7 +175,7 @@
       "Range": 31,
       "Matches": 352,
       "Score": "47%",
-      "AverageOpponentElo": 2561.0,
+      "AverageOpponentElo": 2562.0,
       "Draws": "24%"
     },
     {
