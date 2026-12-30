@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Roc2",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/TomHyer/Roc2",
-    "Generated": "2026-12-30 07:02:06",
+    "Generated": "2026-12-30 11:03:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roc2+<version>&body=###%20Engine%20name%0ARoc2%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "CC0-1.0",
     "Platforms": "?",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "both: NN or HCE is chosen per position, NN or HCE, by build flag USE_NNUE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
