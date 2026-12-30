@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Houdini",
+    "Aliases": null,
     "Author": "Robert Houdart",
     "Home": "https://github.com/crossopterygian/Houdini_6",
-    "Generated": "2026-12-30 06:23:56",
+    "Generated": "2026-12-30 10:24:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Houdini+<version>&body=###%20Engine%20name%0AHoudini%0A%0A###%20Version%0A1.5a",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "No",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes: options: Learning File, Learning",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file: option: Own Book"
   },
   "Versions": [
     {
