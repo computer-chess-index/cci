@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Rubichess",
+    "Aliases": null,
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-30 07:03:23",
+    "Generated": "2026-12-30 11:04:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC)",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN, and HCE when no network is loaded",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot)"
   },
   "Versions": [
     {
@@ -251,6 +256,17 @@
     {
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3537,
+      "Range": 29,
+      "Matches": 280,
+      "Score": "50%",
+      "AverageOpponentElo": 3540.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "20240817",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3534,
       "Range": 11,
@@ -272,14 +288,14 @@
     },
     {
       "Version": "20240817",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3537,
-      "Range": 29,
-      "Matches": 280,
+      "Elo": 3497,
+      "Range": 26,
+      "Matches": 360,
       "Score": "50%",
-      "AverageOpponentElo": 3540.0,
-      "Draws": "86%"
+      "AverageOpponentElo": 3497.0,
+      "Draws": "80%"
     },
     {
       "Version": "20240817",
@@ -302,17 +318,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3579.0,
       "Draws": "85%"
-    },
-    {
-      "Version": "20240817",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3497,
-      "Range": 26,
-      "Matches": 360,
-      "Score": "50%",
-      "AverageOpponentElo": 3497.0,
-      "Draws": "80%"
     },
     {
       "Version": "20240817",
