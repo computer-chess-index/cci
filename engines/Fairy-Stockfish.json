@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Fairy-Stockfish",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/fairy-stockfish/Fairy-Stockfish",
-    "Generated": "2026-12-30 06:12:37",
+    "Generated": "2026-12-30 10:12:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fairy-Stockfish+<version>&body=###%20Engine%20name%0AFairy-Stockfish%0A%0A###%20Version%0A14",
     "LichessBot": "https://lichess.org/@/Fairy-Stockfish",
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS, Android, web browser",
+    "Prebuilt": "Yes",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “Use NNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -87,7 +92,7 @@
           "Version": "14",
           "Published": "2021-09-10",
           "STC": 2765,
-          "LTC": 3168,
+          "LTC": 3170,
           "VLTC": 3308,
           "Comment": null
         }
@@ -171,7 +176,7 @@
       "Version": "14",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3168,
+      "Elo": 3170,
       "Range": 23,
       "Matches": 582,
       "Score": "52%",
