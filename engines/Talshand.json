@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Talshand",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/mike235711/TalsHand",
-    "Generated": "2026-12-30 07:16:23",
+    "Generated": "2026-12-30 11:18:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Talshand+<version>&body=###%20Engine%20name%0ATalshand%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
