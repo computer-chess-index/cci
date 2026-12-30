@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Saturn",
+    "Aliases": null,
     "Author": "egormoroz",
     "Home": "https://github.com/egormoroz/saturn",
-    "Generated": "2026-12-30 07:05:33",
+    "Generated": "2026-12-30 11:07:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Saturn+<version>&body=###%20Engine%20name%0ASaturn%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/xxSaturnxx",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: bookfile"
   },
   "Versions": [
     {
