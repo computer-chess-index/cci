@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Exocet",
+    "Aliases": null,
     "Author": "Kyle Zhang",
     "Home": "https://github.com/Sazgr/exocet",
-    "Generated": "2026-12-30 06:12:15",
+    "Generated": "2026-12-30 10:11:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Exocet+<version>&body=###%20Engine%20name%0AExocet%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
