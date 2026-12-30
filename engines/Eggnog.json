@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Eggnog",
+    "Aliases": null,
     "Author": "Levi Gibson",
     "Home": "https://github.com/LeviGibson/eggnog-chess-engine",
-    "Generated": "2026-12-30 06:09:17",
+    "Generated": "2026-12-30 10:08:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eggnog+<version>&body=###%20Engine%20name%0AEggnog%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/eggnog-chess-engine",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
