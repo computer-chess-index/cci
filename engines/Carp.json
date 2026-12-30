@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Carp",
+    "Aliases": null,
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-30 05:51:44",
+    "Generated": "2026-12-30 09:49:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
     "LichessBot": "https://lichess.org/@/Carp_Bot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -68,7 +70,7 @@
           "Published": "2023-09-25",
           "STC": 2952,
           "LTC": 3224,
-          "VLTC": 3314,
+          "VLTC": 3316,
           "Comment": null
         }
       ]
@@ -107,7 +109,7 @@
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3314,
+      "Elo": 3316,
       "Range": 20,
       "Matches": 660,
       "Score": "54%",
