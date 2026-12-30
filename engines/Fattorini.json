@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Fattorini",
+    "Aliases": null,
     "Author": "Calogero Zarba",
     "Home": "https://github.com/cigizeta/fattorini",
-    "Generated": "2026-12-30 06:12:58",
+    "Generated": "2026-12-30 10:12:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0",
     "LichessBot": "https://lichess.org/@/fattorini-bot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot)"
   },
   "Versions": [
     {
@@ -38,7 +43,7 @@
           "Published": "2026-11-11",
           "STC": 2657,
           "LTC": 2990,
-          "VLTC": 3027,
+          "VLTC": 3028,
           "Comment": null
         }
       ]
@@ -79,7 +84,7 @@
       "Version": "2026.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3027,
+      "Elo": 3028,
       "Range": 24,
       "Matches": 506,
       "Score": "53%",
@@ -125,10 +130,10 @@
       "Variant": "E1",
       "Elo": 2657,
       "Range": 30,
-      "Matches": 342,
+      "Matches": 346,
       "Score": "48%",
       "AverageOpponentElo": 2672.0,
-      "Draws": "37%"
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
