@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Rustic",
+    "Aliases": null,
     "Author": "Marcel Vanthoor",
     "Home": "https://github.com/mvanthoor/rustic",
-    "Generated": "2026-12-30 07:04:02",
+    "Generated": "2026-12-30 11:05:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustic+<version>&body=###%20Engine%20name%0ARustic%0A%0A###%20Version%0A3.0.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": null,
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -76,6 +81,17 @@
     {
       "Version": "3.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1906,
+      "Range": 23,
+      "Matches": 676,
+      "Score": "46%",
+      "AverageOpponentElo": 1955.0,
+      "Draws": "20%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1889,
       "Range": 35,
@@ -97,14 +113,14 @@
     },
     {
       "Version": "3.0.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1906,
-      "Range": 23,
-      "Matches": 676,
-      "Score": "46%",
-      "AverageOpponentElo": 1955.0,
-      "Draws": "20%"
+      "Elo": 1845,
+      "Range": 24,
+      "Matches": 644,
+      "Score": "54%",
+      "AverageOpponentElo": 1805.0,
+      "Draws": "19%"
     },
     {
       "Version": "3.0.6",
@@ -130,28 +146,6 @@
     },
     {
       "Version": "3.0.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1845,
-      "Range": 24,
-      "Matches": 644,
-      "Score": "54%",
-      "AverageOpponentElo": 1805.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "3.0.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1538,
-      "Range": 28,
-      "Matches": 448,
-      "Score": "49%",
-      "AverageOpponentElo": 1542.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1627,
@@ -171,6 +165,17 @@
       "Score": "51%",
       "AverageOpponentElo": 1624.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1538,
+      "Range": 28,
+      "Matches": 448,
+      "Score": "49%",
+      "AverageOpponentElo": 1542.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
