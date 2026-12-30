@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "AnnaChess",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Lironktf/anna-chess",
-    "Generated": "2026-12-30 05:40:01",
+    "Generated": "2026-12-30 09:36:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+AnnaChess+<version>&body=###%20Engine%20name%0AAnnaChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
