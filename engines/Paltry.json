@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Paltry",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/SMESH-MC/paltry-chess",
-    "Generated": "2026-12-30 06:50:33",
+    "Generated": "2026-12-30 10:51:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Paltry+<version>&body=###%20Engine%20name%0APaltry%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Java",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
