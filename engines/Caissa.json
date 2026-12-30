@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Caissa",
+    "Aliases": null,
     "Author": "Michał Witanowski",
     "Home": "https://github.com/Witek902/Caissa",
-    "Generated": "2026-12-30 05:50:59",
+    "Generated": "2026-12-30 09:48:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Caissa+<version>&body=###%20Engine%20name%0ACaissa%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -218,7 +220,7 @@
           "Published": "2026-09-19",
           "STC": 3394,
           "LTC": 3571,
-          "VLTC": 3603,
+          "VLTC": 3605,
           "Comment": null
         },
         {
@@ -345,7 +347,7 @@
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3603,
+      "Elo": 3605,
       "Range": 32,
       "Matches": 224,
       "Score": "50%",
@@ -377,17 +379,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3556,
-      "Range": 41,
-      "Matches": 130,
-      "Score": "50%",
-      "AverageOpponentElo": 3553.0,
-      "Draws": "96%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3571,
       "Range": 29,
@@ -406,6 +397,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3632.0,
       "Draws": "100%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3556,
+      "Range": 41,
+      "Matches": 130,
+      "Score": "50%",
+      "AverageOpponentElo": 3553.0,
+      "Draws": "96%"
     },
     {
       "Version": "2.0",
@@ -476,17 +478,6 @@
     {
       "Version": "1.26",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3545,
-      "Range": 27,
-      "Matches": 318,
-      "Score": "51%",
-      "AverageOpponentElo": 3541.0,
-      "Draws": "85%"
-    },
-    {
-      "Version": "1.26",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3549,
       "Range": 26,
@@ -508,14 +499,14 @@
     },
     {
       "Version": "1.26",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3425,
-      "Range": 28,
-      "Matches": 302,
-      "Score": "50%",
-      "AverageOpponentElo": 3422.0,
-      "Draws": "76%"
+      "Elo": 3545,
+      "Range": 27,
+      "Matches": 318,
+      "Score": "51%",
+      "AverageOpponentElo": 3541.0,
+      "Draws": "85%"
     },
     {
       "Version": "1.26",
@@ -538,6 +529,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3418.0,
       "Draws": "72%"
+    },
+    {
+      "Version": "1.26",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3425,
+      "Range": 28,
+      "Matches": 302,
+      "Score": "50%",
+      "AverageOpponentElo": 3422.0,
+      "Draws": "76%"
     },
     {
       "Version": "1.25",
@@ -850,7 +852,7 @@
         "VLTC": [
           3591,
           3588,
-          3603
+          3605
         ]
       },
       "P1": {
