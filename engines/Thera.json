@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Thera",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Robotino04/Thera-Engine",
-    "Generated": "2026-12-30 07:17:48",
+    "Generated": "2026-12-30 11:19:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Thera+<version>&body=###%20Engine%20name%0AThera%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Thera_Engine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux, Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
