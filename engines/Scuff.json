@@ -3,7 +3,7 @@
     "Name": "Scuff",
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/Scuff",
-    "Generated": "2026-12-30 00:04:44",
+    "Generated": "2026-12-30 07:06:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scuff+<version>&body=###%20Engine%20name%0AScuff%0A%0A###%20Version%0A0.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -37,8 +37,8 @@
           "Version": "0.1",
           "Published": "2026-03-02",
           "STC": 1978,
-          "LTC": 2348,
-          "VLTC": 2448,
+          "LTC": 2350,
+          "VLTC": 2446,
           "Comment": null
         }
       ]
@@ -50,9 +50,9 @@
         {
           "Version": "0.1",
           "Published": "2026-03-02",
-          "STC": 2138,
-          "LTC": 2456,
-          "VLTC": 2514,
+          "STC": 2141,
+          "LTC": 2458,
+          "VLTC": 2515,
           "Comment": null
         }
       ]
@@ -88,18 +88,18 @@
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2514,
+      "Elo": 2515,
       "Range": 37,
       "Matches": 252,
       "Score": "52%",
-      "AverageOpponentElo": 2495.0,
+      "AverageOpponentElo": 2496.0,
       "Draws": "26%"
     },
     {
       "Version": "0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2448,
+      "Elo": 2446,
       "Range": 29,
       "Matches": 432,
       "Score": "50%",
@@ -121,22 +121,22 @@
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2456,
+      "Elo": 2458,
       "Range": 33,
       "Matches": 368,
       "Score": "55%",
-      "AverageOpponentElo": 2337.0,
+      "AverageOpponentElo": 2340.0,
       "Draws": "21%"
     },
     {
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2348,
+      "Elo": 2350,
       "Range": 28,
-      "Matches": 454,
+      "Matches": 458,
       "Score": "52%",
-      "AverageOpponentElo": 2326.0,
+      "AverageOpponentElo": 2325.0,
       "Draws": "26%"
     },
     {
@@ -154,11 +154,11 @@
       "Version": "0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2138,
+      "Elo": 2141,
       "Range": 35,
       "Matches": 300,
       "Score": "51%",
-      "AverageOpponentElo": 2164.0,
+      "AverageOpponentElo": 2165.0,
       "Draws": "22%"
     },
     {
