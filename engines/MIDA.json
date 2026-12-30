@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MIDA",
+    "Aliases": null,
     "Author": "Giacomo Porpiglia",
     "Home": "https://github.com/GiacomoPorpiglia/Mida",
-    "Generated": "2026-12-30 06:40:22",
+    "Generated": "2026-12-30 10:41:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MIDA+<version>&body=###%20Engine%20name%0AMIDA%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
