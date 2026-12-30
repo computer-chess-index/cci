@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Turochamp",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/JLBaroja/Turochamp",
-    "Generated": "2026-12-30 07:21:19",
+    "Generated": "2026-12-30 11:23:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Turochamp+<version>&body=###%20Engine%20name%0ATurochamp%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Haskell",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
