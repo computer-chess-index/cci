@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gpt",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/UlisseMini/gpt-chess",
-    "Generated": "2026-12-30 06:19:51",
+    "Generated": "2026-12-30 10:19:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gpt+<version>&body=###%20Engine%20name%0AGpt%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
