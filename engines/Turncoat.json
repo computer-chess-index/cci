@@ -3,8 +3,10 @@
     "Name": "Turncoat",
     "Author": "Alberto Perez",
     "Home": "https://github.com/albertprz/turncoat",
-    "Generated": "2026-12-29 18:34:31",
+    "Generated": "2026-12-30 00:19:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Turncoat+<version>&body=###%20Engine%20name%0ATurncoat%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/TurncoatEngine",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A minimalistic bitboard based UCI chess engine written in Haskell with a strong focus on a clear and modular implementation with adequate performance when compared with other open source engines.",
     "descriptionShort": "A minimalistic bitboard based UCI chess engine written in Haskell with a strong focus on a clear and modular implementation with adequate performance when compared with other open source engines.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Haskell",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
