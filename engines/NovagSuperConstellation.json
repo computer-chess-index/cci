@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "NovagSuperConstellation",
+    "Aliases": null,
     "Author": "Steve Maughan",
     "Home": "https://github.com/stevemaughan/Novag-Super-Constellation-UCI-Engine",
-    "Generated": "2026-12-30 06:48:00",
+    "Generated": "2026-12-30 10:49:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NovagSuperConstellation+<version>&body=###%20Engine%20name%0ANovagSuperConstellation%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Zig",
     "LicenseType": "PolyForm Noncommercial License 1.0.0",
-    "Platforms": "Android, Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
@@ -38,7 +43,7 @@
           "Published": "2026-12-18",
           "STC": 1713,
           "LTC": 1935,
-          "VLTC": 1948,
+          "VLTC": 1941,
           "Comment": null
         }
       ]
@@ -79,12 +84,12 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1948,
+      "Elo": 1941,
       "Range": 37,
-      "Matches": 262,
+      "Matches": 266,
       "Score": "45%",
       "AverageOpponentElo": 1995.0,
-      "Draws": "23%"
+      "Draws": "22%"
     },
     {
       "Version": "1.0",
