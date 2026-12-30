@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gyatso",
+    "Aliases": null,
     "Author": "Gyatso Neesham",
     "Home": "https://github.com/GyatsoYT/GyatsoChess",
-    "Generated": "2026-12-30 06:21:03",
+    "Generated": "2026-12-30 10:21:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gyatso+<version>&body=###%20Engine%20name%0AGyatso%0A%0A###%20Version%0A1.6.0",
     "LichessBot": "https://lichess.org/@/GyatsoBot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Nim",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -74,9 +79,9 @@
         {
           "Version": "1.4.0",
           "Published": "2026-06-05",
-          "STC": 2577,
-          "LTC": 2942,
-          "VLTC": 3028,
+          "STC": 2579,
+          "LTC": 2943,
+          "VLTC": 3029,
           "Comment": null
         }
       ]
@@ -276,7 +281,7 @@
       "Version": "1.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3028,
+      "Elo": 3029,
       "Range": 25,
       "Matches": 450,
       "Score": "47%",
@@ -309,7 +314,7 @@
       "Version": "1.4.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2942,
+      "Elo": 2943,
       "Range": 27,
       "Matches": 418,
       "Score": "48%",
@@ -342,7 +347,7 @@
       "Version": "1.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2577,
+      "Elo": 2579,
       "Range": 30,
       "Matches": 370,
       "Score": "48%",
@@ -482,15 +487,15 @@
       ],
       "E1": {
         "STC": [
-          2577,
+          2579,
           3093
         ],
         "LTC": [
-          2942,
+          2943,
           3320
         ],
         "VLTC": [
-          3028,
+          3029,
           3399
         ]
       },
