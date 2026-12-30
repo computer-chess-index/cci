@@ -3,8 +3,10 @@
     "Name": "Sargon",
     "Author": "D. Spracklen, K. Spracklen, B. Forster",
     "Home": "https://github.com/billforsternz/retro-sargon",
-    "Generated": "2026-12-29 18:16:11",
+    "Generated": "2026-12-30 00:03:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "This is a project to bring the code from the book \"Sargon a computer chess program\" back to life in the modern era",
     "descriptionShort": "This is a project to bring the code from the book \"Sargon a computer chess program\" back to life in the modern era",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Assembly",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
