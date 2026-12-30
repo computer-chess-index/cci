@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Icarus",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Sp00ph/icarus",
-    "Generated": "2026-12-30 06:24:42",
+    "Generated": "2026-12-30 10:25:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Icarus+<version>&body=###%20Engine%20name%0AIcarus%0A%0A###%20Version%0A1.1.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -46,7 +51,7 @@
         {
           "Version": "1.1.1",
           "Published": "2026-07-17",
-          "STC": 3266,
+          "STC": 3267,
           "LTC": 3487,
           "VLTC": 3533,
           "Comment": null
@@ -54,7 +59,7 @@
         {
           "Version": "1.1",
           "Published": "2026-06-05",
-          "STC": 3274,
+          "STC": 3275,
           "LTC": 3502,
           "VLTC": 3509,
           "Comment": null
@@ -207,7 +212,7 @@
       "Version": "1.1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3266,
+      "Elo": 3267,
       "Range": 22,
       "Matches": 544,
       "Score": "48%",
@@ -250,6 +255,17 @@
     {
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3580,
+      "Range": 82,
+      "Matches": 48,
+      "Score": "69%",
+      "AverageOpponentElo": 3208.0,
+      "Draws": "54%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3502,
       "Range": 44,
@@ -271,20 +287,9 @@
     },
     {
       "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3580,
-      "Range": 82,
-      "Matches": 48,
-      "Score": "69%",
-      "AverageOpponentElo": 3208.0,
-      "Draws": "54%"
-    },
-    {
-      "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3274,
+      "Elo": 3275,
       "Range": 34,
       "Matches": 232,
       "Score": "50%",
@@ -380,8 +385,8 @@
       ],
       "E1": {
         "STC": [
-          3274,
-          3266
+          3275,
+          3267
         ],
         "LTC": [
           3502,
