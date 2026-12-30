@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "FreeChess",
+    "Aliases": null,
     "Author": "Ivan Maklyakov",
     "Home": null,
-    "Generated": "2026-12-30 06:15:34",
+    "Generated": "2026-12-30 10:15:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+FreeChess+<version>&body=###%20Engine%20name%0AFreeChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
