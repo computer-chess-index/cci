@@ -3,8 +3,10 @@
     "Name": "TiltEngine",
     "Author": "thealing",
     "Home": "https://github.com/thealing/TiltEngine",
-    "Generated": "2026-12-29 18:31:28",
+    "Generated": "2026-12-30 00:16:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+TiltEngine+<version>&body=###%20Engine%20name%0ATiltEngine%0A%0A###%20Version%0A1.3",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "A high-performance chess engine written in C++ utilizing bitboards and advanced search heuristics. It supports the standard UCI protocol, allowing it to be used with any common chess GUI.",
     "descriptionShort": "A high-performance chess engine written in C++ utilizing bitboards and advanced search heuristics. It supports the standard UCI protocol, allowing it to be used with any common chess GUI.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -84,6 +86,17 @@
     {
       "Version": "1.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2527,
+      "Range": 27,
+      "Matches": 487,
+      "Score": "49%",
+      "AverageOpponentElo": 2527.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.3",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2574,
       "Range": 23,
@@ -105,14 +118,14 @@
     },
     {
       "Version": "1.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2527,
-      "Range": 27,
-      "Matches": 487,
+      "Elo": 2395,
+      "Range": 30,
+      "Matches": 396,
       "Score": "49%",
-      "AverageOpponentElo": 2527.0,
-      "Draws": "25%"
+      "AverageOpponentElo": 2412.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.3",
@@ -135,17 +148,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2452.0,
       "Draws": "23%"
-    },
-    {
-      "Version": "1.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2395,
-      "Range": 30,
-      "Matches": 396,
-      "Score": "49%",
-      "AverageOpponentElo": 2412.0,
-      "Draws": "27%"
     },
     {
       "Version": "1.3",
