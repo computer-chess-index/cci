@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ceylondemon",
+    "Aliases": null,
     "Author": "Madushan B. Dissanayake",
     "Home": "https://github.com/Madushan996/CeylonDemon2.0",
-    "Generated": "2026-12-30 05:53:15",
+    "Generated": "2026-12-30 09:50:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ceylondemon+<version>&body=###%20Engine%20name%0ACeylondemon%0A%0A###%20Version%0A3.3",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -163,10 +165,10 @@
       "Variant": "E1",
       "Elo": 3156,
       "Range": 25,
-      "Matches": 456,
-      "Score": "49%",
+      "Matches": 460,
+      "Score": "48%",
       "AverageOpponentElo": 3167.0,
-      "Draws": "54%"
+      "Draws": "53%"
     },
     {
       "Version": "3.3",
@@ -237,17 +239,6 @@
     {
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3052,
-      "Range": 31,
-      "Matches": 312,
-      "Score": "52%",
-      "AverageOpponentElo": 3025.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3065,
       "Range": 29,
@@ -269,14 +260,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2637,
+      "Elo": 3052,
       "Range": 31,
-      "Matches": 348,
-      "Score": "48%",
-      "AverageOpponentElo": 2650.0,
-      "Draws": "28%"
+      "Matches": 312,
+      "Score": "52%",
+      "AverageOpponentElo": 3025.0,
+      "Draws": "48%"
     },
     {
       "Version": "2.0",
@@ -299,6 +290,17 @@
       "Score": "46%",
       "AverageOpponentElo": 2556.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2637,
+      "Range": 31,
+      "Matches": 348,
+      "Score": "48%",
+      "AverageOpponentElo": 2650.0,
+      "Draws": "28%"
     }
   ],
   "TestConditions": {
