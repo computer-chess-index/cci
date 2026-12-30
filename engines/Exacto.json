@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Exacto",
+    "Aliases": null,
     "Author": "Daniel Sparks",
     "Home": "https://github.com/d-sparks/exacto",
-    "Generated": "2026-12-30 06:11:58",
+    "Generated": "2026-12-30 10:11:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Exacto+<version>&body=###%20Engine%20name%0AExacto%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 2 files, 13 KB, the largest: book.back.bin 6 KB"
   },
   "Versions": [
     {
