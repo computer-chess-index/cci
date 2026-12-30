@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Shikamaru",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/hackboxlive/Shikamaru-Chess-Engine",
-    "Generated": "2026-12-30 07:08:28",
+    "Generated": "2026-12-30 11:10:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shikamaru+<version>&body=###%20Engine%20name%0AShikamaru%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Java",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (ChessBase CTG, Arena ABK, own format): 6 files, 8.3 MB, the largest: alfilbk.ctg 5.0 MB"
   },
   "Versions": [],
   "Ratings": {
