@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Cinder",
+    "Aliases": null,
     "Author": "Bruno Dutra",
     "Home": "https://github.com/brunocodutra/cinder",
-    "Generated": "2026-12-30 05:59:12",
+    "Generated": "2026-12-30 09:57:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cinder+<version>&body=###%20Engine%20name%0ACinder%0A%0A###%20Version%0A0.6.1",
     "LichessBot": "https://lichess.org/@/cinder-bot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -114,7 +116,7 @@
         {
           "Version": "0.5.2",
           "Published": "2026-07-12",
-          "STC": 3227,
+          "STC": 3228,
           "LTC": 3542,
           "VLTC": 3595,
           "Comment": null
@@ -292,8 +294,8 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3371,
-      "Range": 21,
-      "Matches": 594,
+      "Range": 20,
+      "Matches": 598,
       "Score": "47%",
       "AverageOpponentElo": 3389.0,
       "Draws": "73%"
@@ -390,7 +392,7 @@
       "Version": "0.5.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3227,
+      "Elo": 3228,
       "Range": 23,
       "Matches": 500,
       "Score": "62%",
@@ -563,7 +565,7 @@
       ],
       "E1": {
         "STC": [
-          3227,
+          3228,
           3371
         ],
         "LTC": [
