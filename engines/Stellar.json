@@ -3,8 +3,10 @@
     "Name": "Stellar",
     "Author": "Dimitrije Dobrota",
     "Home": "https://github.com/DimitrijeDobrota/stellar",
-    "Generated": "2026-12-29 18:25:55",
+    "Generated": "2026-12-30 00:11:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stellar+<version>&body=###%20Engine%20name%0AStellar%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/StellarBOT",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Stellar is a UCI-compatible bitboard chess engine written in C++23. The project is used to study chess programming, search, evaluation, and performance-oriented C++ design.",
     "descriptionShort": "Stellar is a UCI-compatible bitboard chess engine written in C++23. The project is used to study chess programming, search, evaluation, and performance-oriented C++ design.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
