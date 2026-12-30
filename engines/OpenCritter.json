@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "OpenCritter",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/rchastain/open-critter",
-    "Generated": "2026-12-30 06:49:38",
+    "Generated": "2026-12-30 10:50:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+OpenCritter+<version>&body=###%20Engine%20name%0AOpenCritter%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Pascal",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files (Gaviota)",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
