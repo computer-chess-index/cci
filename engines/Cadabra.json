@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Cadabra",
+    "Aliases": null,
     "Author": "Joachim Enggard Nebel",
     "Home": "https://github.com/JENebel/Cadabra",
-    "Generated": "2026-12-30 05:50:36",
+    "Generated": "2026-12-30 09:47:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadabra+<version>&body=###%20Engine%20name%0ACadabra%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/CadabraBot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "BSD-2-Clause",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
