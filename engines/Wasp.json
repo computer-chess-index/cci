@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Wasp",
+    "Aliases": null,
     "Author": "John Stanback",
     "Home": null,
-    "Generated": "2026-12-30 07:24:26",
+    "Generated": "2026-12-30 11:26:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasp+<version>&body=###%20Engine%20name%0AWasp%0A%0A###%20Version%0A6.5.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -125,17 +130,6 @@
     {
       "Version": "6.5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3335,
-      "Range": 23,
-      "Matches": 500,
-      "Score": "53%",
-      "AverageOpponentElo": 3309.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3221,
       "Range": 22,
@@ -143,6 +137,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3228.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3335,
+      "Range": 23,
+      "Matches": 500,
+      "Score": "53%",
+      "AverageOpponentElo": 3309.0,
+      "Draws": "64%"
     },
     {
       "Version": "6.5.0",
@@ -158,17 +163,6 @@
     {
       "Version": "6.5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3078,
-      "Range": 27,
-      "Matches": 402,
-      "Score": "48%",
-      "AverageOpponentElo": 3097.0,
-      "Draws": "48%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2955,
       "Range": 22,
@@ -176,6 +170,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2984.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3078,
+      "Range": 27,
+      "Matches": 402,
+      "Score": "48%",
+      "AverageOpponentElo": 3097.0,
+      "Draws": "48%"
     }
   ],
   "TestConditions": {
