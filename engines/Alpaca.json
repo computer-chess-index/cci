@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Alpaca",
+    "Aliases": null,
     "Author": "Bogdan Basarabeanu",
     "Home": "https://github.com/bbogdan95/alpaca",
-    "Generated": "2026-12-30 05:38:38",
+    "Generated": "2026-12-30 09:35:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Alpaca+<version>&body=###%20Engine%20name%0AAlpaca%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Go",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
