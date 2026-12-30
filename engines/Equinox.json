@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Equinox",
+    "Aliases": null,
     "Author": "Claudio del la Corte, Stefano Rocchi",
     "Home": null,
-    "Generated": "2026-12-30 06:10:54",
+    "Generated": "2026-12-30 10:10:24",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Equinox+<version>&body=###%20Engine%20name%0AEquinox%0A%0A###%20Version%0A3.30",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,6 +17,7 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
@@ -69,13 +71,13 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2977,
-      "Range": 13,
-      "Matches": 1858,
-      "Score": "50%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "40%"
+      "Variant": "E1",
+      "Elo": 2935,
+      "Range": 23,
+      "Matches": 618,
+      "Score": "51%",
+      "AverageOpponentElo": 2919.0,
+      "Draws": "36%"
     },
     {
       "Version": "3.30",
@@ -91,24 +93,24 @@
     {
       "Version": "3.30",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2935,
-      "Range": 23,
-      "Matches": 618,
-      "Score": "51%",
-      "AverageOpponentElo": 2919.0,
-      "Draws": "36%"
+      "Variant": "T1",
+      "Elo": 2977,
+      "Range": 13,
+      "Matches": 1858,
+      "Score": "50%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "40%"
     },
     {
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2718,
-      "Range": 13,
-      "Matches": 2034,
-      "Score": "52%",
-      "AverageOpponentElo": 2701.0,
-      "Draws": "30%"
+      "Variant": "E1",
+      "Elo": 2660,
+      "Range": 26,
+      "Matches": 492,
+      "Score": "49%",
+      "AverageOpponentElo": 2665.0,
+      "Draws": "33%"
     },
     {
       "Version": "3.30",
@@ -124,13 +126,13 @@
     {
       "Version": "3.30",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2660,
-      "Range": 26,
-      "Matches": 488,
-      "Score": "49%",
-      "AverageOpponentElo": 2665.0,
-      "Draws": "33%"
+      "Variant": "T1",
+      "Elo": 2718,
+      "Range": 13,
+      "Matches": 2034,
+      "Score": "52%",
+      "AverageOpponentElo": 2701.0,
+      "Draws": "30%"
     }
   ],
   "TestConditions": {
