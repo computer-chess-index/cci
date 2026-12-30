@@ -3,8 +3,10 @@
     "Name": "Tofiks",
     "Author": "Arturs Priede",
     "Home": "https://github.com/likeawizard/tofiks",
-    "Generated": "2026-12-29 18:31:57",
+    "Generated": "2026-12-30 00:17:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tofiks+<version>&body=###%20Engine%20name%0ATofiks%0A%0A###%20Version%0A1.5.0",
+    "LichessBot": "https://lichess.org/@/likeawizard-bot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/likeawizard/tofiks/master/resources/tofiks_logo.jpeg",
     "description": "UCI chess engine written in Go",
     "descriptionShort": "UCI chess engine written in Go",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Go",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -250,17 +252,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2527,
-      "Range": 27,
-      "Matches": 458,
-      "Score": "50%",
-      "AverageOpponentElo": 2527.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2614,
       "Range": 34,
@@ -271,14 +262,14 @@
     },
     {
       "Version": "1.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2223,
+      "Elo": 2527,
       "Range": 27,
-      "Matches": 494,
-      "Score": "53%",
-      "AverageOpponentElo": 2191.0,
-      "Draws": "22%"
+      "Matches": 458,
+      "Score": "50%",
+      "AverageOpponentElo": 2527.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.6.0",
@@ -289,6 +280,17 @@
       "Matches": 282,
       "Score": "51%",
       "AverageOpponentElo": 2280.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2223,
+      "Range": 27,
+      "Matches": 494,
+      "Score": "53%",
+      "AverageOpponentElo": 2191.0,
       "Draws": "22%"
     },
     {
@@ -327,17 +329,6 @@
     {
       "Version": "1.5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2444,
-      "Range": 25,
-      "Matches": 516,
-      "Score": "51%",
-      "AverageOpponentElo": 2431.0,
-      "Draws": "34%"
-    },
-    {
-      "Version": "1.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2500,
       "Range": 40,
@@ -359,14 +350,14 @@
     },
     {
       "Version": "1.5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2195,
+      "Elo": 2444,
       "Range": 25,
-      "Matches": 572,
-      "Score": "48%",
-      "AverageOpponentElo": 2210.0,
-      "Draws": "22%"
+      "Matches": 516,
+      "Score": "51%",
+      "AverageOpponentElo": 2431.0,
+      "Draws": "34%"
     },
     {
       "Version": "1.5.0",
@@ -389,6 +380,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2107.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "1.5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2195,
+      "Range": 25,
+      "Matches": 572,
+      "Score": "48%",
+      "AverageOpponentElo": 2210.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.4.1",
