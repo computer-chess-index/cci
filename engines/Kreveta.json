@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Kreveta",
+    "Aliases": null,
     "Author": "Daniel Michna",
     "Home": "https://github.com/ZlomenyMesic/Kreveta",
-    "Generated": "2026-12-30 06:32:29",
+    "Generated": "2026-12-30 10:33:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Kreveta+<version>&body=###%20Engine%20name%0AKreveta%0A%0A###%20Version%0A2.3.1",
     "LichessBot": "https://lichess.org/@/ZlomenyMesic",
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
     "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by a setting or build flag",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file (Polyglot)"
   },
   "Versions": [
     {
@@ -97,7 +102,7 @@
           "Version": "2.3.1",
           "Published": "2026-05-12",
           "STC": 1758,
-          "LTC": 2111,
+          "LTC": 2113,
           "VLTC": 2238,
           "Comment": null
         },
@@ -232,6 +237,17 @@
     {
       "Version": "2.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2331,
+      "Range": 37,
+      "Matches": 256,
+      "Score": "50%",
+      "AverageOpponentElo": 2340.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "2.3.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2238,
       "Range": 31,
@@ -253,20 +269,9 @@
     },
     {
       "Version": "2.3.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2331,
-      "Range": 37,
-      "Matches": 256,
-      "Score": "50%",
-      "AverageOpponentElo": 2340.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "2.3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2111,
+      "Elo": 2113,
       "Range": 28,
       "Matches": 474,
       "Score": "50%",
@@ -391,7 +396,7 @@
       "Range": 35,
       "Matches": 294,
       "Score": "54%",
-      "AverageOpponentElo": 1980.0,
+      "AverageOpponentElo": 1982.0,
       "Draws": "22%"
     },
     {
@@ -763,7 +768,7 @@
         ],
         "LTC": [
           2020,
-          2111
+          2113
         ],
         "VLTC": [
           2168,
