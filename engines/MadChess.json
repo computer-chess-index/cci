@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MadChess",
+    "Aliases": null,
     "Author": "Erik Madsen",
     "Home": "https://github.com/ekmadsen/MadChess",
-    "Generated": "2026-12-30 06:37:15",
+    "Generated": "2026-12-30 10:38:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MadChess+<version>&body=###%20Engine%20name%0AMadChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
