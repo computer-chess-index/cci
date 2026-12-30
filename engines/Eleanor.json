@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Eleanor",
+    "Aliases": null,
     "Author": "Mark Kasa",
     "Home": "https://github.com/rektdie/Eleanor",
-    "Generated": "2026-12-30 06:09:35",
+    "Generated": "2026-12-30 10:08:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eleanor+<version>&body=###%20Engine%20name%0AEleanor%0A%0A###%20Version%0A4.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -57,7 +59,7 @@
           "Version": "4.1",
           "Published": "2026-04-21",
           "STC": 3043,
-          "LTC": 3367,
+          "LTC": 3366,
           "VLTC": 3411,
           "Comment": null
         },
@@ -66,7 +68,7 @@
           "Published": "2026-04-18",
           "STC": 3031,
           "LTC": 3349,
-          "VLTC": 3409,
+          "VLTC": 3410,
           "Comment": null
         }
       ]
@@ -155,7 +157,7 @@
       "Range": 24,
       "Matches": 466,
       "Score": "55%",
-      "AverageOpponentElo": 3333.0,
+      "AverageOpponentElo": 3335.0,
       "Draws": "65%"
     },
     {
@@ -184,9 +186,9 @@
       "Version": "4.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3367,
+      "Elo": 3366,
       "Range": 23,
-      "Matches": 520,
+      "Matches": 524,
       "Score": "53%",
       "AverageOpponentElo": 3309.0,
       "Draws": "66%"
@@ -239,7 +241,7 @@
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3409,
+      "Elo": 3410,
       "Range": 33,
       "Matches": 228,
       "Score": "52%",
@@ -395,10 +397,10 @@
         ],
         "LTC": [
           3349,
-          3367
+          3366
         ],
         "VLTC": [
-          3409,
+          3410,
           3411
         ]
       },
