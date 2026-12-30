@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "GreKo",
+    "Aliases": null,
     "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2026-12-30 06:20:17",
+    "Generated": "2026-12-30 10:20:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -69,17 +74,6 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2628,
-      "Range": 28,
-      "Matches": 442,
-      "Score": "50%",
-      "AverageOpponentElo": 2618.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2592,
       "Range": 13,
@@ -87,6 +81,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2591.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2628,
+      "Range": 28,
+      "Matches": 442,
+      "Score": "50%",
+      "AverageOpponentElo": 2618.0,
+      "Draws": "24%"
     },
     {
       "Version": "2021.12",
@@ -102,12 +107,12 @@
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2228,
-      "Range": 28,
-      "Matches": 448,
-      "Score": "48%",
-      "AverageOpponentElo": 2242.0,
+      "Variant": "T1",
+      "Elo": 2338,
+      "Range": 13,
+      "Matches": 2152,
+      "Score": "49%",
+      "AverageOpponentElo": 2354.0,
       "Draws": "25%"
     },
     {
@@ -124,12 +129,12 @@
     {
       "Version": "2021.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2338,
-      "Range": 13,
-      "Matches": 2152,
-      "Score": "49%",
-      "AverageOpponentElo": 2354.0,
+      "Variant": "E1",
+      "Elo": 2228,
+      "Range": 28,
+      "Matches": 448,
+      "Score": "48%",
+      "AverageOpponentElo": 2242.0,
       "Draws": "25%"
     }
   ],
