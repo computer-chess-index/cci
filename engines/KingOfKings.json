@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "KingOfKings",
+    "Aliases": null,
     "Author": "Koundinya Veluri",
     "Home": null,
-    "Generated": "2026-12-30 06:30:38",
+    "Generated": "2026-12-30 10:31:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+KingOfKings+<version>&body=###%20Engine%20name%0AKingOfKings%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
