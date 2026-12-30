@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Maxima",
+    "Aliases": null,
     "Author": "Reitsma Hermen, Van het Hof Erik",
     "Home": "https://github.com/hof/qm2",
-    "Generated": "2026-12-30 06:39:17",
+    "Generated": "2026-12-30 10:40:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maxima+<version>&body=###%20Engine%20name%0AMaxima%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/MaximaEngine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-2.0",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "Chess960 (FRC), Antichess, Suicide / Giveaway",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "Yes, external files (Syzygy), Yes, online",
+    "OpeningBook": "Yes, external file (Polyglot): option: BookFile"
   },
   "Versions": [
     {
