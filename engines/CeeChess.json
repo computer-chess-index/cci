@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "CeeChess",
+    "Aliases": null,
     "Author": "Tom Reinitz",
     "Home": "https://github.com/bctboi23/CeeChess",
-    "Generated": "2026-12-30 05:52:38",
+    "Generated": "2026-12-30 09:50:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CeeChess+<version>&body=###%20Engine%20name%0ACeeChess%0A%0A###%20Version%0A2.2",
     "LichessBot": "https://lichess.org/@/seeChessBot",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Linux",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -96,7 +98,7 @@
         {
           "Version": "2.2",
           "Published": "2025-11-05",
-          "STC": 2060,
+          "STC": 2061,
           "LTC": 2352,
           "VLTC": 2439,
           "Comment": null
@@ -169,17 +171,6 @@
     {
       "Version": "2.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2407,
-      "Range": 24,
-      "Matches": 552,
-      "Score": "49%",
-      "AverageOpponentElo": 2417.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "2.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2425,
       "Range": 32,
@@ -201,14 +192,14 @@
     },
     {
       "Version": "2.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2156,
-      "Range": 23,
-      "Matches": 674,
-      "Score": "50%",
-      "AverageOpponentElo": 2151.0,
-      "Draws": "22%"
+      "Elo": 2407,
+      "Range": 24,
+      "Matches": 552,
+      "Score": "49%",
+      "AverageOpponentElo": 2417.0,
+      "Draws": "30%"
     },
     {
       "Version": "2.2",
@@ -225,12 +216,23 @@
       "Version": "2.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2060,
+      "Elo": 2061,
       "Range": 29,
       "Matches": 428,
       "Score": "48%",
       "AverageOpponentElo": 2080.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "2.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2156,
+      "Range": 23,
+      "Matches": 674,
+      "Score": "50%",
+      "AverageOpponentElo": 2151.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
