@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Malika",
+    "Aliases": null,
     "Author": "Fauzi Dabat Akram",
     "Home": "https://github.com/FauziAkram/Malika-releases",
-    "Generated": "2026-12-30 06:38:12",
+    "Generated": "2026-12-30 10:38:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Malika+<version>&body=###%20Engine%20name%0AMalika%0A%0A###%20Version%0A1.821",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -157,6 +162,17 @@
     {
       "Version": "1.821",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3464,
+      "Range": 29,
+      "Matches": 296,
+      "Score": "48%",
+      "AverageOpponentElo": 3475.0,
+      "Draws": "67%"
+    },
+    {
+      "Version": "1.821",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3402,
       "Range": 23,
@@ -175,17 +191,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3430.0,
       "Draws": "72%"
-    },
-    {
-      "Version": "1.821",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3464,
-      "Range": 29,
-      "Matches": 296,
-      "Score": "48%",
-      "AverageOpponentElo": 3475.0,
-      "Draws": "67%"
     },
     {
       "Version": "1.821",
@@ -228,7 +233,7 @@
       "Range": 22,
       "Matches": 614,
       "Score": "49%",
-      "AverageOpponentElo": 3063.0,
+      "AverageOpponentElo": 3065.0,
       "Draws": "45%"
     },
     {
@@ -281,7 +286,7 @@
       "Variant": "E1",
       "Elo": 3345,
       "Range": 28,
-      "Matches": 354,
+      "Matches": 356,
       "Score": "52%",
       "AverageOpponentElo": 3316.0,
       "Draws": "55%"
