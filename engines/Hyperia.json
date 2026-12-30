@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Hyperia",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Hawk-dev1/Hyperia-Chess-Engine",
-    "Generated": "2026-12-30 06:24:15",
+    "Generated": "2026-12-30 10:24:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hyperia+<version>&body=###%20Engine%20name%0AHyperia%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux (downloads: Windows · from the source code: Linux (compile it yourself))",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
