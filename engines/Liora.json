@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Liora",
+    "Aliases": null,
     "Author": "Louis Simonet",
     "Home": "https://github.com/LFM57/liora-chess-engine",
-    "Generated": "2026-12-30 06:35:09",
+    "Generated": "2026-12-30 10:35:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Liora+<version>&body=###%20Engine%20name%0ALiora%0A%0A###%20Version%0A11.13",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by a setting or build flag",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file (Polyglot): option: BookPath"
   },
   "Versions": [
     {
@@ -60,7 +65,7 @@
           "Version": "11.0",
           "Published": "2026-10-29",
           "STC": 2064,
-          "LTC": 2367,
+          "LTC": 2365,
           "VLTC": 2407,
           "Comment": null
         }
@@ -142,17 +147,6 @@
     {
       "Version": "11.13",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2221,
-      "Range": 42,
-      "Matches": 200,
-      "Score": "50%",
-      "AverageOpponentElo": 2218.0,
-      "Draws": "21%"
-    },
-    {
-      "Version": "11.13",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2044,
       "Range": 36,
@@ -160,6 +154,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2030.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "11.13",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2221,
+      "Range": 42,
+      "Matches": 200,
+      "Score": "50%",
+      "AverageOpponentElo": 2218.0,
+      "Draws": "21%"
     },
     {
       "Version": "11.0",
@@ -198,12 +203,12 @@
       "Version": "11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2367,
+      "Elo": 2365,
       "Range": 32,
-      "Matches": 376,
+      "Matches": 378,
       "Score": "49%",
       "AverageOpponentElo": 2379.0,
-      "Draws": "14%"
+      "Draws": "15%"
     },
     {
       "Version": "11.0",
@@ -265,7 +270,7 @@
           2044
         ],
         "LTC": [
-          2367,
+          2365,
           2377
         ],
         "VLTC": [
