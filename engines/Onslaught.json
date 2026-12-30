@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Onslaught",
+    "Aliases": null,
     "Author": "Kai Chung",
     "Home": "https://github.com/kachhy/Onslaught",
-    "Generated": "2026-12-30 06:49:23",
+    "Generated": "2026-12-30 10:50:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onslaught+<version>&body=###%20Engine%20name%0AOnslaught%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “NNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -55,8 +60,8 @@
           "Version": "2.0",
           "Published": "2026-09-12",
           "STC": 2862,
-          "LTC": 3167,
-          "VLTC": 3240,
+          "LTC": 3168,
+          "VLTC": 3241,
           "Comment": null
         }
       ]
@@ -170,8 +175,19 @@
       "Range": 23,
       "Matches": 556,
       "Score": "52%",
-      "AverageOpponentElo": 2881.0,
+      "AverageOpponentElo": 2882.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3303,
+      "Range": 32,
+      "Matches": 264,
+      "Score": "53%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "65%"
     },
     {
       "Version": "2.0",
@@ -188,23 +204,23 @@
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3240,
+      "Elo": 3241,
       "Range": 25,
-      "Matches": 430,
+      "Matches": 434,
       "Score": "48%",
       "AverageOpponentElo": 3258.0,
       "Draws": "63%"
     },
     {
       "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3303,
-      "Range": 32,
-      "Matches": 264,
+      "Elo": 3243,
+      "Range": 29,
+      "Matches": 314,
       "Score": "53%",
-      "AverageOpponentElo": 3282.0,
-      "Draws": "65%"
+      "AverageOpponentElo": 3220.0,
+      "Draws": "61%"
     },
     {
       "Version": "2.0",
@@ -221,34 +237,12 @@
       "Version": "2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3167,
+      "Elo": 3168,
       "Range": 25,
       "Matches": 460,
       "Score": "48%",
-      "AverageOpponentElo": 3187.0,
+      "AverageOpponentElo": 3189.0,
       "Draws": "54%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3243,
-      "Range": 29,
-      "Matches": 314,
-      "Score": "53%",
-      "AverageOpponentElo": 3220.0,
-      "Draws": "61%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2862,
-      "Range": 27,
-      "Matches": 418,
-      "Score": "45%",
-      "AverageOpponentElo": 2903.0,
-      "Draws": "47%"
     },
     {
       "Version": "2.0",
@@ -271,6 +265,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3002.0,
       "Draws": "42%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2862,
+      "Range": 27,
+      "Matches": 418,
+      "Score": "45%",
+      "AverageOpponentElo": 2903.0,
+      "Draws": "47%"
     },
     {
       "Version": "1.0",
@@ -343,11 +348,11 @@
           2903
         ],
         "LTC": [
-          3167,
+          3168,
           3256
         ],
         "VLTC": [
-          3240,
+          3241,
           3316
         ]
       },
