@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Asmfish",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/lantonov/asmFish",
-    "Generated": "2026-12-30 05:42:24",
+    "Generated": "2026-12-30 09:39:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Asmfish+<version>&body=###%20Engine%20name%0AAsmfish%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Assembly",
     "LicenseType": "Other",
-    "Platforms": "macOS",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
