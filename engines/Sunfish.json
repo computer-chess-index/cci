@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sunfish",
+    "Aliases": null,
     "Author": "Thomas Ahle Dybdahl",
     "Home": "https://github.com/thomasahle/sunfish",
-    "Generated": "2026-12-30 07:14:49",
+    "Generated": "2026-12-30 11:16:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sunfish+<version>&body=###%20Engine%20name%0ASunfish%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/sunfish-nnue-engine,%20https://lichess.org/@/sunfish-engine",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Python",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE and NN, in separate versions",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
