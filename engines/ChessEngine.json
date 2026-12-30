@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "ChessEngine",
+    "Aliases": null,
     "Author": "Syromyatnikov Alexey",
     "Home": "https://github.com/alexsyrom/chess-engine",
-    "Generated": "2026-12-30 05:56:37",
+    "Generated": "2026-12-30 09:54:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessEngine+<version>&body=###%20Engine%20name%0AChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Python",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE (the whole source was read: no NN code, a few HCE terms (game phase, piece-square table))",
