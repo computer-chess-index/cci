@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Superpawn",
+    "Aliases": null,
     "Author": "John Byrd",
     "Home": "https://github.com/johnwbyrd/superpawn",
-    "Generated": "2026-12-30 07:15:17",
+    "Generated": "2026-12-30 11:17:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Superpawn+<version>&body=###%20Engine%20name%0ASuperpawn%0A%0A###%20Version%0A1.9.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "AGPL-3.0",
-    "Platforms": "Android, Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -53,7 +58,7 @@
           "Published": "2026-11-08",
           "STC": 3144,
           "LTC": 3364,
-          "VLTC": 3421,
+          "VLTC": 3422,
           "Comment": null
         },
         {
@@ -126,7 +131,7 @@
       "Version": "1.9.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3421,
+      "Elo": 3422,
       "Range": 25,
       "Matches": 386,
       "Score": "51%",
@@ -180,17 +185,6 @@
     {
       "Version": "1.9.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3393,
-      "Range": 32,
-      "Matches": 250,
-      "Score": "51%",
-      "AverageOpponentElo": 3383.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "1.9.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3329,
       "Range": 26,
@@ -201,14 +195,14 @@
     },
     {
       "Version": "1.9.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3347,
-      "Range": 29,
-      "Matches": 318,
-      "Score": "49%",
-      "AverageOpponentElo": 3357.0,
-      "Draws": "59%"
+      "Elo": 3393,
+      "Range": 32,
+      "Matches": 250,
+      "Score": "51%",
+      "AverageOpponentElo": 3383.0,
+      "Draws": "64%"
     },
     {
       "Version": "1.9.1",
@@ -223,14 +217,14 @@
     },
     {
       "Version": "1.9.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3109,
-      "Range": 35,
-      "Matches": 240,
-      "Score": "51%",
-      "AverageOpponentElo": 3102.0,
-      "Draws": "45%"
+      "Elo": 3347,
+      "Range": 29,
+      "Matches": 318,
+      "Score": "49%",
+      "AverageOpponentElo": 3357.0,
+      "Draws": "59%"
     },
     {
       "Version": "1.9.1",
@@ -240,8 +234,19 @@
       "Range": 26,
       "Matches": 448,
       "Score": "53%",
-      "AverageOpponentElo": 2928.0,
+      "AverageOpponentElo": 2930.0,
       "Draws": "40%"
+    },
+    {
+      "Version": "1.9.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3109,
+      "Range": 35,
+      "Matches": 240,
+      "Score": "51%",
+      "AverageOpponentElo": 3102.0,
+      "Draws": "45%"
     },
     {
       "Version": "1.9.0",
@@ -290,23 +295,23 @@
     {
       "Version": "1.9.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2742,
-      "Range": 42,
-      "Matches": 220,
-      "Score": "61%",
-      "AverageOpponentElo": 2493.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2919,
       "Range": 47,
       "Matches": 176,
       "Score": "58%",
       "AverageOpponentElo": 2696.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "1.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2742,
+      "Range": 42,
+      "Matches": 220,
+      "Score": "61%",
+      "AverageOpponentElo": 2493.0,
       "Draws": "26%"
     }
   ],
@@ -356,7 +361,7 @@
         "VLTC": [
           3133,
           3329,
-          3421
+          3422
         ]
       },
       "P1": {
