@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Talbot",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/HarrisonDevane/talbot",
-    "Generated": "2026-12-30 07:16:16",
+    "Generated": "2026-12-30 11:18:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Talbot+<version>&body=###%20Engine%20name%0ATalbot%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Talbotbot",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
