@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Coco",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/NotKaede-11/Coco-Engine",
-    "Generated": "2026-12-30 06:00:28",
+    "Generated": "2026-12-30 09:58:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coco+<version>&body=###%20Engine%20name%0ACoco%0A%0A###%20Version%0A1.5.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -85,7 +87,7 @@
           "Version": "1.5.1",
           "Published": "2026-09-27",
           "STC": 2161,
-          "LTC": 2635,
+          "LTC": 2631,
           "VLTC": 2765,
           "Comment": null
         },
@@ -267,10 +269,10 @@
       "Version": "1.5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2635,
-      "Range": 31,
-      "Matches": 354,
-      "Score": "53%",
+      "Elo": 2631,
+      "Range": 30,
+      "Matches": 360,
+      "Score": "52%",
       "AverageOpponentElo": 2610.0,
       "Draws": "30%"
     },
@@ -458,7 +460,7 @@
         ],
         "LTC": [
           2649,
-          2635,
+          2631,
           3279
         ],
         "VLTC": [
