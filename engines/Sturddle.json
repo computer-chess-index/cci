@@ -3,8 +3,10 @@
     "Name": "Sturddle",
     "Author": "Cristian Vlasceanu",
     "Home": "https://github.com/cristivlas/sturddle-chess-engine",
-    "Generated": "2026-12-29 18:27:07",
+    "Generated": "2026-12-30 00:12:48",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sturddle+<version>&body=###%20Engine%20name%0ASturddle%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Sturddle is a chess engine developed to help the author learn about chess programming. Its name, \"Sturddle,\" refers to the hybrid nature of the engine, which combines various technologies and techniques.",
     "descriptionShort": "Sturddle is a chess engine developed to help the author learn about chess programming. Its name, \"Sturddle,\" refers to the hybrid nature of the engine, which combines various technologies and techniques.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
