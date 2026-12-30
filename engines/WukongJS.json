@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "WukongJS",
+    "Aliases": null,
     "Author": "Maksym Korzh",
     "Home": "https://github.com/maksimKorzh/wukong",
-    "Generated": "2026-12-30 07:26:05",
+    "Generated": "2026-12-30 11:28:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+WukongJS+<version>&body=###%20Engine%20name%0AWukongJS%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C",
     "LicenseType": "MIT",
     "Platforms": "?",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
