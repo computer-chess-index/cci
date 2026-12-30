@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Astrove",
+    "Aliases": null,
     "Author": "Kirti Vardhan Bhuhsna",
     "Home": "https://github.com/Maverick-KVB37/ASTROVE",
-    "Generated": "2026-12-30 05:42:42",
+    "Generated": "2026-12-30 09:39:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Astrove+<version>&body=###%20Engine%20name%0AAstrove%0A%0A###%20Version%0A3.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "MIT",
-    "Platforms": "Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -43,7 +45,7 @@
           "Published": "2026-12-18",
           "STC": 1985,
           "LTC": 2206,
-          "VLTC": 2356,
+          "VLTC": 2364,
           "Comment": null
         }
       ]
@@ -72,6 +74,17 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2364,
+      "Range": 41,
+      "Matches": 204,
+      "Score": "60%",
+      "AverageOpponentElo": 2261.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2323,
       "Range": 98,
@@ -79,17 +92,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2321.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2356,
-      "Range": 45,
-      "Matches": 178,
-      "Score": "61%",
-      "AverageOpponentElo": 2246.0,
-      "Draws": "27%"
     },
     {
       "Version": "3.0",
