@@ -3,8 +3,10 @@
     "Name": "Walleye",
     "Author": "Mitchel Paulin, Dustin J. Mitchell",
     "Home": "https://github.com/MitchelPaulin/Walleye",
-    "Generated": "2026-12-29 18:37:42",
+    "Generated": "2026-12-30 00:22:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Walleye+<version>&body=###%20Engine%20name%0AWalleye%0A%0A###%20Version%0A",
+    "LichessBot": "https://lichess.org/@/Walleye_Bot",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/MitchelPaulin/Walleye/main/img/walleye.png",
     "description": "Walleye is a UCI-compatible chess engine written using the classic alpha-beta style AI.",
     "descriptionShort": "Walleye is a UCI-compatible chess engine written using the classic alpha-beta style AI.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
