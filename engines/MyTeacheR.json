@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MyTeacheR",
+    "Aliases": null,
     "Author": "Faivre-Macon Mickael",
     "Home": "https://github.com/micktaiwan/MyTeacheR",
-    "Generated": "2026-12-30 06:44:16",
+    "Generated": "2026-12-30 10:45:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MyTeacheR+<version>&body=###%20Engine%20name%0AMyTeacheR%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Ruby",
     "LicenseType": "Other",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
