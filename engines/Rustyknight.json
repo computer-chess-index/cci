@@ -3,8 +3,10 @@
     "Name": "Rustyknight",
     "Author": null,
     "Home": "https://github.com/Nishu219/RustyKnight",
-    "Generated": "2026-12-29 18:14:29",
+    "Generated": "2026-12-30 00:02:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rustyknight+<version>&body=###%20Engine%20name%0ARustyknight%0A%0A###%20Version%0A",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "RustyKnight is a fast and efficient UCI (Universal Chess Interface) chess engine written in Rust. It focuses on speed and clarity, implementing solid evaluation heuristics and advanced search techniques to provide strong gameplay.",
     "descriptionShort": "RustyKnight is a fast and efficient UCI (Universal Chess Interface) chess engine written in Rust. It focuses on speed and clarity, implementing solid evaluation heuristics and advanced search techniques to provide strong gameplay.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "?",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
