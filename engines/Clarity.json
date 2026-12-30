@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Clarity",
+    "Aliases": null,
     "Author": "Joseph Pasfield",
     "Home": "https://github.com/Vast342/Clarity",
-    "Generated": "2026-12-30 05:59:27",
+    "Generated": "2026-12-30 09:57:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Clarity+<version>&body=###%20Engine%20name%0AClarity%0A%0A###%20Version%0A8.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
