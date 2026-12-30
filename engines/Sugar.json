@@ -3,8 +3,10 @@
     "Name": "Sugar",
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-29 18:27:20",
+    "Generated": "2026-12-30 00:13:00",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sugar+<version>&body=###%20Engine%20name%0ASugar%0A%0A###%20Version%0A2.50",
+    "LichessBot": null,
+    "Protocol": "?",
     "Logo": null,
     "description": null,
     "descriptionShort": null,
@@ -74,6 +76,17 @@
     {
       "Version": "2.50",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3586,
+      "Range": 27,
+      "Matches": 300,
+      "Score": "51%",
+      "AverageOpponentElo": 3580.0,
+      "Draws": "90%"
+    },
+    {
+      "Version": "2.50",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3637,
       "Range": 33,
@@ -91,17 +104,6 @@
       "Matches": 1438,
       "Score": "52%",
       "AverageOpponentElo": 3561.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "2.50",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3586,
-      "Range": 27,
-      "Matches": 300,
-      "Score": "51%",
-      "AverageOpponentElo": 3580.0,
       "Draws": "90%"
     },
     {
