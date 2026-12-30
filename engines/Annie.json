@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Annie",
+    "Aliases": null,
     "Author": "Jost Triller",
     "Home": "https://github.com/tsoj/Annie",
-    "Generated": "2026-12-30 05:40:05",
+    "Generated": "2026-12-30 09:36:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Annie+<version>&body=###%20Engine%20name%0AAnnie%0A%0A###%20Version%0A1.2",
     "LichessBot": "https://lichess.org/@/Annie_Archy",
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "Nim",
     "LicenseType": null,
-    "Platforms": "Linux",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -81,6 +83,17 @@
     {
       "Version": "1.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1457,
+      "Range": 30,
+      "Matches": 426,
+      "Score": "45%",
+      "AverageOpponentElo": 1542.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "1.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 1542,
       "Range": 26,
@@ -98,17 +111,6 @@
       "Matches": 284,
       "Score": "54%",
       "AverageOpponentElo": 1409.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1457,
-      "Range": 30,
-      "Matches": 426,
-      "Score": "45%",
-      "AverageOpponentElo": 1542.0,
       "Draws": "16%"
     },
     {
