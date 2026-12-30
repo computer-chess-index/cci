@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "MinimalChess",
+    "Aliases": null,
     "Author": "Thomas Jahn",
     "Home": "https://github.com/lithander/MinimalChessEngine",
-    "Generated": "2026-12-30 06:41:10",
+    "Generated": "2026-12-30 10:42:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+MinimalChess+<version>&body=###%20Engine%20name%0AMinimalChess%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C#",
     "LicenseType": "MIT",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
