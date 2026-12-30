@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Allayachess",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Dawidgda/AllayaChess",
-    "Generated": "2026-12-30 05:38:27",
+    "Generated": "2026-12-30 09:35:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Allayachess+<version>&body=###%20Engine%20name%0AAllayachess%0A%0A###%20Version%0A2.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": null,
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
