@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Minikalle",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Eelishz/minikalle",
-    "Generated": "2026-12-30 06:41:07",
+    "Generated": "2026-12-30 10:42:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Minikalle+<version>&body=###%20Engine%20name%0AMinikalle%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: Book"
   },
   "Versions": [],
   "Ratings": {
