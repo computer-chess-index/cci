@@ -3,8 +3,10 @@
     "Name": "Ruthorin",
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/Ruthorin-Chess",
-    "Generated": "2026-12-29 18:14:53",
+    "Generated": "2026-12-30 00:02:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Ruthorin is a UCI chess engine — the improved and substantially reworked successor of RuthIron.",
     "descriptionShort": "Ruthorin is a UCI chess engine — the improved and substantially reworked successor of RuthIron.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": null,
     "Platforms": "Android, Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
