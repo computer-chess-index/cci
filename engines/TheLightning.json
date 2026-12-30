@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "TheLightning",
+    "Aliases": null,
     "Author": "Marius Kowalczyk",
     "Home": null,
-    "Generated": "2026-12-30 07:17:40",
+    "Generated": "2026-12-30 11:19:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+TheLightning+<version>&body=###%20Engine%20name%0ATheLightning%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
