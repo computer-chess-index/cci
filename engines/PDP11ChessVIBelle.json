@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "PDP11ChessVIBelle",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/jasper-sinclair/PDP-11-Chess-VI-Belle",
-    "Generated": "2026-12-30 06:51:36",
+    "Generated": "2026-12-30 10:52:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PDP11ChessVIBelle+<version>&body=###%20Engine%20name%0APDP11ChessVIBelle%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (own format), Yes, built in: book.dat: 134 bytes"
   },
   "Versions": [],
   "Ratings": {
