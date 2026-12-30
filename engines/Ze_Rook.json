@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ze_Rook",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/mathis-r/ze_rook",
-    "Generated": "2026-12-30 07:28:30",
+    "Generated": "2026-12-30 11:30:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ze_Rook+<version>&body=###%20Engine%20name%0AZe_Rook%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/ZE_ROOK",
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
