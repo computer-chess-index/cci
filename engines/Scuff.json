@@ -3,8 +3,10 @@
     "Name": "Scuff",
     "Author": "Kevin Lu",
     "Home": "https://github.com/kevlu8/Scuff",
-    "Generated": "2026-12-29 18:17:55",
+    "Generated": "2026-12-30 00:04:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scuff+<version>&body=###%20Engine%20name%0AScuff%0A%0A###%20Version%0A0.1",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Scuff is a HCE chess engine written in C++. It was developed as a joke, meant to beat my friend's NNUE engine in under a day (which it did!), but is also fully functional and supports the UCI protocol.",
     "descriptionShort": "Scuff is a HCE chess engine written in C++. It was developed as a joke, meant to beat my friend's NNUE engine in under a day (which it did!), but is also fully functional and supports the UCI protocol.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "HCE",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -140,6 +142,17 @@
     {
       "Version": "0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2130,
+      "Range": 24,
+      "Matches": 620,
+      "Score": "49%",
+      "AverageOpponentElo": 2138.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "0.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2138,
       "Range": 35,
@@ -158,17 +171,6 @@
       "Score": "48%",
       "AverageOpponentElo": 2002.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "0.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2130,
-      "Range": 24,
-      "Matches": 620,
-      "Score": "49%",
-      "AverageOpponentElo": 2138.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
