@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Thom",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Shienar/Thom-Chess-Engine",
-    "Generated": "2026-12-30 07:17:55",
+    "Generated": "2026-12-30 11:19:47",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Thom+<version>&body=###%20Engine%20name%0AThom%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
