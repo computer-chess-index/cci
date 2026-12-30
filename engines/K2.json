@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "K2",
+    "Aliases": null,
     "Author": "Sergey Meus",
     "Home": "https://github.com/serg-meus/k2",
-    "Generated": "2026-12-30 06:29:09",
+    "Generated": "2026-12-30 10:29:36",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+K2+<version>&body=###%20Engine%20name%0AK2%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Android, macOS",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
