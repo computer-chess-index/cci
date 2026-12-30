@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Violet",
+    "Aliases": null,
     "Author": "Dr.Jay Lindgren",
     "Home": "https://github.com/JayLindgren/Violet",
-    "Generated": "2026-12-30 07:23:33",
+    "Generated": "2026-12-30 11:25:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Violet+<version>&body=###%20Engine%20name%0AViolet%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C++",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [],
   "Ratings": {
