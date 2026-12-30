@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Incipit",
+    "Aliases": null,
     "Author": "Adam Twiss",
     "Home": "https://github.com/adamtwiss/incipit",
-    "Generated": "2026-12-30 06:25:25",
+    "Generated": "2026-12-30 10:25:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Incipit+<version>&body=###%20Engine%20name%0AIncipit%0A%0A###%20Version%0A0.7.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Rust",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS, Android",
+    "Prebuilt": "Yes",
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -48,7 +53,7 @@
           "Published": "2026-12-11",
           "STC": 3409,
           "LTC": 3587,
-          "VLTC": 3605,
+          "VLTC": 3603,
           "Comment": null
         },
         {
@@ -121,9 +126,9 @@
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3605,
-      "Range": 36,
-      "Matches": 180,
+      "Elo": 3603,
+      "Range": 35,
+      "Matches": 184,
       "Score": "49%",
       "AverageOpponentElo": 3610.0,
       "Draws": "85%"
@@ -175,17 +180,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3595,
-      "Range": 29,
-      "Matches": 262,
-      "Score": "51%",
-      "AverageOpponentElo": 3590.0,
-      "Draws": "90%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3656,
       "Range": 44,
@@ -193,6 +187,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3657.0,
       "Draws": "86%"
+    },
+    {
+      "Version": "0.6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3595,
+      "Range": 29,
+      "Matches": 262,
+      "Score": "51%",
+      "AverageOpponentElo": 3590.0,
+      "Draws": "90%"
     },
     {
       "Version": "0.6.0",
@@ -224,7 +229,7 @@
       "Range": 26,
       "Matches": 362,
       "Score": "50%",
-      "AverageOpponentElo": 3399.0,
+      "AverageOpponentElo": 3401.0,
       "Draws": "73%"
     },
     {
@@ -351,7 +356,7 @@
         "VLTC": [
           3549,
           3595,
-          3605
+          3603
         ]
       },
       "P1": {
