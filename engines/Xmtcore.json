@@ -3,8 +3,10 @@
     "Name": "Xmtcore",
     "Author": "André Semitan",
     "Home": "https://github.com/amito12309856/XMTCore",
-    "Generated": "2026-12-29 18:39:59",
+    "Generated": "2026-12-30 00:24:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Xmtcore+<version>&body=###%20Engine%20name%0AXmtcore%0A%0A###%20Version%0A2.1.1",
+    "LichessBot": "https://lichess.org/@/XMTCore",
+    "Protocol": "UCI",
     "Logo": null,
     "description": "XMTCore is a UCI chess engine with a clean alpha-beta search, a quantized NNUE evaluator, and a separate convolutional PolicyValueNet for move ordering and root move tiebreaking.",
     "descriptionShort": "XMTCore is a UCI chess engine with a clean alpha-beta search, a quantized NNUE evaluator, and a separate convolutional PolicyValueNet for move ordering and root move tiebreaking.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
-    "Variants": "?",
+    "Variants": "Chess960",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN or HCE, by a setting or build flag",
     "NeuralNetwork": "?"
   },
   "Versions": [
