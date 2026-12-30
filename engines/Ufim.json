@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ufim",
+    "Aliases": null,
     "Author": "Niyaz Khasanov",
     "Home": null,
-    "Generated": "2026-12-30 07:21:57",
+    "Generated": "2026-12-30 11:24:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ufim+<version>&body=###%20Engine%20name%0AUfim%0A%0A###%20Version%0A8.02",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -80,17 +85,6 @@
     {
       "Version": "8.02",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2036,
-      "Range": 28,
-      "Matches": 472,
-      "Score": "45%",
-      "AverageOpponentElo": 2125.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "8.02",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2076,
       "Range": 33,
@@ -108,6 +102,17 @@
       "Matches": 1972,
       "Score": "49%",
       "AverageOpponentElo": 2159.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "8.02",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2036,
+      "Range": 28,
+      "Matches": 472,
+      "Score": "45%",
+      "AverageOpponentElo": 2125.0,
       "Draws": "22%"
     }
   ],
