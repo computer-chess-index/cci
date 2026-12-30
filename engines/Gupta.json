@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Gupta",
+    "Aliases": null,
     "Author": "Geerts Jelle",
     "Home": null,
-    "Generated": "2026-12-30 06:20:59",
+    "Generated": "2026-12-30 10:21:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gupta+<version>&body=###%20Engine%20name%0AGupta%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
