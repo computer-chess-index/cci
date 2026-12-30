@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Crafty",
+    "Aliases": null,
     "Author": "Robert M. Hyatt",
     "Home": "https://github.com/stevemaughan/Crafty-Chess",
-    "Generated": "2026-12-30 06:01:50",
+    "Generated": "2026-12-30 10:00:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crafty+<version>&body=###%20Engine%20name%0ACrafty%0A%0A###%20Version%0A25.6.1",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "Linux, macOS, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
@@ -105,6 +107,17 @@
     {
       "Version": "25.6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2796,
+      "Range": 27,
+      "Matches": 460,
+      "Score": "50%",
+      "AverageOpponentElo": 2786.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "25.6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2858,
       "Range": 27,
@@ -126,13 +139,13 @@
     },
     {
       "Version": "25.6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2796,
-      "Range": 27,
-      "Matches": 460,
-      "Score": "50%",
-      "AverageOpponentElo": 2786.0,
+      "Elo": 2696,
+      "Range": 25,
+      "Matches": 534,
+      "Score": "46%",
+      "AverageOpponentElo": 2738.0,
       "Draws": "30%"
     },
     {
@@ -156,17 +169,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2778.0,
       "Draws": "29%"
-    },
-    {
-      "Version": "25.6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2696,
-      "Range": 25,
-      "Matches": 534,
-      "Score": "46%",
-      "AverageOpponentElo": 2738.0,
-      "Draws": "30%"
     },
     {
       "Version": "25.6.1",
