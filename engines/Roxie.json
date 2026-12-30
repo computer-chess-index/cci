@@ -3,8 +3,10 @@
     "Name": "Roxie",
     "Author": "Sham Sujith",
     "Home": "https://github.com/sham-404/roxie",
-    "Generated": "2026-12-29 18:13:32",
+    "Generated": "2026-12-30 00:01:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roxie+<version>&body=###%20Engine%20name%0ARoxie%0A%0A###%20Version%0A0.6.3",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "Roxie is a hobby chess engine written entirely from scratch in Rust, focusing on modern search techniques, efficient evaluation, and clean engineering.",
     "descriptionShort": "Roxie is a hobby chess engine written entirely from scratch in Rust, focusing on modern search techniques, efficient evaluation, and clean engineering.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "Rust",
     "LicenseType": "MIT",
     "Platforms": "Linux, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -105,17 +107,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3185,
-      "Range": 35,
-      "Matches": 240,
-      "Score": "52%",
-      "AverageOpponentElo": 3159.0,
-      "Draws": "45%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3060,
       "Range": 30,
@@ -123,6 +114,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3020.0,
       "Draws": "36%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3185,
+      "Range": 35,
+      "Matches": 240,
+      "Score": "52%",
+      "AverageOpponentElo": 3159.0,
+      "Draws": "45%"
     },
     {
       "Version": "0.7.0",
