@@ -3,8 +3,10 @@
     "Name": "Sssimpler",
     "Author": null,
     "Home": "https://github.com/Kirill020708/SSSimpler",
-    "Generated": "2026-12-29 18:25:17",
+    "Generated": "2026-12-30 00:11:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sssimpler+<version>&body=###%20Engine%20name%0ASssimpler%0A%0A###%20Version%0A2.0.0",
+    "LichessBot": null,
+    "Protocol": "UCI",
     "Logo": null,
     "description": "SSSimpler is a UCI chess engine with NNUE.",
     "descriptionShort": "SSSimpler is a UCI chess engine with NNUE.",
@@ -14,9 +16,9 @@
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
     "Platforms": "Linux, macOS, Windows",
-    "Variants": "?",
+    "Variants": "standard chess only",
     "SearchAlgorithm": "?",
-    "EvaluationMethod": "?",
+    "EvaluationMethod": "NN",
     "NeuralNetwork": "?"
   },
   "Versions": [
@@ -79,6 +81,17 @@
     {
       "Version": "2.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3487,
+      "Range": 27,
+      "Matches": 346,
+      "Score": "53%",
+      "AverageOpponentElo": 3440.0,
+      "Draws": "79%"
+    },
+    {
+      "Version": "2.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3538,
       "Range": 34,
@@ -100,14 +113,14 @@
     },
     {
       "Version": "2.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3487,
-      "Range": 27,
-      "Matches": 346,
+      "Elo": 3448,
+      "Range": 28,
+      "Matches": 316,
       "Score": "53%",
-      "AverageOpponentElo": 3440.0,
-      "Draws": "79%"
+      "AverageOpponentElo": 3390.0,
+      "Draws": "72%"
     },
     {
       "Version": "2.0.0",
@@ -133,14 +146,14 @@
     },
     {
       "Version": "2.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3448,
-      "Range": 28,
-      "Matches": 316,
-      "Score": "53%",
-      "AverageOpponentElo": 3390.0,
-      "Draws": "72%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3303,
+      "Range": 27,
+      "Matches": 346,
+      "Score": "50%",
+      "AverageOpponentElo": 3305.0,
+      "Draws": "70%"
     },
     {
       "Version": "2.0.0",
@@ -163,17 +176,6 @@
       "Score": "54%",
       "AverageOpponentElo": 3195.0,
       "Draws": "64%"
-    },
-    {
-      "Version": "2.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3303,
-      "Range": 27,
-      "Matches": 346,
-      "Score": "50%",
-      "AverageOpponentElo": 3305.0,
-      "Draws": "70%"
     }
   ],
   "TestConditions": {
