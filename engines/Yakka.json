@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Yakka",
+    "Aliases": null,
     "Author": "Christopher Crone",
     "Home": "https://github.com/CJDalrymple/Yakka",
-    "Generated": "2026-12-30 07:26:39",
+    "Generated": "2026-12-30 11:28:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yakka+<version>&body=###%20Engine%20name%0AYakka%0A%0A###%20Version%0A1.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Pascal",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
@@ -81,7 +86,7 @@
           "Published": "2026-09-24",
           "STC": 2792,
           "LTC": 3077,
-          "VLTC": 3155,
+          "VLTC": 3154,
           "Comment": null
         },
         {
@@ -181,17 +186,6 @@
     {
       "Version": "1.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3200,
-      "Range": 29,
-      "Matches": 304,
-      "Score": "50%",
-      "AverageOpponentElo": 3204.0,
-      "Draws": "62%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3308,
       "Range": 31,
@@ -199,6 +193,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3287.0,
       "Draws": "59%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3200,
+      "Range": 29,
+      "Matches": 304,
+      "Score": "50%",
+      "AverageOpponentElo": 3204.0,
+      "Draws": "62%"
     },
     {
       "Version": "1.7",
@@ -248,9 +253,9 @@
       "Version": "1.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3155,
+      "Elo": 3154,
       "Range": 26,
-      "Matches": 396,
+      "Matches": 400,
       "Score": "50%",
       "AverageOpponentElo": 3159.0,
       "Draws": "60%"
@@ -324,6 +329,17 @@
     {
       "Version": "1.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3113,
+      "Range": 22,
+      "Matches": 592,
+      "Score": "49%",
+      "AverageOpponentElo": 3123.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3154,
       "Range": 39,
@@ -342,17 +358,6 @@
       "Score": "57%",
       "AverageOpponentElo": 2994.0,
       "Draws": "47%"
-    },
-    {
-      "Version": "1.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3113,
-      "Range": 22,
-      "Matches": 592,
-      "Score": "49%",
-      "AverageOpponentElo": 3123.0,
-      "Draws": "56%"
     },
     {
       "Version": "1.5",
@@ -406,7 +411,7 @@
       "Range": 33,
       "Matches": 286,
       "Score": "46%",
-      "AverageOpponentElo": 2684.0,
+      "AverageOpponentElo": 2685.0,
       "Draws": "37%"
     },
     {
@@ -499,7 +504,7 @@
         ],
         "VLTC": [
           3082,
-          3155,
+          3154,
           3283
         ]
       },
