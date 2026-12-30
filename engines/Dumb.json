@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Dumb",
+    "Aliases": null,
     "Author": "Richard Delorme",
     "Home": "https://github.com/abulmo/Dumb",
-    "Generated": "2026-12-30 06:08:16",
+    "Generated": "2026-12-30 10:07:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dumb+<version>&body=###%20Engine%20name%0ADumb%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "D",
     "LicenseType": "MIT",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
