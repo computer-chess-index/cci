@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Firenzina",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Censor/Firenzina",
-    "Generated": "2026-12-30 06:13:44",
+    "Generated": "2026-12-30 10:13:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Firenzina+<version>&body=###%20Engine%20name%0AFirenzina%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows, Linux, Android",
+    "Prebuilt": "No",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
