@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Wasabi",
+    "Aliases": null,
     "Author": "Martin Honert",
     "Home": "https://github.com/mhonert/chess",
-    "Generated": "2026-12-30 07:24:22",
+    "Generated": "2026-12-30 11:26:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasabi+<version>&body=###%20Engine%20name%0AWasabi%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "TypeScript",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, web browser",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
