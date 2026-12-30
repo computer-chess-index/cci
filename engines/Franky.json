@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Franky",
+    "Aliases": null,
     "Author": "Frank Kopp",
     "Home": "https://github.com/frankkopp/FrankyUCIChessEngine",
-    "Generated": "2026-12-30 06:15:18",
+    "Generated": "2026-12-30 10:15:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Franky+<version>&body=###%20Engine%20name%0AFranky%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (text): book.txt: 5.0 MB"
   },
   "Versions": [],
   "Ratings": {
