@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Scoria",
+    "Aliases": null,
     "Author": "Ian Nathan Kusmiantoro",
     "Home": "https://github.com/iannathan-k/scoria",
-    "Generated": "2026-12-30 07:06:16",
+    "Generated": "2026-12-30 11:07:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scoria+<version>&body=###%20Engine%20name%0AScoria%0A%0A###%20Version%0A4.4.7",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Java",
     "LicenseType": "MIT",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -51,9 +56,9 @@
         {
           "Version": "4.4.7",
           "Published": "2026-08-10",
-          "STC": 1941,
+          "STC": 1943,
           "LTC": 2446,
-          "VLTC": 2585,
+          "VLTC": 2587,
           "Comment": null
         },
         {
@@ -138,7 +143,7 @@
       "Version": "4.4.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2585,
+      "Elo": 2587,
       "Range": 29,
       "Matches": 390,
       "Score": "48%",
@@ -204,7 +209,7 @@
       "Version": "4.4.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1941,
+      "Elo": 1943,
       "Range": 31,
       "Matches": 406,
       "Score": "50%",
@@ -274,7 +279,7 @@
       "Range": 45,
       "Matches": 168,
       "Score": "46%",
-      "AverageOpponentElo": 1659.0,
+      "AverageOpponentElo": 1661.0,
       "Draws": "37%"
     },
     {
@@ -345,7 +350,7 @@
       "E1": {
         "STC": [
           1189,
-          1941
+          1943
         ],
         "LTC": [
           1528,
@@ -353,7 +358,7 @@
         ],
         "VLTC": [
           1559,
-          2585
+          2587
         ]
       },
       "P1": {
