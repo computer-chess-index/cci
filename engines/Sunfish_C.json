@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Sunfish_C",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/guiste10/sunfish_c",
-    "Generated": "2026-12-30 07:14:53",
+    "Generated": "2026-12-30 11:16:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sunfish_C+<version>&body=###%20Engine%20name%0ASunfish_C%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "C",
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
