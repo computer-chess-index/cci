@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Bumblebee",
+    "Aliases": null,
     "Author": "Shawn Chidester",
     "Home": "https://github.com/zd3nik/BumblebeeReleases",
-    "Generated": "2026-12-30 05:49:51",
+    "Generated": "2026-12-30 09:47:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bumblebee+<version>&body=###%20Engine%20name%0ABumblebee%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": null,
     "LicenseType": null,
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
