@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Ziggurat",
+    "Aliases": null,
     "Author": null,
     "Home": null,
-    "Generated": "2026-12-30 07:28:34",
+    "Generated": "2026-12-30 11:30:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ziggurat+<version>&body=###%20Engine%20name%0AZiggurat%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
