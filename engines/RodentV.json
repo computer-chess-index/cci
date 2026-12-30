@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "RodentV",
+    "Aliases": null,
     "Author": "Pawel Koziol",
     "Home": "https://github.com/nescitus/Rodent-V",
-    "Generated": "2026-12-30 07:02:34",
+    "Generated": "2026-12-30 11:04:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+RodentV+<version>&body=###%20Engine%20name%0ARodentV%0A%0A###%20Version%0A1.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,11 +16,15 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "Go",
     "LicenseType": "GPL-3.0",
-    "Platforms": "?",
+    "Platforms": "Windows, Linux",
+    "Prebuilt": "Yes",
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 6 files, 15 MB, the largest: rodent.bin 10 MB, option: OwnBook"
   },
   "Versions": [
     {
@@ -47,7 +52,7 @@
           "Version": "1.1",
           "Published": "2026-08-06",
           "STC": 2865,
-          "LTC": 3173,
+          "LTC": 3174,
           "VLTC": 3263,
           "Comment": null
         },
@@ -56,7 +61,7 @@
           "Published": "2026-08-02",
           "STC": 2824,
           "LTC": 3159,
-          "VLTC": 3245,
+          "VLTC": 3251,
           "Comment": null
         }
       ]
@@ -166,7 +171,7 @@
       "Version": "1.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3173,
+      "Elo": 3174,
       "Range": 22,
       "Matches": 576,
       "Score": "48%",
@@ -203,7 +208,7 @@
       "Range": 22,
       "Matches": 610,
       "Score": "45%",
-      "AverageOpponentElo": 2908.0,
+      "AverageOpponentElo": 2909.0,
       "Draws": "44%"
     },
     {
@@ -232,12 +237,12 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3245,
+      "Elo": 3251,
       "Range": 34,
-      "Matches": 240,
-      "Score": "54%",
-      "AverageOpponentElo": 3163.0,
-      "Draws": "57%"
+      "Matches": 244,
+      "Score": "55%",
+      "AverageOpponentElo": 3164.0,
+      "Draws": "56%"
     },
     {
       "Version": "1.0",
@@ -344,10 +349,10 @@
         ],
         "LTC": [
           3159,
-          3173
+          3174
         ],
         "VLTC": [
-          3245,
+          3251,
           3263
         ]
       },
