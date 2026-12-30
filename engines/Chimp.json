@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Chimp",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/fsoonaye/chimp",
-    "Generated": "2026-12-30 05:58:46",
+    "Generated": "2026-12-30 09:56:57",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chimp+<version>&body=###%20Engine%20name%0AChimp%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "Yes",
     "ProgrammingLanguages": "C++",
     "LicenseType": "GPL-3.0",
-    "Platforms": "Linux, Windows",
+    "Platforms": "Windows, Linux, macOS",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
