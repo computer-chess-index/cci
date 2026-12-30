@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Yoda",
+    "Aliases": null,
     "Author": "Daniel Anulliero",
     "Home": null,
-    "Generated": "2026-12-30 07:26:54",
+    "Generated": "2026-12-30 11:29:01",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Yoda+<version>&body=###%20Engine%20name%0AYoda%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
