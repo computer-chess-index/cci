@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Anubis",
+    "Aliases": null,
     "Author": "Jose Carlos Martinez Galan",
     "Home": "https://github.com/Lacovipo/Anubis-chess-engine",
-    "Generated": "2026-12-30 05:40:28",
+    "Generated": "2026-12-30 09:37:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Anubis+<version>&body=###%20Engine%20name%0AAnubis%0A%0A###%20Version%0A3.0.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -15,7 +16,8 @@
     "OpenSource": "?",
     "ProgrammingLanguages": "C",
     "LicenseType": null,
-    "Platforms": "?",
+    "Platforms": "Windows",
+    "Prebuilt": "Yes",
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
@@ -76,7 +78,7 @@
         {
           "Version": "3.0.6",
           "Published": "2025-10-02",
-          "STC": 2334,
+          "STC": 2333,
           "LTC": 2816,
           "VLTC": 2952,
           "Comment": null
@@ -116,6 +118,17 @@
     {
       "Version": "3.0.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2952,
+      "Range": 25,
+      "Matches": 484,
+      "Score": "51%",
+      "AverageOpponentElo": 2939.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "3.0.6",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3043,
       "Range": 23,
@@ -133,17 +146,6 @@
       "Matches": 334,
       "Score": "53%",
       "AverageOpponentElo": 3015.0,
-      "Draws": "43%"
-    },
-    {
-      "Version": "3.0.6",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2952,
-      "Range": 25,
-      "Matches": 484,
-      "Score": "51%",
-      "AverageOpponentElo": 2939.0,
       "Draws": "43%"
     },
     {
@@ -205,9 +207,9 @@
       "Version": "3.0.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2334,
+      "Elo": 2333,
       "Range": 28,
-      "Matches": 468,
+      "Matches": 472,
       "Score": "48%",
       "AverageOpponentElo": 2367.0,
       "Draws": "19%"
