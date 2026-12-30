@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "S_XproNN",
+    "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Zerbinati/S_XPrO-NN",
-    "Generated": "2026-12-30 07:15:52",
+    "Generated": "2026-12-30 11:17:42",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+S_XproNN+<version>&body=###%20Engine%20name%0AS_XproNN%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": "?",
     "LicenseType": "?",
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
