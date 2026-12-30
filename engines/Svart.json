@@ -1,9 +1,10 @@
 {
   "Engine": {
     "Name": "Svart",
+    "Aliases": null,
     "Author": "Christopher Torgrip",
     "Home": "https://github.com/feliskio/svart",
-    "Generated": "2026-12-30 07:15:37",
+    "Generated": "2026-12-30 11:17:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Svart+<version>&body=###%20Engine%20name%0ASvart%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "?",
@@ -16,10 +17,14 @@
     "ProgrammingLanguages": null,
     "LicenseType": null,
     "Platforms": "?",
+    "Prebuilt": "?",
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [],
   "Ratings": {
