@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Miloslav Macůrek",
     "Home": "https://github.com/maelic13/whitespine",
-    "Generated": "2026-12-31 07:27:28",
+    "Generated": "2026-12-31 10:00:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Whitespine+<version>&body=###%20Engine%20name%0AWhitespine%0A%0A###%20Version%0A1.4.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -138,6 +138,17 @@
     {
       "Version": "1.4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1050,
+      "Range": 50,
+      "Matches": 206,
+      "Score": "54%",
+      "AverageOpponentElo": 949.0,
+      "Draws": "14%"
+    },
+    {
+      "Version": "1.4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1068,
       "Range": 57,
@@ -159,14 +170,14 @@
     },
     {
       "Version": "1.4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1050,
-      "Range": 50,
-      "Matches": 206,
+      "Elo": 948,
+      "Range": 51,
+      "Matches": 202,
       "Score": "54%",
-      "AverageOpponentElo": 949.0,
-      "Draws": "14%"
+      "AverageOpponentElo": 880.0,
+      "Draws": "12%"
     },
     {
       "Version": "1.4.0",
@@ -192,14 +203,14 @@
     },
     {
       "Version": "1.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 948,
-      "Range": 51,
-      "Matches": 202,
-      "Score": "54%",
-      "AverageOpponentElo": 880.0,
-      "Draws": "12%"
+      "Elo": 738,
+      "Range": 53,
+      "Matches": 186,
+      "Score": "45%",
+      "AverageOpponentElo": 819.0,
+      "Draws": "11%"
     },
     {
       "Version": "1.4.0",
@@ -221,17 +232,6 @@
       "Matches": 176,
       "Score": "49%",
       "AverageOpponentElo": 937.0,
-      "Draws": "11%"
-    },
-    {
-      "Version": "1.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 738,
-      "Range": 53,
-      "Matches": 186,
-      "Score": "45%",
-      "AverageOpponentElo": 819.0,
       "Draws": "11%"
     },
     {
