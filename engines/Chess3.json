@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Paul Sonkoly",
     "Home": "https://github.com/paulsonkoly/chess-3",
-    "Generated": "2026-12-31 05:56:01",
+    "Generated": "2026-12-31 08:29:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess3+<version>&body=###%20Engine%20name%0AChess3%0A%0A###%20Version%0A4.0",
     "LichessBot": "https://lichess.org/@/chess-2-bot",
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "Go",
+    "ProgrammingLanguages": "Go and Python",
     "LicenseType": "MIT",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -120,6 +120,17 @@
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2894,
+      "Range": 23,
+      "Matches": 568,
+      "Score": "51%",
+      "AverageOpponentElo": 2882.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2905,
       "Range": 28,
@@ -141,14 +152,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2894,
+      "Elo": 2807,
       "Range": 23,
-      "Matches": 568,
-      "Score": "51%",
-      "AverageOpponentElo": 2882.0,
-      "Draws": "40%"
+      "Matches": 586,
+      "Score": "49%",
+      "AverageOpponentElo": 2812.0,
+      "Draws": "38%"
     },
     {
       "Version": "4.0",
@@ -174,14 +185,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2807,
-      "Range": 23,
-      "Matches": 586,
+      "Elo": 2511,
+      "Range": 24,
+      "Matches": 604,
       "Score": "49%",
-      "AverageOpponentElo": 2812.0,
-      "Draws": "38%"
+      "AverageOpponentElo": 2520.0,
+      "Draws": "29%"
     },
     {
       "Version": "4.0",
@@ -204,17 +215,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2476.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2511,
-      "Range": 24,
-      "Matches": 604,
-      "Score": "49%",
-      "AverageOpponentElo": 2520.0,
-      "Draws": "29%"
     },
     {
       "Version": "3.0",
