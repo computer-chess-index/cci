@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Dylan Hunn",
     "Home": "https://github.com/dylhunn/dragontooth",
-    "Generated": "2026-12-30 10:06:40",
+    "Generated": "2026-12-31 06:08:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dragontooth+<version>&body=###%20Engine%20name%0ADragontooth%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
