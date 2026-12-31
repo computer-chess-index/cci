@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Chris Bolt",
     "Home": "https://github.com/cjbolt/EubosChess",
-    "Generated": "2026-12-31 06:12:45",
+    "Generated": "2026-12-31 08:45:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eubos+<version>&body=###%20Engine%20name%0AEubos%0A%0A###%20Version%0A4.5",
     "LichessBot": "https://lichess.org/@/eubos,%20https://lichess.org/@/baby_eubos",
     "Protocol": "UCI",
@@ -515,17 +515,6 @@
     {
       "Version": "4.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2534,
-      "Range": 36,
-      "Matches": 266,
-      "Score": "49%",
-      "AverageOpponentElo": 2549.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "4.4",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2608,
       "Range": 32,
@@ -547,14 +536,14 @@
     },
     {
       "Version": "4.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2438,
-      "Range": 40,
-      "Matches": 224,
+      "Elo": 2534,
+      "Range": 36,
+      "Matches": 266,
       "Score": "49%",
-      "AverageOpponentElo": 2446.0,
-      "Draws": "23%"
+      "AverageOpponentElo": 2549.0,
+      "Draws": "26%"
     },
     {
       "Version": "4.4",
@@ -580,14 +569,14 @@
     },
     {
       "Version": "4.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2479,
-      "Range": 140,
-      "Matches": 20,
-      "Score": "30%",
-      "AverageOpponentElo": 2705.0,
-      "Draws": "20%"
+      "Elo": 2438,
+      "Range": 40,
+      "Matches": 224,
+      "Score": "49%",
+      "AverageOpponentElo": 2446.0,
+      "Draws": "23%"
     },
     {
       "Version": "4.4",
@@ -610,6 +599,17 @@
       "Score": "66%",
       "AverageOpponentElo": 2103.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "4.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2479,
+      "Range": 140,
+      "Matches": 20,
+      "Score": "30%",
+      "AverageOpponentElo": 2705.0,
+      "Draws": "20%"
     },
     {
       "Version": "4.3",
