@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Marco Belli",
     "Home": "https://github.com/elcabesa/vajolet",
-    "Generated": "2026-12-31 07:24:58",
+    "Generated": "2026-12-31 09:57:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Vajolet2+<version>&body=###%20Engine%20name%0AVajolet2%0A%0A###%20Version%0A3.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python and Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -328,6 +328,17 @@
     {
       "Version": "3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2836,
+      "Range": 28,
+      "Matches": 384,
+      "Score": "50%",
+      "AverageOpponentElo": 2832.0,
+      "Draws": "41%"
+    },
+    {
+      "Version": "3.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2882,
       "Range": 41,
@@ -346,17 +357,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2677.0,
       "Draws": "37%"
-    },
-    {
-      "Version": "3.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2836,
-      "Range": 28,
-      "Matches": 384,
-      "Score": "50%",
-      "AverageOpponentElo": 2832.0,
-      "Draws": "41%"
     },
     {
       "Version": "3.0",
