@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Miles Bright",
     "Home": "https://github.com/smilesbright/ChessPuter",
-    "Generated": "2026-12-30 09:56:02",
+    "Generated": "2026-12-31 05:58:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chessputer+<version>&body=###%20Engine%20name%0AChessputer%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
