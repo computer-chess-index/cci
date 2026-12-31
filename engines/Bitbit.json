@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Isak Ellmer",
     "Home": "https://github.com/Spinojara/bitbit",
-    "Generated": "2026-12-31 05:47:01",
+    "Generated": "2026-12-31 08:20:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bitbit+<version>&body=###%20Engine%20name%0ABitbit%0A%0A###%20Version%0A1.7",
     "LichessBot": null,
     "Protocol": "?",
@@ -135,17 +135,6 @@
     {
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3274,
-      "Range": 27,
-      "Matches": 358,
-      "Score": "50%",
-      "AverageOpponentElo": 3278.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3322,
       "Range": 27,
@@ -167,14 +156,14 @@
     },
     {
       "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3205,
-      "Range": 28,
-      "Matches": 332,
-      "Score": "49%",
-      "AverageOpponentElo": 3210.0,
-      "Draws": "61%"
+      "Elo": 3274,
+      "Range": 27,
+      "Matches": 358,
+      "Score": "50%",
+      "AverageOpponentElo": 3278.0,
+      "Draws": "65%"
     },
     {
       "Version": "1.7",
@@ -200,6 +189,28 @@
     },
     {
       "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3205,
+      "Range": 28,
+      "Matches": 332,
+      "Score": "49%",
+      "AverageOpponentElo": 3210.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2847,
+      "Range": 23,
+      "Matches": 612,
+      "Score": "48%",
+      "AverageOpponentElo": 2863.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "1.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2954,
@@ -219,17 +230,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2992.0,
       "Draws": "45%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2847,
-      "Range": 23,
-      "Matches": 612,
-      "Score": "48%",
-      "AverageOpponentElo": 2863.0,
-      "Draws": "39%"
     },
     {
       "Version": "1.6",
