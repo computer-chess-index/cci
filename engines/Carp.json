@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Andrea Sgobbi",
     "Home": "https://github.com/dede1751/carp",
-    "Generated": "2026-12-30 09:49:10",
+    "Generated": "2026-12-31 05:52:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Carp+<version>&body=###%20Engine%20name%0ACarp%0A%0A###%20Version%0A3.0.1",
     "LichessBot": "https://lichess.org/@/Carp_Bot",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -68,8 +71,8 @@
         {
           "Version": "3.0.1",
           "Published": "2023-09-25",
-          "STC": 2952,
-          "LTC": 3224,
+          "STC": 2954,
+          "LTC": 3221,
           "VLTC": 3316,
           "Comment": null
         }
@@ -84,7 +87,7 @@
           "Published": "2023-09-25",
           "STC": 3081,
           "LTC": 3322,
-          "VLTC": 3413,
+          "VLTC": 3414,
           "Comment": null
         }
       ]
@@ -120,11 +123,11 @@
       "Version": "3.0.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3413,
+      "Elo": 3414,
       "Range": 26,
       "Matches": 390,
       "Score": "53%",
-      "AverageOpponentElo": 3386.0,
+      "AverageOpponentElo": 3387.0,
       "Draws": "65%"
     },
     {
@@ -153,9 +156,9 @@
       "Version": "3.0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3224,
-      "Range": 23,
-      "Matches": 523,
+      "Elo": 3221,
+      "Range": 22,
+      "Matches": 535,
       "Score": "47%",
       "AverageOpponentElo": 3241.0,
       "Draws": "60%"
@@ -186,11 +189,11 @@
       "Version": "3.0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2952,
+      "Elo": 2954,
       "Range": 22,
       "Matches": 626,
       "Score": "49%",
-      "AverageOpponentElo": 2965.0,
+      "AverageOpponentElo": 2966.0,
       "Draws": "44%"
     },
     {
