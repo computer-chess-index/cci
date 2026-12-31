@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Engin Ustun",
     "Home": null,
-    "Generated": "2026-12-31 07:21:54",
+    "Generated": "2026-12-31 09:54:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tornado+<version>&body=###%20Engine%20name%0ATornado%0A%0A###%20Version%0A9.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -81,17 +81,6 @@
     {
       "Version": "9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3031,
-      "Range": 24,
-      "Matches": 502,
-      "Score": "52%",
-      "AverageOpponentElo": 2998.0,
-      "Draws": "50%"
-    },
-    {
-      "Version": "9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3163,
       "Range": 29,
@@ -110,6 +99,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3114.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3031,
+      "Range": 24,
+      "Matches": 502,
+      "Score": "52%",
+      "AverageOpponentElo": 2998.0,
+      "Draws": "50%"
     },
     {
       "Version": "9.0",
