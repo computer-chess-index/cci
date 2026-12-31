@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Per-Ola Valfridsson",
     "Home": null,
-    "Generated": "2026-12-31 07:05:27",
+    "Generated": "2026-12-31 09:38:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruffian+<version>&body=###%20Engine%20name%0ARuffian%0A%0A###%20Version%0A2.1.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -87,6 +87,17 @@
     {
       "Version": "2.1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2457,
+      "Range": 28,
+      "Matches": 434,
+      "Score": "49%",
+      "AverageOpponentElo": 2469.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "2.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2373,
       "Range": 31,
@@ -108,14 +119,14 @@
     },
     {
       "Version": "2.1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2457,
-      "Range": 28,
-      "Matches": 434,
-      "Score": "49%",
-      "AverageOpponentElo": 2469.0,
-      "Draws": "22%"
+      "Elo": 2161,
+      "Range": 23,
+      "Matches": 658,
+      "Score": "50%",
+      "AverageOpponentElo": 2159.0,
+      "Draws": "21%"
     },
     {
       "Version": "2.1.0",
@@ -140,17 +151,6 @@
       "Draws": "26%"
     },
     {
-      "Version": "2.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2161,
-      "Range": 23,
-      "Matches": 658,
-      "Score": "50%",
-      "AverageOpponentElo": 2159.0,
-      "Draws": "21%"
-    },
-    {
       "Version": "1.0.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
@@ -160,6 +160,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2512.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "1.0.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2445,
+      "Range": 15,
+      "Matches": 1464,
+      "Score": "50%",
+      "AverageOpponentElo": 2446.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0.5",
@@ -182,17 +193,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2450.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.0.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2445,
-      "Range": 15,
-      "Matches": 1464,
-      "Score": "50%",
-      "AverageOpponentElo": 2446.0,
-      "Draws": "24%"
     },
     {
       "Version": "1.0.5",
