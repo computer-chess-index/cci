@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Jeffrey An",
     "Home": "https://github.com/jeffreyan11/laser-chess-engine",
-    "Generated": "2026-12-30 10:34:05",
+    "Generated": "2026-12-31 06:34:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Laser+<version>&body=###%20Engine%20name%0ALaser%0A%0A###%20Version%0A1.7",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -92,7 +92,7 @@
           "Version": "1.7",
           "Published": "2019-02-07",
           "STC": 2708,
-          "LTC": 3024,
+          "LTC": 3025,
           "VLTC": 3066,
           "Comment": null
         }
@@ -107,7 +107,7 @@
           "Published": "2019-02-07",
           "STC": 2820,
           "LTC": 3108,
-          "VLTC": 3163,
+          "VLTC": 3160,
           "Comment": null
         }
       ]
@@ -143,11 +143,11 @@
       "Version": "1.7",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3163,
-      "Range": 33,
-      "Matches": 282,
+      "Elo": 3160,
+      "Range": 32,
+      "Matches": 286,
       "Score": "50%",
-      "AverageOpponentElo": 3151.0,
+      "AverageOpponentElo": 3152.0,
       "Draws": "45%"
     },
     {
@@ -158,19 +158,8 @@
       "Range": 25,
       "Matches": 512,
       "Score": "52%",
-      "AverageOpponentElo": 3039.0,
+      "AverageOpponentElo": 3040.0,
       "Draws": "43%"
-    },
-    {
-      "Version": "1.7",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3070,
-      "Range": 12,
-      "Matches": 1966,
-      "Score": "51%",
-      "AverageOpponentElo": 3059.0,
-      "Draws": "44%"
     },
     {
       "Version": "1.7",
@@ -187,12 +176,23 @@
       "Version": "1.7",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3024,
+      "Elo": 3025,
       "Range": 24,
       "Matches": 544,
       "Score": "51%",
-      "AverageOpponentElo": 3012.0,
+      "AverageOpponentElo": 3013.0,
       "Draws": "43%"
+    },
+    {
+      "Version": "1.7",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3070,
+      "Range": 12,
+      "Matches": 1966,
+      "Score": "51%",
+      "AverageOpponentElo": 3059.0,
+      "Draws": "44%"
     },
     {
       "Version": "1.7",
@@ -202,7 +202,7 @@
       "Range": 31,
       "Matches": 316,
       "Score": "49%",
-      "AverageOpponentElo": 2839.0,
+      "AverageOpponentElo": 2840.0,
       "Draws": "39%"
     },
     {
