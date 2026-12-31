@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Rudolf Huber",
     "Home": null,
-    "Generated": "2026-12-30 11:13:50",
+    "Generated": "2026-12-31 07:14:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+SOS+<version>&body=###%20Engine%20name%0ASOS%0A%0A###%20Version%0A5.1",
     "LichessBot": null,
     "Protocol": "?",
@@ -85,17 +85,6 @@
     {
       "Version": "5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1627,
-      "Range": 28,
-      "Matches": 464,
-      "Score": "50%",
-      "AverageOpponentElo": 1619.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1747,
       "Range": 38,
@@ -114,6 +103,17 @@
       "Score": "53%",
       "AverageOpponentElo": 1760.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1628,
+      "Range": 28,
+      "Matches": 464,
+      "Score": "50%",
+      "AverageOpponentElo": 1619.0,
+      "Draws": "19%"
     }
   ],
   "TestConditions": {
