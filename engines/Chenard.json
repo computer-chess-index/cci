@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Don Cross",
     "Home": "https://github.com/cosinekitty/chenard",
-    "Generated": "2026-12-30 09:51:47",
+    "Generated": "2026-12-31 05:54:38",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chenard+<version>&body=###%20Engine%20name%0AChenard%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "Yes",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
