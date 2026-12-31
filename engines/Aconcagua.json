@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Tarifa Gabriel",
     "Home": "https://github.com/gabtar/aconcagua",
-    "Generated": "2026-12-31 05:36:14",
+    "Generated": "2026-12-31 08:09:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Aconcagua+<version>&body=###%20Engine%20name%0AAconcagua%0A%0A###%20Version%0A5.2.0",
     "LichessBot": "https://lichess.org/@/AconcaguaBot",
     "Protocol": "UCI",
@@ -281,6 +281,17 @@
     {
       "Version": "5.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2718,
+      "Range": 29,
+      "Matches": 366,
+      "Score": "53%",
+      "AverageOpponentElo": 2692.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "5.2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2749,
       "Range": 28,
@@ -299,28 +310,6 @@
       "Score": "51%",
       "AverageOpponentElo": 2665.0,
       "Draws": "33%"
-    },
-    {
-      "Version": "5.2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2718,
-      "Range": 29,
-      "Matches": 366,
-      "Score": "53%",
-      "AverageOpponentElo": 2692.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "5.2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2570,
-      "Range": 28,
-      "Matches": 420,
-      "Score": "52%",
-      "AverageOpponentElo": 2553.0,
-      "Draws": "30%"
     },
     {
       "Version": "5.2.0",
@@ -346,14 +335,14 @@
     },
     {
       "Version": "5.2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2221,
-      "Range": 29,
-      "Matches": 416,
-      "Score": "49%",
-      "AverageOpponentElo": 2232.0,
-      "Draws": "25%"
+      "Elo": 2570,
+      "Range": 28,
+      "Matches": 420,
+      "Score": "52%",
+      "AverageOpponentElo": 2553.0,
+      "Draws": "30%"
     },
     {
       "Version": "5.2.0",
@@ -376,6 +365,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2319.0,
       "Draws": "29%"
+    },
+    {
+      "Version": "5.2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2221,
+      "Range": 29,
+      "Matches": 416,
+      "Score": "49%",
+      "AverageOpponentElo": 2232.0,
+      "Draws": "25%"
     },
     {
       "Version": "5.1.0",
@@ -446,17 +446,6 @@
     {
       "Version": "5.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2196,
-      "Range": 27,
-      "Matches": 468,
-      "Score": "49%",
-      "AverageOpponentElo": 2198.0,
-      "Draws": "27%"
-    },
-    {
-      "Version": "5.1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2225,
       "Range": 45,
@@ -475,6 +464,17 @@
       "Score": "53%",
       "AverageOpponentElo": 2044.0,
       "Draws": "26%"
+    },
+    {
+      "Version": "5.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2196,
+      "Range": 27,
+      "Matches": 468,
+      "Score": "49%",
+      "AverageOpponentElo": 2198.0,
+      "Draws": "27%"
     },
     {
       "Version": "5.0.0",
