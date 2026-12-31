@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Nicu Ionita",
     "Home": "https://github.com/nionita/Barbarossa",
-    "Generated": "2026-12-31 05:44:39",
+    "Generated": "2026-12-31 08:18:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Barbarossa+<version>&body=###%20Engine%20name%0ABarbarossa%0A%0A###%20Version%0A0.9.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "Haskell",
+    "ProgrammingLanguages": "Haskell and Python",
     "LicenseType": "Other",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -128,17 +128,6 @@
     {
       "Version": "0.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2616,
-      "Range": 43,
-      "Matches": 174,
-      "Score": "52%",
-      "AverageOpponentElo": 2599.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2697,
       "Range": 40,
@@ -149,14 +138,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2500,
-      "Range": 40,
-      "Matches": 216,
-      "Score": "53%",
-      "AverageOpponentElo": 2469.0,
-      "Draws": "27%"
+      "Elo": 2616,
+      "Range": 43,
+      "Matches": 174,
+      "Score": "52%",
+      "AverageOpponentElo": 2599.0,
+      "Draws": "35%"
     },
     {
       "Version": "0.9.0",
@@ -171,14 +160,14 @@
     },
     {
       "Version": "0.9.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2067,
-      "Range": 42,
-      "Matches": 194,
-      "Score": "51%",
-      "AverageOpponentElo": 2056.0,
-      "Draws": "24%"
+      "Elo": 2500,
+      "Range": 40,
+      "Matches": 216,
+      "Score": "53%",
+      "AverageOpponentElo": 2469.0,
+      "Draws": "27%"
     },
     {
       "Version": "0.9.0",
@@ -190,6 +179,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2214.0,
       "Draws": "14%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2067,
+      "Range": 42,
+      "Matches": 194,
+      "Score": "51%",
+      "AverageOpponentElo": 2056.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.8.0",
