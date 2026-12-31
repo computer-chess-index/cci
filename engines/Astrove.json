@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Kirti Vardhan Bhuhsna",
     "Home": "https://github.com/Maverick-KVB37/ASTROVE",
-    "Generated": "2026-12-30 09:39:28",
+    "Generated": "2026-12-31 05:42:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Astrove+<version>&body=###%20Engine%20name%0AAstrove%0A%0A###%20Version%0A3.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -43,9 +46,9 @@
         {
           "Version": "3.0",
           "Published": "2026-12-18",
-          "STC": 1985,
-          "LTC": 2206,
-          "VLTC": 2364,
+          "STC": 1986,
+          "LTC": 2213,
+          "VLTC": 2357,
           "Comment": null
         }
       ]
@@ -57,9 +60,9 @@
         {
           "Version": "3.0",
           "Published": "2026-12-18",
-          "STC": 2070,
-          "LTC": 2319,
-          "VLTC": 2323,
+          "STC": 2107,
+          "LTC": 2307,
+          "VLTC": 2325,
           "Comment": null
         }
       ]
@@ -74,67 +77,67 @@
     {
       "Version": "3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2364,
-      "Range": 41,
-      "Matches": 204,
-      "Score": "60%",
-      "AverageOpponentElo": 2261.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2323,
+      "Elo": 2325,
       "Range": 98,
       "Matches": 32,
       "Score": "50%",
-      "AverageOpponentElo": 2321.0,
+      "AverageOpponentElo": 2322.0,
       "Draws": "31%"
     },
     {
       "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2319,
-      "Range": 72,
-      "Matches": 68,
-      "Score": "48%",
-      "AverageOpponentElo": 2342.0,
-      "Draws": "19%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2206,
-      "Range": 54,
-      "Matches": 114,
-      "Score": "47%",
-      "AverageOpponentElo": 2229.0,
-      "Draws": "26%"
+      "Elo": 2357,
+      "Range": 36,
+      "Matches": 256,
+      "Score": "57%",
+      "AverageOpponentElo": 2286.0,
+      "Draws": "30%"
     },
     {
       "Version": "3.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2070,
-      "Range": 97,
-      "Matches": 38,
-      "Score": "54%",
-      "AverageOpponentElo": 2039.0,
+      "Elo": 2307,
+      "Range": 69,
+      "Matches": 74,
+      "Score": "47%",
+      "AverageOpponentElo": 2341.0,
       "Draws": "18%"
     },
     {
       "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2213,
+      "Range": 51,
+      "Matches": 130,
+      "Score": "48%",
+      "AverageOpponentElo": 2226.0,
+      "Draws": "28%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2107,
+      "Range": 60,
+      "Matches": 94,
+      "Score": "54%",
+      "AverageOpponentElo": 2074.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1985,
+      "Elo": 1986,
       "Range": 41,
       "Matches": 200,
       "Score": "51%",
-      "AverageOpponentElo": 1974.0,
+      "AverageOpponentElo": 1975.0,
       "Draws": "27%"
     }
   ],
