@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Amrou Anka",
     "Home": "https://github.com/amrouanka/ankax-chess",
-    "Generated": "2026-12-31 05:39:57",
+    "Generated": "2026-12-31 08:13:25",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ankax+<version>&body=###%20Engine%20name%0AAnkax%0A%0A###%20Version%0A1.1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -247,17 +247,6 @@
     {
       "Version": "1.0.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2499,
-      "Range": 41,
-      "Matches": 196,
-      "Score": "48%",
-      "AverageOpponentElo": 2516.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.0.6",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2396,
       "Range": 39,
@@ -268,14 +257,14 @@
     },
     {
       "Version": "1.0.6",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2147,
-      "Range": 42,
+      "Elo": 2499,
+      "Range": 41,
       "Matches": 196,
-      "Score": "47%",
-      "AverageOpponentElo": 2179.0,
-      "Draws": "21%"
+      "Score": "48%",
+      "AverageOpponentElo": 2516.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.0.6",
@@ -287,6 +276,17 @@
       "Score": "47%",
       "AverageOpponentElo": 2091.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "1.0.6",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2147,
+      "Range": 42,
+      "Matches": 196,
+      "Score": "47%",
+      "AverageOpponentElo": 2179.0,
+      "Draws": "21%"
     },
     {
       "Version": "1.0.4",
@@ -335,17 +335,6 @@
     {
       "Version": "1.0.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2074,
-      "Range": 42,
-      "Matches": 208,
-      "Score": "56%",
-      "AverageOpponentElo": 1995.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "1.0.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2098,
       "Range": 47,
@@ -353,6 +342,17 @@
       "Score": "51%",
       "AverageOpponentElo": 2049.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "1.0.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2074,
+      "Range": 42,
+      "Matches": 208,
+      "Score": "56%",
+      "AverageOpponentElo": 1995.0,
+      "Draws": "22%"
     }
   ],
   "TestConditions": {
