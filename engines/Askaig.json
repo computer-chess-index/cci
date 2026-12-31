@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Nguyen Van Thang",
     "Home": "https://github.com/sophiathedev/askaig",
-    "Generated": "2026-12-31 05:42:28",
+    "Generated": "2026-12-31 08:15:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Askaig+<version>&body=###%20Engine%20name%0AAskaig%0A%0A###%20Version%0A20260811",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python and Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux, macOS",
     "Prebuilt": "Yes",
@@ -173,17 +173,6 @@
     {
       "Version": "20261003",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3352,
-      "Range": 26,
-      "Matches": 432,
-      "Score": "50%",
-      "AverageOpponentElo": 3348.0,
-      "Draws": "51%"
-    },
-    {
-      "Version": "20261003",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 3251,
       "Range": 22,
@@ -194,14 +183,14 @@
     },
     {
       "Version": "20261003",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3093,
-      "Range": 28,
-      "Matches": 382,
-      "Score": "49%",
-      "AverageOpponentElo": 3106.0,
-      "Draws": "42%"
+      "Elo": 3352,
+      "Range": 26,
+      "Matches": 432,
+      "Score": "50%",
+      "AverageOpponentElo": 3348.0,
+      "Draws": "51%"
     },
     {
       "Version": "20261003",
@@ -213,6 +202,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2985.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "20261003",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3093,
+      "Range": 28,
+      "Matches": 382,
+      "Score": "49%",
+      "AverageOpponentElo": 3106.0,
+      "Draws": "42%"
     },
     {
       "Version": "20260811",
@@ -283,6 +283,17 @@
     {
       "Version": "20260811",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3006,
+      "Range": 27,
+      "Matches": 428,
+      "Score": "51%",
+      "AverageOpponentElo": 2992.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "20260811",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3043,
       "Range": 31,
@@ -300,17 +311,6 @@
       "Matches": 404,
       "Score": "50%",
       "AverageOpponentElo": 2938.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "20260811",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3006,
-      "Range": 27,
-      "Matches": 428,
-      "Score": "51%",
-      "AverageOpponentElo": 2992.0,
       "Draws": "36%"
     },
     {
