@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Thomas Kolarik",
     "Home": null,
-    "Generated": "2026-12-31 06:49:03",
+    "Generated": "2026-12-31 09:22:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NirvanaChess+<version>&body=###%20Engine%20name%0ANirvanaChess%0A%0A###%20Version%0A2.5",
     "LichessBot": null,
     "Protocol": "?",
@@ -74,6 +74,17 @@
     {
       "Version": "2.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2962,
+      "Range": 13,
+      "Matches": 1846,
+      "Score": "49%",
+      "AverageOpponentElo": 2969.0,
+      "Draws": "39%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
       "Elo": 2916,
       "Range": 23,
@@ -95,14 +106,14 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2962,
-      "Range": 13,
-      "Matches": 1846,
-      "Score": "49%",
-      "AverageOpponentElo": 2969.0,
-      "Draws": "39%"
+      "Elo": 2692,
+      "Range": 12,
+      "Matches": 2202,
+      "Score": "51%",
+      "AverageOpponentElo": 2681.0,
+      "Draws": "31%"
     },
     {
       "Version": "2.5",
@@ -124,17 +135,6 @@
       "Matches": 472,
       "Score": "50%",
       "AverageOpponentElo": 2680.0,
-      "Draws": "31%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2692,
-      "Range": 12,
-      "Matches": 2202,
-      "Score": "51%",
-      "AverageOpponentElo": 2681.0,
       "Draws": "31%"
     }
   ],
