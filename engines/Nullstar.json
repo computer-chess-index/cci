@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/jasper-sinclair/nullstar",
-    "Generated": "2026-12-31 06:49:49",
+    "Generated": "2026-12-31 09:22:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Nullstar+<version>&body=###%20Engine%20name%0ANullstar%0A%0A###%20Version%0A032",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows",
     "Prebuilt": "Yes",
@@ -91,17 +91,6 @@
     {
       "Version": "032",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2890,
-      "Range": 23,
-      "Matches": 564,
-      "Score": "47%",
-      "AverageOpponentElo": 2917.0,
-      "Draws": "44%"
-    },
-    {
-      "Version": "032",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3006,
       "Range": 26,
@@ -123,14 +112,14 @@
     },
     {
       "Version": "032",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2822,
-      "Range": 24,
-      "Matches": 550,
-      "Score": "50%",
-      "AverageOpponentElo": 2813.0,
-      "Draws": "41%"
+      "Elo": 2890,
+      "Range": 23,
+      "Matches": 564,
+      "Score": "47%",
+      "AverageOpponentElo": 2917.0,
+      "Draws": "44%"
     },
     {
       "Version": "032",
@@ -153,6 +142,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2916.0,
       "Draws": "47%"
+    },
+    {
+      "Version": "032",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2822,
+      "Range": 24,
+      "Matches": 550,
+      "Score": "50%",
+      "AverageOpponentElo": 2813.0,
+      "Draws": "41%"
     },
     {
       "Version": "032",
