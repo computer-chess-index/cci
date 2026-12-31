@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Christian Ezekiel Carvajal",
     "Home": "https://github.com/Christian-Carvajal/Phina",
-    "Generated": "2026-12-30 10:54:17",
+    "Generated": "2026-12-31 06:54:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Phina+<version>&body=###%20Engine%20name%0APhina%0A%0A###%20Version%0A1.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -51,9 +51,9 @@
         {
           "Version": "1.0.0",
           "Published": "2026-12-21",
-          "STC": 3089,
+          "STC": 3090,
           "LTC": 3376,
-          "VLTC": 3406,
+          "VLTC": 3407,
           "Comment": null
         }
       ]
@@ -66,8 +66,8 @@
           "Version": "1.0.0",
           "Published": "2026-12-21",
           "STC": 3254,
-          "LTC": 3470,
-          "VLTC": 3578,
+          "LTC": 3471,
+          "VLTC": 3579,
           "Comment": null
         }
       ]
@@ -83,7 +83,7 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3578,
+      "Elo": 3579,
       "Range": 119,
       "Matches": 28,
       "Score": "77%",
@@ -94,7 +94,7 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3406,
+      "Elo": 3407,
       "Range": 28,
       "Matches": 316,
       "Score": "51%",
@@ -105,11 +105,11 @@
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3470,
+      "Elo": 3471,
       "Range": 48,
       "Matches": 112,
       "Score": "59%",
-      "AverageOpponentElo": 3372.0,
+      "AverageOpponentElo": 3374.0,
       "Draws": "71%"
     },
     {
@@ -118,9 +118,9 @@
       "Variant": "E1",
       "Elo": 3376,
       "Range": 34,
-      "Matches": 228,
+      "Matches": 232,
       "Score": "54%",
-      "AverageOpponentElo": 3312.0,
+      "AverageOpponentElo": 3314.0,
       "Draws": "68%"
     },
     {
@@ -129,7 +129,7 @@
       "Variant": "P1",
       "Elo": 3254,
       "Range": 30,
-      "Matches": 304,
+      "Matches": 308,
       "Score": "47%",
       "AverageOpponentElo": 3263.0,
       "Draws": "60%"
@@ -138,11 +138,11 @@
       "Version": "1.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3089,
+      "Elo": 3090,
       "Range": 31,
-      "Matches": 288,
+      "Matches": 296,
       "Score": "54%",
-      "AverageOpponentElo": 3054.0,
+      "AverageOpponentElo": 3056.0,
       "Draws": "54%"
     }
   ],
