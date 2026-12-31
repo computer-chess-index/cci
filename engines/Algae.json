@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Paul Jerome Filio",
     "Home": "https://github.com/PaulJeFi/algae",
-    "Generated": "2026-12-30 09:34:49",
+    "Generated": "2026-12-31 05:38:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Algae+<version>&body=###%20Engine%20name%0AAlgae%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -82,17 +85,6 @@
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1368,
-      "Range": 32,
-      "Matches": 380,
-      "Score": "52%",
-      "AverageOpponentElo": 1343.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1355,
       "Range": 24,
@@ -110,6 +102,17 @@
       "Matches": 244,
       "Score": "48%",
       "AverageOpponentElo": 1384.0,
+      "Draws": "16%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1370,
+      "Range": 31,
+      "Matches": 384,
+      "Score": "52%",
+      "AverageOpponentElo": 1343.0,
       "Draws": "16%"
     }
   ],
