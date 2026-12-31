@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/rglenister/natto",
-    "Generated": "2026-12-30 10:46:16",
+    "Generated": "2026-12-31 06:46:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Natto+<version>&body=###%20Engine%20name%0ANatto%0A%0A###%20Version%0A0.1.9",
     "LichessBot": "https://lichess.org/@/natto-bot",
     "Protocol": "UCI",
@@ -71,9 +71,9 @@
         {
           "Version": "0.1.9",
           "Published": "2025-09-06",
-          "STC": 1542,
+          "STC": 1540,
           "LTC": 1731,
-          "VLTC": 1816,
+          "VLTC": 1817,
           "Comment": null
         }
       ]
@@ -127,18 +127,18 @@
       "Range": 35,
       "Matches": 284,
       "Score": "50%",
-      "AverageOpponentElo": 1912.0,
+      "AverageOpponentElo": 1913.0,
       "Draws": "27%"
     },
     {
       "Version": "0.1.9",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1816,
+      "Elo": 1817,
       "Range": 26,
       "Matches": 534,
       "Score": "46%",
-      "AverageOpponentElo": 1894.0,
+      "AverageOpponentElo": 1895.0,
       "Draws": "30%"
     },
     {
@@ -160,7 +160,7 @@
       "Range": 32,
       "Matches": 360,
       "Score": "54%",
-      "AverageOpponentElo": 1798.0,
+      "AverageOpponentElo": 1800.0,
       "Draws": "28%"
     },
     {
@@ -200,9 +200,9 @@
       "Version": "0.1.9",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1542,
+      "Elo": 1540,
       "Range": 29,
-      "Matches": 426,
+      "Matches": 428,
       "Score": "48%",
       "AverageOpponentElo": 1581.0,
       "Draws": "25%"
