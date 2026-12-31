@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Srivastava Shikhar",
     "Home": "https://github.com/shikharsrivastava/Casper-Chess-Engine",
-    "Generated": "2026-12-30 09:49:18",
+    "Generated": "2026-12-31 05:52:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Casper+<version>&body=###%20Engine%20name%0ACasper%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
