@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Michael Grounds",
     "Home": "https://github.com/grounzero/cadence",
-    "Generated": "2026-12-31 05:50:56",
+    "Generated": "2026-12-31 08:24:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadence+<version>&body=###%20Engine%20name%0ACadence%0A%0A###%20Version%0A0.7.2",
     "LichessBot": "https://lichess.org/@/Mithandros",
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "Rust",
+    "ProgrammingLanguages": "Python and Rust",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux, macOS, Android",
     "Prebuilt": "Yes",
@@ -135,17 +135,6 @@
     {
       "Version": "0.7.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3374,
-      "Range": 35,
-      "Matches": 210,
-      "Score": "46%",
-      "AverageOpponentElo": 3401.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "0.7.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3505,
       "Range": 52,
@@ -156,14 +145,14 @@
     },
     {
       "Version": "0.7.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3297,
-      "Range": 32,
-      "Matches": 244,
-      "Score": "48%",
-      "AverageOpponentElo": 3312.0,
-      "Draws": "70%"
+      "Elo": 3374,
+      "Range": 35,
+      "Matches": 210,
+      "Score": "46%",
+      "AverageOpponentElo": 3401.0,
+      "Draws": "63%"
     },
     {
       "Version": "0.7.2",
@@ -175,6 +164,17 @@
       "Score": "48%",
       "AverageOpponentElo": 3379.0,
       "Draws": "76%"
+    },
+    {
+      "Version": "0.7.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3297,
+      "Range": 32,
+      "Matches": 244,
+      "Score": "48%",
+      "AverageOpponentElo": 3312.0,
+      "Draws": "70%"
     },
     {
       "Version": "0.7.2",
@@ -267,17 +267,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3281,
-      "Range": 26,
-      "Matches": 382,
-      "Score": "50%",
-      "AverageOpponentElo": 3272.0,
-      "Draws": "65%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3357,
       "Range": 34,
@@ -288,14 +277,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3152,
-      "Range": 28,
-      "Matches": 364,
-      "Score": "55%",
-      "AverageOpponentElo": 3102.0,
-      "Draws": "56%"
+      "Elo": 3281,
+      "Range": 26,
+      "Matches": 382,
+      "Score": "50%",
+      "AverageOpponentElo": 3272.0,
+      "Draws": "65%"
     },
     {
       "Version": "0.7.0",
@@ -307,6 +296,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3198.0,
       "Draws": "57%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3152,
+      "Range": 28,
+      "Matches": 364,
+      "Score": "55%",
+      "AverageOpponentElo": 3102.0,
+      "Draws": "56%"
     },
     {
       "Version": "0.7.0",
