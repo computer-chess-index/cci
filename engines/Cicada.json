@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Mohammad Kayali",
     "Home": "https://github.com/mkyl/cicada",
-    "Generated": "2026-12-30 09:57:17",
+    "Generated": "2026-12-31 05:59:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cicada+<version>&body=###%20Engine%20name%0ACicada%0A%0A###%20Version%0A0.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -39,7 +42,7 @@
           "Version": "0.1",
           "Published": "2017-03-22",
           "STC": 1235,
-          "LTC": 1378,
+          "LTC": 1380,
           "VLTC": 1484,
           "Comment": null
         }
@@ -52,7 +55,7 @@
         {
           "Version": "0.1",
           "Published": "2017-03-22",
-          "STC": 1343,
+          "STC": 1345,
           "LTC": 1497,
           "VLTC": 1582,
           "Comment": null
@@ -134,7 +137,7 @@
       "Version": "0.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1378,
+      "Elo": 1380,
       "Range": 30,
       "Matches": 392,
       "Score": "49%",
@@ -156,7 +159,7 @@
       "Version": "0.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1343,
+      "Elo": 1345,
       "Range": 37,
       "Matches": 254,
       "Score": "50%",
