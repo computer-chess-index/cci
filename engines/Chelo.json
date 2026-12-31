@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Prasanna",
     "Home": "https://github.com/PrasannaOne/Chelo-UCI",
-    "Generated": "2026-12-30 09:51:42",
+    "Generated": "2026-12-31 05:54:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chelo+<version>&body=###%20Engine%20name%0AChelo%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,11 +21,19 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN and HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
       "Version": "1.0",
+      "Published": "2026-11-27",
+      "Comment": null
+    },
+    {
+      "Version": "1.0.1",
       "Published": "2026-11-27",
       "Comment": null
     }
