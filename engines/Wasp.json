@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "John Stanback",
     "Home": null,
-    "Generated": "2026-12-31 07:26:45",
+    "Generated": "2026-12-31 09:59:30",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Wasp+<version>&body=###%20Engine%20name%0AWasp%0A%0A###%20Version%0A6.5.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -119,17 +119,6 @@
     {
       "Version": "6.5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3278,
-      "Range": 12,
-      "Matches": 1914,
-      "Score": "50%",
-      "AverageOpponentElo": 3282.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "6.5.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3335,
       "Range": 23,
@@ -148,6 +137,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3229.0,
       "Draws": "60%"
+    },
+    {
+      "Version": "6.5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3278,
+      "Range": 12,
+      "Matches": 1914,
+      "Score": "50%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "64%"
     },
     {
       "Version": "6.5.0",
