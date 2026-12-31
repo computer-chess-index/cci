@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Wimmer Alexander",
     "Home": "https://github.com/Checkmate6659/basic-chess-engine",
-    "Generated": "2026-12-30 09:41:35",
+    "Generated": "2026-12-31 05:44:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BasicChessEngine+<version>&body=###%20Engine%20name%0ABasicChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
