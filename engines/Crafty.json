@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Robert M. Hyatt",
     "Home": "https://github.com/stevemaughan/Crafty-Chess",
-    "Generated": "2026-12-31 06:02:36",
+    "Generated": "2026-12-31 08:36:02",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crafty+<version>&body=###%20Engine%20name%0ACrafty%0A%0A###%20Version%0A25.6.1",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -110,6 +110,17 @@
     {
       "Version": "25.6.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2858,
+      "Range": 27,
+      "Matches": 424,
+      "Score": "49%",
+      "AverageOpponentElo": 2871.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "25.6.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2869,
       "Range": 31,
@@ -127,28 +138,6 @@
       "Matches": 460,
       "Score": "50%",
       "AverageOpponentElo": 2786.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "25.6.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2858,
-      "Range": 27,
-      "Matches": 424,
-      "Score": "49%",
-      "AverageOpponentElo": 2871.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "25.6.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2696,
-      "Range": 25,
-      "Matches": 538,
-      "Score": "46%",
-      "AverageOpponentElo": 2738.0,
       "Draws": "30%"
     },
     {
@@ -175,14 +164,14 @@
     },
     {
       "Version": "25.6.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2388,
-      "Range": 27,
-      "Matches": 474,
-      "Score": "49%",
-      "AverageOpponentElo": 2390.0,
-      "Draws": "26%"
+      "Elo": 2696,
+      "Range": 25,
+      "Matches": 538,
+      "Score": "46%",
+      "AverageOpponentElo": 2738.0,
+      "Draws": "30%"
     },
     {
       "Version": "25.6.1",
@@ -205,6 +194,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2500.0,
       "Draws": "24%"
+    },
+    {
+      "Version": "25.6.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2388,
+      "Range": 27,
+      "Matches": 474,
+      "Score": "49%",
+      "AverageOpponentElo": 2390.0,
+      "Draws": "26%"
     },
     {
       "Version": "25.2.1",
