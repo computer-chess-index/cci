@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Steve Maughan",
     "Home": "https://github.com/stevemaughan/Novag-Super-Constellation-UCI-Engine",
-    "Generated": "2026-12-30 10:49:06",
+    "Generated": "2026-12-31 06:49:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+NovagSuperConstellation+<version>&body=###%20Engine%20name%0ANovagSuperConstellation%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -41,9 +41,9 @@
         {
           "Version": "1.0",
           "Published": "2026-12-18",
-          "STC": 1713,
-          "LTC": 1935,
-          "VLTC": 1941,
+          "STC": 1715,
+          "LTC": 1939,
+          "VLTC": 1951,
           "Comment": null
         }
       ]
@@ -55,9 +55,9 @@
         {
           "Version": "1.0",
           "Published": "2026-12-18",
-          "STC": 1775,
-          "LTC": 1989,
-          "VLTC": 2017,
+          "STC": 1777,
+          "LTC": 1993,
+          "VLTC": 2028,
           "Comment": null
         }
       ]
@@ -73,51 +73,51 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2017,
-      "Range": 49,
-      "Matches": 144,
-      "Score": "42%",
-      "AverageOpponentElo": 2093.0,
-      "Draws": "26%"
+      "Elo": 2028,
+      "Range": 48,
+      "Matches": 152,
+      "Score": "44%",
+      "AverageOpponentElo": 2090.0,
+      "Draws": "27%"
     },
     {
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1941,
-      "Range": 37,
-      "Matches": 266,
-      "Score": "45%",
-      "AverageOpponentElo": 1995.0,
+      "Elo": 1951,
+      "Range": 36,
+      "Matches": 274,
+      "Score": "46%",
+      "AverageOpponentElo": 1994.0,
       "Draws": "22%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1989,
-      "Range": 52,
-      "Matches": 128,
-      "Score": "42%",
-      "AverageOpponentElo": 2064.0,
-      "Draws": "30%"
+      "Elo": 1993,
+      "Range": 50,
+      "Matches": 134,
+      "Score": "43%",
+      "AverageOpponentElo": 2061.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1935,
-      "Range": 41,
-      "Matches": 214,
+      "Elo": 1939,
+      "Range": 40,
+      "Matches": 222,
       "Score": "45%",
-      "AverageOpponentElo": 1983.0,
+      "AverageOpponentElo": 1982.0,
       "Draws": "23%"
     },
     {
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1775,
+      "Elo": 1777,
       "Range": 56,
       "Matches": 116,
       "Score": "42%",
@@ -128,11 +128,11 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1713,
-      "Range": 38,
-      "Matches": 254,
+      "Elo": 1715,
+      "Range": 37,
+      "Matches": 258,
       "Score": "46%",
-      "AverageOpponentElo": 1759.0,
+      "AverageOpponentElo": 1758.0,
       "Draws": "21%"
     }
   ],
