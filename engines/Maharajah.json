@@ -4,10 +4,10 @@
     "Aliases": null,
     "Author": "Oleksandr Velykotskyi",
     "Home": "https://github.com/Villi14/MaharajahCXX",
-    "Generated": "2026-12-31 06:39:18",
+    "Generated": "2026-12-31 08:17:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maharajah+<version>&body=###%20Engine%20name%0AMaharajah%0A%0A###%20Version%0A1.8.1",
     "LichessBot": null,
-    "Protocol": "XBoard",
+    "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/Villi14/MaharajahCXX/main/assets/icon.png",
     "description": "C++ chess engine with UCI support and a C interface for app integrations, ported from MaharajahC. The app, the site and the server use a copy of it, Maharajah_ffi/src in the Maharajah monorepo.",
     "descriptionShort": "C++ chess engine with UCI support and a C interface for app integrations, ported from MaharajahC. The app, the site and the server use a copy of it, Maharajah_ffi/src in the Maharajah monorepo.",
@@ -355,17 +355,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2988,
-      "Range": 54,
-      "Matches": 112,
-      "Score": "50%",
-      "AverageOpponentElo": 2993.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2938,
       "Range": 40,
@@ -373,6 +362,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2935.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2988,
+      "Range": 54,
+      "Matches": 112,
+      "Score": "50%",
+      "AverageOpponentElo": 2993.0,
+      "Draws": "29%"
     },
     {
       "Version": "1.6.0",
@@ -487,17 +487,6 @@
     {
       "Version": "1.4.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3013,
-      "Range": 39,
-      "Matches": 218,
-      "Score": "51%",
-      "AverageOpponentElo": 3004.0,
-      "Draws": "30%"
-    },
-    {
-      "Version": "1.4.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2958,
       "Range": 35,
@@ -505,6 +494,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2959.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "1.4.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3013,
+      "Range": 39,
+      "Matches": 218,
+      "Score": "51%",
+      "AverageOpponentElo": 3004.0,
+      "Draws": "30%"
     },
     {
       "Version": "1.4.1",
@@ -619,23 +619,23 @@
     {
       "Version": "1.3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2793,
-      "Range": 98,
-      "Matches": 40,
-      "Score": "45%",
-      "AverageOpponentElo": 2705.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2850,
       "Range": 74,
       "Matches": 64,
       "Score": "56%",
       "AverageOpponentElo": 2755.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "1.3.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2793,
+      "Range": 98,
+      "Matches": 40,
+      "Score": "45%",
+      "AverageOpponentElo": 2705.0,
       "Draws": "25%"
     },
     {
