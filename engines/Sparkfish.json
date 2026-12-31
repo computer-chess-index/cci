@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Charles Everett",
     "Home": "https://github.com/Lester-chess/SparkFish-NNUE-Chess-Engine",
-    "Generated": "2026-12-31 07:14:34",
+    "Generated": "2026-12-31 09:47:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sparkfish+<version>&body=###%20Engine%20name%0ASparkfish%0A%0A###%20Version%0A4.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -146,17 +146,6 @@
     {
       "Version": "4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3039,
-      "Range": 30,
-      "Matches": 330,
-      "Score": "53%",
-      "AverageOpponentElo": 3006.0,
-      "Draws": "49%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2909,
       "Range": 25,
@@ -164,6 +153,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2869.0,
       "Draws": "44%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3039,
+      "Range": 30,
+      "Matches": 330,
+      "Score": "53%",
+      "AverageOpponentElo": 3006.0,
+      "Draws": "49%"
     }
   ],
   "TestConditions": {
