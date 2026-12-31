@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Anton Maydell",
     "Home": null,
-    "Generated": "2026-12-30 10:08:33",
+    "Generated": "2026-12-31 06:10:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eeyore+<version>&body=###%20Engine%20name%0AEeyore%0A%0A###%20Version%0A1.52",
     "LichessBot": null,
     "Protocol": "?",
@@ -21,7 +21,10 @@
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -94,7 +97,7 @@
       "Version": "1.52",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1891,
+      "Elo": 1893,
       "Range": 30,
       "Matches": 428,
       "Score": "49%",
