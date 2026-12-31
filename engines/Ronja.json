@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Johan Dykstrom",
     "Home": "https://github.com/dykstrom/ronja",
-    "Generated": "2026-12-31 07:04:48",
+    "Generated": "2026-12-31 09:38:03",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ronja+<version>&body=###%20Engine%20name%0ARonja%0A%0A###%20Version%0A0.11.0",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -112,6 +112,17 @@
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 1297,
+      "Range": 59,
+      "Matches": 122,
+      "Score": "38%",
+      "AverageOpponentElo": 1484.0,
+      "Draws": "15%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1337,
       "Range": 46,
@@ -122,13 +133,13 @@
     },
     {
       "Version": "0.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1297,
-      "Range": 59,
-      "Matches": 122,
-      "Score": "38%",
-      "AverageOpponentElo": 1484.0,
+      "Elo": 1253,
+      "Range": 49,
+      "Matches": 170,
+      "Score": "48%",
+      "AverageOpponentElo": 1324.0,
       "Draws": "15%"
     },
     {
@@ -141,17 +152,6 @@
       "Score": "44%",
       "AverageOpponentElo": 1354.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 1253,
-      "Range": 49,
-      "Matches": 170,
-      "Score": "48%",
-      "AverageOpponentElo": 1324.0,
-      "Draws": "15%"
     },
     {
       "Version": "0.11.0",
