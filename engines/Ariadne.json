@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Liam Galvin",
     "Home": "https://github.com/liamg/ariadne",
-    "Generated": "2026-12-31 05:41:55",
+    "Generated": "2026-12-31 08:15:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ariadne+<version>&body=###%20Engine%20name%0AAriadne%0A%0A###%20Version%0A0.6.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -130,17 +130,6 @@
     {
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2508,
-      "Range": 24,
-      "Matches": 608,
-      "Score": "47%",
-      "AverageOpponentElo": 2539.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "0.6.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2607,
       "Range": 35,
@@ -162,14 +151,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2493,
-      "Range": 35,
-      "Matches": 264,
-      "Score": "48%",
-      "AverageOpponentElo": 2515.0,
-      "Draws": "31%"
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2508,
+      "Range": 24,
+      "Matches": 608,
+      "Score": "47%",
+      "AverageOpponentElo": 2539.0,
+      "Draws": "26%"
     },
     {
       "Version": "0.6.0",
@@ -195,14 +184,14 @@
     },
     {
       "Version": "0.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2203,
-      "Range": 34,
-      "Matches": 308,
-      "Score": "46%",
-      "AverageOpponentElo": 2237.0,
-      "Draws": "24%"
+      "Elo": 2493,
+      "Range": 35,
+      "Matches": 264,
+      "Score": "48%",
+      "AverageOpponentElo": 2515.0,
+      "Draws": "31%"
     },
     {
       "Version": "0.6.0",
@@ -227,15 +216,15 @@
       "Draws": "26%"
     },
     {
-      "Version": "0.4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Version": "0.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2341,
+      "Elo": 2203,
       "Range": 34,
-      "Matches": 296,
-      "Score": "51%",
-      "AverageOpponentElo": 2333.0,
-      "Draws": "25%"
+      "Matches": 308,
+      "Score": "46%",
+      "AverageOpponentElo": 2237.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.4.0",
@@ -261,14 +250,14 @@
     },
     {
       "Version": "0.4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2255,
-      "Range": 35,
-      "Matches": 280,
-      "Score": "50%",
-      "AverageOpponentElo": 2253.0,
-      "Draws": "23%"
+      "Elo": 2341,
+      "Range": 34,
+      "Matches": 296,
+      "Score": "51%",
+      "AverageOpponentElo": 2333.0,
+      "Draws": "25%"
     },
     {
       "Version": "0.4.0",
@@ -294,6 +283,28 @@
     },
     {
       "Version": "0.4.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2255,
+      "Range": 35,
+      "Matches": 280,
+      "Score": "50%",
+      "AverageOpponentElo": 2253.0,
+      "Draws": "23%"
+    },
+    {
+      "Version": "0.4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1850,
+      "Range": 39,
+      "Matches": 252,
+      "Score": "53%",
+      "AverageOpponentElo": 1823.0,
+      "Draws": "22%"
+    },
+    {
+      "Version": "0.4.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1963,
@@ -313,17 +324,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1976.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "0.4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1850,
-      "Range": 39,
-      "Matches": 252,
-      "Score": "53%",
-      "AverageOpponentElo": 1823.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
