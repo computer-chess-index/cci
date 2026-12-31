@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Aleks Peshkov",
     "Home": "https://github.com/AleksPeshkov/petrel",
-    "Generated": "2026-12-31 06:54:05",
+    "Generated": "2026-12-31 09:27:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Petrel+<version>&body=###%20Engine%20name%0APetrel%0A%0A###%20Version%0A4.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Rust",
     "LicenseType": null,
     "Platforms": "Windows",
     "Prebuilt": "Yes",
@@ -246,6 +246,17 @@
     {
       "Version": "4.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3337,
+      "Range": 21,
+      "Matches": 562,
+      "Score": "49%",
+      "AverageOpponentElo": 3347.0,
+      "Draws": "70%"
+    },
+    {
+      "Version": "4.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3379,
       "Range": 32,
@@ -267,14 +278,14 @@
     },
     {
       "Version": "4.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3337,
-      "Range": 21,
-      "Matches": 562,
+      "Elo": 3258,
+      "Range": 22,
+      "Matches": 564,
       "Score": "49%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "70%"
+      "AverageOpponentElo": 3267.0,
+      "Draws": "63%"
     },
     {
       "Version": "4.1",
@@ -300,14 +311,14 @@
     },
     {
       "Version": "4.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3258,
-      "Range": 22,
-      "Matches": 564,
+      "Elo": 3015,
+      "Range": 21,
+      "Matches": 644,
       "Score": "49%",
-      "AverageOpponentElo": 3267.0,
-      "Draws": "63%"
+      "AverageOpponentElo": 3020.0,
+      "Draws": "50%"
     },
     {
       "Version": "4.1",
@@ -332,15 +343,15 @@
       "Draws": "54%"
     },
     {
-      "Version": "4.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Version": "4.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3015,
-      "Range": 21,
-      "Matches": 644,
-      "Score": "49%",
-      "AverageOpponentElo": 3020.0,
-      "Draws": "50%"
+      "Elo": 3336,
+      "Range": 31,
+      "Matches": 264,
+      "Score": "52%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "67%"
     },
     {
       "Version": "4.0",
@@ -366,14 +377,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3336,
-      "Range": 31,
-      "Matches": 264,
-      "Score": "52%",
-      "AverageOpponentElo": 3317.0,
-      "Draws": "67%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3341,
+      "Range": 28,
+      "Matches": 322,
+      "Score": "49%",
+      "AverageOpponentElo": 3347.0,
+      "Draws": "72%"
     },
     {
       "Version": "4.0",
@@ -399,14 +410,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3341,
-      "Range": 28,
-      "Matches": 322,
+      "Elo": 3137,
+      "Range": 30,
+      "Matches": 308,
       "Score": "49%",
-      "AverageOpponentElo": 3347.0,
-      "Draws": "72%"
+      "AverageOpponentElo": 3146.0,
+      "Draws": "57%"
     },
     {
       "Version": "4.0",
@@ -429,17 +440,6 @@
       "Score": "45%",
       "AverageOpponentElo": 3075.0,
       "Draws": "53%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3137,
-      "Range": 30,
-      "Matches": 308,
-      "Score": "49%",
-      "AverageOpponentElo": 3146.0,
-      "Draws": "57%"
     },
     {
       "Version": "3.5",
