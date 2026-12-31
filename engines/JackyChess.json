@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Matthias Lang",
     "Home": "https://github.com/matthiaslang/jackychess",
-    "Generated": "2026-12-31 06:28:21",
+    "Generated": "2026-12-31 09:01:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+JackyChess+<version>&body=###%20Engine%20name%0AJackyChess%0A%0A###%20Version%0A25.12",
     "LichessBot": "https://lichess.org/@/jackychessbot",
     "Protocol": "UCI",
@@ -182,17 +182,6 @@
     {
       "Version": "26.12",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2746,
-      "Range": 29,
-      "Matches": 378,
-      "Score": "54%",
-      "AverageOpponentElo": 2709.0,
-      "Draws": "32%"
-    },
-    {
-      "Version": "26.12",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2812,
       "Range": 40,
@@ -203,14 +192,14 @@
     },
     {
       "Version": "26.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2601,
-      "Range": 35,
-      "Matches": 272,
-      "Score": "55%",
-      "AverageOpponentElo": 2549.0,
-      "Draws": "31%"
+      "Elo": 2746,
+      "Range": 29,
+      "Matches": 378,
+      "Score": "54%",
+      "AverageOpponentElo": 2709.0,
+      "Draws": "32%"
     },
     {
       "Version": "26.12",
@@ -222,6 +211,17 @@
       "Score": "50%",
       "AverageOpponentElo": 2753.0,
       "Draws": "41%"
+    },
+    {
+      "Version": "26.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2601,
+      "Range": 35,
+      "Matches": 272,
+      "Score": "55%",
+      "AverageOpponentElo": 2549.0,
+      "Draws": "31%"
     },
     {
       "Version": "25.12",
