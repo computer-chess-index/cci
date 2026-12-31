@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Ian Nathan Kusmiantoro",
     "Home": "https://github.com/iannathan-k/scoria",
-    "Generated": "2026-12-31 07:08:11",
+    "Generated": "2026-12-31 09:41:20",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Scoria+<version>&body=###%20Engine%20name%0AScoria%0A%0A###%20Version%0A4.4.7",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -186,6 +186,17 @@
     {
       "Version": "4.4.7",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2120,
+      "Range": 36,
+      "Matches": 278,
+      "Score": "52%",
+      "AverageOpponentElo": 2097.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "4.4.7",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1943,
       "Range": 31,
@@ -204,17 +215,6 @@
       "Score": "52%",
       "AverageOpponentElo": 2259.0,
       "Draws": "31%"
-    },
-    {
-      "Version": "4.4.7",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2120,
-      "Range": 36,
-      "Matches": 278,
-      "Score": "52%",
-      "AverageOpponentElo": 2097.0,
-      "Draws": "26%"
     },
     {
       "Version": "3.8.51",
