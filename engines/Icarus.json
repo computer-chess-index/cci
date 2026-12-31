@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Sp00ph/icarus",
-    "Generated": "2026-12-31 06:25:48",
+    "Generated": "2026-12-31 08:58:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Icarus+<version>&body=###%20Engine%20name%0AIcarus%0A%0A###%20Version%0A1.1.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "Rust",
+    "ProgrammingLanguages": "Python and Rust",
     "LicenseType": "AGPL-3.0",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -222,6 +222,17 @@
     {
       "Version": "1.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3546,
+      "Range": 28,
+      "Matches": 300,
+      "Score": "50%",
+      "AverageOpponentElo": 3544.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3576,
       "Range": 60,
@@ -240,28 +251,6 @@
       "Score": "59%",
       "AverageOpponentElo": 3413.0,
       "Draws": "73%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3546,
-      "Range": 28,
-      "Matches": 300,
-      "Score": "50%",
-      "AverageOpponentElo": 3544.0,
-      "Draws": "86%"
-    },
-    {
-      "Version": "1.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3503,
-      "Range": 44,
-      "Matches": 128,
-      "Score": "55%",
-      "AverageOpponentElo": 3433.0,
-      "Draws": "75%"
     },
     {
       "Version": "1.1",
@@ -287,14 +276,14 @@
     },
     {
       "Version": "1.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3275,
-      "Range": 34,
-      "Matches": 232,
-      "Score": "50%",
-      "AverageOpponentElo": 3259.0,
-      "Draws": "63%"
+      "Elo": 3503,
+      "Range": 44,
+      "Matches": 128,
+      "Score": "55%",
+      "AverageOpponentElo": 3433.0,
+      "Draws": "75%"
     },
     {
       "Version": "1.1",
@@ -317,6 +306,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3364.0,
       "Draws": "67%"
+    },
+    {
+      "Version": "1.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3275,
+      "Range": 34,
+      "Matches": 232,
+      "Score": "50%",
+      "AverageOpponentElo": 3259.0,
+      "Draws": "63%"
     },
     {
       "Version": "1.0",
