@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Vlad Ciocoiu",
     "Home": "https://github.com/vladciocoiu/ciorap-bot",
-    "Generated": "2026-12-30 09:57:35",
+    "Generated": "2026-12-31 05:59:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CiorapBot+<version>&body=###%20Engine%20name%0ACiorapBot%0A%0A###%20Version%0A0.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -53,9 +56,9 @@
         {
           "Version": "0.4",
           "Published": "2026-11-06",
-          "STC": 1886,
-          "LTC": 2184,
-          "VLTC": 2236,
+          "STC": 1887,
+          "LTC": 2186,
+          "VLTC": 2237,
           "Comment": null
         }
       ]
@@ -68,8 +71,8 @@
           "Version": "0.4",
           "Published": "2026-11-06",
           "STC": 1941,
-          "LTC": 2245,
-          "VLTC": 2348,
+          "LTC": 2246,
+          "VLTC": 2349,
           "Comment": null
         }
       ]
@@ -85,29 +88,29 @@
       "Version": "0.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2348,
+      "Elo": 2349,
       "Range": 35,
       "Matches": 278,
       "Score": "53%",
-      "AverageOpponentElo": 2319.0,
+      "AverageOpponentElo": 2321.0,
       "Draws": "27%"
     },
     {
       "Version": "0.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2236,
+      "Elo": 2237,
       "Range": 33,
       "Matches": 334,
       "Score": "45%",
-      "AverageOpponentElo": 2298.0,
+      "AverageOpponentElo": 2299.0,
       "Draws": "25%"
     },
     {
       "Version": "0.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2245,
+      "Elo": 2246,
       "Range": 35,
       "Matches": 292,
       "Score": "53%",
@@ -118,11 +121,11 @@
       "Version": "0.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2184,
+      "Elo": 2186,
       "Range": 31,
       "Matches": 356,
       "Score": "53%",
-      "AverageOpponentElo": 2148.0,
+      "AverageOpponentElo": 2149.0,
       "Draws": "26%"
     },
     {
@@ -140,7 +143,7 @@
       "Version": "0.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1886,
+      "Elo": 1887,
       "Range": 31,
       "Matches": 396,
       "Score": "54%",
