@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Kai Chung",
     "Home": "https://github.com/kachhy/Onslaught",
-    "Generated": "2026-12-30 10:50:34",
+    "Generated": "2026-12-31 06:50:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Onslaught+<version>&body=###%20Engine%20name%0AOnslaught%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -61,7 +61,7 @@
           "Published": "2026-09-12",
           "STC": 2862,
           "LTC": 3168,
-          "VLTC": 3241,
+          "VLTC": 3243,
           "Comment": null
         }
       ]
@@ -73,9 +73,9 @@
         {
           "Version": "2.1",
           "Published": "2026-10-23",
-          "STC": 3060,
+          "STC": 3062,
           "LTC": 3340,
-          "VLTC": 3421,
+          "VLTC": 3422,
           "Comment": null
         },
         {
@@ -116,11 +116,11 @@
       "Version": "2.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3421,
+      "Elo": 3422,
       "Range": 29,
       "Matches": 298,
       "Score": "50%",
-      "AverageOpponentElo": 3424.0,
+      "AverageOpponentElo": 3425.0,
       "Draws": "68%"
     },
     {
@@ -153,14 +153,14 @@
       "Range": 23,
       "Matches": 470,
       "Score": "51%",
-      "AverageOpponentElo": 3251.0,
+      "AverageOpponentElo": 3252.0,
       "Draws": "67%"
     },
     {
       "Version": "2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3060,
+      "Elo": 3062,
       "Range": 27,
       "Matches": 398,
       "Score": "49%",
@@ -197,18 +197,18 @@
       "Range": 28,
       "Matches": 344,
       "Score": "47%",
-      "AverageOpponentElo": 3339.0,
+      "AverageOpponentElo": 3340.0,
       "Draws": "60%"
     },
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3241,
+      "Elo": 3243,
       "Range": 25,
-      "Matches": 434,
+      "Matches": 438,
       "Score": "48%",
-      "AverageOpponentElo": 3258.0,
+      "AverageOpponentElo": 3259.0,
       "Draws": "63%"
     },
     {
@@ -230,7 +230,7 @@
       "Range": 29,
       "Matches": 320,
       "Score": "50%",
-      "AverageOpponentElo": 3260.0,
+      "AverageOpponentElo": 3262.0,
       "Draws": "57%"
     },
     {
@@ -261,7 +261,7 @@
       "Variant": "P1",
       "Elo": 2984,
       "Range": 28,
-      "Matches": 400,
+      "Matches": 404,
       "Score": "48%",
       "AverageOpponentElo": 3002.0,
       "Draws": "42%"
@@ -352,14 +352,14 @@
           3256
         ],
         "VLTC": [
-          3241,
+          3243,
           3316
         ]
       },
       "P1": {
         "STC": [
           2984,
-          3060
+          3062
         ],
         "LTC": [
           3275,
@@ -367,7 +367,7 @@
         ],
         "VLTC": [
           3313,
-          3421
+          3422
         ]
       }
     },
