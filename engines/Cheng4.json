@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Martin Sedlak",
     "Home": "https://github.com/kmar/cheng4_releases",
-    "Generated": "2026-12-31 05:54:49",
+    "Generated": "2026-12-31 08:28:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cheng4+<version>&body=###%20Engine%20name%0ACheng4%0A%0A###%20Version%0A4.49",
     "LichessBot": null,
     "Protocol": "?",
@@ -110,17 +110,6 @@
     {
       "Version": "4.49",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3310,
-      "Range": 34,
-      "Matches": 228,
-      "Score": "51%",
-      "AverageOpponentElo": 3305.0,
-      "Draws": "64%"
-    },
-    {
-      "Version": "4.49",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3368,
       "Range": 26,
@@ -142,14 +131,14 @@
     },
     {
       "Version": "4.49",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 3248,
-      "Range": 32,
-      "Matches": 264,
-      "Score": "50%",
-      "AverageOpponentElo": 3247.0,
-      "Draws": "61%"
+      "Elo": 3310,
+      "Range": 34,
+      "Matches": 228,
+      "Score": "51%",
+      "AverageOpponentElo": 3305.0,
+      "Draws": "64%"
     },
     {
       "Version": "4.49",
@@ -175,6 +164,28 @@
     },
     {
       "Version": "4.49",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3248,
+      "Range": 32,
+      "Matches": 264,
+      "Score": "50%",
+      "AverageOpponentElo": 3247.0,
+      "Draws": "61%"
+    },
+    {
+      "Version": "4.49",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2913,
+      "Range": 22,
+      "Matches": 628,
+      "Score": "49%",
+      "AverageOpponentElo": 2925.0,
+      "Draws": "42%"
+    },
+    {
+      "Version": "4.49",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2977,
@@ -194,17 +205,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3050.0,
       "Draws": "44%"
-    },
-    {
-      "Version": "4.49",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2913,
-      "Range": 22,
-      "Matches": 628,
-      "Score": "49%",
-      "AverageOpponentElo": 2925.0,
-      "Draws": "42%"
     },
     {
       "Version": "4.48",
