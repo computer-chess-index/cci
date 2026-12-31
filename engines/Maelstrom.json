@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Saigautam Bonam",
     "Home": "https://github.com/saisree27/Maelstrom",
-    "Generated": "2026-12-30 10:38:16",
+    "Generated": "2026-12-31 06:38:50",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Maelstrom+<version>&body=###%20Engine%20name%0AMaelstrom%0A%0A###%20Version%0A3.3.0",
     "LichessBot": "https://lichess.org/@/Maelstrom-Chess",
     "Protocol": "UCI",
@@ -83,7 +83,7 @@
           "Published": "2025-08-27",
           "STC": 2678,
           "LTC": 3040,
-          "VLTC": 3125,
+          "VLTC": 3124,
           "Comment": null
         }
       ]
@@ -95,9 +95,9 @@
         {
           "Version": "3.3.0",
           "Published": "2025-08-27",
-          "STC": 2790,
-          "LTC": 3128,
-          "VLTC": 3229,
+          "STC": 2793,
+          "LTC": 3129,
+          "VLTC": 3228,
           "Comment": null
         }
       ]
@@ -133,22 +133,22 @@
       "Version": "3.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3229,
+      "Elo": 3228,
       "Range": 26,
-      "Matches": 404,
+      "Matches": 408,
       "Score": "48%",
-      "AverageOpponentElo": 3240.0,
+      "AverageOpponentElo": 3241.0,
       "Draws": "63%"
     },
     {
       "Version": "3.3.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3125,
+      "Elo": 3124,
       "Range": 22,
-      "Matches": 592,
+      "Matches": 596,
       "Score": "54%",
-      "AverageOpponentElo": 3054.0,
+      "AverageOpponentElo": 3056.0,
       "Draws": "53%"
     },
     {
@@ -166,11 +166,11 @@
       "Version": "3.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3128,
+      "Elo": 3129,
       "Range": 27,
       "Matches": 404,
       "Score": "53%",
-      "AverageOpponentElo": 3078.0,
+      "AverageOpponentElo": 3079.0,
       "Draws": "48%"
     },
     {
@@ -181,7 +181,7 @@
       "Range": 22,
       "Matches": 594,
       "Score": "50%",
-      "AverageOpponentElo": 3028.0,
+      "AverageOpponentElo": 3029.0,
       "Draws": "51%"
     },
     {
@@ -199,12 +199,12 @@
       "Version": "3.3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2790,
+      "Elo": 2793,
       "Range": 28,
-      "Matches": 396,
+      "Matches": 400,
       "Score": "49%",
       "AverageOpponentElo": 2804.0,
-      "Draws": "36%"
+      "Draws": "35%"
     },
     {
       "Version": "3.3.0",
