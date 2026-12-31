@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Lague Sebastian",
     "Home": "https://github.com/SebLague/Chess-Coding-Adventure",
-    "Generated": "2026-12-30 09:59:02",
+    "Generated": "2026-12-31 06:01:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Coding-Adventure+<version>&body=###%20Engine%20name%0ACoding-Adventure%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/CodingAdventureBot",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (text): Book.txt: 1.8 MB"
   },
   "Versions": [
     {
