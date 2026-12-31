@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Volker Annuss",
     "Home": null,
-    "Generated": "2026-12-31 06:23:44",
+    "Generated": "2026-12-31 08:56:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hermann+<version>&body=###%20Engine%20name%0AHermann%0A%0A###%20Version%0A2.8",
     "LichessBot": null,
     "Protocol": "?",
@@ -85,6 +85,17 @@
     {
       "Version": "2.8",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2148,
+      "Range": 14,
+      "Matches": 1952,
+      "Score": "50%",
+      "AverageOpponentElo": 2148.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "2.8",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2045,
       "Range": 28,
@@ -103,17 +114,6 @@
       "Score": "46%",
       "AverageOpponentElo": 2148.0,
       "Draws": "21%"
-    },
-    {
-      "Version": "2.8",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2148,
-      "Range": 14,
-      "Matches": 1952,
-      "Score": "50%",
-      "AverageOpponentElo": 2148.0,
-      "Draws": "18%"
     }
   ],
   "TestConditions": {
