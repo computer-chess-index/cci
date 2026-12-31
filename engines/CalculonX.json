@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Smith Barry",
     "Home": "https://github.com/BarrySW19/CalculonX",
-    "Generated": "2026-12-30 09:48:27",
+    "Generated": "2026-12-31 05:51:21",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CalculonX+<version>&body=###%20Engine%20name%0ACalculonX%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (text): openingbook.txt: 113 KB"
   },
   "Versions": [],
   "Ratings": {
