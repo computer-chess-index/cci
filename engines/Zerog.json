@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Kristian Ekman",
     "Home": "https://github.com/KristianEkman/ZeroG",
-    "Generated": "2026-12-31 07:30:26",
+    "Generated": "2026-12-31 10:03:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Zerog+<version>&body=###%20Engine%20name%0AZerog%0A%0A###%20Version%0A1.0.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C",
+    "ProgrammingLanguages": "C and Python",
     "LicenseType": "Apache-2.0",
     "Platforms": "Windows, Linux, macOS",
     "Prebuilt": "Yes",
@@ -157,17 +157,6 @@
     {
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2195,
-      "Range": 44,
-      "Matches": 184,
-      "Score": "56%",
-      "AverageOpponentElo": 2110.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "1.0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2184,
       "Range": 42,
@@ -186,6 +175,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2109.0,
       "Draws": "19%"
+    },
+    {
+      "Version": "1.0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2195,
+      "Range": 44,
+      "Matches": 184,
+      "Score": "56%",
+      "AverageOpponentElo": 2110.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
