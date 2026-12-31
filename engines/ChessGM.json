@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Ilyin Yegor",
     "Home": "https://github.com/CoreJust/ChessGM",
-    "Generated": "2026-12-31 05:57:33",
+    "Generated": "2026-12-31 08:31:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessGM+<version>&body=###%20Engine%20name%0AChessGM%0A%0A###%20Version%0A0.9.0",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -108,23 +108,23 @@
     {
       "Version": "0.9.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3177,
-      "Range": 39,
-      "Matches": 188,
-      "Score": "51%",
-      "AverageOpponentElo": 3160.0,
-      "Draws": "52%"
-    },
-    {
-      "Version": "0.9.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3116,
       "Range": 28,
       "Matches": 356,
       "Score": "47%",
       "AverageOpponentElo": 3135.0,
+      "Draws": "52%"
+    },
+    {
+      "Version": "0.9.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3177,
+      "Range": 39,
+      "Matches": 188,
+      "Score": "51%",
+      "AverageOpponentElo": 3160.0,
       "Draws": "52%"
     },
     {
