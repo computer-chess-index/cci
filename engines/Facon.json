@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Carlos M. Canavessi",
     "Home": "https://github.com/CMCanavessi/facon",
-    "Generated": "2026-12-31 06:13:44",
+    "Generated": "2026-12-31 08:46:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Facon+<version>&body=###%20Engine%20name%0AFacon%0A%0A###%20Version%0A1.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -429,17 +429,6 @@
     {
       "Version": "1.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2395,
-      "Range": 41,
-      "Matches": 208,
-      "Score": "51%",
-      "AverageOpponentElo": 2391.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "1.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2511,
       "Range": 32,
@@ -461,14 +450,14 @@
     },
     {
       "Version": "1.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2314,
-      "Range": 46,
-      "Matches": 172,
-      "Score": "44%",
-      "AverageOpponentElo": 2402.0,
-      "Draws": "23%"
+      "Elo": 2395,
+      "Range": 41,
+      "Matches": 208,
+      "Score": "51%",
+      "AverageOpponentElo": 2391.0,
+      "Draws": "25%"
     },
     {
       "Version": "1.5",
@@ -494,14 +483,14 @@
     },
     {
       "Version": "1.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2165,
-      "Range": 31,
-      "Matches": 374,
-      "Score": "52%",
-      "AverageOpponentElo": 2145.0,
-      "Draws": "22%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2314,
+      "Range": 46,
+      "Matches": 172,
+      "Score": "44%",
+      "AverageOpponentElo": 2402.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.5",
@@ -524,6 +513,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2021.0,
       "Draws": "20%"
+    },
+    {
+      "Version": "1.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2165,
+      "Range": 31,
+      "Matches": 374,
+      "Score": "52%",
+      "AverageOpponentElo": 2145.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.4",
