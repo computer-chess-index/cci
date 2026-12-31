@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-31 05:55:42",
+    "Generated": "2026-12-31 08:29:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-rs+<version>&body=###%20Engine%20name%0AChess-rs%0A%0A###%20Version%0A0.7.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -163,6 +163,17 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1898,
+      "Range": 31,
+      "Matches": 371,
+      "Score": "51%",
+      "AverageOpponentElo": 1906.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2028,
       "Range": 24,
@@ -184,13 +195,13 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1898,
-      "Range": 31,
-      "Matches": 371,
+      "Elo": 1837,
+      "Range": 29,
+      "Matches": 428,
       "Score": "51%",
-      "AverageOpponentElo": 1906.0,
+      "AverageOpponentElo": 1843.0,
       "Draws": "24%"
     },
     {
@@ -214,17 +225,6 @@
       "Score": "48%",
       "AverageOpponentElo": 1959.0,
       "Draws": "18%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1837,
-      "Range": 29,
-      "Matches": 428,
-      "Score": "51%",
-      "AverageOpponentElo": 1843.0,
-      "Draws": "24%"
     },
     {
       "Version": "0.7.0",
