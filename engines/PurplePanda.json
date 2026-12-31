@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Jakob Steininger",
     "Home": "https://github.com/Jakob256/PurplePanda",
-    "Generated": "2026-12-30 10:58:43",
+    "Generated": "2026-12-31 06:58:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+PurplePanda+<version>&body=###%20Engine%20name%0APurplePanda%0A%0A###%20Version%0A21",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -95,8 +95,8 @@
           "Version": "20",
           "Published": "2025-12-15",
           "STC": 1546,
-          "LTC": 1868,
-          "VLTC": 1949,
+          "LTC": 1870,
+          "VLTC": 1951,
           "Comment": null
         }
       ]
@@ -110,7 +110,7 @@
           "Published": "2026-07-12",
           "STC": 1652,
           "LTC": 1959,
-          "VLTC": 2048,
+          "VLTC": 2049,
           "Comment": null
         },
         {
@@ -150,12 +150,23 @@
     {
       "Version": "21",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2049,
+      "Range": 37,
+      "Matches": 278,
+      "Score": "48%",
+      "AverageOpponentElo": 2074.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "21",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 1958,
       "Range": 30,
       "Matches": 450,
       "Score": "47%",
-      "AverageOpponentElo": 1997.0,
+      "AverageOpponentElo": 1998.0,
       "Draws": "15%"
     },
     {
@@ -168,28 +179,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2115.0,
       "Draws": "17%"
-    },
-    {
-      "Version": "21",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2048,
-      "Range": 37,
-      "Matches": 278,
-      "Score": "48%",
-      "AverageOpponentElo": 2072.0,
-      "Draws": "18%"
-    },
-    {
-      "Version": "21",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2018,
-      "Range": 34,
-      "Matches": 312,
-      "Score": "50%",
-      "AverageOpponentElo": 2033.0,
-      "Draws": "19%"
     },
     {
       "Version": "21",
@@ -210,19 +199,19 @@
       "Range": 31,
       "Matches": 390,
       "Score": "48%",
-      "AverageOpponentElo": 1902.0,
+      "AverageOpponentElo": 1904.0,
       "Draws": "17%"
     },
     {
       "Version": "21",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1702,
-      "Range": 33,
-      "Matches": 338,
+      "Elo": 2018,
+      "Range": 34,
+      "Matches": 312,
       "Score": "50%",
-      "AverageOpponentElo": 1698.0,
-      "Draws": "16%"
+      "AverageOpponentElo": 2033.0,
+      "Draws": "19%"
     },
     {
       "Version": "21",
@@ -245,6 +234,17 @@
       "Score": "50%",
       "AverageOpponentElo": 1594.0,
       "Draws": "17%"
+    },
+    {
+      "Version": "21",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1702,
+      "Range": 33,
+      "Matches": 338,
+      "Score": "50%",
+      "AverageOpponentElo": 1698.0,
+      "Draws": "16%"
     },
     {
       "Version": "20",
@@ -272,11 +272,11 @@
       "Version": "20",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1949,
+      "Elo": 1951,
       "Range": 45,
       "Matches": 184,
       "Score": "46%",
-      "AverageOpponentElo": 1997.0,
+      "AverageOpponentElo": 1998.0,
       "Draws": "19%"
     },
     {
@@ -305,11 +305,11 @@
       "Version": "20",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1868,
+      "Elo": 1870,
       "Range": 42,
       "Matches": 210,
       "Score": "46%",
-      "AverageOpponentElo": 1936.0,
+      "AverageOpponentElo": 1937.0,
       "Draws": "18%"
     },
     {
@@ -383,11 +383,11 @@
           1596
         ],
         "LTC": [
-          1868,
+          1870,
           1879
         ],
         "VLTC": [
-          1949,
+          1951,
           1958
         ]
       },
@@ -402,7 +402,7 @@
         ],
         "VLTC": [
           1997,
-          2048
+          2049
         ]
       }
     },
