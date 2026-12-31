@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Demichev Vadim",
     "Home": "https://github.com/basil00/Gull",
-    "Generated": "2026-12-30 10:20:55",
+    "Generated": "2026-12-31 06:21:53",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -74,6 +74,17 @@
     {
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2919,
+      "Range": 24,
+      "Matches": 568,
+      "Score": "50%",
+      "AverageOpponentElo": 2909.0,
+      "Draws": "35%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3004,
       "Range": 13,
@@ -86,34 +97,12 @@
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2996,
+      "Elo": 2998,
       "Range": 27,
-      "Matches": 434,
+      "Matches": 442,
       "Score": "49%",
       "AverageOpponentElo": 2996.0,
       "Draws": "38%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2917,
-      "Range": 24,
-      "Matches": 568,
-      "Score": "50%",
-      "AverageOpponentElo": 2908.0,
-      "Draws": "35%"
-    },
-    {
-      "Version": "3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2722,
-      "Range": 29,
-      "Matches": 380,
-      "Score": "49%",
-      "AverageOpponentElo": 2735.0,
-      "Draws": "32%"
     },
     {
       "Version": "3",
@@ -136,6 +125,17 @@
       "Score": "52%",
       "AverageOpponentElo": 2727.0,
       "Draws": "31%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2723,
+      "Range": 29,
+      "Matches": 380,
+      "Score": "49%",
+      "AverageOpponentElo": 2736.0,
+      "Draws": "32%"
     }
   ],
   "TestConditions": {
