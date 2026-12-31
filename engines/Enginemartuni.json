@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Etschmia/enginemartuni",
-    "Generated": "2026-12-30 10:09:54",
+    "Generated": "2026-12-31 06:11:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Enginemartuni+<version>&body=###%20Engine%20name%0AEnginemartuni%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/Martuni",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "Yes, external file (Polyglot)"
   },
   "Versions": [],
   "Ratings": {
