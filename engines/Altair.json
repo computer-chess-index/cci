@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Alexander Tian",
     "Home": "https://github.com/Alex2262/AltairChessEngine",
-    "Generated": "2026-12-31 05:38:51",
+    "Generated": "2026-12-31 08:12:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Altair+<version>&body=###%20Engine%20name%0AAltair%0A%0A###%20Version%0A7.0.0",
     "LichessBot": "https://lichess.org/@/Altair_Engine",
     "Protocol": "UCI",
@@ -111,6 +111,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3384,
+      "Range": 10,
+      "Matches": 2316,
+      "Score": "50%",
+      "AverageOpponentElo": 3380.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3452,
       "Range": 31,
@@ -132,14 +143,14 @@
     },
     {
       "Version": "7.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 3384,
-      "Range": 10,
-      "Matches": 2316,
+      "Elo": 3366,
+      "Range": 11,
+      "Matches": 2132,
       "Score": "50%",
-      "AverageOpponentElo": 3380.0,
-      "Draws": "71%"
+      "AverageOpponentElo": 3363.0,
+      "Draws": "70%"
     },
     {
       "Version": "7.0.0",
@@ -162,17 +173,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3306.0,
       "Draws": "68%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3366,
-      "Range": 11,
-      "Matches": 2132,
-      "Score": "50%",
-      "AverageOpponentElo": 3363.0,
-      "Draws": "70%"
     },
     {
       "Version": "7.0.0",
