@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Miguel Angel De la Vega Rodríguez",
     "Home": "https://github.com/Miguevrgo/Oxide",
-    "Generated": "2026-12-31 06:51:42",
+    "Generated": "2026-12-31 09:24:54",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oxide+<version>&body=###%20Engine%20name%0AOxide%0A%0A###%20Version%0A3.0.0",
     "LichessBot": "https://lichess.org/@/OxideEngine",
     "Protocol": "UCI",
@@ -111,6 +111,17 @@
     {
       "Version": "3.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3357,
+      "Range": 23,
+      "Matches": 462,
+      "Score": "49%",
+      "AverageOpponentElo": 3362.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3384,
       "Range": 27,
@@ -132,14 +143,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3357,
-      "Range": 23,
-      "Matches": 462,
+      "Elo": 3270,
+      "Range": 22,
+      "Matches": 544,
       "Score": "49%",
-      "AverageOpponentElo": 3362.0,
-      "Draws": "76%"
+      "AverageOpponentElo": 3278.0,
+      "Draws": "67%"
     },
     {
       "Version": "3.0.0",
@@ -165,14 +176,14 @@
     },
     {
       "Version": "3.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3270,
-      "Range": 22,
-      "Matches": 544,
-      "Score": "49%",
-      "AverageOpponentElo": 3278.0,
-      "Draws": "67%"
+      "Elo": 2997,
+      "Range": 21,
+      "Matches": 624,
+      "Score": "46%",
+      "AverageOpponentElo": 3032.0,
+      "Draws": "52%"
     },
     {
       "Version": "3.0.0",
@@ -195,17 +206,6 @@
       "Score": "47%",
       "AverageOpponentElo": 3179.0,
       "Draws": "55%"
-    },
-    {
-      "Version": "3.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2997,
-      "Range": 21,
-      "Matches": 624,
-      "Score": "46%",
-      "AverageOpponentElo": 3032.0,
-      "Draws": "52%"
     }
   ],
   "TestConditions": {
