@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Artanis Plays",
     "Home": "https://github.com/ArtanisPlays/skyfury",
-    "Generated": "2026-12-31 07:12:25",
+    "Generated": "2026-12-31 09:45:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skyfury+<version>&body=###%20Engine%20name%0ASkyfury%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "Assembly and C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux, macOS",
     "Prebuilt": "Yes",
@@ -93,17 +93,6 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3268,
-      "Range": 45,
-      "Matches": 128,
-      "Score": "48%",
-      "AverageOpponentElo": 3282.0,
-      "Draws": "63%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3191,
       "Range": 28,
@@ -111,6 +100,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3178.0,
       "Draws": "56%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3268,
+      "Range": 45,
+      "Matches": 128,
+      "Score": "48%",
+      "AverageOpponentElo": 3282.0,
+      "Draws": "63%"
     },
     {
       "Version": "2.0",
@@ -137,17 +137,6 @@
     {
       "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2840,
-      "Range": 35,
-      "Matches": 256,
-      "Score": "50%",
-      "AverageOpponentElo": 2836.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 3025,
       "Range": 32,
@@ -155,6 +144,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3000.0,
       "Draws": "42%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2840,
+      "Range": 35,
+      "Matches": 256,
+      "Score": "50%",
+      "AverageOpponentElo": 2836.0,
+      "Draws": "37%"
     },
     {
       "Version": "1.0",
