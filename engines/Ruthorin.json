@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Emre Kalkan",
     "Home": "https://github.com/themreKalkan/Ruthorin-Chess",
-    "Generated": "2026-12-30 11:06:03",
+    "Generated": "2026-12-31 07:06:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ruthorin+<version>&body=###%20Engine%20name%0ARuthorin%0A%0A###%20Version%0A3.6",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -47,8 +47,8 @@
           "Version": "3.6",
           "Published": "2026-12-08",
           "STC": 3295,
-          "LTC": 3524,
-          "VLTC": 3565,
+          "LTC": 3525,
+          "VLTC": 3567,
           "Comment": null
         }
       ]
@@ -60,7 +60,7 @@
         {
           "Version": "3.6",
           "Published": "2026-12-08",
-          "STC": 3445,
+          "STC": 3447,
           "LTC": 3587,
           "VLTC": 3650,
           "Comment": null
@@ -82,14 +82,14 @@
       "Range": 87,
       "Matches": 48,
       "Score": "71%",
-      "AverageOpponentElo": 3302.0,
+      "AverageOpponentElo": 3303.0,
       "Draws": "50%"
     },
     {
       "Version": "3.6",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3565,
+      "Elo": 3567,
       "Range": 31,
       "Matches": 282,
       "Score": "59%",
@@ -104,14 +104,14 @@
       "Range": 43,
       "Matches": 142,
       "Score": "61%",
-      "AverageOpponentElo": 3444.0,
+      "AverageOpponentElo": 3445.0,
       "Draws": "72%"
     },
     {
       "Version": "3.6",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3524,
+      "Elo": 3525,
       "Range": 30,
       "Matches": 284,
       "Score": "56%",
@@ -122,11 +122,11 @@
       "Version": "3.6",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3445,
+      "Elo": 3447,
       "Range": 39,
       "Matches": 164,
       "Score": "54%",
-      "AverageOpponentElo": 3391.0,
+      "AverageOpponentElo": 3393.0,
       "Draws": "75%"
     },
     {
@@ -137,7 +137,7 @@
       "Range": 24,
       "Matches": 448,
       "Score": "54%",
-      "AverageOpponentElo": 3240.0,
+      "AverageOpponentElo": 3241.0,
       "Draws": "67%"
     }
   ],
