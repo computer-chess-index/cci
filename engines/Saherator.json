@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Đorđe",
     "Home": "https://github.com/43zao/saherator",
-    "Generated": "2026-12-31 07:06:51",
+    "Generated": "2026-12-31 09:40:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Saherator+<version>&body=###%20Engine%20name%0ASaherator%0A%0A###%20Version%0A1.6.0",
     "LichessBot": "https://lichess.org/@/saherator",
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "MIT",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -151,17 +151,6 @@
     {
       "Version": "1.6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2434,
-      "Range": 46,
-      "Matches": 150,
-      "Score": "47%",
-      "AverageOpponentElo": 2460.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "1.6.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 2306,
       "Range": 48,
@@ -169,6 +158,17 @@
       "Score": "49%",
       "AverageOpponentElo": 2317.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "1.6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2434,
+      "Range": 46,
+      "Matches": 150,
+      "Score": "47%",
+      "AverageOpponentElo": 2460.0,
+      "Draws": "36%"
     }
   ],
   "TestConditions": {
