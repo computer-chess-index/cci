@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Marcin Henryk Bartkowiak",
     "Home": "https://github.com/mhib/combusken",
-    "Generated": "2026-12-30 09:59:22",
+    "Generated": "2026-12-31 06:01:40",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Combusken+<version>&body=###%20Engine%20name%0ACombusken%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/combuskengine",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
