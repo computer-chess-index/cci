@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Andrew Grant",
     "Home": "https://github.com/AndyGrant/Ethereal",
-    "Generated": "2026-12-30 10:10:53",
+    "Generated": "2026-12-31 06:12:37",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ethereal+<version>&body=###%20Engine%20name%0AEthereal%0A%0A###%20Version%0A13.07",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -172,7 +172,7 @@
           "Version": "13.07",
           "Published": "2021-07-11",
           "STC": 2866,
-          "LTC": 3159,
+          "LTC": 3160,
           "VLTC": 3244,
           "Comment": null
         }
@@ -185,7 +185,7 @@
         {
           "Version": "13.07",
           "Published": "2021-07-11",
-          "STC": 2984,
+          "STC": 2981,
           "LTC": 3255,
           "VLTC": 3347,
           "Comment": null
@@ -214,9 +214,9 @@
       "Variant": "P1",
       "Elo": 3347,
       "Range": 27,
-      "Matches": 362,
+      "Matches": 366,
       "Score": "52%",
-      "AverageOpponentElo": 3333.0,
+      "AverageOpponentElo": 3335.0,
       "Draws": "59%"
     },
     {
@@ -227,7 +227,7 @@
       "Range": 24,
       "Matches": 480,
       "Score": "52%",
-      "AverageOpponentElo": 3224.0,
+      "AverageOpponentElo": 3225.0,
       "Draws": "55%"
     },
     {
@@ -245,11 +245,11 @@
       "Version": "13.07",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3159,
+      "Elo": 3160,
       "Range": 22,
       "Matches": 596,
       "Score": "51%",
-      "AverageOpponentElo": 3144.0,
+      "AverageOpponentElo": 3146.0,
       "Draws": "54%"
     },
     {
@@ -271,7 +271,7 @@
       "Range": 23,
       "Matches": 532,
       "Score": "53%",
-      "AverageOpponentElo": 3225.0,
+      "AverageOpponentElo": 3227.0,
       "Draws": "53%"
     },
     {
@@ -282,7 +282,7 @@
       "Range": 22,
       "Matches": 630,
       "Score": "48%",
-      "AverageOpponentElo": 2888.0,
+      "AverageOpponentElo": 2889.0,
       "Draws": "40%"
     },
     {
@@ -300,9 +300,9 @@
       "Version": "13.07",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2984,
+      "Elo": 2981,
       "Range": 26,
-      "Matches": 430,
+      "Matches": 434,
       "Score": "48%",
       "AverageOpponentElo": 2998.0,
       "Draws": "44%"
