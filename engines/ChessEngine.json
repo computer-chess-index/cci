@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Syromyatnikov Alexey",
     "Home": "https://github.com/alexsyrom/chess-engine",
-    "Generated": "2026-12-30 09:54:30",
+    "Generated": "2026-12-31 05:57:08",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessEngine+<version>&body=###%20Engine%20name%0AChessEngine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE (the whole source was read: no NN code, a few HCE terms (game phase, piece-square table))",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (Polyglot): 3 files, 24 MB, the largest: Human.bin 15 MB, option: OpeningBook"
   },
   "Versions": [],
   "Ratings": {
