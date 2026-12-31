@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-30 10:20:04",
+    "Generated": "2026-12-31 06:21:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -41,9 +41,9 @@
         {
           "Version": "8.4",
           "Published": "2026-12-19",
-          "STC": 3205,
-          "LTC": 3428,
-          "VLTC": 3490,
+          "STC": 3206,
+          "LTC": 3425,
+          "VLTC": 3492,
           "Comment": null
         }
       ]
@@ -55,9 +55,9 @@
         {
           "Version": "8.4",
           "Published": "2026-12-19",
-          "STC": 3345,
-          "LTC": 3548,
-          "VLTC": 3542,
+          "STC": 3347,
+          "LTC": 3549,
+          "VLTC": 3544,
           "Comment": null
         }
       ]
@@ -73,7 +73,7 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3542,
+      "Elo": 3544,
       "Range": 82,
       "Matches": 44,
       "Score": "67%",
@@ -84,18 +84,18 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3490,
-      "Range": 38,
-      "Matches": 184,
+      "Elo": 3492,
+      "Range": 37,
+      "Matches": 188,
       "Score": "57%",
-      "AverageOpponentElo": 3397.0,
-      "Draws": "73%"
+      "AverageOpponentElo": 3399.0,
+      "Draws": "72%"
     },
     {
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3548,
+      "Elo": 3549,
       "Range": 88,
       "Matches": 40,
       "Score": "70%",
@@ -106,29 +106,29 @@
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3428,
-      "Range": 32,
-      "Matches": 240,
-      "Score": "54%",
-      "AverageOpponentElo": 3383.0,
+      "Elo": 3425,
+      "Range": 31,
+      "Matches": 260,
+      "Score": "53%",
+      "AverageOpponentElo": 3387.0,
       "Draws": "76%"
     },
     {
       "Version": "8.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3345,
-      "Range": 78,
-      "Matches": 44,
+      "Elo": 3347,
+      "Range": 75,
+      "Matches": 48,
       "Score": "53%",
-      "AverageOpponentElo": 3259.0,
-      "Draws": "66%"
+      "AverageOpponentElo": 3267.0,
+      "Draws": "65%"
     },
     {
       "Version": "8.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3205,
+      "Elo": 3206,
       "Range": 31,
       "Matches": 292,
       "Score": "54%",
