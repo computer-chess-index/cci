@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Jon Dart",
     "Home": "https://github.com/jdart1/arasan-chess",
-    "Generated": "2026-12-31 05:41:24",
+    "Generated": "2026-12-31 08:14:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arasan+<version>&body=###%20Engine%20name%0AArasan%0A%0A###%20Version%0A26.0",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python and Rust",
     "LicenseType": "Other",
     "Platforms": "Windows, Linux, macOS",
     "Prebuilt": "Yes",
@@ -197,6 +197,17 @@
     {
       "Version": "27.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3359,
+      "Range": 46,
+      "Matches": 116,
+      "Score": "46%",
+      "AverageOpponentElo": 3386.0,
+      "Draws": "72%"
+    },
+    {
+      "Version": "27.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3174,
       "Range": 28,
@@ -206,15 +217,15 @@
       "Draws": "63%"
     },
     {
-      "Version": "27.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3359,
-      "Range": 46,
-      "Matches": 116,
-      "Score": "46%",
-      "AverageOpponentElo": 3386.0,
-      "Draws": "72%"
+      "Version": "26.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3483,
+      "Range": 27,
+      "Matches": 308,
+      "Score": "50%",
+      "AverageOpponentElo": 3484.0,
+      "Draws": "85%"
     },
     {
       "Version": "26.0",
@@ -240,28 +251,6 @@
     },
     {
       "Version": "26.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3483,
-      "Range": 27,
-      "Matches": 308,
-      "Score": "50%",
-      "AverageOpponentElo": 3484.0,
-      "Draws": "85%"
-    },
-    {
-      "Version": "26.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3429,
-      "Range": 23,
-      "Matches": 464,
-      "Score": "49%",
-      "AverageOpponentElo": 3436.0,
-      "Draws": "77%"
-    },
-    {
-      "Version": "26.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 3449,
@@ -284,14 +273,14 @@
     },
     {
       "Version": "26.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3168,
-      "Range": 21,
-      "Matches": 588,
+      "Elo": 3429,
+      "Range": 23,
+      "Matches": 464,
       "Score": "49%",
-      "AverageOpponentElo": 3175.0,
-      "Draws": "61%"
+      "AverageOpponentElo": 3436.0,
+      "Draws": "77%"
     },
     {
       "Version": "26.0",
@@ -314,6 +303,17 @@
       "Score": "49%",
       "AverageOpponentElo": 3329.0,
       "Draws": "68%"
+    },
+    {
+      "Version": "26.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3168,
+      "Range": 21,
+      "Matches": 588,
+      "Score": "49%",
+      "AverageOpponentElo": 3175.0,
+      "Draws": "61%"
     },
     {
       "Version": "25.4",
