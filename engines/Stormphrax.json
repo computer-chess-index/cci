@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Ciekce",
     "Home": "https://github.com/Ciekce/Stormphrax",
-    "Generated": "2026-12-31 07:16:23",
+    "Generated": "2026-12-31 09:49:17",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stormphrax+<version>&body=###%20Engine%20name%0AStormphrax%0A%0A###%20Version%0A8.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -194,6 +194,17 @@
     {
       "Version": "8.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3557,
+      "Range": 23,
+      "Matches": 422,
+      "Score": "49%",
+      "AverageOpponentElo": 3561.0,
+      "Draws": "86%"
+    },
+    {
+      "Version": "8.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3656,
       "Range": 35,
@@ -212,17 +223,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3555.0,
       "Draws": "91%"
-    },
-    {
-      "Version": "8.0.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3557,
-      "Range": 23,
-      "Matches": 422,
-      "Score": "49%",
-      "AverageOpponentElo": 3561.0,
-      "Draws": "86%"
     },
     {
       "Version": "8.0.0",
@@ -326,6 +326,17 @@
     {
       "Version": "7.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 3362,
+      "Range": 17,
+      "Matches": 930,
+      "Score": "51%",
+      "AverageOpponentElo": 3355.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "7.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3308,
       "Range": 30,
@@ -344,17 +355,6 @@
       "Score": "53%",
       "AverageOpponentElo": 3378.0,
       "Draws": "71%"
-    },
-    {
-      "Version": "7.0.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 3362,
-      "Range": 17,
-      "Matches": 930,
-      "Score": "51%",
-      "AverageOpponentElo": 3355.0,
-      "Draws": "69%"
     },
     {
       "Version": "6.0.0",
