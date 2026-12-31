@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Eren Araz",
     "Home": "https://github.com/ProgramciDusunur/Potential",
-    "Generated": "2026-12-31 06:56:53",
+    "Generated": "2026-12-31 09:30:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Potential+<version>&body=###%20Engine%20name%0APotential%0A%0A###%20Version%0Aunlocked",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -133,17 +133,6 @@
     {
       "Version": "unlocked",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3119,
-      "Range": 22,
-      "Matches": 594,
-      "Score": "51%",
-      "AverageOpponentElo": 3112.0,
-      "Draws": "47%"
-    },
-    {
-      "Version": "unlocked",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3144,
       "Range": 28,
@@ -165,14 +154,14 @@
     },
     {
       "Version": "unlocked",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2997,
+      "Elo": 3119,
       "Range": 22,
-      "Matches": 632,
-      "Score": "47%",
-      "AverageOpponentElo": 3025.0,
-      "Draws": "46%"
+      "Matches": 594,
+      "Score": "51%",
+      "AverageOpponentElo": 3112.0,
+      "Draws": "47%"
     },
     {
       "Version": "unlocked",
@@ -195,6 +184,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3146.0,
       "Draws": "53%"
+    },
+    {
+      "Version": "unlocked",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2997,
+      "Range": 22,
+      "Matches": 632,
+      "Score": "47%",
+      "AverageOpponentElo": 3025.0,
+      "Draws": "46%"
     },
     {
       "Version": "unlocked",
