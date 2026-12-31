@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Akhil Enjapoori",
     "Home": "https://github.com/mynameisname3033/Parallax",
-    "Generated": "2026-12-30 10:51:56",
+    "Generated": "2026-12-31 06:52:19",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Parallax+<version>&body=###%20Engine%20name%0AParallax%0A%0A###%20Version%0A1.0.2",
     "LichessBot": "https://lichess.org/@/ParallaxEngine",
     "Protocol": "UCI",
@@ -71,9 +71,9 @@
         {
           "Version": "1.0.2",
           "Published": "2026-12-19",
-          "STC": 2565,
-          "LTC": 2931,
-          "VLTC": 2998,
+          "STC": 2546,
+          "LTC": 2923,
+          "VLTC": 2997,
           "Comment": null
         }
       ]
@@ -85,9 +85,9 @@
         {
           "Version": "1.0.2",
           "Published": "2026-12-19",
-          "STC": 2759,
+          "STC": 2773,
           "LTC": 3109,
-          "VLTC": 3152,
+          "VLTC": 3154,
           "Comment": null
         }
       ]
@@ -103,22 +103,22 @@
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3152,
+      "Elo": 3154,
       "Range": 43,
-      "Matches": 156,
+      "Matches": 160,
       "Score": "54%",
-      "AverageOpponentElo": 3097.0,
+      "AverageOpponentElo": 3098.0,
       "Draws": "51%"
     },
     {
       "Version": "1.0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2998,
+      "Elo": 2997,
       "Range": 30,
-      "Matches": 320,
+      "Matches": 328,
       "Score": "55%",
-      "AverageOpponentElo": 2954.0,
+      "AverageOpponentElo": 2955.0,
       "Draws": "48%"
     },
     {
@@ -136,34 +136,34 @@
       "Version": "1.0.2",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2931,
-      "Range": 34,
-      "Matches": 250,
-      "Score": "55%",
-      "AverageOpponentElo": 2881.0,
+      "Elo": 2923,
+      "Range": 33,
+      "Matches": 266,
+      "Score": "54%",
+      "AverageOpponentElo": 2884.0,
       "Draws": "48%"
     },
     {
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2759,
-      "Range": 38,
-      "Matches": 220,
+      "Elo": 2773,
+      "Range": 36,
+      "Matches": 248,
       "Score": "56%",
-      "AverageOpponentElo": 2704.0,
+      "AverageOpponentElo": 2714.0,
       "Draws": "37%"
     },
     {
       "Version": "1.0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2565,
-      "Range": 48,
-      "Matches": 144,
-      "Score": "49%",
-      "AverageOpponentElo": 2576.0,
-      "Draws": "26%"
+      "Elo": 2546,
+      "Range": 37,
+      "Matches": 248,
+      "Score": "48%",
+      "AverageOpponentElo": 2564.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
