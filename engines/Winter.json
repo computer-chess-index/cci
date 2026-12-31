@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Jonathan Rosenthal",
     "Home": "https://github.com/rosenthj/Winter",
-    "Generated": "2026-12-31 07:27:55",
+    "Generated": "2026-12-31 10:00:43",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Winter+<version>&body=###%20Engine%20name%0AWinter%0A%0A###%20Version%0A5.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -207,6 +207,17 @@
     {
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2963,
+      "Range": 22,
+      "Matches": 594,
+      "Score": "47%",
+      "AverageOpponentElo": 2992.0,
+      "Draws": "48%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3069,
       "Range": 25,
@@ -225,17 +236,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3124.0,
       "Draws": "51%"
-    },
-    {
-      "Version": "5.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2963,
-      "Range": 22,
-      "Matches": 594,
-      "Score": "47%",
-      "AverageOpponentElo": 2992.0,
-      "Draws": "48%"
     }
   ],
   "TestConditions": {
