@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Mattia Giambirtone",
     "Home": "https://github.com/nocturn9x/heimdall",
-    "Generated": "2026-12-30 10:22:39",
+    "Generated": "2026-12-31 06:23:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Heimdall+<version>&body=###%20Engine%20name%0AHeimdall%0A%0A###%20Version%0A1.4.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -41,7 +41,7 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3046,
+          "STC": 3047,
           "LTC": 3360,
           "VLTC": 3416,
           "Comment": null
@@ -55,9 +55,9 @@
         {
           "Version": "1.4.2",
           "Published": "2025-09-25",
-          "STC": 3205,
+          "STC": 3206,
           "LTC": 3441,
-          "VLTC": 3479,
+          "VLTC": 3480,
           "Comment": null
         }
       ]
@@ -93,11 +93,11 @@
       "Version": "1.4.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3479,
+      "Elo": 3480,
       "Range": 28,
       "Matches": 330,
       "Score": "55%",
-      "AverageOpponentElo": 3405.0,
+      "AverageOpponentElo": 3406.0,
       "Draws": "71%"
     },
     {
@@ -106,9 +106,9 @@
       "Variant": "E1",
       "Elo": 3416,
       "Range": 24,
-      "Matches": 462,
+      "Matches": 466,
       "Score": "54%",
-      "AverageOpponentElo": 3357.0,
+      "AverageOpponentElo": 3359.0,
       "Draws": "69%"
     },
     {
@@ -130,7 +130,7 @@
       "Range": 29,
       "Matches": 318,
       "Score": "53%",
-      "AverageOpponentElo": 3399.0,
+      "AverageOpponentElo": 3401.0,
       "Draws": "64%"
     },
     {
@@ -141,7 +141,7 @@
       "Range": 22,
       "Matches": 544,
       "Score": "52%",
-      "AverageOpponentElo": 3295.0,
+      "AverageOpponentElo": 3297.0,
       "Draws": "64%"
     },
     {
@@ -159,7 +159,7 @@
       "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3205,
+      "Elo": 3206,
       "Range": 25,
       "Matches": 458,
       "Score": "47%",
@@ -170,7 +170,7 @@
       "Version": "1.4.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3046,
+      "Elo": 3047,
       "Range": 23,
       "Matches": 574,
       "Score": "48%",
