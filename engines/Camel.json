@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Bruno Mendes",
     "Home": "https://github.com/bdmendes/camel",
-    "Generated": "2026-12-30 09:48:39",
+    "Generated": "2026-12-31 05:51:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Camel+<version>&body=###%20Engine%20name%0ACamel%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/camel_bot",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
