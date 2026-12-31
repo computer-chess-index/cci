@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Alexander Litov",
     "Home": "https://github.com/justNo4b/Drofa",
-    "Generated": "2026-12-30 10:07:01",
+    "Generated": "2026-12-31 06:08:59",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Drofa+<version>&body=###%20Engine%20name%0ADrofa%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "Chess960 (FRC), double Chess960",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "both together: NN output is added to the HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, built in",
+    "OpeningBook": "Yes, external file: options: OwnBook, BookPath"
   },
   "Versions": [
     {
