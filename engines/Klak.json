@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Daniele Marpino",
     "Home": "https://github.com/Spunc595/Klak",
-    "Generated": "2026-12-30 10:31:33",
+    "Generated": "2026-12-31 06:32:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Klak+<version>&body=###%20Engine%20name%0AKlak%0A%0A###%20Version%0A1.3.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -95,7 +95,7 @@
         {
           "Version": "1.1.0",
           "Published": "2026-11-08",
-          "STC": 1358,
+          "STC": 1359,
           "LTC": 1503,
           "VLTC": 1588,
           "Comment": null
@@ -125,8 +125,8 @@
         {
           "Version": "1.3.0",
           "Published": "2026-11-16",
-          "STC": 1423,
-          "LTC": 1535,
+          "STC": 1424,
+          "LTC": 1536,
           "VLTC": 1702,
           "Comment": null
         },
@@ -255,7 +255,7 @@
       "Version": "1.3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1535,
+      "Elo": 1536,
       "Range": 49,
       "Matches": 140,
       "Score": "48%",
@@ -277,11 +277,11 @@
       "Version": "1.3.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1423,
+      "Elo": 1424,
       "Range": 54,
       "Matches": 116,
       "Score": "51%",
-      "AverageOpponentElo": 1416.0,
+      "AverageOpponentElo": 1418.0,
       "Draws": "26%"
     },
     {
@@ -409,7 +409,7 @@
       "Version": "1.1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1358,
+      "Elo": 1359,
       "Range": 38,
       "Matches": 252,
       "Score": "47%",
@@ -490,7 +490,7 @@
       "Range": 34,
       "Matches": 304,
       "Score": "60%",
-      "AverageOpponentElo": 1207.0,
+      "AverageOpponentElo": 1208.0,
       "Draws": "38%"
     }
   ],
@@ -531,7 +531,7 @@
       "E1": {
         "STC": [
           1347,
-          1358,
+          1359,
           1434,
           1382,
           1438
@@ -556,14 +556,14 @@
           1268,
           1415,
           1442,
-          1423,
+          1424,
           1512
         ],
         "LTC": [
           1512,
           1602,
           1585,
-          1535,
+          1536,
           1634
         ],
         "VLTC": [
