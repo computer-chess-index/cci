@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Bowron Christopher",
     "Home": "https://github.com/cwbowron/BCE",
-    "Generated": "2026-12-30 09:40:52",
+    "Generated": "2026-12-31 05:44:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+BACE+<version>&body=###%20Engine%20name%0ABACE%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (text): 2 files, 60 KB, the largest: book.txt 30 KB"
   },
   "Versions": [],
   "Ratings": {
