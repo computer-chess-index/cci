@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Masaitis Gediminas",
     "Home": "https://github.com/GediminasMasaitis/chess-dot-cpp",
-    "Generated": "2026-12-30 09:53:01",
+    "Generated": "2026-12-31 05:55:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess.Cpp+<version>&body=###%20Engine%20name%0AChess.Cpp%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by build flag NNUE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
