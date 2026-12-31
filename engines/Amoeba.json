@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Richard Delorme",
     "Home": "https://github.com/abulmo/amoeba",
-    "Generated": "2026-12-30 09:35:44",
+    "Generated": "2026-12-31 05:39:10",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Amoeba+<version>&body=###%20Engine%20name%0AAmoeba%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, built in",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
