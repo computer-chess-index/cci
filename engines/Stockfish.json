@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "<a href=\"https://github.com/official-stockfish/Stockfish/blob/master/AUTHORS\" target=\"_blank\">Stockfish Authors</a>",
     "Home": "https://github.com/official-stockfish/Stockfish",
-    "Generated": "2026-12-31 07:15:51",
+    "Generated": "2026-12-31 09:48:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stockfish+<version>&body=###%20Engine%20name%0AStockfish%0A%0A###%20Version%0A19.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux, macOS, Android",
     "Prebuilt": "Yes",
@@ -330,6 +330,17 @@
     {
       "Version": "19.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3617,
+      "Range": 50,
+      "Matches": 92,
+      "Score": "54%",
+      "AverageOpponentElo": 3588.0,
+      "Draws": "87%"
+    },
+    {
+      "Version": "19.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3719,
       "Range": 35,
@@ -348,17 +359,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3623.0,
       "Draws": "92%"
-    },
-    {
-      "Version": "19.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3617,
-      "Range": 50,
-      "Matches": 92,
-      "Score": "54%",
-      "AverageOpponentElo": 3588.0,
-      "Draws": "87%"
     },
     {
       "Version": "19.0",
