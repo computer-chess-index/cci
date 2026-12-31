@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/FMI-OpenSource-Lab/chess-engine",
-    "Generated": "2026-12-30 09:52:49",
+    "Generated": "2026-12-31 05:55:35",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-Engine+<version>&body=###%20Engine%20name%0AChess-Engine%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN or HCE, by UCI option “UseNNUE”",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, built in",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [
     {
