@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://www.theoriachess.org/",
-    "Generated": "2026-12-31 07:19:52",
+    "Generated": "2026-12-31 09:52:51",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Theoria+<version>&body=###%20Engine%20name%0ATheoria%0A%0A###%20Version%0A0.2",
     "LichessBot": null,
     "Protocol": "?",
@@ -110,6 +110,17 @@
     {
       "Version": "0.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3360,
+      "Range": 25,
+      "Matches": 428,
+      "Score": "52%",
+      "AverageOpponentElo": 3339.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3301,
       "Range": 22,
@@ -128,28 +139,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3279.0,
       "Draws": "69%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3360,
-      "Range": 25,
-      "Matches": 428,
-      "Score": "52%",
-      "AverageOpponentElo": 3339.0,
-      "Draws": "68%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 3297,
-      "Range": 22,
-      "Matches": 514,
-      "Score": "50%",
-      "AverageOpponentElo": 3299.0,
-      "Draws": "71%"
     },
     {
       "Version": "0.2",
@@ -175,6 +164,28 @@
     },
     {
       "Version": "0.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3297,
+      "Range": 22,
+      "Matches": 514,
+      "Score": "50%",
+      "AverageOpponentElo": 3299.0,
+      "Draws": "71%"
+    },
+    {
+      "Version": "0.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3251,
+      "Range": 22,
+      "Matches": 572,
+      "Score": "51%",
+      "AverageOpponentElo": 3247.0,
+      "Draws": "63%"
+    },
+    {
+      "Version": "0.2",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 3262,
@@ -194,17 +205,6 @@
       "Score": "50%",
       "AverageOpponentElo": 3318.0,
       "Draws": "65%"
-    },
-    {
-      "Version": "0.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3251,
-      "Range": 22,
-      "Matches": 572,
-      "Score": "51%",
-      "AverageOpponentElo": 3247.0,
-      "Draws": "63%"
     },
     {
       "Version": "0.1",
