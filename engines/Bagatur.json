@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Krasimir Topchiyski",
     "Home": "https://github.com/bagaturchess/Bagatur",
-    "Generated": "2026-12-31 05:44:23",
+    "Generated": "2026-12-31 08:17:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Bagatur+<version>&body=###%20Engine%20name%0ABagatur%0A%0A###%20Version%0A5.5c",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "Java",
+    "ProgrammingLanguages": "1 other language and C and C++ and Java and not counted",
     "LicenseType": "EPL-2.0",
     "Platforms": "Windows, Linux, Android",
     "Prebuilt": "Yes",
@@ -325,17 +325,6 @@
     {
       "Version": "5.5c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 3317,
-      "Range": 25,
-      "Matches": 414,
-      "Score": "49%",
-      "AverageOpponentElo": 3325.0,
-      "Draws": "69%"
-    },
-    {
-      "Version": "5.5c",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3393,
       "Range": 27,
@@ -354,6 +343,28 @@
       "Score": "53%",
       "AverageOpponentElo": 3213.0,
       "Draws": "57%"
+    },
+    {
+      "Version": "5.5c",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 3317,
+      "Range": 25,
+      "Matches": 414,
+      "Score": "49%",
+      "AverageOpponentElo": 3325.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "5.5c",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3156,
+      "Range": 21,
+      "Matches": 680,
+      "Score": "56%",
+      "AverageOpponentElo": 2978.0,
+      "Draws": "47%"
     },
     {
       "Version": "5.5c",
@@ -379,14 +390,14 @@
     },
     {
       "Version": "5.5c",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3156,
-      "Range": 21,
-      "Matches": 680,
-      "Score": "56%",
-      "AverageOpponentElo": 2978.0,
-      "Draws": "47%"
+      "Elo": 1694,
+      "Range": 26,
+      "Matches": 706,
+      "Score": "61%",
+      "AverageOpponentElo": 1551.0,
+      "Draws": "6%"
     },
     {
       "Version": "5.5c",
@@ -409,17 +420,6 @@
       "Score": "50%",
       "AverageOpponentElo": 2622.0,
       "Draws": "17%"
-    },
-    {
-      "Version": "5.5c",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1694,
-      "Range": 26,
-      "Matches": 706,
-      "Score": "61%",
-      "AverageOpponentElo": 1551.0,
-      "Draws": "6%"
     },
     {
       "Version": "5.5",
@@ -457,6 +457,17 @@
     {
       "Version": "5.5",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 3270,
+      "Range": 25,
+      "Matches": 444,
+      "Score": "50%",
+      "AverageOpponentElo": 3267.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "5.5",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3283,
       "Range": 38,
@@ -478,14 +489,14 @@
     },
     {
       "Version": "5.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 3270,
-      "Range": 25,
-      "Matches": 444,
-      "Score": "50%",
-      "AverageOpponentElo": 3267.0,
-      "Draws": "56%"
+      "Elo": 2951,
+      "Range": 28,
+      "Matches": 388,
+      "Score": "49%",
+      "AverageOpponentElo": 2944.0,
+      "Draws": "39%"
     },
     {
       "Version": "5.5",
@@ -508,17 +519,6 @@
       "Score": "51%",
       "AverageOpponentElo": 1781.0,
       "Draws": "17%"
-    },
-    {
-      "Version": "5.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2951,
-      "Range": 28,
-      "Matches": 388,
-      "Score": "49%",
-      "AverageOpponentElo": 2944.0,
-      "Draws": "39%"
     }
   ],
   "TestConditions": {
