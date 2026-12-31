@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Genio Mo",
     "Home": "https://github.com/geniomdev/arabica-chess",
-    "Generated": "2026-12-31 05:41:16",
+    "Generated": "2026-12-31 08:14:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Arabica+<version>&body=###%20Engine%20name%0AArabica%0A%0A###%20Version%0A0.4.14",
     "LichessBot": "https://lichess.org/@/ArabicaNNUE",
     "Protocol": "UCI",
@@ -440,17 +440,6 @@
     {
       "Version": "0.3.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3137,
-      "Range": 32,
-      "Matches": 272,
-      "Score": "48%",
-      "AverageOpponentElo": 3150.0,
-      "Draws": "57%"
-    },
-    {
-      "Version": "0.3.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3293,
       "Range": 41,
@@ -461,14 +450,14 @@
     },
     {
       "Version": "0.3.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3116,
-      "Range": 39,
-      "Matches": 188,
-      "Score": "50%",
-      "AverageOpponentElo": 3113.0,
-      "Draws": "51%"
+      "Elo": 3137,
+      "Range": 32,
+      "Matches": 272,
+      "Score": "48%",
+      "AverageOpponentElo": 3150.0,
+      "Draws": "57%"
     },
     {
       "Version": "0.3.2",
@@ -480,6 +469,17 @@
       "Score": "50%",
       "AverageOpponentElo": 3187.0,
       "Draws": "55%"
+    },
+    {
+      "Version": "0.3.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3116,
+      "Range": 39,
+      "Matches": 188,
+      "Score": "50%",
+      "AverageOpponentElo": 3113.0,
+      "Draws": "51%"
     },
     {
       "Version": "0.3.2",
