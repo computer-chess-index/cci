@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/masceron/Cataphract",
-    "Generated": "2026-12-30 09:49:33",
+    "Generated": "2026-12-31 05:52:28",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cataphract+<version>&body=###%20Engine%20name%0ACataphract%0A%0A###%20Version%0A1.5.1",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
@@ -93,9 +96,9 @@
         {
           "Version": "1.5.1",
           "Published": "2026-06-22",
-          "STC": 3155,
-          "LTC": 3430,
-          "VLTC": 3492,
+          "STC": 3156,
+          "LTC": 3432,
+          "VLTC": 3494,
           "Comment": null
         }
       ]
@@ -108,8 +111,8 @@
           "Version": "1.5.1",
           "Published": "2026-06-22",
           "STC": 3333,
-          "LTC": 3534,
-          "VLTC": 3572,
+          "LTC": 3537,
+          "VLTC": 3573,
           "Comment": null
         }
       ]
@@ -133,17 +136,6 @@
     {
       "Version": "1.5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3492,
-      "Range": 27,
-      "Matches": 340,
-      "Score": "54%",
-      "AverageOpponentElo": 3410.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "1.5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3507,
       "Range": 29,
@@ -156,12 +148,23 @@
       "Version": "1.5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3572,
+      "Elo": 3573,
       "Range": 34,
       "Matches": 228,
       "Score": "55%",
       "AverageOpponentElo": 3510.0,
       "Draws": "73%"
+    },
+    {
+      "Version": "1.5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3494,
+      "Range": 27,
+      "Matches": 340,
+      "Score": "54%",
+      "AverageOpponentElo": 3410.0,
+      "Draws": "78%"
     },
     {
       "Version": "1.5.1",
@@ -178,22 +181,22 @@
       "Version": "1.5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3534,
-      "Range": 29,
-      "Matches": 316,
+      "Elo": 3537,
+      "Range": 28,
+      "Matches": 328,
       "Score": "57%",
-      "AverageOpponentElo": 3455.0,
-      "Draws": "72%"
+      "AverageOpponentElo": 3459.0,
+      "Draws": "73%"
     },
     {
       "Version": "1.5.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3430,
+      "Elo": 3432,
       "Range": 23,
       "Matches": 464,
       "Score": "52%",
-      "AverageOpponentElo": 3389.0,
+      "AverageOpponentElo": 3390.0,
       "Draws": "73%"
     },
     {
@@ -222,7 +225,7 @@
       "Version": "1.5.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3155,
+      "Elo": 3156,
       "Range": 22,
       "Matches": 590,
       "Score": "49%",
