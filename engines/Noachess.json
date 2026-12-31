@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Juan C. J. Vadillo",
     "Home": "https://github.com/jcjimenezvadillo/NoaChess",
-    "Generated": "2026-12-30 10:48:40",
+    "Generated": "2026-12-31 06:49:07",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Noachess+<version>&body=###%20Engine%20name%0ANoachess%0A%0A###%20Version%0A6.7.11",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -96,7 +96,7 @@
         {
           "Version": "6.7.11",
           "Published": "2026-12-13",
-          "STC": 2997,
+          "STC": 3000,
           "LTC": 3251,
           "VLTC": 3321,
           "Comment": null
@@ -111,8 +111,8 @@
           "Version": "6.7.11",
           "Published": "2026-12-13",
           "STC": 3143,
-          "LTC": 3351,
-          "VLTC": 3417,
+          "LTC": 3352,
+          "VLTC": 3420,
           "Comment": null
         }
       ]
@@ -128,12 +128,12 @@
       "Version": "6.7.11",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3417,
+      "Elo": 3420,
       "Range": 30,
-      "Matches": 292,
+      "Matches": 296,
       "Score": "48%",
       "AverageOpponentElo": 3422.0,
-      "Draws": "65%"
+      "Draws": "66%"
     },
     {
       "Version": "6.7.11",
@@ -141,20 +141,20 @@
       "Variant": "E1",
       "Elo": 3321,
       "Range": 27,
-      "Matches": 388,
+      "Matches": 392,
       "Score": "54%",
-      "AverageOpponentElo": 3248.0,
+      "AverageOpponentElo": 3249.0,
       "Draws": "57%"
     },
     {
       "Version": "6.7.11",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3351,
+      "Elo": 3352,
       "Range": 27,
       "Matches": 378,
       "Score": "54%",
-      "AverageOpponentElo": 3308.0,
+      "AverageOpponentElo": 3309.0,
       "Draws": "63%"
     },
     {
@@ -165,18 +165,18 @@
       "Range": 28,
       "Matches": 392,
       "Score": "59%",
-      "AverageOpponentElo": 3141.0,
+      "AverageOpponentElo": 3143.0,
       "Draws": "53%"
     },
     {
       "Version": "6.7.11",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2997,
+      "Elo": 3000,
       "Range": 28,
-      "Matches": 390,
+      "Matches": 394,
       "Score": "56%",
-      "AverageOpponentElo": 2935.0,
+      "AverageOpponentElo": 2936.0,
       "Draws": "44%"
     },
     {
