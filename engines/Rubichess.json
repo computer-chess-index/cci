@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Andreas Matthies",
     "Home": "https://github.com/Matthies/RubiChess",
-    "Generated": "2026-12-30 11:04:58",
+    "Generated": "2026-12-31 07:05:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rubichess+<version>&body=###%20Engine%20name%0ARubichess%0A%0A###%20Version%0A20240817",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -216,7 +216,7 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3263,
+          "STC": 3264,
           "LTC": 3497,
           "VLTC": 3537,
           "Comment": null
@@ -230,9 +230,9 @@
         {
           "Version": "20240817",
           "Published": "2024-08-17",
-          "STC": 3407,
-          "LTC": 3578,
-          "VLTC": 3618,
+          "STC": 3410,
+          "LTC": 3579,
+          "VLTC": 3619,
           "Comment": null
         }
       ]
@@ -279,11 +279,11 @@
       "Version": "20240817",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3618,
+      "Elo": 3619,
       "Range": 36,
       "Matches": 180,
       "Score": "49%",
-      "AverageOpponentElo": 3625.0,
+      "AverageOpponentElo": 3626.0,
       "Draws": "87%"
     },
     {
@@ -312,11 +312,11 @@
       "Version": "20240817",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3578,
+      "Elo": 3579,
       "Range": 34,
-      "Matches": 200,
+      "Matches": 204,
       "Score": "50%",
-      "AverageOpponentElo": 3579.0,
+      "AverageOpponentElo": 3580.0,
       "Draws": "85%"
     },
     {
@@ -334,18 +334,18 @@
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3407,
-      "Range": 26,
-      "Matches": 392,
+      "Elo": 3410,
+      "Range": 25,
+      "Matches": 396,
       "Score": "50%",
-      "AverageOpponentElo": 3410.0,
+      "AverageOpponentElo": 3411.0,
       "Draws": "66%"
     },
     {
       "Version": "20240817",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 3263,
+      "Elo": 3264,
       "Range": 22,
       "Matches": 554,
       "Score": "46%",
