@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Swoyam Pokharel",
     "Home": "https://github.com/PS-Wizard/OopsMate",
-    "Generated": "2026-12-31 06:51:04",
+    "Generated": "2026-12-31 09:24:16",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Oops!Mate+<version>&body=###%20Engine%20name%0AOops!Mate%0A%0A###%20Version%0A2.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -210,6 +210,17 @@
     {
       "Version": "2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 1499,
+      "Range": 27,
+      "Matches": 468,
+      "Score": "54%",
+      "AverageOpponentElo": 1459.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1521,
       "Range": 40,
@@ -231,14 +242,14 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 1499,
+      "Elo": 1459,
       "Range": 27,
-      "Matches": 468,
-      "Score": "54%",
-      "AverageOpponentElo": 1459.0,
-      "Draws": "30%"
+      "Matches": 508,
+      "Score": "51%",
+      "AverageOpponentElo": 1445.0,
+      "Draws": "28%"
     },
     {
       "Version": "2.0",
@@ -264,28 +275,6 @@
     },
     {
       "Version": "2.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 1459,
-      "Range": 27,
-      "Matches": 508,
-      "Score": "51%",
-      "AverageOpponentElo": 1445.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "2.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1219,
-      "Range": 28,
-      "Matches": 442,
-      "Score": "53%",
-      "AverageOpponentElo": 1202.0,
-      "Draws": "29%"
-    },
-    {
-      "Version": "2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1278,
@@ -305,6 +294,17 @@
       "Score": "52%",
       "AverageOpponentElo": 1229.0,
       "Draws": "38%"
+    },
+    {
+      "Version": "2.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1219,
+      "Range": 28,
+      "Matches": 442,
+      "Score": "53%",
+      "AverageOpponentElo": 1202.0,
+      "Draws": "29%"
     },
     {
       "Version": "0.0.4",
@@ -375,17 +375,6 @@
     {
       "Version": "0.0.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 1141,
-      "Range": 43,
-      "Matches": 198,
-      "Score": "43%",
-      "AverageOpponentElo": 1239.0,
-      "Draws": "26%"
-    },
-    {
-      "Version": "0.0.4",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 1146,
       "Range": 51,
@@ -404,6 +393,17 @@
       "Score": "51%",
       "AverageOpponentElo": 1202.0,
       "Draws": "34%"
+    },
+    {
+      "Version": "0.0.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 1141,
+      "Range": 43,
+      "Matches": 198,
+      "Score": "43%",
+      "AverageOpponentElo": 1239.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
