@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Phan Khoi Nguyen",
     "Home": "https://github.com/Nguyen-dev1506/Rista",
-    "Generated": "2026-12-31 07:03:09",
+    "Generated": "2026-12-31 09:36:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rista+<version>&body=###%20Engine%20name%0ARista%0A%0A###%20Version%0A8.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -165,17 +165,6 @@
     {
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3447,
-      "Range": 34,
-      "Matches": 200,
-      "Score": "52%",
-      "AverageOpponentElo": 3434.0,
-      "Draws": "82%"
-    },
-    {
-      "Version": "8.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3619,
       "Range": 165,
@@ -183,6 +172,17 @@
       "Score": "63%",
       "AverageOpponentElo": 3540.0,
       "Draws": "75%"
+    },
+    {
+      "Version": "8.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3447,
+      "Range": 34,
+      "Matches": 200,
+      "Score": "52%",
+      "AverageOpponentElo": 3434.0,
+      "Draws": "82%"
     },
     {
       "Version": "8.0",
@@ -231,17 +231,6 @@
     {
       "Version": "5.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3502,
-      "Range": 37,
-      "Matches": 176,
-      "Score": "52%",
-      "AverageOpponentElo": 3490.0,
-      "Draws": "78%"
-    },
-    {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3399,
       "Range": 28,
@@ -249,6 +238,17 @@
       "Score": "47%",
       "AverageOpponentElo": 3418.0,
       "Draws": "75%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3502,
+      "Range": 37,
+      "Matches": 176,
+      "Score": "52%",
+      "AverageOpponentElo": 3490.0,
+      "Draws": "78%"
     },
     {
       "Version": "5.1",
@@ -297,17 +297,6 @@
     {
       "Version": "4.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3320,
-      "Range": 32,
-      "Matches": 252,
-      "Score": "50%",
-      "AverageOpponentElo": 3317.0,
-      "Draws": "70%"
-    },
-    {
-      "Version": "4.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3386,
       "Range": 42,
@@ -318,14 +307,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3281,
-      "Range": 30,
-      "Matches": 286,
-      "Score": "49%",
-      "AverageOpponentElo": 3287.0,
-      "Draws": "68%"
+      "Elo": 3320,
+      "Range": 32,
+      "Matches": 252,
+      "Score": "50%",
+      "AverageOpponentElo": 3317.0,
+      "Draws": "70%"
     },
     {
       "Version": "4.0",
@@ -340,14 +329,14 @@
     },
     {
       "Version": "4.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3021,
-      "Range": 35,
-      "Matches": 232,
-      "Score": "50%",
-      "AverageOpponentElo": 3019.0,
-      "Draws": "52%"
+      "Elo": 3281,
+      "Range": 30,
+      "Matches": 286,
+      "Score": "49%",
+      "AverageOpponentElo": 3287.0,
+      "Draws": "68%"
     },
     {
       "Version": "4.0",
@@ -359,6 +348,17 @@
       "Score": "55%",
       "AverageOpponentElo": 3152.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "4.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3021,
+      "Range": 35,
+      "Matches": 232,
+      "Score": "50%",
+      "AverageOpponentElo": 3019.0,
+      "Draws": "52%"
     },
     {
       "Version": "3.9",
