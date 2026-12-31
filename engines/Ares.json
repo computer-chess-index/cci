@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Charles Roberson",
     "Home": null,
-    "Generated": "2026-12-31 05:41:44",
+    "Generated": "2026-12-31 08:15:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ares+<version>&body=###%20Engine%20name%0AAres%0A%0A###%20Version%0A2.5",
     "LichessBot": null,
     "Protocol": "?",
@@ -110,6 +110,17 @@
     {
       "Version": "2.5",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "T1",
+      "Elo": 2454,
+      "Range": 27,
+      "Matches": 458,
+      "Score": "50%",
+      "AverageOpponentElo": 2452.0,
+      "Draws": "26%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2435,
       "Range": 34,
@@ -131,14 +142,14 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2454,
-      "Range": 27,
-      "Matches": 458,
-      "Score": "50%",
-      "AverageOpponentElo": 2452.0,
-      "Draws": "26%"
+      "Elo": 2331,
+      "Range": 24,
+      "Matches": 588,
+      "Score": "52%",
+      "AverageOpponentElo": 2311.0,
+      "Draws": "24%"
     },
     {
       "Version": "2.5",
@@ -164,28 +175,6 @@
     },
     {
       "Version": "2.5",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2331,
-      "Range": 24,
-      "Matches": 588,
-      "Score": "52%",
-      "AverageOpponentElo": 2311.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "2.5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1916,
-      "Range": 29,
-      "Matches": 428,
-      "Score": "50%",
-      "AverageOpponentElo": 1925.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "2.5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1974,
@@ -205,6 +194,17 @@
       "Score": "53%",
       "AverageOpponentElo": 1936.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "2.5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1916,
+      "Range": 29,
+      "Matches": 428,
+      "Score": "50%",
+      "AverageOpponentElo": 1925.0,
+      "Draws": "22%"
     },
     {
       "Version": "1.004",
