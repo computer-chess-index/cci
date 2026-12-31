@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Paulo Lemus",
     "Home": "https://github.com/paulolemus/blunders",
-    "Generated": "2026-12-30 09:45:25",
+    "Generated": "2026-12-31 05:48:26",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Blunders+<version>&body=###%20Engine%20name%0ABlunders%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "No"
   },
   "Versions": [],
   "Ratings": {
