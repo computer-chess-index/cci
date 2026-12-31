@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/Spoonvin/crap-bot-2.0",
-    "Generated": "2026-12-30 10:00:29",
+    "Generated": "2026-12-31 06:02:45",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+CrapBot+<version>&body=###%20Engine%20name%0ACrapBot%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/crapBot",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, included (text): Book.txt: 1.8 MB"
   },
   "Versions": [],
   "Ratings": {
