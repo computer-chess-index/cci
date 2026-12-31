@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Malanca Daniel",
     "Home": "https://github.com/Daniel729/Eidolon",
-    "Generated": "2026-12-30 10:08:52",
+    "Generated": "2026-12-31 06:10:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eidolon+<version>&body=###%20Engine%20name%0AEidolon%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file: option: OwnBook"
   },
   "Versions": [
     {
