@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Andrea Manzo",
     "Home": "https://github.com/amchess/ShashChess",
-    "Generated": "2026-12-31 07:10:06",
+    "Generated": "2026-12-31 09:43:11",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shashchess+<version>&body=###%20Engine%20name%0AShashchess%0A%0A###%20Version%0A41.2",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "HTML",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux, macOS, Android",
     "Prebuilt": "Yes",
@@ -662,17 +662,6 @@
     {
       "Version": "42",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 3744,
-      "Range": 55,
-      "Matches": 72,
-      "Score": "52%",
-      "AverageOpponentElo": 3730.0,
-      "Draws": "96%"
-    },
-    {
-      "Version": "42",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3653,
       "Range": 35,
@@ -683,14 +672,14 @@
     },
     {
       "Version": "42",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3692,
-      "Range": 53,
-      "Matches": 76,
-      "Score": "51%",
-      "AverageOpponentElo": 3684.0,
-      "Draws": "97%"
+      "Elo": 3744,
+      "Range": 55,
+      "Matches": 72,
+      "Score": "52%",
+      "AverageOpponentElo": 3730.0,
+      "Draws": "96%"
     },
     {
       "Version": "42",
@@ -702,6 +691,17 @@
       "Score": "53%",
       "AverageOpponentElo": 3625.0,
       "Draws": "92%"
+    },
+    {
+      "Version": "42",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3692,
+      "Range": 53,
+      "Matches": 76,
+      "Score": "51%",
+      "AverageOpponentElo": 3684.0,
+      "Draws": "97%"
     },
     {
       "Version": "42",
@@ -728,17 +728,6 @@
     {
       "Version": "41.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3644,
-      "Range": 32,
-      "Matches": 252,
-      "Score": "60%",
-      "AverageOpponentElo": 3510.0,
-      "Draws": "79%"
-    },
-    {
-      "Version": "41.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3621,
       "Range": 32,
@@ -757,6 +746,28 @@
       "Score": "64%",
       "AverageOpponentElo": 3475.0,
       "Draws": "70%"
+    },
+    {
+      "Version": "41.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3644,
+      "Range": 32,
+      "Matches": 252,
+      "Score": "60%",
+      "AverageOpponentElo": 3510.0,
+      "Draws": "79%"
+    },
+    {
+      "Version": "41.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3671,
+      "Range": 32,
+      "Matches": 274,
+      "Score": "64%",
+      "AverageOpponentElo": 3360.0,
+      "Draws": "71%"
     },
     {
       "Version": "41.2",
@@ -782,14 +793,14 @@
     },
     {
       "Version": "41.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3671,
-      "Range": 32,
-      "Matches": 274,
-      "Score": "64%",
-      "AverageOpponentElo": 3360.0,
-      "Draws": "71%"
+      "Elo": 3571,
+      "Range": 33,
+      "Matches": 212,
+      "Score": "48%",
+      "AverageOpponentElo": 3580.0,
+      "Draws": "82%"
     },
     {
       "Version": "41.2",
@@ -812,17 +823,6 @@
       "Score": "51%",
       "AverageOpponentElo": 3509.0,
       "Draws": "83%"
-    },
-    {
-      "Version": "41.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3571,
-      "Range": 33,
-      "Matches": 212,
-      "Score": "48%",
-      "AverageOpponentElo": 3580.0,
-      "Draws": "82%"
     },
     {
       "Version": "41",
