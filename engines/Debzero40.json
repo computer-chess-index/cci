@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/pauldebise/DebZero40",
-    "Generated": "2026-12-30 10:03:02",
+    "Generated": "2026-12-31 06:05:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Debzero40+<version>&body=###%20Engine%20name%0ADebzero40%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/debzero",
     "Protocol": "UCI",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "NN",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "Yes, external files",
+    "OpeningBook": "No"
   },
   "Versions": [
     {
