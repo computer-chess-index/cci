@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Ed Schroder",
     "Home": null,
-    "Generated": "2026-12-30 11:01:20",
+    "Generated": "2026-12-31 07:01:39",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Rebel+<version>&body=###%20Engine%20name%0ARebel%0A%0A###%20Version%0A16.2",
     "LichessBot": null,
     "Protocol": "?",
@@ -43,7 +43,7 @@
           "Published": "2024-03-11",
           "STC": 3112,
           "LTC": 3391,
-          "VLTC": 3453,
+          "VLTC": 3456,
           "Comment": null
         }
       ]
@@ -56,8 +56,8 @@
           "Version": "16.2",
           "Published": "2024-03-11",
           "STC": 3262,
-          "LTC": 3474,
-          "VLTC": 3536,
+          "LTC": 3475,
+          "VLTC": 3537,
           "Comment": null
         }
       ]
@@ -81,6 +81,17 @@
     {
       "Version": "16.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3537,
+      "Range": 34,
+      "Matches": 208,
+      "Score": "52%",
+      "AverageOpponentElo": 3513.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 3470,
       "Range": 11,
@@ -93,23 +104,34 @@
       "Version": "16.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3453,
+      "Elo": 3456,
       "Range": 27,
-      "Matches": 328,
+      "Matches": 336,
       "Score": "51%",
       "AverageOpponentElo": 3447.0,
-      "Draws": "78%"
+      "Draws": "77%"
     },
     {
       "Version": "16.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3391,
+      "Range": 21,
+      "Matches": 544,
+      "Score": "53%",
+      "AverageOpponentElo": 3372.0,
+      "Draws": "77%"
+    },
+    {
+      "Version": "16.2",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3536,
-      "Range": 34,
-      "Matches": 208,
-      "Score": "52%",
-      "AverageOpponentElo": 3511.0,
-      "Draws": "76%"
+      "Elo": 3475,
+      "Range": 28,
+      "Matches": 318,
+      "Score": "51%",
+      "AverageOpponentElo": 3463.0,
+      "Draws": "73%"
     },
     {
       "Version": "16.2",
@@ -124,25 +146,25 @@
     },
     {
       "Version": "16.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 3474,
-      "Range": 28,
-      "Matches": 318,
-      "Score": "51%",
-      "AverageOpponentElo": 3461.0,
-      "Draws": "73%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3112,
+      "Range": 21,
+      "Matches": 640,
+      "Score": "47%",
+      "AverageOpponentElo": 3137.0,
+      "Draws": "56%"
     },
     {
       "Version": "16.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 3391,
-      "Range": 21,
-      "Matches": 544,
-      "Score": "53%",
-      "AverageOpponentElo": 3371.0,
-      "Draws": "77%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3262,
+      "Range": 24,
+      "Matches": 460,
+      "Score": "49%",
+      "AverageOpponentElo": 3268.0,
+      "Draws": "60%"
     },
     {
       "Version": "16.2",
@@ -154,28 +176,6 @@
       "Score": "52%",
       "AverageOpponentElo": 3185.0,
       "Draws": "61%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 3262,
-      "Range": 24,
-      "Matches": 460,
-      "Score": "49%",
-      "AverageOpponentElo": 3267.0,
-      "Draws": "60%"
-    },
-    {
-      "Version": "16.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 3112,
-      "Range": 21,
-      "Matches": 640,
-      "Score": "47%",
-      "AverageOpponentElo": 3137.0,
-      "Draws": "56%"
     }
   ],
   "TestConditions": {
