@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "George Bland",
     "Home": "https://github.com/mrgwbland/Magpie",
-    "Generated": "2026-12-30 10:38:39",
+    "Generated": "2026-12-31 06:39:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Magpie+<version>&body=###%20Engine%20name%0AMagpie%0A%0A###%20Version%0A0.3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -115,17 +115,6 @@
     {
       "Version": "0.3",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 581,
-      "Range": 43,
-      "Matches": 208,
-      "Score": "50%",
-      "AverageOpponentElo": 587.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "0.3",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 570,
       "Range": 55,
@@ -147,14 +136,14 @@
     },
     {
       "Version": "0.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 586,
-      "Range": 44,
-      "Matches": 204,
+      "Elo": 581,
+      "Range": 43,
+      "Matches": 208,
       "Score": "50%",
-      "AverageOpponentElo": 576.0,
-      "Draws": "25%"
+      "AverageOpponentElo": 587.0,
+      "Draws": "22%"
     },
     {
       "Version": "0.3",
@@ -180,6 +169,28 @@
     },
     {
       "Version": "0.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 586,
+      "Range": 44,
+      "Matches": 204,
+      "Score": "50%",
+      "AverageOpponentElo": 576.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "0.3",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 671,
+      "Range": 40,
+      "Matches": 256,
+      "Score": "47%",
+      "AverageOpponentElo": 737.0,
+      "Draws": "18%"
+    },
+    {
+      "Version": "0.3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 589,
@@ -199,17 +210,6 @@
       "Score": "47%",
       "AverageOpponentElo": 852.0,
       "Draws": "19%"
-    },
-    {
-      "Version": "0.3",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 671,
-      "Range": 40,
-      "Matches": 256,
-      "Score": "47%",
-      "AverageOpponentElo": 737.0,
-      "Draws": "18%"
     },
     {
       "Version": "0.2",
