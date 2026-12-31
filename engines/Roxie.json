@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Sham Sujith",
     "Home": "https://github.com/sham-404/roxie",
-    "Generated": "2026-12-31 07:05:08",
+    "Generated": "2026-12-31 09:38:22",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roxie+<version>&body=###%20Engine%20name%0ARoxie%0A%0A###%20Version%0A0.6.3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "Rust",
+    "ProgrammingLanguages": "Python and Rust",
     "LicenseType": "MIT",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -112,17 +112,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 3056,
-      "Range": 29,
-      "Matches": 384,
-      "Score": "52%",
-      "AverageOpponentElo": 3021.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3189,
       "Range": 35,
@@ -133,14 +122,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2954,
-      "Range": 26,
-      "Matches": 486,
+      "Elo": 3056,
+      "Range": 29,
+      "Matches": 384,
       "Score": "52%",
-      "AverageOpponentElo": 2925.0,
-      "Draws": "37%"
+      "AverageOpponentElo": 3021.0,
+      "Draws": "36%"
     },
     {
       "Version": "0.7.0",
@@ -155,14 +144,14 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2646,
-      "Range": 32,
-      "Matches": 360,
-      "Score": "57%",
-      "AverageOpponentElo": 2561.0,
-      "Draws": "25%"
+      "Elo": 2954,
+      "Range": 26,
+      "Matches": 486,
+      "Score": "52%",
+      "AverageOpponentElo": 2925.0,
+      "Draws": "37%"
     },
     {
       "Version": "0.7.0",
@@ -174,6 +163,17 @@
       "Score": "54%",
       "AverageOpponentElo": 2757.0,
       "Draws": "28%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2646,
+      "Range": 32,
+      "Matches": 360,
+      "Score": "57%",
+      "AverageOpponentElo": 2561.0,
+      "Draws": "25%"
     },
     {
       "Version": "0.6.3",
