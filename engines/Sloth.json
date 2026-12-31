@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "William Sjolund",
     "Home": "https://github.com/Williamguttn/Sloth",
-    "Generated": "2026-12-31 07:12:37",
+    "Generated": "2026-12-31 09:45:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sloth+<version>&body=###%20Engine%20name%0ASloth%0A%0A###%20Version%0A2.3",
     "LichessBot": "https://lichess.org/@/SlothComputer",
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "Yes",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": "GPL-3.0",
     "Platforms": "Windows, Linux",
     "Prebuilt": "Yes",
@@ -295,17 +295,6 @@
     {
       "Version": "2.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2938,
-      "Range": 29,
-      "Matches": 366,
-      "Score": "50%",
-      "AverageOpponentElo": 2925.0,
-      "Draws": "41%"
-    },
-    {
-      "Version": "2.4",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 3059,
       "Range": 35,
@@ -313,6 +302,17 @@
       "Score": "52%",
       "AverageOpponentElo": 3048.0,
       "Draws": "49%"
+    },
+    {
+      "Version": "2.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2938,
+      "Range": 29,
+      "Matches": 366,
+      "Score": "50%",
+      "AverageOpponentElo": 2925.0,
+      "Draws": "41%"
     },
     {
       "Version": "2.4",
@@ -372,6 +372,17 @@
     {
       "Version": "2.3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2873,
+      "Range": 31,
+      "Matches": 320,
+      "Score": "51%",
+      "AverageOpponentElo": 2865.0,
+      "Draws": "43%"
+    },
+    {
+      "Version": "2.3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2962,
       "Range": 37,
@@ -390,17 +401,6 @@
       "Score": "49%",
       "AverageOpponentElo": 3042.0,
       "Draws": "46%"
-    },
-    {
-      "Version": "2.3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2873,
-      "Range": 31,
-      "Matches": 320,
-      "Score": "51%",
-      "AverageOpponentElo": 2865.0,
-      "Draws": "43%"
     },
     {
       "Version": "2.3",
