@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Calogero Zarba",
     "Home": "https://github.com/cigizeta/fattorini",
-    "Generated": "2026-12-30 10:12:44",
+    "Generated": "2026-12-31 06:14:14",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fattorini+<version>&body=###%20Engine%20name%0AFattorini%0A%0A###%20Version%0A2026.11.0",
     "LichessBot": "https://lichess.org/@/fattorini-bot",
     "Protocol": "UCI",
@@ -42,8 +42,8 @@
           "Version": "2026.11.0",
           "Published": "2026-11-11",
           "STC": 2657,
-          "LTC": 2990,
-          "VLTC": 3028,
+          "LTC": 2992,
+          "VLTC": 3029,
           "Comment": null
         }
       ]
@@ -55,8 +55,8 @@
         {
           "Version": "2026.11.0",
           "Published": "2026-11-11",
-          "STC": 2797,
-          "LTC": 3043,
+          "STC": 2799,
+          "LTC": 3047,
           "VLTC": 3124,
           "Comment": null
         }
@@ -84,9 +84,9 @@
       "Version": "2026.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3028,
+      "Elo": 3029,
       "Range": 24,
-      "Matches": 506,
+      "Matches": 510,
       "Score": "53%",
       "AverageOpponentElo": 3002.0,
       "Draws": "44%"
@@ -95,20 +95,20 @@
       "Version": "2026.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3043,
+      "Elo": 3047,
       "Range": 32,
-      "Matches": 282,
+      "Matches": 286,
       "Score": "53%",
-      "AverageOpponentElo": 3008.0,
-      "Draws": "46%"
+      "AverageOpponentElo": 3009.0,
+      "Draws": "47%"
     },
     {
       "Version": "2026.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2990,
+      "Elo": 2992,
       "Range": 26,
-      "Matches": 436,
+      "Matches": 440,
       "Score": "52%",
       "AverageOpponentElo": 2962.0,
       "Draws": "44%"
@@ -117,11 +117,11 @@
       "Version": "2026.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2797,
+      "Elo": 2799,
       "Range": 34,
       "Matches": 292,
       "Score": "54%",
-      "AverageOpponentElo": 2712.0,
+      "AverageOpponentElo": 2714.0,
       "Draws": "31%"
     },
     {
