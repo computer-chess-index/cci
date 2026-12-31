@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Chris Wittington",
     "Home": null,
-    "Generated": "2026-12-30 09:56:11",
+    "Generated": "2026-12-31 05:58:41",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+ChessSystemTal+<version>&body=###%20Engine%20name%0AChessSystemTal%0A%0A###%20Version%0AExtreme",
     "LichessBot": null,
     "Protocol": "?",
@@ -21,7 +21,10 @@
     "Variants": "?",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "?",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": null,
+    "EndgameTablebases": null,
+    "OpeningBook": null
   },
   "Versions": [
     {
@@ -43,9 +46,9 @@
         {
           "Version": "Extreme",
           "Published": "2026-01-07",
-          "STC": 2850,
-          "LTC": 3100,
-          "VLTC": 3179,
+          "STC": 2851,
+          "LTC": 3101,
+          "VLTC": 3181,
           "Comment": null
         }
       ]
@@ -96,8 +99,8 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 3272,
-      "Range": 30,
-      "Matches": 354,
+      "Range": 29,
+      "Matches": 358,
       "Score": "48%",
       "AverageOpponentElo": 3287.0,
       "Draws": "38%"
@@ -106,12 +109,12 @@
       "Version": "Extreme",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 3179,
+      "Elo": 3181,
       "Range": 23,
-      "Matches": 574,
+      "Matches": 578,
       "Score": "53%",
-      "AverageOpponentElo": 3144.0,
-      "Draws": "44%"
+      "AverageOpponentElo": 3146.0,
+      "Draws": "45%"
     },
     {
       "Version": "Extreme",
@@ -139,7 +142,7 @@
       "Version": "Extreme",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3100,
+      "Elo": 3101,
       "Range": 23,
       "Matches": 600,
       "Score": "52%",
@@ -163,16 +166,16 @@
       "Variant": "P1",
       "Elo": 2998,
       "Range": 28,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "50%",
-      "AverageOpponentElo": 3001.0,
-      "Draws": "32%"
+      "AverageOpponentElo": 3002.0,
+      "Draws": "33%"
     },
     {
       "Version": "Extreme",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2850,
+      "Elo": 2851,
       "Range": 24,
       "Matches": 568,
       "Score": "49%",
