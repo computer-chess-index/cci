@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Sidhant Roymoulik",
     "Home": "https://github.com/Sidhant-Roymoulik/Lux",
-    "Generated": "2026-12-30 10:37:30",
+    "Generated": "2026-12-31 06:38:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Lux+<version>&body=###%20Engine%20name%0ALux%0A%0A###%20Version%0A5.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -111,9 +111,9 @@
         {
           "Version": "5.0",
           "Published": "2026-04-10",
-          "STC": 2215,
-          "LTC": 2564,
-          "VLTC": 2655,
+          "STC": 2217,
+          "LTC": 2561,
+          "VLTC": 2657,
           "Comment": null
         }
       ]
@@ -125,9 +125,9 @@
         {
           "Version": "5.0",
           "Published": "2026-04-10",
-          "STC": 2306,
-          "LTC": 2622,
-          "VLTC": 2759,
+          "STC": 2307,
+          "LTC": 2623,
+          "VLTC": 2754,
           "Comment": null
         }
       ]
@@ -163,18 +163,18 @@
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2759,
-      "Range": 33,
-      "Matches": 302,
-      "Score": "47%",
+      "Elo": 2754,
+      "Range": 32,
+      "Matches": 310,
+      "Score": "46%",
       "AverageOpponentElo": 2797.0,
-      "Draws": "36%"
+      "Draws": "35%"
     },
     {
       "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2655,
+      "Elo": 2657,
       "Range": 27,
       "Matches": 452,
       "Score": "51%",
@@ -196,22 +196,22 @@
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2622,
+      "Elo": 2623,
       "Range": 28,
       "Matches": 438,
       "Score": "48%",
-      "AverageOpponentElo": 2626.0,
+      "AverageOpponentElo": 2627.0,
       "Draws": "28%"
     },
     {
       "Version": "5.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2564,
-      "Range": 26,
-      "Matches": 532,
+      "Elo": 2561,
+      "Range": 25,
+      "Matches": 536,
       "Score": "51%",
-      "AverageOpponentElo": 2553.0,
+      "AverageOpponentElo": 2554.0,
       "Draws": "28%"
     },
     {
@@ -229,18 +229,18 @@
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2306,
+      "Elo": 2307,
       "Range": 33,
       "Matches": 316,
       "Score": "49%",
-      "AverageOpponentElo": 2309.0,
+      "AverageOpponentElo": 2310.0,
       "Draws": "29%"
     },
     {
       "Version": "5.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2215,
+      "Elo": 2217,
       "Range": 27,
       "Matches": 492,
       "Score": "49%",
