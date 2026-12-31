@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Tom Hyer",
     "Home": "https://github.com/TomHyer/Roc",
-    "Generated": "2026-12-31 07:03:51",
+    "Generated": "2026-12-31 09:37:05",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Roc+<version>&body=###%20Engine%20name%0ARoc%0A%0A###%20Version%0A1.11",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and Python",
     "LicenseType": null,
     "Platforms": "Windows",
     "Prebuilt": "Yes",
@@ -367,17 +367,6 @@
     {
       "Version": "1.12",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2661,
-      "Range": 34,
-      "Matches": 296,
-      "Score": "55%",
-      "AverageOpponentElo": 2619.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "1.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2704,
       "Range": 41,
@@ -385,6 +374,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2720.0,
       "Draws": "32%"
+    },
+    {
+      "Version": "1.12",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2661,
+      "Range": 34,
+      "Matches": 296,
+      "Score": "55%",
+      "AverageOpponentElo": 2619.0,
+      "Draws": "28%"
     },
     {
       "Version": "1.11",
@@ -455,17 +455,6 @@
     {
       "Version": "1.11",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2731,
-      "Range": 25,
-      "Matches": 498,
-      "Score": "49%",
-      "AverageOpponentElo": 2743.0,
-      "Draws": "37%"
-    },
-    {
-      "Version": "1.11",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2724,
       "Range": 33,
@@ -483,6 +472,28 @@
       "Matches": 378,
       "Score": "46%",
       "AverageOpponentElo": 2674.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "1.11",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2731,
+      "Range": 25,
+      "Matches": 498,
+      "Score": "49%",
+      "AverageOpponentElo": 2743.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "1.10",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2977,
+      "Range": 59,
+      "Matches": 104,
+      "Score": "58%",
+      "AverageOpponentElo": 2838.0,
       "Draws": "31%"
     },
     {
@@ -509,14 +520,14 @@
     },
     {
       "Version": "1.10",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2977,
-      "Range": 59,
-      "Matches": 104,
-      "Score": "58%",
-      "AverageOpponentElo": 2838.0,
-      "Draws": "31%"
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2966,
+      "Range": 28,
+      "Matches": 386,
+      "Score": "50%",
+      "AverageOpponentElo": 2966.0,
+      "Draws": "41%"
     },
     {
       "Version": "1.10",
@@ -542,14 +553,14 @@
     },
     {
       "Version": "1.10",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
-      "Elo": 2966,
-      "Range": 28,
-      "Matches": 386,
-      "Score": "50%",
-      "AverageOpponentElo": 2966.0,
-      "Draws": "41%"
+      "Elo": 2746,
+      "Range": 27,
+      "Matches": 446,
+      "Score": "53%",
+      "AverageOpponentElo": 2709.0,
+      "Draws": "38%"
     },
     {
       "Version": "1.10",
@@ -572,17 +583,6 @@
       "Score": "47%",
       "AverageOpponentElo": 2741.0,
       "Draws": "28%"
-    },
-    {
-      "Version": "1.10",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2746,
-      "Range": 27,
-      "Matches": 446,
-      "Score": "53%",
-      "AverageOpponentElo": 2709.0,
-      "Draws": "38%"
     }
   ],
   "TestConditions": {
