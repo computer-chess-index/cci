@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2026-12-30 10:20:25",
+    "Generated": "2026-12-31 06:21:23",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
     "LichessBot": null,
     "Protocol": "?",
@@ -74,6 +74,28 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 2560,
+      "Range": 27,
+      "Matches": 494,
+      "Score": "51%",
+      "AverageOpponentElo": 2534.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2630,
+      "Range": 28,
+      "Matches": 442,
+      "Score": "50%",
+      "AverageOpponentElo": 2619.0,
+      "Draws": "24%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2592,
       "Range": 13,
@@ -84,25 +106,25 @@
     },
     {
       "Version": "2021.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2628,
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2229,
       "Range": 28,
-      "Matches": 442,
-      "Score": "50%",
-      "AverageOpponentElo": 2618.0,
-      "Draws": "24%"
+      "Matches": 448,
+      "Score": "48%",
+      "AverageOpponentElo": 2244.0,
+      "Draws": "25%"
     },
     {
       "Version": "2021.12",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2564,
-      "Range": 27,
-      "Matches": 486,
-      "Score": "51%",
-      "AverageOpponentElo": 2533.0,
-      "Draws": "24%"
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2299,
+      "Range": 33,
+      "Matches": 328,
+      "Score": "50%",
+      "AverageOpponentElo": 2318.0,
+      "Draws": "22%"
     },
     {
       "Version": "2021.12",
@@ -113,28 +135,6 @@
       "Matches": 2152,
       "Score": "49%",
       "AverageOpponentElo": 2354.0,
-      "Draws": "25%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2298,
-      "Range": 33,
-      "Matches": 328,
-      "Score": "50%",
-      "AverageOpponentElo": 2317.0,
-      "Draws": "22%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 2228,
-      "Range": 28,
-      "Matches": 448,
-      "Score": "48%",
-      "AverageOpponentElo": 2242.0,
       "Draws": "25%"
     }
   ],
