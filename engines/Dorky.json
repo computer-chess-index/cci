@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Matt KcKnight",
     "Home": "https://github.com/matt-dot-net/dorky-release",
-    "Generated": "2026-12-31 06:08:06",
+    "Generated": "2026-12-31 08:41:15",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Dorky+<version>&body=###%20Engine%20name%0ADorky%0A%0A###%20Version%0A5.1",
     "LichessBot": null,
     "Protocol": "UCI, XBoard",
@@ -202,17 +202,6 @@
     {
       "Version": "5.2",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 2772,
-      "Range": 27,
-      "Matches": 432,
-      "Score": "49%",
-      "AverageOpponentElo": 2761.0,
-      "Draws": "36%"
-    },
-    {
-      "Version": "5.2",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 2854,
       "Range": 37,
@@ -223,14 +212,14 @@
     },
     {
       "Version": "5.2",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2654,
+      "Elo": 2772,
       "Range": 27,
-      "Matches": 428,
+      "Matches": 432,
       "Score": "49%",
-      "AverageOpponentElo": 2664.0,
-      "Draws": "34%"
+      "AverageOpponentElo": 2761.0,
+      "Draws": "36%"
     },
     {
       "Version": "5.2",
@@ -245,14 +234,14 @@
     },
     {
       "Version": "5.2",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2186,
-      "Range": 30,
-      "Matches": 374,
-      "Score": "48%",
-      "AverageOpponentElo": 2198.0,
-      "Draws": "27%"
+      "Elo": 2654,
+      "Range": 27,
+      "Matches": 428,
+      "Score": "49%",
+      "AverageOpponentElo": 2664.0,
+      "Draws": "34%"
     },
     {
       "Version": "5.2",
@@ -266,15 +255,15 @@
       "Draws": "30%"
     },
     {
-      "Version": "5.1",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "T1",
-      "Elo": 2747,
-      "Range": 31,
-      "Matches": 322,
-      "Score": "51%",
-      "AverageOpponentElo": 2736.0,
-      "Draws": "37%"
+      "Version": "5.2",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2186,
+      "Range": 30,
+      "Matches": 374,
+      "Score": "48%",
+      "AverageOpponentElo": 2198.0,
+      "Draws": "27%"
     },
     {
       "Version": "5.1",
@@ -300,14 +289,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
-      "Elo": 2651,
+      "Elo": 2747,
       "Range": 31,
-      "Matches": 338,
-      "Score": "52%",
-      "AverageOpponentElo": 2631.0,
-      "Draws": "30%"
+      "Matches": 322,
+      "Score": "51%",
+      "AverageOpponentElo": 2736.0,
+      "Draws": "37%"
     },
     {
       "Version": "5.1",
@@ -333,14 +322,14 @@
     },
     {
       "Version": "5.1",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
-      "Elo": 2314,
-      "Range": 37,
-      "Matches": 236,
-      "Score": "50%",
-      "AverageOpponentElo": 2310.0,
-      "Draws": "34%"
+      "Elo": 2651,
+      "Range": 31,
+      "Matches": 338,
+      "Score": "52%",
+      "AverageOpponentElo": 2631.0,
+      "Draws": "30%"
     },
     {
       "Version": "5.1",
@@ -363,6 +352,17 @@
       "Score": "48%",
       "AverageOpponentElo": 2192.0,
       "Draws": "27%"
+    },
+    {
+      "Version": "5.1",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2314,
+      "Range": 37,
+      "Matches": 236,
+      "Score": "50%",
+      "AverageOpponentElo": 2310.0,
+      "Draws": "34%"
     },
     {
       "Version": "5.0",
