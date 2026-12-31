@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Domig Franziskus, Lipidiris Panayotis, Petrik Radoslav, Tuong Thai Gia",
     "Home": "https://github.com/fdomig/chess-at-nite",
-    "Generated": "2026-12-30 09:52:45",
+    "Generated": "2026-12-31 05:55:31",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-At-Nite+<version>&body=###%20Engine%20name%0AChess-At-Nite%0A%0A###%20Version%0A",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -21,7 +21,10 @@
     "Variants": "standard chess only",
     "SearchAlgorithm": "?",
     "EvaluationMethod": "HCE",
-    "NeuralNetwork": "?"
+    "NeuralNetwork": "?",
+    "Learning": "No",
+    "EndgameTablebases": "No",
+    "OpeningBook": "Yes, external file"
   },
   "Versions": [],
   "Ratings": {
