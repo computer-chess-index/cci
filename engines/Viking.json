@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Dario Pendic",
     "Home": "https://github.com/nbqofficial/viking",
-    "Generated": "2026-12-31 07:25:43",
+    "Generated": "2026-12-31 09:58:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Viking+<version>&body=###%20Engine%20name%0AViking%0A%0A###%20Version%0AR5",
     "LichessBot": "https://lichess.org/@/VikingNNUE",
     "Protocol": "UCI",
@@ -14,7 +14,7 @@
     "AIUsage": null,
     "Origins": null,
     "OpenSource": "?",
-    "ProgrammingLanguages": "C++",
+    "ProgrammingLanguages": "C++ and JavaScript",
     "LicenseType": null,
     "Platforms": "?",
     "Prebuilt": "Yes",
@@ -191,6 +191,17 @@
     {
       "Version": "R5",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 1797,
+      "Range": 28,
+      "Matches": 446,
+      "Score": "46%",
+      "AverageOpponentElo": 1848.0,
+      "Draws": "29%"
+    },
+    {
+      "Version": "R5",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 1929,
       "Range": 26,
@@ -209,17 +220,6 @@
       "Score": "49%",
       "AverageOpponentElo": 1887.0,
       "Draws": "24%"
-    },
-    {
-      "Version": "R5",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "E1",
-      "Elo": 1797,
-      "Range": 28,
-      "Matches": 446,
-      "Score": "46%",
-      "AverageOpponentElo": 1848.0,
-      "Draws": "29%"
     },
     {
       "Version": "R4",
