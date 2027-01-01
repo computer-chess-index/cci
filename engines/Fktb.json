@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Landon Peng",
     "Home": "https://github.com/lunbun/fktb",
-    "Generated": "2026-12-31 08:48:37",
+    "Generated": "2027-01-01 06:13:49",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Fktb+<version>&body=###%20Engine%20name%0AFktb%0A%0A###%20Version%0A0.0.77",
     "LichessBot": "https://lichess.org/@/frogskittens_thebot",
     "Protocol": "UCI",
@@ -69,14 +69,14 @@
           "Version": "0.0.77",
           "Published": "2026-01-18",
           "STC": 1863,
-          "LTC": 2128,
-          "VLTC": 2206,
+          "LTC": 2129,
+          "VLTC": 2207,
           "Comment": null
         },
         {
           "Version": "0.0.76",
           "Published": "2026-01-05",
-          "STC": 1827,
+          "STC": 1829,
           "LTC": 2111,
           "VLTC": 2241,
           "Comment": null
@@ -110,17 +110,6 @@
     {
       "Version": "0.0.77",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "P1",
-      "Elo": 2206,
-      "Range": 37,
-      "Matches": 258,
-      "Score": "49%",
-      "AverageOpponentElo": 2219.0,
-      "Draws": "28%"
-    },
-    {
-      "Version": "0.0.77",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 2114,
       "Range": 28,
@@ -142,14 +131,14 @@
     },
     {
       "Version": "0.0.77",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2128,
-      "Range": 34,
-      "Matches": 308,
-      "Score": "44%",
-      "AverageOpponentElo": 2206.0,
-      "Draws": "26%"
+      "Elo": 2207,
+      "Range": 37,
+      "Matches": 258,
+      "Score": "49%",
+      "AverageOpponentElo": 2219.0,
+      "Draws": "28%"
     },
     {
       "Version": "0.0.77",
@@ -175,14 +164,14 @@
     },
     {
       "Version": "0.0.77",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1863,
-      "Range": 37,
-      "Matches": 252,
-      "Score": "51%",
-      "AverageOpponentElo": 1867.0,
-      "Draws": "27%"
+      "Elo": 2129,
+      "Range": 34,
+      "Matches": 308,
+      "Score": "44%",
+      "AverageOpponentElo": 2206.0,
+      "Draws": "26%"
     },
     {
       "Version": "0.0.77",
@@ -192,7 +181,7 @@
       "Range": 28,
       "Matches": 444,
       "Score": "49%",
-      "AverageOpponentElo": 1732.0,
+      "AverageOpponentElo": 1731.0,
       "Draws": "28%"
     },
     {
@@ -204,6 +193,17 @@
       "Matches": 740,
       "Score": "50%",
       "AverageOpponentElo": 1856.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "0.0.77",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 1863,
+      "Range": 37,
+      "Matches": 252,
+      "Score": "51%",
+      "AverageOpponentElo": 1867.0,
       "Draws": "27%"
     },
     {
@@ -269,7 +269,7 @@
       "Range": 45,
       "Matches": 176,
       "Score": "51%",
-      "AverageOpponentElo": 2017.0,
+      "AverageOpponentElo": 2016.0,
       "Draws": "28%"
     },
     {
@@ -287,12 +287,12 @@
       "Version": "0.0.76",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1827,
-      "Range": 47,
-      "Matches": 166,
+      "Elo": 1829,
+      "Range": 46,
+      "Matches": 170,
       "Score": "45%",
-      "AverageOpponentElo": 1904.0,
-      "Draws": "23%"
+      "AverageOpponentElo": 1902.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.0.76",
@@ -353,16 +353,16 @@
       },
       "P1": {
         "STC": [
-          1827,
+          1829,
           1863
         ],
         "LTC": [
           2111,
-          2128
+          2129
         ],
         "VLTC": [
           2241,
-          2206
+          2207
         ]
       }
     },
