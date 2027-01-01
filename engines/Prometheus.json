@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Gisi Alex",
     "Home": "https://github.com/AlexGisi/prometheus-chess",
-    "Generated": "2026-12-31 09:31:10",
+    "Generated": "2027-01-01 06:54:44",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Prometheus+<version>&body=###%20Engine%20name%0APrometheus%0A%0A###%20Version%0A0.2.1",
     "LichessBot": "https://lichess.org/@/prometheus-bot",
     "Protocol": "UCI",
@@ -65,7 +65,7 @@
         {
           "Version": "0.2.1",
           "Published": "2025-08-18",
-          "STC": 1386,
+          "STC": 1388,
           "LTC": 1509,
           "VLTC": 1617,
           "Comment": null
@@ -137,11 +137,11 @@
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 1509,
-      "Range": 38,
-      "Matches": 250,
+      "Range": 37,
+      "Matches": 254,
       "Score": "46%",
-      "AverageOpponentElo": 1547.0,
-      "Draws": "21%"
+      "AverageOpponentElo": 1546.0,
+      "Draws": "20%"
     },
     {
       "Version": "0.2.1",
@@ -169,7 +169,7 @@
       "Version": "0.2.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1386,
+      "Elo": 1388,
       "Range": 38,
       "Matches": 274,
       "Score": "53%",
