@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Daniel Feigin",
     "Home": "https://github.com/fatcatsat6/shahmat",
-    "Generated": "2026-12-31 09:42:33",
+    "Generated": "2027-01-01 07:05:34",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Shahmat+<version>&body=###%20Engine%20name%0AShahmat%0A%0A###%20Version%0A0.2.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -28,6 +28,11 @@
   },
   "Versions": [
     {
+      "Version": "0.3.0",
+      "Published": "2026-12-31",
+      "Comment": null
+    },
+    {
       "Version": "0.2.0",
       "Published": "2026-12-04",
       "Comment": null
@@ -46,9 +51,9 @@
         {
           "Version": "0.2.0",
           "Published": "2026-12-04",
-          "STC": 2282,
-          "LTC": 2642,
-          "VLTC": 2719,
+          "STC": 2280,
+          "LTC": 2635,
+          "VLTC": 2722,
           "Comment": null
         }
       ]
@@ -60,9 +65,9 @@
         {
           "Version": "0.2.0",
           "Published": "2026-12-04",
-          "STC": 2396,
-          "LTC": 2720,
-          "VLTC": 2790,
+          "STC": 2398,
+          "LTC": 2723,
+          "VLTC": 2796,
           "Comment": null
         }
       ]
@@ -78,20 +83,20 @@
       "Version": "0.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 2790,
-      "Range": 45,
-      "Matches": 144,
+      "Elo": 2796,
+      "Range": 43,
+      "Matches": 164,
       "Score": "52%",
-      "AverageOpponentElo": 2772.0,
-      "Draws": "44%"
+      "AverageOpponentElo": 2776.0,
+      "Draws": "42%"
     },
     {
       "Version": "0.2.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 2719,
+      "Elo": 2722,
       "Range": 31,
-      "Matches": 320,
+      "Matches": 324,
       "Score": "52%",
       "AverageOpponentElo": 2699.0,
       "Draws": "39%"
@@ -100,45 +105,45 @@
       "Version": "0.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2720,
+      "Elo": 2723,
       "Range": 35,
-      "Matches": 264,
+      "Matches": 268,
       "Score": "54%",
-      "AverageOpponentElo": 2684.0,
+      "AverageOpponentElo": 2687.0,
       "Draws": "32%"
     },
     {
       "Version": "0.2.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2642,
-      "Range": 34,
-      "Matches": 272,
+      "Elo": 2635,
+      "Range": 33,
+      "Matches": 296,
       "Score": "51%",
-      "AverageOpponentElo": 2624.0,
-      "Draws": "39%"
+      "AverageOpponentElo": 2623.0,
+      "Draws": "38%"
     },
     {
       "Version": "0.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2396,
+      "Elo": 2398,
       "Range": 42,
-      "Matches": 176,
+      "Matches": 180,
       "Score": "48%",
-      "AverageOpponentElo": 2414.0,
-      "Draws": "34%"
+      "AverageOpponentElo": 2415.0,
+      "Draws": "33%"
     },
     {
       "Version": "0.2.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2282,
+      "Elo": 2280,
       "Range": 41,
-      "Matches": 198,
+      "Matches": 202,
       "Score": "50%",
       "AverageOpponentElo": 2283.0,
-      "Draws": "29%"
+      "Draws": "28%"
     }
   ],
   "TestConditions": {
