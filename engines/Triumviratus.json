@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Francesco Torsello",
     "Home": "https://github.com/Tors3/Triumviratus",
-    "Generated": "2026-12-31 09:55:43",
+    "Generated": "2027-01-01 07:18:18",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Triumviratus+<version>&body=###%20Engine%20name%0ATriumviratus%0A%0A###%20Version%0A8.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -125,9 +125,9 @@
         {
           "Version": "8.0",
           "Published": "2026-09-30",
-          "STC": 3583,
+          "STC": 3584,
           "LTC": 3742,
-          "VLTC": 3756,
+          "VLTC": 3757,
           "Comment": null
         }
       ]
@@ -143,11 +143,11 @@
       "Version": "8.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3756,
+      "Elo": 3757,
       "Range": 32,
       "Matches": 254,
       "Score": "60%",
-      "AverageOpponentElo": 3600.0,
+      "AverageOpponentElo": 3602.0,
       "Draws": "77%"
     },
     {
@@ -158,7 +158,7 @@
       "Range": 18,
       "Matches": 768,
       "Score": "55%",
-      "AverageOpponentElo": 3575.0,
+      "AverageOpponentElo": 3573.0,
       "Draws": "86%"
     },
     {
@@ -169,7 +169,7 @@
       "Range": 32,
       "Matches": 270,
       "Score": "61%",
-      "AverageOpponentElo": 3456.0,
+      "AverageOpponentElo": 3457.0,
       "Draws": "75%"
     },
     {
@@ -178,7 +178,7 @@
       "Variant": "E1",
       "Elo": 3627,
       "Range": 17,
-      "Matches": 810,
+      "Matches": 814,
       "Score": "56%",
       "AverageOpponentElo": 3507.0,
       "Draws": "84%"
@@ -187,11 +187,11 @@
       "Version": "8.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3583,
+      "Elo": 3584,
       "Range": 33,
       "Matches": 276,
       "Score": "63%",
-      "AverageOpponentElo": 3171.0,
+      "AverageOpponentElo": 3173.0,
       "Draws": "64%"
     },
     {
@@ -199,10 +199,10 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 3494,
-      "Range": 25,
-      "Matches": 470,
+      "Range": 24,
+      "Matches": 474,
       "Score": "60%",
-      "AverageOpponentElo": 3193.0,
+      "AverageOpponentElo": 3194.0,
       "Draws": "67%"
     }
   ],
