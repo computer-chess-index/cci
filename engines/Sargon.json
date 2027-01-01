@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "D. Spracklen, K. Spracklen, B. Forster",
     "Home": "https://github.com/billforsternz/retro-sargon",
-    "Generated": "2026-12-31 09:40:26",
+    "Generated": "2027-01-01 07:03:32",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Sargon+<version>&body=###%20Engine%20name%0ASargon%0A%0A###%20Version%0A1.01c",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -62,8 +62,8 @@
           "Version": "1.01c",
           "Published": "2026-12-02",
           "STC": 873,
-          "LTC": 1141,
-          "VLTC": 1291,
+          "LTC": 1139,
+          "VLTC": 1289,
           "Comment": null
         }
       ]
@@ -75,7 +75,7 @@
         {
           "Version": "1.01c",
           "Published": "2026-12-02",
-          "STC": 1045,
+          "STC": 1046,
           "LTC": 1126,
           "VLTC": 1154,
           "Comment": null
@@ -104,11 +104,11 @@
       "Version": "1.01c",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1291,
+      "Elo": 1289,
       "Range": 58,
       "Matches": 116,
       "Score": "39%",
-      "AverageOpponentElo": 1428.0,
+      "AverageOpponentElo": 1427.0,
       "Draws": "21%"
     },
     {
@@ -126,7 +126,7 @@
       "Version": "1.01c",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1141,
+      "Elo": 1139,
       "Range": 62,
       "Matches": 110,
       "Score": "38%",
@@ -137,7 +137,7 @@
       "Version": "1.01c",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 1045,
+      "Elo": 1046,
       "Range": 68,
       "Matches": 96,
       "Score": "34%",
