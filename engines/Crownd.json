@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Thomas Huijbregts",
     "Home": "https://github.com/thomashuijbregts/Crownd",
-    "Generated": "2026-12-31 08:36:32",
+    "Generated": "2027-01-01 06:02:09",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Crownd+<version>&body=###%20Engine%20name%0ACrownd%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -42,7 +42,7 @@
           "Version": "1.0",
           "Published": "2026-11-17",
           "STC": 3378,
-          "LTC": 3576,
+          "LTC": 3575,
           "VLTC": 3609,
           "Comment": null
         }
@@ -55,9 +55,9 @@
         {
           "Version": "1.0",
           "Published": "2026-11-17",
-          "STC": 3509,
-          "LTC": 3648,
-          "VLTC": 3688,
+          "STC": 3510,
+          "LTC": 3649,
+          "VLTC": 3690,
           "Comment": null
         }
       ]
@@ -73,11 +73,11 @@
       "Version": "1.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3688,
+      "Elo": 3690,
       "Range": 32,
       "Matches": 258,
       "Score": "62%",
-      "AverageOpponentElo": 3526.0,
+      "AverageOpponentElo": 3528.0,
       "Draws": "73%"
     },
     {
@@ -88,25 +88,25 @@
       "Range": 25,
       "Matches": 450,
       "Score": "64%",
-      "AverageOpponentElo": 3353.0,
+      "AverageOpponentElo": 3352.0,
       "Draws": "68%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3648,
+      "Elo": 3649,
       "Range": 36,
       "Matches": 208,
       "Score": "62%",
-      "AverageOpponentElo": 3464.0,
+      "AverageOpponentElo": 3465.0,
       "Draws": "74%"
     },
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3576,
+      "Elo": 3575,
       "Range": 24,
       "Matches": 496,
       "Score": "63%",
@@ -117,12 +117,12 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3509,
-      "Range": 33,
-      "Matches": 242,
+      "Elo": 3510,
+      "Range": 32,
+      "Matches": 246,
       "Score": "58%",
-      "AverageOpponentElo": 3389.0,
-      "Draws": "75%"
+      "AverageOpponentElo": 3391.0,
+      "Draws": "76%"
     },
     {
       "Version": "1.0",
