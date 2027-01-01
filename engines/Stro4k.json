@@ -4,8 +4,8 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/ONE-RANDOM-HUMAN/STRO4K",
-    "Generated": "2026-12-31 09:49:28",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stro4k+<version>&body=###%20Engine%20name%0AStro4k%0A%0A###%20Version%0A",
+    "Generated": "2027-01-01 07:12:15",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Stro4k+<version>&body=###%20Engine%20name%0AStro4k%0A%0A###%20Version%0A6.0",
     "LichessBot": null,
     "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/ONE-RANDOM-HUMAN/STRO4K/master/logo.png",
@@ -67,12 +67,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "6.0",
+          "Published": "2026-12-13",
+          "STC": 2229,
+          "LTC": 2654,
+          "VLTC": 2820,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "6.0",
+          "Published": "2026-12-13",
+          "STC": 2315,
+          "LTC": 2739,
+          "VLTC": 2889,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -83,25 +101,69 @@
   "DetailedEvaluationResults": [
     {
       "Version": "6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2889,
+      "Range": 69,
+      "Matches": 66,
+      "Score": "52%",
+      "AverageOpponentElo": 2874.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2820,
+      "Range": 40,
+      "Matches": 212,
+      "Score": "55%",
+      "AverageOpponentElo": 2765.0,
+      "Draws": "34%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2739,
+      "Range": 60,
+      "Matches": 92,
+      "Score": "49%",
+      "AverageOpponentElo": 2743.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "6.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2627,
-      "Range": 186,
-      "Matches": 8,
-      "Score": "69%",
-      "AverageOpponentElo": 2495.0,
-      "Draws": "38%"
+      "Elo": 2654,
+      "Range": 59,
+      "Matches": 96,
+      "Score": "55%",
+      "AverageOpponentElo": 2610.0,
+      "Draws": "27%"
+    },
+    {
+      "Version": "6.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2315,
+      "Range": 84,
+      "Matches": 48,
+      "Score": "45%",
+      "AverageOpponentElo": 2371.0,
+      "Draws": "27%"
     },
     {
       "Version": "6.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2310,
-      "Range": 189,
-      "Matches": 8,
-      "Score": "50%",
-      "AverageOpponentElo": 2315.0,
-      "Draws": "25%"
+      "Elo": 2229,
+      "Range": 55,
+      "Matches": 112,
+      "Score": "44%",
+      "AverageOpponentElo": 2287.0,
+      "Draws": "26%"
     }
   ],
   "TestConditions": {
