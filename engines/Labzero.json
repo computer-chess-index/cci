@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/carlok/labzero",
-    "Generated": "2026-12-31 09:07:19",
+    "Generated": "2027-01-01 06:32:04",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Labzero+<version>&body=###%20Engine%20name%0ALabzero%0A%0A###%20Version%0A",
     "LichessBot": "https://lichess.org/@/LabZeroBot0",
     "Protocol": "UCI",
@@ -27,6 +27,11 @@
     "OpeningBook": "Yes, external file: options: OwnBook, BookFile"
   },
   "Versions": [
+    {
+      "Version": "0.9.0",
+      "Published": "2026-12-31",
+      "Comment": null
+    },
     {
       "Version": "0.8.0",
       "Published": "2026-12-29",
