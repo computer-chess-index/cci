@@ -4,8 +4,8 @@
     "Aliases": null,
     "Author": "Joachim Enggard Nebel",
     "Home": "https://github.com/JENebel/Cadabra",
-    "Generated": "2026-12-31 08:24:29",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadabra+<version>&body=###%20Engine%20name%0ACadabra%0A%0A###%20Version%0A",
+    "Generated": "2027-01-01 05:50:29",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cadabra+<version>&body=###%20Engine%20name%0ACadabra%0A%0A###%20Version%0A3.0.0",
     "LichessBot": "https://lichess.org/@/CadabraBot",
     "Protocol": "UCI",
     "Logo": null,
@@ -57,12 +57,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "3.0.0",
+          "Published": "2026-12-21",
+          "STC": 2518,
+          "LTC": 2735,
+          "VLTC": 2795,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "3.0.0",
+          "Published": "2026-12-21",
+          "STC": 2552,
+          "LTC": 2785,
+          "VLTC": 2936,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -73,25 +91,69 @@
   "DetailedEvaluationResults": [
     {
       "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 2936,
+      "Range": 59,
+      "Matches": 90,
+      "Score": "47%",
+      "AverageOpponentElo": 2955.0,
+      "Draws": "37%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 2795,
+      "Range": 49,
+      "Matches": 144,
+      "Score": "61%",
+      "AverageOpponentElo": 2672.0,
+      "Draws": "31%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 2785,
+      "Range": 66,
+      "Matches": 70,
+      "Score": "47%",
+      "AverageOpponentElo": 2799.0,
+      "Draws": "40%"
+    },
+    {
+      "Version": "3.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2607,
-      "Range": 174,
-      "Matches": 8,
-      "Score": "69%",
-      "AverageOpponentElo": 2495.0,
-      "Draws": "63%"
+      "Elo": 2735,
+      "Range": 46,
+      "Matches": 148,
+      "Score": "56%",
+      "AverageOpponentElo": 2685.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "3.0.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2552,
+      "Range": 61,
+      "Matches": 88,
+      "Score": "43%",
+      "AverageOpponentElo": 2619.0,
+      "Draws": "31%"
     },
     {
       "Version": "3.0.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2363,
-      "Range": 250,
-      "Matches": 4,
-      "Score": "38%",
+      "Elo": 2518,
+      "Range": 48,
+      "Matches": 140,
+      "Score": "57%",
       "AverageOpponentElo": 2454.0,
-      "Draws": "25%"
+      "Draws": "32%"
     }
   ],
   "TestConditions": {
