@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Gregory Lenoir",
     "Home": "https://github.com/Glenoir73/GrandRoque",
-    "Generated": "2026-12-31 08:54:18",
+    "Generated": "2027-01-01 06:19:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Grandroque+<version>&body=###%20Engine%20name%0AGrandroque%0A%0A###%20Version%0A8.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -42,7 +42,7 @@
           "Version": "8.4",
           "Published": "2026-12-19",
           "STC": 3206,
-          "LTC": 3425,
+          "LTC": 3426,
           "VLTC": 3492,
           "Comment": null
         }
@@ -55,9 +55,9 @@
         {
           "Version": "8.4",
           "Published": "2026-12-19",
-          "STC": 3347,
-          "LTC": 3549,
-          "VLTC": 3544,
+          "STC": 3348,
+          "LTC": 3551,
+          "VLTC": 3545,
           "Comment": null
         }
       ]
@@ -73,11 +73,11 @@
       "Version": "8.4",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3544,
+      "Elo": 3545,
       "Range": 82,
       "Matches": 44,
       "Score": "67%",
-      "AverageOpponentElo": 3335.0,
+      "AverageOpponentElo": 3336.0,
       "Draws": "61%"
     },
     {
@@ -85,31 +85,31 @@
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
       "Elo": 3492,
-      "Range": 37,
-      "Matches": 188,
-      "Score": "57%",
-      "AverageOpponentElo": 3399.0,
-      "Draws": "72%"
+      "Range": 36,
+      "Matches": 196,
+      "Score": "56%",
+      "AverageOpponentElo": 3403.0,
+      "Draws": "73%"
     },
     {
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3549,
+      "Elo": 3551,
       "Range": 88,
       "Matches": 40,
       "Score": "70%",
-      "AverageOpponentElo": 3283.0,
+      "AverageOpponentElo": 3285.0,
       "Draws": "60%"
     },
     {
       "Version": "8.4",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 3425,
+      "Elo": 3426,
       "Range": 31,
-      "Matches": 260,
-      "Score": "53%",
+      "Matches": 264,
+      "Score": "54%",
       "AverageOpponentElo": 3387.0,
       "Draws": "76%"
     },
@@ -117,11 +117,11 @@
       "Version": "8.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3347,
+      "Elo": 3348,
       "Range": 75,
       "Matches": 48,
       "Score": "53%",
-      "AverageOpponentElo": 3267.0,
+      "AverageOpponentElo": 3268.0,
       "Draws": "65%"
     },
     {
