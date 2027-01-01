@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Mikko Aarnos",
     "Home": "https://github.com/mAarnos/Hakkapeliitta",
-    "Generated": "2026-12-31 08:55:47",
+    "Generated": "2027-01-01 06:20:52",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Hakkapeliitta+<version>&body=###%20Engine%20name%0AHakkapeliitta%0A%0A###%20Version%0A3.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -74,13 +74,24 @@
     {
       "Version": "3.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "T1",
+      "Elo": 2800,
+      "Range": 13,
+      "Matches": 1892,
+      "Score": "48%",
+      "AverageOpponentElo": 2820.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "3.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
       "Elo": 2844,
       "Range": 29,
-      "Matches": 424,
+      "Matches": 428,
       "Score": "54%",
-      "AverageOpponentElo": 2795.0,
-      "Draws": "28%"
+      "AverageOpponentElo": 2796.0,
+      "Draws": "29%"
     },
     {
       "Version": "3.0",
@@ -90,19 +101,8 @@
       "Range": 26,
       "Matches": 500,
       "Score": "50%",
-      "AverageOpponentElo": 2715.0,
+      "AverageOpponentElo": 2714.0,
       "Draws": "30%"
-    },
-    {
-      "Version": "3.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "T1",
-      "Elo": 2800,
-      "Range": 13,
-      "Matches": 1892,
-      "Score": "48%",
-      "AverageOpponentElo": 2820.0,
-      "Draws": "33%"
     },
     {
       "Version": "3.0",
@@ -120,11 +120,11 @@
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
       "Elo": 2543,
-      "Range": 33,
-      "Matches": 334,
-      "Score": "48%",
-      "AverageOpponentElo": 2577.0,
-      "Draws": "26%"
+      "Range": 32,
+      "Matches": 350,
+      "Score": "47%",
+      "AverageOpponentElo": 2585.0,
+      "Draws": "25%"
     },
     {
       "Version": "3.0",
