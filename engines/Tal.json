@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Chris Whittington",
     "Home": "https://github.com/ChrisWhittington/Chess-System-Tal-NNUE-2",
-    "Generated": "2026-12-31 09:51:18",
+    "Generated": "2027-01-01 07:13:58",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Tal+<version>&body=###%20Engine%20name%0ATal%0A%0A###%20Version%0A2.07",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -75,9 +75,9 @@
         {
           "Version": "2.07",
           "Published": "2026-06-20",
-          "STC": 3312,
-          "LTC": 3502,
-          "VLTC": 3551,
+          "STC": 3313,
+          "LTC": 3503,
+          "VLTC": 3552,
           "Comment": null
         }
       ]
@@ -113,11 +113,11 @@
       "Version": "2.07",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3551,
+      "Elo": 3552,
       "Range": 31,
       "Matches": 246,
       "Score": "51%",
-      "AverageOpponentElo": 3542.0,
+      "AverageOpponentElo": 3544.0,
       "Draws": "77%"
     },
     {
@@ -146,11 +146,11 @@
       "Version": "2.07",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 3502,
+      "Elo": 3503,
       "Range": 29,
       "Matches": 290,
       "Score": "49%",
-      "AverageOpponentElo": 3507.0,
+      "AverageOpponentElo": 3509.0,
       "Draws": "81%"
     },
     {
@@ -161,7 +161,7 @@
       "Range": 22,
       "Matches": 514,
       "Score": "48%",
-      "AverageOpponentElo": 3426.0,
+      "AverageOpponentElo": 3425.0,
       "Draws": "76%"
     },
     {
@@ -179,11 +179,11 @@
       "Version": "2.07",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 3312,
+      "Elo": 3313,
       "Range": 27,
       "Matches": 364,
       "Score": "49%",
-      "AverageOpponentElo": 3318.0,
+      "AverageOpponentElo": 3320.0,
       "Draws": "64%"
     },
     {
@@ -192,10 +192,10 @@
       "Variant": "E1",
       "Elo": 3156,
       "Range": 22,
-      "Matches": 568,
+      "Matches": 572,
       "Score": "47%",
       "AverageOpponentElo": 3177.0,
-      "Draws": "58%"
+      "Draws": "59%"
     }
   ],
   "TestConditions": {
