@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Tom Cant",
     "Home": "https://github.com/tomcant/chess-rs",
-    "Generated": "2026-12-31 08:29:17",
+    "Generated": "2027-01-01 05:55:06",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Chess-rs+<version>&body=###%20Engine%20name%0AChess-rs%0A%0A###%20Version%0A0.7.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -101,7 +101,7 @@
           "Published": "2025-11-11",
           "STC": 1584,
           "LTC": 1809,
-          "VLTC": 1862,
+          "VLTC": 1867,
           "Comment": null
         }
       ]
@@ -163,17 +163,6 @@
     {
       "Version": "0.7.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
-      "Variant": "E1",
-      "Elo": 1898,
-      "Range": 31,
-      "Matches": 371,
-      "Score": "51%",
-      "AverageOpponentElo": 1906.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "0.7.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "T1",
       "Elo": 2028,
       "Range": 24,
@@ -195,13 +184,13 @@
     },
     {
       "Version": "0.7.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1837,
-      "Range": 29,
-      "Matches": 428,
+      "Elo": 1898,
+      "Range": 31,
+      "Matches": 371,
       "Score": "51%",
-      "AverageOpponentElo": 1843.0,
+      "AverageOpponentElo": 1906.0,
       "Draws": "24%"
     },
     {
@@ -225,6 +214,17 @@
       "Score": "48%",
       "AverageOpponentElo": 1959.0,
       "Draws": "18%"
+    },
+    {
+      "Version": "0.7.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 1837,
+      "Range": 29,
+      "Matches": 428,
+      "Score": "51%",
+      "AverageOpponentElo": 1843.0,
+      "Draws": "24%"
     },
     {
       "Version": "0.7.0",
@@ -285,12 +285,12 @@
       "Version": "0.6.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1862,
+      "Elo": 1867,
       "Range": 42,
-      "Matches": 216,
+      "Matches": 220,
       "Score": "49%",
       "AverageOpponentElo": 1860.0,
-      "Draws": "18%"
+      "Draws": "19%"
     },
     {
       "Version": "0.6.0",
@@ -433,7 +433,7 @@
           1837
         ],
         "VLTC": [
-          1862,
+          1867,
           1898
         ]
       },
