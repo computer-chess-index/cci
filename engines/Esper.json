@@ -4,8 +4,8 @@
     "Aliases": null,
     "Author": "Peter Tran",
     "Home": "https://github.com/proc/Esper",
-    "Generated": "2027-01-01 06:10:59",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Esper+<version>&body=###%20Engine%20name%0AEsper%0A%0A###%20Version%0A",
+    "Generated": "2027-01-02 06:10:44",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Esper+<version>&body=###%20Engine%20name%0AEsper%0A%0A###%20Version%0A4.2.4",
     "LichessBot": null,
     "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/proc/Esper/main/esper.svg",
@@ -237,12 +237,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "4.2.4",
+          "Published": "2026-12-28",
+          "STC": 3262,
+          "LTC": 3618,
+          "VLTC": 3563,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "4.2.4",
+          "Published": "2026-12-28",
+          "STC": 3576,
+          "LTC": 3679,
+          "VLTC": 3650,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -250,7 +268,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "4.2.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3650,
+      "Range": 227,
+      "Matches": 12,
+      "Score": "92%",
+      "AverageOpponentElo": 3060.0,
+      "Draws": "17%"
+    },
+    {
+      "Version": "4.2.4",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3563,
+      "Range": 176,
+      "Matches": 24,
+      "Score": "90%",
+      "AverageOpponentElo": 2919.0,
+      "Draws": "13%"
+    },
+    {
+      "Version": "4.2.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3679,
+      "Range": 113,
+      "Matches": 32,
+      "Score": "81%",
+      "AverageOpponentElo": 3291.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "4.2.4",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3618,
+      "Range": 60,
+      "Matches": 72,
+      "Score": "59%",
+      "AverageOpponentElo": 3460.0,
+      "Draws": "76%"
+    },
+    {
+      "Version": "4.2.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3576,
+      "Range": 120,
+      "Matches": 28,
+      "Score": "75%",
+      "AverageOpponentElo": 3189.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "4.2.4",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3262,
+      "Range": 174,
+      "Matches": 20,
+      "Score": "90%",
+      "AverageOpponentElo": 2747.0,
+      "Draws": "20%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
