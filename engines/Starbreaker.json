@@ -4,8 +4,8 @@
     "Aliases": "Stardust",
     "Author": "Farzeen Ilyas Zargar",
     "Home": "https://github.com/farilyaz/Stardust",
-    "Generated": "2027-01-01 07:10:57",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Starbreaker+<version>&body=###%20Engine%20name%0AStarbreaker%0A%0A###%20Version%0A1.0.0",
+    "Generated": "2027-01-02 07:11:03",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Starbreaker+<version>&body=###%20Engine%20name%0AStarbreaker%0A%0A###%20Version%0A5.0",
     "LichessBot": null,
     "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/farilyaz/Stardust/main/assets/stardust-logo-black.png",
@@ -49,6 +49,14 @@
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
       "Entries": [
         {
+          "Version": "5.0",
+          "Published": "2026-12-30",
+          "STC": 3114,
+          "LTC": 3318,
+          "VLTC": 3472,
+          "Comment": null
+        },
+        {
           "Version": "1.0.0",
           "Published": "2026-12-12",
           "STC": 2874,
@@ -62,6 +70,14 @@
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
       "Entries": [
+        {
+          "Version": "5.0",
+          "Published": "2026-12-30",
+          "STC": 3224,
+          "LTC": 3575,
+          "VLTC": 3463,
+          "Comment": null
+        },
         {
           "Version": "1.0.0",
           "Published": "2026-12-12",
@@ -80,15 +96,70 @@
   },
   "DetailedEvaluationResults": [
     {
-      "Version": "1.0.0",
+      "Version": "5.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 3364,
-      "Range": 35,
-      "Matches": 226,
-      "Score": "53%",
-      "AverageOpponentElo": 3320.0,
-      "Draws": "61%"
+      "Elo": 3463,
+      "Range": 132,
+      "Matches": 24,
+      "Score": "83%",
+      "AverageOpponentElo": 3090.0,
+      "Draws": "33%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3472,
+      "Range": 67,
+      "Matches": 60,
+      "Score": "55%",
+      "AverageOpponentElo": 3383.0,
+      "Draws": "67%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3575,
+      "Range": 205,
+      "Matches": 12,
+      "Score": "88%",
+      "AverageOpponentElo": 3051.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3318,
+      "Range": 102,
+      "Matches": 28,
+      "Score": "61%",
+      "AverageOpponentElo": 3148.0,
+      "Draws": "57%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3224,
+      "Range": 145,
+      "Matches": 20,
+      "Score": "80%",
+      "AverageOpponentElo": 2888.0,
+      "Draws": "30%"
+    },
+    {
+      "Version": "5.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3114,
+      "Range": 71,
+      "Matches": 60,
+      "Score": "64%",
+      "AverageOpponentElo": 2973.0,
+      "Draws": "52%"
     },
     {
       "Version": "1.0.0",
@@ -100,6 +171,17 @@
       "Score": "56%",
       "AverageOpponentElo": 3182.0,
       "Draws": "58%"
+    },
+    {
+      "Version": "1.0.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3364,
+      "Range": 35,
+      "Matches": 226,
+      "Score": "53%",
+      "AverageOpponentElo": 3320.0,
+      "Draws": "61%"
     },
     {
       "Version": "1.0.0",
@@ -164,5 +246,47 @@
     "VLTC": "2m24s+1.12s",
     "RatingsListUrl": "https://github.com/computer-chess-index/cci/blob/main/lists/CCIRatings.csv"
   },
-  "Charts": {}
+  "Charts": {
+    "E1P1": {
+      "Versions": [
+        "1.0.0",
+        "5.0"
+      ],
+      "YAxisMin": 2800.0,
+      "YAxisMax": 3600.0,
+      "SeriesColors": [
+        "#a3a3a3",
+        "#222221",
+        "#faa371"
+      ],
+      "E1": {
+        "STC": [
+          2874,
+          3114
+        ],
+        "LTC": [
+          3123,
+          3318
+        ],
+        "VLTC": [
+          3244,
+          3472
+        ]
+      },
+      "P1": {
+        "STC": [
+          2984,
+          3224
+        ],
+        "LTC": [
+          3270,
+          3575
+        ],
+        "VLTC": [
+          3364,
+          3463
+        ]
+      }
+    }
+  }
 }
