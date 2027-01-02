@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": null,
     "Home": "https://github.com/SimbaE1/eclipse-chess-engine",
-    "Generated": "2027-01-01 06:08:46",
+    "Generated": "2027-01-02 06:08:33",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Eclipse+<version>&body=###%20Engine%20name%0AEclipse%0A%0A###%20Version%0A1.3.1",
     "LichessBot": "https://lichess.org/@/EclipseBOT",
     "Protocol": "UCI",
@@ -106,9 +106,9 @@
         {
           "Version": "1.3.1",
           "Published": "2026-12-06",
-          "STC": 1222,
-          "LTC": 1523,
-          "VLTC": 1574,
+          "STC": 1223,
+          "LTC": 1530,
+          "VLTC": 1571,
           "Comment": null
         }
       ]
@@ -121,8 +121,8 @@
           "Version": "1.3.1",
           "Published": "2026-12-06",
           "STC": 1276,
-          "LTC": 1693,
-          "VLTC": 1686,
+          "LTC": 1698,
+          "VLTC": 1685,
           "Comment": null
         }
       ]
@@ -138,31 +138,31 @@
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1686,
+      "Elo": 1685,
       "Range": 60,
       "Matches": 100,
       "Score": "47%",
-      "AverageOpponentElo": 1732.0,
+      "AverageOpponentElo": 1731.0,
       "Draws": "23%"
     },
     {
       "Version": "1.3.1",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "E1",
-      "Elo": 1574,
+      "Elo": 1571,
       "Range": 41,
-      "Matches": 216,
+      "Matches": 220,
       "Score": "44%",
-      "AverageOpponentElo": 1646.0,
+      "AverageOpponentElo": 1644.0,
       "Draws": "22%"
     },
     {
       "Version": "1.3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1693,
-      "Range": 48,
-      "Matches": 164,
+      "Elo": 1698,
+      "Range": 47,
+      "Matches": 168,
       "Score": "41%",
       "AverageOpponentElo": 1796.0,
       "Draws": "21%"
@@ -171,12 +171,12 @@
       "Version": "1.3.1",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1523,
-      "Range": 42,
-      "Matches": 208,
+      "Elo": 1530,
+      "Range": 40,
+      "Matches": 228,
       "Score": "48%",
-      "AverageOpponentElo": 1569.0,
-      "Draws": "22%"
+      "AverageOpponentElo": 1566.0,
+      "Draws": "23%"
     },
     {
       "Version": "1.3.1",
@@ -193,11 +193,11 @@
       "Version": "1.3.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1222,
+      "Elo": 1223,
       "Range": 41,
       "Matches": 212,
       "Score": "46%",
-      "AverageOpponentElo": 1288.0,
+      "AverageOpponentElo": 1289.0,
       "Draws": "24%"
     }
   ],
