@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Miguel Ballicora",
     "Home": null,
-    "Generated": "2027-01-01 06:16:44",
+    "Generated": "2027-01-02 06:16:29",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gaviota+<version>&body=###%20Engine%20name%0AGaviota%0A%0A###%20Version%0A1.0",
     "LichessBot": null,
     "Protocol": "?",
@@ -74,17 +74,6 @@
     {
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2628,
-      "Range": 26,
-      "Matches": 544,
-      "Score": "51%",
-      "AverageOpponentElo": 2601.0,
-      "Draws": "24%"
-    },
-    {
-      "Version": "1.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "T1",
       "Elo": 2670,
       "Range": 13,
@@ -97,23 +86,23 @@
       "Version": "1.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 2666,
+      "Elo": 2669,
       "Range": 30,
       "Matches": 408,
       "Score": "54%",
-      "AverageOpponentElo": 2556.0,
+      "AverageOpponentElo": 2558.0,
       "Draws": "24%"
     },
     {
       "Version": "1.0",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2307,
+      "Elo": 2626,
       "Range": 26,
-      "Matches": 506,
-      "Score": "48%",
-      "AverageOpponentElo": 2327.0,
-      "Draws": "25%"
+      "Matches": 548,
+      "Score": "51%",
+      "AverageOpponentElo": 2600.0,
+      "Draws": "24%"
     },
     {
       "Version": "1.0",
@@ -130,12 +119,23 @@
       "Version": "1.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2460,
+      "Elo": 2462,
       "Range": 35,
       "Matches": 290,
       "Score": "49%",
-      "AverageOpponentElo": 2476.0,
+      "AverageOpponentElo": 2479.0,
       "Draws": "23%"
+    },
+    {
+      "Version": "1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2306,
+      "Range": 26,
+      "Matches": 506,
+      "Score": "48%",
+      "AverageOpponentElo": 2326.0,
+      "Draws": "25%"
     }
   ],
   "TestConditions": {
