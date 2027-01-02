@@ -4,8 +4,8 @@
     "Aliases": null,
     "Author": "Jan Nyström",
     "Home": "https://github.com/naj4you/Skadi",
-    "Generated": "2027-01-01 07:08:06",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skadi+<version>&body=###%20Engine%20name%0ASkadi%0A%0A###%20Version%0A",
+    "Generated": "2027-01-02 07:08:11",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Skadi+<version>&body=###%20Engine%20name%0ASkadi%0A%0A###%20Version%0A1.1.0",
     "LichessBot": null,
     "Protocol": "UCI",
     "Logo": "https://raw.githubusercontent.com/naj4you/Skadi/main/docs/images/skadi_social_preview.jpg",
@@ -47,12 +47,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.1.0",
+          "Published": "2026-12-25",
+          "STC": 2984,
+          "LTC": 3251,
+          "VLTC": 3333,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "1.1.0",
+          "Published": "2026-12-25",
+          "STC": 3129,
+          "LTC": 3417,
+          "VLTC": 3536,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -60,7 +78,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "1.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3536,
+      "Range": 132,
+      "Matches": 20,
+      "Score": "73%",
+      "AverageOpponentElo": 3224.0,
+      "Draws": "45%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3333,
+      "Range": 74,
+      "Matches": 50,
+      "Score": "64%",
+      "AverageOpponentElo": 3191.0,
+      "Draws": "68%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3251,
+      "Range": 193,
+      "Matches": 16,
+      "Score": "88%",
+      "AverageOpponentElo": 2750.0,
+      "Draws": "13%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3417,
+      "Range": 121,
+      "Matches": 24,
+      "Score": "73%",
+      "AverageOpponentElo": 3100.0,
+      "Draws": "46%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 2984,
+      "Range": 78,
+      "Matches": 56,
+      "Score": "63%",
+      "AverageOpponentElo": 2843.0,
+      "Draws": "36%"
+    },
+    {
+      "Version": "1.1.0",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3129,
+      "Range": 96,
+      "Matches": 32,
+      "Score": "63%",
+      "AverageOpponentElo": 3008.0,
+      "Draws": "50%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
