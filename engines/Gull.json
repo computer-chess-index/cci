@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Demichev Vadim",
     "Home": "https://github.com/basil00/Gull",
-    "Generated": "2027-01-01 06:20:15",
+    "Generated": "2027-01-02 06:19:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Gull+<version>&body=###%20Engine%20name%0AGull%0A%0A###%20Version%0A3",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -74,12 +74,23 @@
     {
       "Version": "3",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3001,
+      "Range": 27,
+      "Matches": 450,
+      "Score": "49%",
+      "AverageOpponentElo": 3001.0,
+      "Draws": "38%"
+    },
+    {
+      "Version": "3",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 2917,
+      "Elo": 2915,
       "Range": 24,
-      "Matches": 568,
+      "Matches": 572,
       "Score": "50%",
-      "AverageOpponentElo": 2909.0,
+      "AverageOpponentElo": 2907.0,
       "Draws": "35%"
     },
     {
@@ -95,24 +106,13 @@
     },
     {
       "Version": "3",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2997,
-      "Range": 27,
-      "Matches": 450,
-      "Score": "49%",
-      "AverageOpponentElo": 2998.0,
-      "Draws": "38%"
-    },
-    {
-      "Version": "3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2669,
+      "Elo": 2664,
       "Range": 27,
-      "Matches": 450,
-      "Score": "48%",
-      "AverageOpponentElo": 2695.0,
+      "Matches": 454,
+      "Score": "47%",
+      "AverageOpponentElo": 2692.0,
       "Draws": "30%"
     },
     {
@@ -130,11 +130,11 @@
       "Version": "3",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "P1",
-      "Elo": 2724,
+      "Elo": 2728,
       "Range": 29,
-      "Matches": 380,
+      "Matches": 384,
       "Score": "49%",
-      "AverageOpponentElo": 2738.0,
+      "AverageOpponentElo": 2739.0,
       "Draws": "32%"
     }
   ],
