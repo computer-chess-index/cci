@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Niyaz Khasanov",
     "Home": null,
-    "Generated": "2027-01-01 07:19:37",
+    "Generated": "2027-01-02 07:19:46",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ufim+<version>&body=###%20Engine%20name%0AUfim%0A%0A###%20Version%0A8.02",
     "LichessBot": null,
     "Protocol": "?",
@@ -85,17 +85,6 @@
     {
       "Version": "8.02",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2082,
-      "Range": 33,
-      "Matches": 334,
-      "Score": "51%",
-      "AverageOpponentElo": 2071.0,
-      "Draws": "20%"
-    },
-    {
-      "Version": "8.02",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "T1",
       "Elo": 2138,
       "Range": 14,
@@ -108,12 +97,23 @@
       "Version": "8.02",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 2037,
+      "Elo": 2039,
       "Range": 28,
-      "Matches": 472,
+      "Matches": 480,
       "Score": "45%",
-      "AverageOpponentElo": 2126.0,
+      "AverageOpponentElo": 2124.0,
       "Draws": "22%"
+    },
+    {
+      "Version": "8.02",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2083,
+      "Range": 33,
+      "Matches": 334,
+      "Score": "51%",
+      "AverageOpponentElo": 2074.0,
+      "Draws": "20%"
     }
   ],
   "TestConditions": {
