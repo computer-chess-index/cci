@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Steve Maughan",
     "Home": "https://github.com/stevemaughan/Cyrus-IS-Chess",
-    "Generated": "2027-01-01 06:03:03",
+    "Generated": "2027-01-02 06:02:55",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Cyrus+<version>&body=###%20Engine%20name%0ACyrus%0A%0A###%20Version%0A1.0.0",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -56,8 +56,8 @@
           "Version": "1.0.0",
           "Published": "2026-10-22",
           "STC": 1513,
-          "LTC": 1705,
-          "VLTC": 1806,
+          "LTC": 1706,
+          "VLTC": 1808,
           "Comment": null
         }
       ]
@@ -73,11 +73,11 @@
       "Version": "1.0.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
-      "Elo": 1806,
+      "Elo": 1808,
       "Range": 42,
       "Matches": 188,
       "Score": "45%",
-      "AverageOpponentElo": 1859.0,
+      "AverageOpponentElo": 1860.0,
       "Draws": "31%"
     },
     {
@@ -95,9 +95,9 @@
       "Version": "1.0.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1705,
+      "Elo": 1706,
       "Range": 37,
-      "Matches": 250,
+      "Matches": 252,
       "Score": "51%",
       "AverageOpponentElo": 1704.0,
       "Draws": "27%"
