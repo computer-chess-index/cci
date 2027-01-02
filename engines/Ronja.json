@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Johan Dykstrom",
     "Home": "https://github.com/dykstrom/ronja",
-    "Generated": "2027-01-01 07:01:16",
+    "Generated": "2027-01-02 07:01:13",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ronja+<version>&body=###%20Engine%20name%0ARonja%0A%0A###%20Version%0A0.11.0",
     "LichessBot": null,
     "Protocol": "XBoard",
@@ -81,9 +81,9 @@
         {
           "Version": "0.11.0",
           "Published": "2026-12-22",
-          "STC": 1030,
-          "LTC": 1242,
-          "VLTC": 1328,
+          "STC": 1031,
+          "LTC": 1246,
+          "VLTC": 1331,
           "Comment": null
         }
       ]
@@ -96,7 +96,7 @@
           "Version": "0.11.0",
           "Published": "2026-12-22",
           "STC": 1018,
-          "LTC": 1262,
+          "LTC": 1260,
           "VLTC": 1292,
           "Comment": null
         }
@@ -112,46 +112,46 @@
     {
       "Version": "0.11.0",
       "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 1331,
+      "Range": 42,
+      "Matches": 210,
+      "Score": "47%",
+      "AverageOpponentElo": 1413.0,
+      "Draws": "25%"
+    },
+    {
+      "Version": "0.11.0",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
       "Variant": "P1",
       "Elo": 1292,
       "Range": 57,
       "Matches": 132,
       "Score": "38%",
-      "AverageOpponentElo": 1469.0,
+      "AverageOpponentElo": 1470.0,
       "Draws": "14%"
     },
     {
       "Version": "0.11.0",
-      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "E1",
-      "Elo": 1328,
-      "Range": 44,
-      "Matches": 192,
+      "Elo": 1246,
+      "Range": 37,
+      "Matches": 292,
       "Score": "46%",
-      "AverageOpponentElo": 1422.0,
-      "Draws": "24%"
+      "AverageOpponentElo": 1334.0,
+      "Draws": "17%"
     },
     {
       "Version": "0.11.0",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
       "Variant": "P1",
-      "Elo": 1262,
+      "Elo": 1260,
       "Range": 47,
-      "Matches": 182,
+      "Matches": 186,
       "Score": "49%",
-      "AverageOpponentElo": 1322.0,
+      "AverageOpponentElo": 1320.0,
       "Draws": "16%"
-    },
-    {
-      "Version": "0.11.0",
-      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 1242,
-      "Range": 37,
-      "Matches": 282,
-      "Score": "45%",
-      "AverageOpponentElo": 1337.0,
-      "Draws": "17%"
     },
     {
       "Version": "0.11.0",
@@ -161,19 +161,19 @@
       "Range": 43,
       "Matches": 204,
       "Score": "45%",
-      "AverageOpponentElo": 1129.0,
+      "AverageOpponentElo": 1130.0,
       "Draws": "22%"
     },
     {
       "Version": "0.11.0",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1030,
-      "Range": 40,
-      "Matches": 226,
-      "Score": "45%",
-      "AverageOpponentElo": 1152.0,
-      "Draws": "30%"
+      "Elo": 1031,
+      "Range": 36,
+      "Matches": 274,
+      "Score": "46%",
+      "AverageOpponentElo": 1134.0,
+      "Draws": "29%"
     }
   ],
   "TestConditions": {
