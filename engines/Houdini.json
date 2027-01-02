@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Robert Houdart",
     "Home": "https://github.com/crossopterygian/Houdini_6",
-    "Generated": "2027-01-01 06:23:22",
+    "Generated": "2027-01-02 06:22:56",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Houdini+<version>&body=###%20Engine%20name%0AHoudini%0A%0A###%20Version%0A1.5a",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -85,23 +85,12 @@
     {
       "Version": "1.5a",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "T1",
-      "Elo": 2483,
-      "Range": 13,
-      "Matches": 2150,
-      "Score": "54%",
-      "AverageOpponentElo": 2448.0,
-      "Draws": "16%"
-    },
-    {
-      "Version": "1.5a",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
       "Elo": 1683,
       "Range": 31,
       "Matches": 478,
       "Score": "39%",
-      "AverageOpponentElo": 1877.0,
+      "AverageOpponentElo": 1875.0,
       "Draws": "17%"
     },
     {
@@ -112,8 +101,19 @@
       "Range": 37,
       "Matches": 320,
       "Score": "41%",
-      "AverageOpponentElo": 1990.0,
+      "AverageOpponentElo": 1991.0,
       "Draws": "14%"
+    },
+    {
+      "Version": "1.5a",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "T1",
+      "Elo": 2483,
+      "Range": 13,
+      "Matches": 2150,
+      "Score": "54%",
+      "AverageOpponentElo": 2448.0,
+      "Draws": "16%"
     }
   ],
   "TestConditions": {
