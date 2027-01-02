@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Vladimir Medvedev",
     "Home": null,
-    "Generated": "2027-01-01 06:19:46",
+    "Generated": "2027-01-02 06:19:27",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+GreKo+<version>&body=###%20Engine%20name%0AGreKo%0A%0A###%20Version%0A2021.12",
     "LichessBot": null,
     "Protocol": "?",
@@ -74,12 +74,12 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "E1",
-      "Elo": 2560,
-      "Range": 27,
-      "Matches": 494,
-      "Score": "51%",
-      "AverageOpponentElo": 2533.0,
+      "Variant": "P1",
+      "Elo": 2633,
+      "Range": 28,
+      "Matches": 446,
+      "Score": "50%",
+      "AverageOpponentElo": 2623.0,
       "Draws": "24%"
     },
     {
@@ -96,12 +96,12 @@
     {
       "Version": "2021.12",
       "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
-      "Variant": "P1",
-      "Elo": 2631,
-      "Range": 28,
-      "Matches": 446,
-      "Score": "50%",
-      "AverageOpponentElo": 2620.0,
+      "Variant": "E1",
+      "Elo": 2558,
+      "Range": 26,
+      "Matches": 510,
+      "Score": "51%",
+      "AverageOpponentElo": 2531.0,
       "Draws": "24%"
     },
     {
@@ -112,8 +112,19 @@
       "Range": 28,
       "Matches": 452,
       "Score": "48%",
-      "AverageOpponentElo": 2244.0,
+      "AverageOpponentElo": 2242.0,
       "Draws": "25%"
+    },
+    {
+      "Version": "2021.12",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 2299,
+      "Range": 33,
+      "Matches": 338,
+      "Score": "49%",
+      "AverageOpponentElo": 2321.0,
+      "Draws": "22%"
     },
     {
       "Version": "2021.12",
@@ -125,17 +136,6 @@
       "Score": "49%",
       "AverageOpponentElo": 2354.0,
       "Draws": "25%"
-    },
-    {
-      "Version": "2021.12",
-      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
-      "Variant": "P1",
-      "Elo": 2296,
-      "Range": 33,
-      "Matches": 338,
-      "Score": "49%",
-      "AverageOpponentElo": 2318.0,
-      "Draws": "22%"
     }
   ],
   "TestConditions": {
