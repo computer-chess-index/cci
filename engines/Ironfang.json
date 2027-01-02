@@ -4,8 +4,8 @@
     "Aliases": null,
     "Author": "Kumar Anurag",
     "Home": "https://github.com/cmd-anurag/Ironfang",
-    "Generated": "2027-01-01 06:25:48",
-    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironfang+<version>&body=###%20Engine%20name%0AIronfang%0A%0A###%20Version%0A",
+    "Generated": "2027-01-02 06:25:24",
+    "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+Ironfang+<version>&body=###%20Engine%20name%0AIronfang%0A%0A###%20Version%0A79",
     "LichessBot": null,
     "Protocol": "UCI",
     "Logo": "https://ironfang.pages.dev/favicon.svg",
@@ -27,6 +27,11 @@
     "OpeningBook": "No"
   },
   "Versions": [
+    {
+      "Version": "80",
+      "Published": "2027-01-01",
+      "Comment": null
+    },
     {
       "Version": "79",
       "Published": "2026-12-28",
@@ -67,12 +72,30 @@
     "E1": {
       "Title": "Elo Ratings E1",
       "CPU": "Ultra 7 265T (1.50 GHz) - E-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "79",
+          "Published": "2026-12-28",
+          "STC": 3298,
+          "LTC": 3448,
+          "VLTC": 3526,
+          "Comment": null
+        }
+      ]
     },
     "P1": {
       "Title": "Elo Ratings P1",
       "CPU": "Ultra 7 265T (1.50 GHz) - P-Core",
-      "Entries": []
+      "Entries": [
+        {
+          "Version": "79",
+          "Published": "2026-12-28",
+          "STC": 3434,
+          "LTC": 3553,
+          "VLTC": 3572,
+          "Comment": null
+        }
+      ]
     },
     "T1": {
       "Title": "Elo Ratings T1",
@@ -80,7 +103,74 @@
       "Entries": []
     }
   },
-  "DetailedEvaluationResults": [],
+  "DetailedEvaluationResults": [
+    {
+      "Version": "79",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "P1",
+      "Elo": 3572,
+      "Range": 98,
+      "Matches": 32,
+      "Score": "69%",
+      "AverageOpponentElo": 3332.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "79",
+      "TimeControl": "VLTC <sub>(2m24s+1.12s)</sub>",
+      "Variant": "E1",
+      "Elo": 3526,
+      "Range": 72,
+      "Matches": 52,
+      "Score": "62%",
+      "AverageOpponentElo": 3375.0,
+      "Draws": "69%"
+    },
+    {
+      "Version": "79",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "E1",
+      "Elo": 3448,
+      "Range": 81,
+      "Matches": 48,
+      "Score": "68%",
+      "AverageOpponentElo": 3217.0,
+      "Draws": "56%"
+    },
+    {
+      "Version": "79",
+      "TimeControl": "LTC <sub>(60.0+0.60s)</sub>",
+      "Variant": "P1",
+      "Elo": 3553,
+      "Range": 85,
+      "Matches": 40,
+      "Score": "64%",
+      "AverageOpponentElo": 3366.0,
+      "Draws": "58%"
+    },
+    {
+      "Version": "79",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "E1",
+      "Elo": 3298,
+      "Range": 99,
+      "Matches": 32,
+      "Score": "69%",
+      "AverageOpponentElo": 3086.0,
+      "Draws": "50%"
+    },
+    {
+      "Version": "79",
+      "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
+      "Variant": "P1",
+      "Elo": 3434,
+      "Range": 139,
+      "Matches": 24,
+      "Score": "83%",
+      "AverageOpponentElo": 2974.0,
+      "Draws": "33%"
+    }
+  ],
   "TestConditions": {
     "GUI": {
       "Name": "Cute-Chess",
