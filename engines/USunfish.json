@@ -4,7 +4,7 @@
     "Aliases": null,
     "Author": "Angel Monreal",
     "Home": "https://github.com/fizban99/micropython-usunfish",
-    "Generated": "2027-01-01 07:20:03",
+    "Generated": "2027-01-02 07:20:12",
     "SubmitVersionUrl": "https://github.com/computer-chess-index/cci/issues/new?template=submit-version.yml&title=[VERSION]+USunfish+<version>&body=###%20Engine%20name%0AUSunfish%0A%0A###%20Version%0A1.4",
     "LichessBot": null,
     "Protocol": "UCI",
@@ -71,7 +71,7 @@
         {
           "Version": "1.4",
           "Published": "2026-09-12",
-          "STC": 1007,
+          "STC": 1006,
           "LTC": 1385,
           "VLTC": 1476,
           "Comment": null
@@ -79,7 +79,7 @@
         {
           "Version": "1.1",
           "Published": "2026-05-15",
-          "STC": 1026,
+          "STC": 1029,
           "LTC": 1366,
           "VLTC": 1415,
           "Comment": null
@@ -224,7 +224,7 @@
       "Version": "1.4",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1007,
+      "Elo": 1006,
       "Range": 30,
       "Matches": 400,
       "Score": "48%",
@@ -323,11 +323,11 @@
       "Version": "1.1",
       "TimeControl": "STC <sub>(8.0+0.08s)</sub>",
       "Variant": "E1",
-      "Elo": 1026,
-      "Range": 44,
-      "Matches": 216,
-      "Score": "41%",
-      "AverageOpponentElo": 1200.0,
+      "Elo": 1029,
+      "Range": 43,
+      "Matches": 220,
+      "Score": "42%",
+      "AverageOpponentElo": 1196.0,
       "Draws": "19%"
     }
   ],
@@ -364,8 +364,8 @@
       ],
       "E1": {
         "STC": [
-          1026,
-          1007
+          1029,
+          1006
         ],
         "LTC": [
           1366,
